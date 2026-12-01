@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Global MVC Entrapment Feed</title>
-<link>https://YOUR-GITHUB-USERNAME.github.io/entrapment-feed/</link>
+<link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
-<atom:link href="https://YOUR-GITHUB-USERNAME.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 01 Dec 2026 19:36:55 +0000</lastBuildDate>
+<atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Tue, 01 Dec 2026 20:00:23 +0000</lastBuildDate>
 <item>
 <title>Trapped Driver Rescued With Jaws Of Life After Bay Shore Highway Crash: FD</title>
 <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQdXYtYS14aThDaGl3LWdoM19lZlRmbnJVb2pHS1NuLXlVOThJU0NmZUtCeFh5UmpNQ3Y2VHdHR1ZNSl9RemE1TW5DS3B6WkFnTlpIYkdaUG1iT24yVEZZWU1sMTlWSHZnZzdsUXBLWlNkREZyY0JIcGtsNUpibU5XMG9idllGemtzVy1KNVZB?oc=5</link>
@@ -54,6 +54,14 @@
 <description>[Spain] Firefighters from the Cartagena City Council and local police officers intervened in the incident to free the woman and remove the vehicles from the road. (Source: Ayuntamiento de Cartagena)</description>
 <media:content url="https://www.cartagena.es/gestion/images/0/311224.jpg" medium="image"/>
 <enclosure url="https://www.cartagena.es/gestion/images/0/311224.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Sunrise Highway crash leads to jaws of life rescue: FD</title>
+<link>https://www.msn.com/en-us/news/other/sunrise-highway-crash-leads-to-jaws-of-life-rescue-fd/ar-AA2iEseY</link>
+<guid isPermaLink="false">3205de89e08ca9d4</guid>
+<pubDate>Tue, 01 Dec 2026 11:25:28 +0000</pubDate>
+<category>USA</category>
+<description>[USA] First responders used the Jaws of Life to extract a Long Island driver who was pinned in their car after an accident Monday, Nov. 30, authorities said. A two-car crash occurred on Sunrise Highway ... (Source: Daily Voice on MSN)</description>
 </item>
 <item>
 <title>Three fire brigade operations: basement fire and trapped person</title>
@@ -270,6 +278,14 @@
 <pubDate>Sun, 29 Nov 2026 14:30:30 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Accident near Woppenroth: car trapped between trees – fire brigades on duty blue light report (Source: Blaulicht-Report)</description>
+</item>
+<item>
+<title>3 Injured in Orange Car Accident on Santiago Canyon RoadThree patients were transported to a local hospital for treatment Orange, CA. – Three people…</title>
+<link>https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWUk3eEpJMnZweWFNRy1nVmg5dU9aT2NMOTFOVFVPdDZpcFZ2WHpRbVVhbHBUOVBuR25FcXNwTDMwYXdITlZYNlh0UGVtNkVvMWthejBhREpxVUFTZjJuaWJLWjBtOF9lX0txNW81eVZMVjhIMHd6bzNDdENEUWlGazcyN0Fvc1Zhdlhpdzh2bFA3SlhJNE02Y19DWkhKZDFBcEhKSFpPN1JhMFVIdU1EQ2FjbGdpVG9HUi03eVo0WGRrb2ltSHJBaF9oZG1jWkZNYm1tS3NpcENvNkF0MXZB?oc=5</link>
+<guid isPermaLink="false">89228121b1c655b0</guid>
+<pubDate>Sun, 29 Nov 2026 13:00:58 +0000</pubDate>
+<category>USA</category>
+<description>[USA] 3 Injured in Orange Car Accident on Santiago Canyon RoadThree patients were transported to a local hospital for treatment Orange, CA. – Three people were hospitalized following a multi-vehicle collision on Wednesday evening in Santiago Canyon, Orange County. According to the Orange County Fire Authority, the accident happened around 6:45 p.m. in the 17000 block of Santiago Canyon Road. Three vehicles were involved in the crash. The impact of the collision sent one of the cars down a 50-foot embankment. Four people were trapped in the vehicle and firefighters had to use a specialized rope riggi (Source: Facebook)</description>
 </item>
 <item>
 <title>Transporter wedged between KVB railway and tree: Fire brigade uses special rescue method</title>

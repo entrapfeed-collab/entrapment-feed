@@ -1,8 +1,8 @@
 {
  "version": "https://jsonfeed.org/version/1.1",
  "title": "Global MVC Entrapment Feed",
- "home_page_url": "https://YOUR-GITHUB-USERNAME.github.io/entrapment-feed/",
- "feed_url": "https://YOUR-GITHUB-USERNAME.github.io/entrapment-feed/feed.json",
+ "home_page_url": "https://entrapfeed-collab.github.io/entrapment-feed/",
+ "feed_url": "https://entrapfeed-collab.github.io/entrapment-feed/feed.json",
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
@@ -85,6 +85,20 @@
     "bomberos"
    ],
    "_source": "Ayuntamiento de Cartagena"
+  },
+  {
+   "id": "3205de89e08ca9d4",
+   "url": "https://www.msn.com/en-us/news/other/sunrise-highway-crash-leads-to-jaws-of-life-rescue-fd/ar-AA2iEseY",
+   "title": "Sunrise Highway crash leads to jaws of life rescue: FD",
+   "content_text": "First responders used the Jaws of Life to extract a Long Island driver who was pinned in their car after an accident Monday, Nov. 30, authorities said. A two-car crash occurred on Sunrise Highway ...",
+   "image": null,
+   "date_published": "2026-12-01T11:25:28+00:00",
+   "tags": [
+    "USA",
+    "jaws of life",
+    "pinned"
+   ],
+   "_source": "Daily Voice on MSN"
   },
   {
    "id": "9c39d75ea42d9918",
@@ -426,6 +440,20 @@
     "feuerwehr"
    ],
    "_source": "Blaulicht-Report"
+  },
+  {
+   "id": "89228121b1c655b0",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWUk3eEpJMnZweWFNRy1nVmg5dU9aT2NMOTFOVFVPdDZpcFZ2WHpRbVVhbHBUOVBuR25FcXNwTDMwYXdITlZYNlh0UGVtNkVvMWthejBhREpxVUFTZjJuaWJLWjBtOF9lX0txNW81eVZMVjhIMHd6bzNDdENEUWlGazcyN0Fvc1Zhdlhpdzh2bFA3SlhJNE02Y19DWkhKZDFBcEhKSFpPN1JhMFVIdU1EQ2FjbGdpVG9HUi03eVo0WGRrb2ltSHJBaF9oZG1jWkZNYm1tS3NpcENvNkF0MXZB?oc=5",
+   "title": "3 Injured in Orange Car Accident on Santiago Canyon RoadThree patients were transported to a local hospital for treatment Orange, CA. – Three people…",
+   "content_text": "3 Injured in Orange Car Accident on Santiago Canyon RoadThree patients were transported to a local hospital for treatment Orange, CA. – Three people were hospitalized following a multi-vehicle collision on Wednesday evening in Santiago Canyon, Orange County. According to the Orange County Fire Authority, the accident happened around 6:45 p.m. in the 17000 block of Santiago Canyon Road. Three vehicles were involved in the crash. The impact of the collision sent one of the cars down a 50-foot embankment. Four people were trapped in the vehicle and firefighters had to use a specialized rope riggi",
+   "image": null,
+   "date_published": "2026-11-29T13:00:58+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Facebook"
   },
   {
    "id": "441336ba17ec5522",
