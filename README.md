@@ -32,6 +32,23 @@ To get into the feed, an item must match an **entrapment term** and a **vehicle 
 
 Your feed page is at `https://<user>.github.io/entrapment-feed/` and the RSS is at `.../feed.xml`.
 
+## Social outputs (Facebook Page + Instagram)
+Every run also builds:
+- `docs/feed-facebook.xml`: a ready-made Page post for each incident. The link points to the original report, so Facebook builds the photo preview itself.
+- `docs/feed-instagram.xml`: a finished IG caption with hashtags for each incident, and a 1080×1350 **incident card** (`docs/cards/<id>.jpg`) attached as the image.
+- The cards are original graphics with text only and a source credit. They contain no publisher photos, so they're safe to post on Instagram.
+- Only high-confidence items go into the social feeds (`social_min_score`, default 8). That works out to about 5–15 a day.
+
+### Zap 1: Facebook Page
+Trigger: **RSS by Zapier → New Item in Feed**, using `.../feed-facebook.xml`.
+Action: **Facebook Pages → Create Page Post**. Message = *Description*, Link URL = *Link*.
+
+### Zap 2: Instagram
+Requirement: an Instagram **Professional** account (Business or Creator) linked to the Facebook Page.
+Trigger: **RSS by Zapier → New Item in Feed**, using `.../feed-instagram.xml`.
+Action: **Instagram for Business → Publish Photo**. Photo = *Enclosure URL* (or *Media URL*), Caption = *Description*.
+Set the IG bio link to the feed page (`site_url`).
+
 ## Getting it into the group
 - **Platforms that take RSS or have a Zapier action:** create a Zapier Zap with the trigger *RSS by Zapier → New Item in Feed* pointed at `feed.xml`, and the action *post to your group/channel*. Each incident becomes its own post that members can comment on.
 - **Facebook Groups:** Meta no longer allows third-party apps to auto-post to Groups. Pin the feed page link in the group, or use **Copy post** on each card and paste it in. A link preview with the photo will build itself.

@@ -476,6 +476,9 @@ def main() -> None:
     write_html(items, cfg)
     write_rss(items, cfg)
     write_json(items, cfg)
+    if cfg.get("social_outputs", True):
+        from social import build_social
+        build_social(items, cfg, DOCS)
     print(f"✓ wrote docs/index.html, feed.xml, feed.json ({len(items)} items)")
 
 
