@@ -6,6 +6,32 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9029fcb62980f153",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPNWEtYnl5THFpbEF6cURHUkd0ck44bS1md0k4VVYyZXdESzZLRzlHOUZ5SzFIQjF1ajdCV1RJZ1lxTzQ1b1JNaHU3MHMtejNQS1E1ajNJS0NlZFZTVThUZlNWaDFodmFHLXo4TUtEMHdQb2lqczRib1pyTC1vM0NxNUxnV3FMOENsM0hvSE5tdy1fWFRVWU5ZRnBpOXRYemluSkZQQ3A1WnAyRGc4aThRRGpicHJzNHRBSWNSLWNOU0tRNjFIcVhZT2xFazZXMy01V3RFUHVjZTg5SlN2WDdMYUoySUFsc1lram93M0t0cXI1NFEydmdjVlZrTWZ6bEhtSlBpZHVXd1RxZGJWZUtEY1dVcWgxU3hlOWlHU2Mxdk5OcXZLekE?oc=5",
+   "title": "Woman Trapped In Vehicle Following Route 176 Crash: Police",
+   "content_text": "Woman Trapped In Vehicle Following Route 176 Crash: Police Patch",
+   "image": null,
+   "date_published": "2026-12-01T18:35:18+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Patch"
+  },
+  {
+   "id": "4b137ea31a60a046",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbldzZUpVWHVfbW9GUHZEaHlUd3VRd3FwMmZzVENZMXRaX2pleXJjZmZ3VXlRMGR5MV9yYjgxa3NqSjNZU0FURkp6RFVZQ2lLVUhPVWtmZ2dEenNPQ0hhOTZvTUh3RUpSUTA5ZVhnSGJ3MTNGYTctcDJOSlgzMW91OWpnaWI3bUhTMFJ0ZFlwVkJKQ180Z1hzWUwyQlNxNHdMSTNteGFiaDJFWUJfdjV5UjJ5REkzd0xRWUx0bk94WQ?oc=5",
+   "title": "Driver Trapped In Suv After Collision Rescued In Bay Shore - News12",
+   "content_text": "Driver Trapped In Suv After Collision Rescued In Bay Shore News12 | Long Island",
+   "image": null,
+   "date_published": "2026-12-01T18:28:00+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "News12 | Long Island"
+  },
+  {
    "id": "57fd62b95cb53980",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORWhEYmlQaTVKVFBON1d1VlZyODZKeFBqaTd1M3VpTlp3Z3AxQTV3aU9WeF9FcUJOQWlYTDFQSFg5S2Y1OTA1N2lSR1lkeTRUclJrRWEwR2lhdGp6bkpJT25odjNORUZFOUhEcEMwVWplLS1NcXRtbkF2NlJDd2ZtSGVsUk5obHJuV1BaU1czOHkyalJrYjRTTFFqd1BIdVpHc2xSS3Z5dElONU5rTGx2RXNUbU9lZm1mdHZ6MEFFcU9GY0NXLWpLZEl1S2x2aVRrUmVBekVjS3UybEkwTllHcERGLW5NV00?oc=5",
    "title": "EXTRICATION INCIDENT - KAYLA CIRCLE At 9:10 a.m., Horry County Fire Rescue was dispatched to the area of Kayla Circle and West Highway 9 in the Longs…",
@@ -47,6 +73,20 @@
    "_source": "Ayuntamiento de Cartagena"
   },
   {
+   "id": "9c39d75ea42d9918",
+   "url": "https://www.wochenblatt-reporter.de/c-blaulicht/drei-feuerwehreinsaetze-kellerbrand-und-eingeklemmte-person_a959095",
+   "title": "Three fire brigade operations: basement fire and trapped person",
+   "content_text": "Schermbeck. The Schermbeck fire department went out on two missions on Saturday, November 28th. On Monday, November 30th, there was a traffic accident with a person trapped, as the Schermbeck fire department reports.",
+   "image": "https://media04.wochenblatt-reporter.de/article/2026/12/01/0/1979080_XXL.webp",
+   "date_published": "2026-12-01T10:32:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Wochenblatt Reporter"
+  },
+  {
    "id": "bfa98247f7be318a",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPck5mMF8xNEhQWVc5bVNsR1RnZklMdGF4UTBKU3pIa3RZRV85Y1ZVZDU3Vjh0WEZMQ001RTM4NFFkb1BjOTRWQk1BbUxLSjhqeG9lTVNIeloyWEdqNEJTZHdRZnQwSTJ4eHV5NlFMREJKR0FCalNXeGZVS291cl9UMldjNG4wMnYtU1E2SXF5cFh6RHlK?oc=5",
    "title": "Naaldwijk: Serious accident with crushing; car stuck under truck",
@@ -58,6 +98,19 @@
     "beknel"
    ],
    "_source": "112nieuws.net"
+  },
+  {
+   "id": "83f29c0a48751729",
+   "url": "https://www.axarquiaplus.es/un-herido-tras-quedar-atrapado-en-su-furgoneta-en-un-accidente-con-un-camion-en-la-a-357-en-cartama/",
+   "title": "An injured person after being trapped in his van in an accident with a truck on the A-357 in Cártama",
+   "content_text": "A man was injured this Tuesday morning in a traffic accident on the A-357 highway, as it passes through the municipality of – Today's news in AxarquíaPlus...",
+   "image": "https://static.axarquiaplus.es/2026/12/01172101/accidente-camion-cartama-01122026-1B.jpg",
+   "date_published": "2026-12-01T09:22:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad"
+   ],
+   "_source": "AxarquíaPlus"
   },
   {
    "id": "ce2ede7fc421562d",
@@ -124,6 +177,19 @@
     "trapped"
    ],
    "_source": "News4JAX"
+  },
+  {
+   "id": "7085e922406f3e97",
+   "url": "https://www.malagahoy.es/malaga/accidente-furgoneta-camion-cartama-retenciones-malaga_0_2008627865.html",
+   "title": "Accident between a van and a truck in Cártama: one injured and three kilometers of traffic jams",
+   "content_text": "The driver of the first vehicle has been trapped; In addition, a broken down bus complicates traffic on the A7...",
+   "image": "https://static.grupojoly.com/clip/efe1852e-5d30-4c1f-8328-a914f840b845_facebook-aspect-ratio_default_0.jpg",
+   "date_published": "2026-12-01T00:01:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad"
+   ],
+   "_source": "Málaga Hoy"
   },
   {
    "id": "93b1d2c511d34812",
@@ -567,6 +633,20 @@
    "_source": "BLICK.de"
   },
   {
+   "id": "38eec320f4a5c1b9",
+   "url": "https://www.msn.com/de-de/nachrichten/other/polizei-news-neuss-28-11-26-pkw-f%C3%A4hrt-auf-der-a57-auf-lkw-auf-feuerwehr-befreit-schwer-verletzten-fahrer/ar-AA2iqAsK",
+   "title": "Police News Neuss, November 28, 2026: Car hits truck on the A57 | Fire brigade frees seriously injured driver",
+   "content_text": "Police News Neuss, November 28, 2026: Car hits truck on the A57 | Fire brigade frees seriously injured driver News.de",
+   "image": null,
+   "date_published": "2026-11-28T18:09:02+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "News.de"
+  },
+  {
    "id": "5249d96ab5d82354",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR2VnWDgyUUtBVFBiLVg1d3FOTFVwejVxcXhSRjdlWEZGZzJmODhmZzNEMHNWNVFldVFHS0NsR3dvczZicjV0emZuUUxIeGtiTHR2QmVBVVI5UDdiX2FMZVhmYTBZRFFXZHNMS3owSXRsNmF2dWFXdGpiRDdwX19Va1FKcHVoLUIzc3JLR2FWOW90NnRuMi1zdVhCb1VtYmhhaVE3SXJmSXFUN28tWkl5N18zVDJsMnlON0xDcWp0bWhSTDdQdnF6MGtneUpJcFFMRlE?oc=5",
    "title": "FW-NE: Car hits truck on the A57 | Fire brigade frees seriously injured driver - ad-hoc-news.de",
@@ -647,6 +727,19 @@
     "vigili del fuoco"
    ],
    "_source": "Qdpnews"
+  },
+  {
+   "id": "832bc077e2c7e4a6",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObDJySFVSWjk4cHhWZWxIOGY0aHFpMTNrdGpOeDVGNjFzcE85Z2p0XzBCeExtLW43Ykt0enBwZmxJTVJ3aVpfajc1YWVhb3BNX09Kd3QyZWZxU2dzSWhYb2NVQmw4MjZvOFUzS3V2dVNsMHZMaVRCQWlscFhwOEVhSEc4WDY0S0JDXy00Tm1wTzNmRkQxZU1yOXRB?oc=5",
+   "title": "Motorcyclist seriously injured after being trapped under minivan in Cromwell crash, officials say",
+   "content_text": "Motorcyclist seriously injured after being trapped under minivan in Cromwell crash, officials say Norwalk Hour",
+   "image": null,
+   "date_published": "2026-11-28T08:00:00+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Norwalk Hour"
   },
   {
    "id": "4d5668baa7902a21",
