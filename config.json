@@ -1,7 +1,7 @@
 {
   "feed_title": "Global MVC Entrapment Feed",
   "feed_description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
-  "site_url": "https://YOUR-GITHUB-USERNAME.github.io/entrapment-feed/",
+  "site_url": "https://entrapfeed-collab.github.io/entrapment-feed/",
   "lookback_days": 7,
   "retention_days": 30,
   "max_items": 200,
