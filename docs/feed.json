@@ -1,10 +1,24 @@
 {
  "version": "https://jsonfeed.org/version/1.1",
  "title": "Global MVC Entrapment Feed",
- "home_page_url": "https://entrapfeed-collab.github.io/entrapment-feed/",
- "feed_url": "https://entrapfeed-collab.github.io/entrapment-feed/feed.json",
+ "home_page_url": "https://YOUR-GITHUB-USERNAME.github.io/entrapment-feed/",
+ "feed_url": "https://YOUR-GITHUB-USERNAME.github.io/entrapment-feed/feed.json",
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
+  {
+   "id": "5a00eb38bee340a6",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdXYtYS14aThDaGl3LWdoM19lZlRmbnJVb2pHS1NuLXlVOThJU0NmZUtCeFh5UmpNQ3Y2VHdHR1ZNSl9RemE1TW5DS3B6WkFnTlpIYkdaUG1iT24yVEZZWU1sMTlWSHZnZzdsUXBLWlNkREZyY0JIcGtsNUpibU5XMG9idllGemtzVy1KNVZB?oc=5",
+   "title": "Trapped Driver Rescued With Jaws Of Life After Bay Shore Highway Crash: FD",
+   "content_text": "Trapped Driver Rescued With Jaws Of Life After Bay Shore Highway Crash: FD DailyVoice.com",
+   "image": null,
+   "date_published": "2026-12-01T19:25:28+00:00",
+   "tags": [
+    "USA",
+    "jaws of life",
+    "trapped"
+   ],
+   "_source": "DailyVoice.com"
+  },
   {
    "id": "9029fcb62980f153",
    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPNWEtYnl5THFpbEF6cURHUkd0ck44bS1md0k4VVYyZXdESzZLRzlHOUZ5SzFIQjF1ajdCV1RJZ1lxTzQ1b1JNaHU3MHMtejNQS1E1ajNJS0NlZFZTVThUZlNWaDFodmFHLXo4TUtEMHdQb2lqczRib1pyTC1vM0NxNUxnV3FMOENsM0hvSE5tdy1fWFRVWU5ZRnBpOXRYemluSkZQQ3A1WnAyRGc4aThRRGpicHJzNHRBSWNSLWNOU0tRNjFIcVhZT2xFazZXMy01V3RFUHVjZTg5SlN2WDdMYUoySUFsc1lram93M0t0cXI1NFEydmdjVlZrTWZ6bEhtSlBpZHVXd1RxZGJWZUtEY1dVcWgxU3hlOWlHU2Mxdk5OcXZLekE?oc=5",
@@ -1153,6 +1167,19 @@
    "_source": "Hoodline"
   },
   {
+   "id": "efbcb00287f9840c",
+   "url": "https://www.onet.pl/informacje/trybunalskipl/dramat-na-a1-pod-piotrkowem-czlowiek-zakleszczony-w-pojezdzie-ladowal-lpr/1q8srrt,0666d3f1",
+   "title": "Drama on the A1 near Piotrków. A man was stuck in the vehicle and the LPR landed",
+   "content_text": "There was a serious accident on the A1 motorway in the Piotrków district involving three vehicles. According to the website Trybunalski.pl, one of the participants in the incident was stuck in the crashed vehicle, and an emergency medical service helicopter was called to the scene. The police provided the latest information regarding the disruptions.",
+   "image": "https://cdn-omp.onet.pl/1/ey0k9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kNTY5YWZhN2IxNmMyMGM5OTczMzg2MjFkZTNlODZhMi5qcGVnkpUDAFrNBkDNA4STBc0JYM0E7N4AAqEwB6ExBA",
+   "date_published": "2026-11-27T02:58:00+00:00",
+   "tags": [
+    "Poland",
+    "zakleszcz"
+   ],
+   "_source": "Onet"
+  },
+  {
    "id": "f7daaedfe9d6a2b5",
    "url": "https://www.frankenpost.de/inhalt.auto-uebersehen-frau-nach-unfall-auf-b289-eingeklemmt.7a70a0a5-90e5-488a-b27a-5a73e27af8d0.html",
    "title": "Car overlooked woman trapped after accident on B289",
@@ -1218,6 +1245,20 @@
     "preso às ferragens"
    ],
    "_source": "Testo Notícias"
+  },
+  {
+   "id": "004707a4c0b254cb",
+   "url": "https://www.msn.com/en-us/news/other/driver-rescued-from-vehicle-in-creek-after-crash-fire-department-says/ar-AA2ii537",
+   "title": "Driver rescued from vehicle in creek after crash, fire department says",
+   "content_text": "Rose Hill Fire crews rushed to an early Thursday crash after reports a driver was trapped. They found a vehicle in a creek, pulled the driver out, and handed them to EMS as Magnolia units assisted.",
+   "image": null,
+   "date_published": "2026-11-26T07:48:24+00:00",
+   "tags": [
+    "USA",
+    "fire department",
+    "trapped"
+   ],
+   "_source": "WCTI on MSN"
   },
   {
    "id": "409cbab23d3dac92",
@@ -1323,6 +1364,20 @@
     "incastrat"
    ],
    "_source": "Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli"
+  },
+  {
+   "id": "6510e6f84f613735",
+   "url": "https://castellondiario.com/un-accidente-con-un-tractor-en-vinaros-activa-un-rescate-de-emergencia/",
+   "title": "An accident with a tractor in Vinaròs triggers an emergency rescue",
+   "content_text": "Members of the Castellón Provincial Firefighters Consortium mobilized this Tuesday in the municipality of Vinaròs to rescue a person who was trapped after the overturning of a truck.",
+   "image": null,
+   "date_published": "2026-11-25T02:53:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad",
+    "bomberos"
+   ],
+   "_source": "Castellón Diario"
   },
   {
    "id": "e586e80f63cb55e2",

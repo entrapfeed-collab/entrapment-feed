@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Global MVC Entrapment Feed</title>
-<link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
+<link>https://YOUR-GITHUB-USERNAME.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
-<atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 01 Dec 2026 19:00:05 +0000</lastBuildDate>
+<atom:link href="https://YOUR-GITHUB-USERNAME.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Tue, 01 Dec 2026 19:36:55 +0000</lastBuildDate>
+<item>
+<title>Trapped Driver Rescued With Jaws Of Life After Bay Shore Highway Crash: FD</title>
+<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQdXYtYS14aThDaGl3LWdoM19lZlRmbnJVb2pHS1NuLXlVOThJU0NmZUtCeFh5UmpNQ3Y2VHdHR1ZNSl9RemE1TW5DS3B6WkFnTlpIYkdaUG1iT24yVEZZWU1sMTlWSHZnZzdsUXBLWlNkREZyY0JIcGtsNUpibU5XMG9idllGemtzVy1KNVZB?oc=5</link>
+<guid isPermaLink="false">5a00eb38bee340a6</guid>
+<pubDate>Tue, 01 Dec 2026 19:25:28 +0000</pubDate>
+<category>USA</category>
+<description>[USA] Trapped Driver Rescued With Jaws Of Life After Bay Shore Highway Crash: FD DailyVoice.com (Source: DailyVoice.com)</description>
+</item>
 <item>
 <title>Woman Trapped In Vehicle Following Route 176 Crash: Police</title>
 <link>https://news.google.com/rss/articles/CBMipgJBVV95cUxPNWEtYnl5THFpbEF6cURHUkd0ck44bS1md0k4VVYyZXdESzZLRzlHOUZ5SzFIQjF1ajdCV1RJZ1lxTzQ1b1JNaHU3MHMtejNQS1E1ajNJS0NlZFZTVThUZlNWaDFodmFHLXo4TUtEMHdQb2lqczRib1pyTC1vM0NxNUxnV3FMOENsM0hvSE5tdy1fWFRVWU5ZRnBpOXRYemluSkZQQ3A1WnAyRGc4aThRRGpicHJzNHRBSWNSLWNOU0tRNjFIcVhZT2xFazZXMy01V3RFUHVjZTg5SlN2WDdMYUoySUFsc1lram93M0t0cXI1NFEydmdjVlZrTWZ6bEhtSlBpZHVXd1RxZGJWZUtEY1dVcWgxU3hlOWlHU2Mxdk5OcXZLekE?oc=5</link>
@@ -738,6 +746,16 @@
 <enclosure url="https://img.hoodline.com/2026/11/trapped-passenger-freed-after-thanksgiving-crash-on-horton-highway-near-arrington.webp" type="image/jpeg" length="0"/>
 </item>
 <item>
+<title>Drama on the A1 near Piotrków. A man was stuck in the vehicle and the LPR landed</title>
+<link>https://www.onet.pl/informacje/trybunalskipl/dramat-na-a1-pod-piotrkowem-czlowiek-zakleszczony-w-pojezdzie-ladowal-lpr/1q8srrt,0666d3f1</link>
+<guid isPermaLink="false">efbcb00287f9840c</guid>
+<pubDate>Fri, 27 Nov 2026 02:58:00 +0000</pubDate>
+<category>Poland</category>
+<description>[Poland] There was a serious accident on the A1 motorway in the Piotrków district involving three vehicles. According to the website Trybunalski.pl, one of the participants in the incident was stuck in the crashed vehicle, and an emergency medical service helicopter was called to the scene. The police provided the latest information regarding the disruptions. (Source: Onet)</description>
+<media:content url="https://cdn-omp.onet.pl/1/ey0k9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kNTY5YWZhN2IxNmMyMGM5OTczMzg2MjFkZTNlODZhMi5qcGVnkpUDAFrNBkDNA4STBc0JYM0E7N4AAqEwB6ExBA" medium="image"/>
+<enclosure url="https://cdn-omp.onet.pl/1/ey0k9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kNTY5YWZhN2IxNmMyMGM5OTczMzg2MjFkZTNlODZhMi5qcGVnkpUDAFrNBkDNA4STBc0JYM0E7N4AAqEwB6ExBA" type="image/jpeg" length="0"/>
+</item>
+<item>
 <title>Car overlooked woman trapped after accident on B289</title>
 <link>https://www.frankenpost.de/inhalt.auto-uebersehen-frau-nach-unfall-auf-b289-eingeklemmt.7a70a0a5-90e5-488a-b27a-5a73e27af8d0.html</link>
 <guid isPermaLink="false">f7daaedfe9d6a2b5</guid>
@@ -782,6 +800,14 @@
 <description>[Brazil] Accident in Rio dos Cedros involved two cars and a truck this Thursday (26), on SC-110, in Rio dos Cedros. (Source: Testo Notícias)</description>
 <media:content url="https://cdn.testonoticias.com.br/wp-content/uploads/2026/11/acidente-Rio-dos-Cedros.webp" medium="image"/>
 <enclosure url="https://cdn.testonoticias.com.br/wp-content/uploads/2026/11/acidente-Rio-dos-Cedros.webp" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Driver rescued from vehicle in creek after crash, fire department says</title>
+<link>https://www.msn.com/en-us/news/other/driver-rescued-from-vehicle-in-creek-after-crash-fire-department-says/ar-AA2ii537</link>
+<guid isPermaLink="false">004707a4c0b254cb</guid>
+<pubDate>Thu, 26 Nov 2026 07:48:24 +0000</pubDate>
+<category>USA</category>
+<description>[USA] Rose Hill Fire crews rushed to an early Thursday crash after reports a driver was trapped. They found a vehicle in a creek, pulled the driver out, and handed them to EMS as Magnolia units assisted. (Source: WCTI on MSN)</description>
 </item>
 <item>
 <title>Collision between car and van in Voghera. Firefighters rescue man stuck in car</title>
@@ -854,6 +880,14 @@
 <description>[Italy] Collision between an articulated lorry and a van on the A4, near Ronchis: the driver of the van, stuck in the passenger compartment, was rescued. (Source: Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli)</description>
 <media:content url="https://www.friulioggi.it/wp-content/uploads/2021/05/Code-autostrada-A4.jpg" medium="image"/>
 <enclosure url="https://www.friulioggi.it/wp-content/uploads/2021/05/Code-autostrada-A4.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>An accident with a tractor in Vinaròs triggers an emergency rescue</title>
+<link>https://castellondiario.com/un-accidente-con-un-tractor-en-vinaros-activa-un-rescate-de-emergencia/</link>
+<guid isPermaLink="false">6510e6f84f613735</guid>
+<pubDate>Wed, 25 Nov 2026 02:53:00 +0000</pubDate>
+<category>Spain</category>
+<description>[Spain] Members of the Castellón Provincial Firefighters Consortium mobilized this Tuesday in the municipality of Vinaròs to rescue a person who was trapped after the overturning of a truck. (Source: Castellón Diario)</description>
 </item>
 <item>
 <title>2 people trapped in vehicles following Bellmore head-on collision</title>
