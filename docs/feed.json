@@ -1,0 +1,1129 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Global MVC Entrapment Feed",
+ "home_page_url": "https://entrapfeed-collab.github.io/entrapment-feed/",
+ "feed_url": "https://entrapfeed-collab.github.io/entrapment-feed/feed.json",
+ "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
+ "items": [
+  {
+   "id": "57fd62b95cb53980",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORWhEYmlQaTVKVFBON1d1VlZyODZKeFBqaTd1M3VpTlp3Z3AxQTV3aU9WeF9FcUJOQWlYTDFQSFg5S2Y1OTA1N2lSR1lkeTRUclJrRWEwR2lhdGp6bkpJT25odjNORUZFOUhEcEMwVWplLS1NcXRtbkF2NlJDd2ZtSGVsUk5obHJuV1BaU1czOHkyalJrYjRTTFFqd1BIdVpHc2xSS3Z5dElONU5rTGx2RXNUbU9lZm1mdHZ6MEFFcU9GY0NXLWpLZEl1S2x2aVRrUmVBekVjS3UybEkwTllHcERGLW5NV00?oc=5",
+   "title": "EXTRICATION INCIDENT - KAYLA CIRCLE At 9:10 a.m., Horry County Fire Rescue was dispatched to the area of Kayla Circle and West Highway 9 in the Longs…",
+   "content_text": "EXTRICATION INCIDENT - KAYLA CIRCLE At 9:10 a.m., Horry County Fire Rescue was dispatched to the area of Kayla Circle and West Highway 9 in the Longs community area for a reported extrication call involving heavy machinery. HCFR crews deployed Facebook",
+   "image": null,
+   "date_published": "2026-12-01T15:06:56+00:00",
+   "tags": [
+    "USA",
+    "extrication",
+    "fire rescue"
+   ],
+   "_source": "Facebook"
+  },
+  {
+   "id": "e474c7f23d3cf8d4",
+   "url": "https://www.cartagena.es/detalle_noticias.asp?id=90804&pagina=1",
+   "title": "Firefighters rescue a driver trapped after a collision in Los Dolores",
+   "content_text": "Firefighters from the Cartagena City Council and local police officers intervened in the incident to free the woman and remove the vehicles from the road.",
+   "image": "https://www.cartagena.es/gestion/images/0/311224.jpg",
+   "date_published": "2026-12-01T12:47:36+00:00",
+   "tags": [
+    "Spain",
+    "atrapad",
+    "bomberos"
+   ],
+   "_source": "Ayuntamiento de Cartagena"
+  },
+  {
+   "id": "bfa98247f7be318a",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPck5mMF8xNEhQWVc5bVNsR1RnZklMdGF4UTBKU3pIa3RZRV85Y1ZVZDU3Vjh0WEZMQ001RTM4NFFkb1BjOTRWQk1BbUxLSjhqeG9lTVNIeloyWEdqNEJTZHdRZnQwSTJ4eHV5NlFMREJKR0FCalNXeGZVS291cl9UMldjNG4wMnYtU1E2SXF5cFh6RHlK?oc=5",
+   "title": "Naaldwijk: Serious accident with crushing; car stuck under truck",
+   "content_text": "Naaldwijk: Serious accident with crushing; car stuck under truck 112nieuws.net",
+   "image": null,
+   "date_published": "2026-12-01T09:23:32+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel"
+   ],
+   "_source": "112nieuws.net"
+  },
+  {
+   "id": "6cd64e90ec3d490c",
+   "url": "https://www.ad.nl/112-nieuws-westland/vrachtwagen-komt-op-de-verkeerde-weghelft-en-botst-tegen-auto-in-naaldwijk-persoon-raakt-bekneld~a4d35d54/",
+   "title": "Truck drives onto the wrong side of the road and collides with a car in Naaldwijk, trapping a person",
+   "content_text": "A truck collided with a car on Burgemeester Elsenweg in Naaldwijk on Tuesday morning. The collision left the driver of the car trapped. The fire brigade freed the victim. He was then immediately transported to hospital.",
+   "image": "https://images.ad.nl/MGE4ZjI3MDRkNTQ0MWZjNTQ2MzcvZGlvLzI4MDg5ODg0OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/persoon-raakt-bekneld-door-botsing-met-vrachtwagen-in-naaldwijk",
+   "date_published": "2026-12-01T08:06:00+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "AD.nl"
+  },
+  {
+   "id": "9b5907efb401f19f",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVlZoXzZfZnprQm5HOVhTRlU4NjBFU0RCNllzMmIzbUpYOE5WWWNZQUEycFhTOUZJTDdCUks2U3NEZ0VVczA3VkRVb2drNkE3RjAyR1duN2ZUWWpVNmkyRnE2dTQ2QWxRbUg0bFhKQTUwMGJ0RGZUQkNNdlFVR3RmdmNHVjJJV3BpMnlzcVI4NmdtRWRKSkUxLXBkbm9XV1VULW8wVmZiWGRDSlByM1ZsWktpVG9NT3F4bnNKeVdGQV94cjNCeVZLRWlXSVJ1NnBFYnBnVDhfNTh4ZGlFSXc?oc=5",
+   "title": "Antelope, CA – At Least 2 Trapped in Major Injury Collision on Watt Ave and PFE RdAccording to the California Highway Patrol, the pileup was reported…",
+   "content_text": "Antelope, CA – At Least 2 Trapped in Major Injury Collision on Watt Ave and PFE RdAccording to the California Highway Patrol, the pileup was reported around 8:56 p.m. on November 30, on northbound Watt Avenue near PFE Road. Antelope, CA – At least tw Facebook",
+   "image": null,
+   "date_published": "2026-12-01T06:50:07+00:00",
+   "tags": [
+    "Australia",
+    "trapped"
+   ],
+   "_source": "Facebook"
+  },
+  {
+   "id": "3f8199291390ff61",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUE5GR1Utazl1di15cHZ4YVBnSDB2WTB4Mk1aZVVMMEI2UThUckZQaDBnMU83QVVvb1BYUTdIYmp3aVE1c0V6Znpka0t5dkNkc2NKeFNUU1RyUGxrREVwS2xwYzVibEIzQVlCakJ4TnBheW9FOHg4NTktTkpIMnp6Ukc3NVpIbHFQQl84VTBINk53VnMzdzA1Q1REcTdzMFdnd2NoT0tKQXBfNEYwOEphVUdhc1ZGNXBnODBMYVFJSjlrUFBWNjBhWEtvME9udXZuQkdYYl9tQlhadFUxV3FlMnJ4d0ZBUQ?oc=5",
+   "title": "90-year-old man airlifted after being trapped in work van that crashed into tree in Bull Valley has died",
+   "content_text": "90-year-old man airlifted after being trapped in work van that crashed into tree in Bull Valley has died Lake and McHenry County Scanner",
+   "image": null,
+   "date_published": "2026-12-01T02:49:57+00:00",
+   "tags": [
+    "Australia",
+    "trapped"
+   ],
+   "_source": "Lake and McHenry County Scanner"
+  },
+  {
+   "id": "3326e9992ff6217a",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcUlwbHRxLVRQVDk2bjFCcXFUeVBvalB5YU1idUViWG1JelFVOEVBRWRyVFl5YTVKTlVxbnY3bDNrejVLb3M4Zl9nU2ZRdHh4OEtYX25BUmJBWGxYelBrUVVnWldhTEtuYjhUdnR0SXhvUzk2MnhfZ1BKSUptU18wSlVrU0NmZ1kxcGxqVE5GTjlBWkJXczVFTmpEdkhUV0pQbkFmOGlWclNzcFJ2bC1HYUNQUHlyMmZBZHFla0F0SXd3aXpob1daZ24xazZ1QkZBejBnTnZ0ZHJwbkdZYVdYNHFUYTZXMmg4R1Vr?oc=5",
+   "title": "Body-cam footage shows the moment two JSO officers stopped to free a trapped truck driver after a crash on I-95",
+   "content_text": "Body-cam footage shows the moment two JSO officers stopped to free a trapped truck driver after a crash on I-95 News4JAX",
+   "image": null,
+   "date_published": "2026-12-01T02:09:51+00:00",
+   "tags": [
+    "Australia",
+    "trapped"
+   ],
+   "_source": "News4JAX"
+  },
+  {
+   "id": "93b1d2c511d34812",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejExaTYwVDM3ekt5Uy00Z0xiRWdFXzJqV0I2bHlNenlvQmRBc0hrcjhMRk9ZVFBsQ21LRmJEYzQ0a1BQQ1hudjlvaUl0M0FLRFVhMVktRFB0WFV5ajBSZVZSd0paZ1F4aDI0Y3Z3dzkzN2FUTEV1Y3YxUlNkUmFoQTBzY1JpdUhHdlBjeWI2R3VMTHc?oc=5",
+   "title": "Passenger is trapped after collision between two cars",
+   "content_text": "Passenger becomes trapped after collision between two cars 112 Netherlands",
+   "image": null,
+   "date_published": "2026-11-30T16:52:18+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "112 Nederland"
+  },
+  {
+   "id": "2482982597f33a8a",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkpNMklRQ2xnRU5YM3NFbGZzUTNyN0c1aHg1Q0VQNjZ4YzNIaUF5UElGZzJrZzN4Ny1LMUVNbEhBLUI2WjZqN1QxY0ZoalZzeEg1RXNDaWM5TjYwRl9wV0ZTYWxyQVpSWklwbThwUUtfbjI5QlpFSXQxQlFLRFRDYTRuWnpOUkdscUZaNWtBdVNTSklreVl0bkt3MWVpc3Q1MUE5SXRLN1VCbjJITnNSdGpaMS0?oc=5",
+   "title": "A woman was trapped in the car after an accident",
+   "content_text": "A woman was trapped in the car after an accident DORMAGO",
+   "image": null,
+   "date_published": "2026-11-30T16:24:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "DORMAGO"
+  },
+  {
+   "id": "673ceb26a1c3fb97",
+   "url": "https://www.meinbezirk.at/ried/c-lokales/76-jaehriger-mit-bergeschere-aus-auto-befreit_a9044958",
+   "title": "76-year-old freed from car with rescue shears",
+   "content_text": "An accident in Kirchheim left three people injured today, November 30, 2026. A 76-year-old was trapped in his car and had to be rescued from the vehicle with rescue scissors with serious injuries...",
+   "image": "https://media04.meinbezirk.at/article/2026/11/30/2/53723292_XXL.webp",
+   "date_published": "2026-11-30T11:51:00+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "eingeklemmt"
+   ],
+   "_source": "MeinBezirk.at"
+  },
+  {
+   "id": "f643a0d3f69277c9",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQzZHM3lRY21zSC03ZjlGUHF1Vmh4cno1QXhhaHJfUWZwZTIxNTZUc3hveWtGT3cwS2tJclEtMG9PWXhDMU1MSUZUamdKX2NpYWJuaHNLMm5pMnFuWWVIeElmZDNYWjhEUnZPajUxeGZIQjdMWkZkNm9qTlR2ZDJnZ1U0dUE3Q3lBSkZFbVNZb29rNW5LbGFmWEpRNElRNENKYTdj?oc=5",
+   "title": "Tram accident in Karlsruhe – fire brigade frees trapped person",
+   "content_text": "Tram accident in Karlsruhe – fire brigade frees trapped person the new wave",
+   "image": null,
+   "date_published": "2026-11-30T09:04:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "die neue welle"
+  },
+  {
+   "id": "a94a53d79a449658",
+   "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-im-frankfurter-ostend-person-von-stra%C3%9Fenbahn-erfasst-und-eingeklemmt/ar-AA2iyILL",
+   "title": "Serious accident in Frankfurt's Ostend: person hit by tram and trapped",
+   "content_text": "A person was hit by a tram in Frankfurt's Ostend district on Monday afternoon. The fire department freed the seriously injured accident victim.",
+   "image": null,
+   "date_published": "2026-11-30T08:43:56+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Frankfurter Rundschau on MSN"
+  },
+  {
+   "id": "1ae17e40ba8345df",
+   "url": "https://www.msn.com/de-de/nachrichten/other/unfall-bei-bennigsen-feuerwehr-befreit-eingeklemmten-mercedes-fahrer/ar-AA2iwPAR",
+   "title": "Accident near Bennigsen: Fire brigade frees trapped Mercedes driver",
+   "content_text": "A Mercedes driver left the road on the L 460 between Bennigsen and Gestorf on Saturday morning and crashed into a tree. The fire department had to free her from the car. How ...",
+   "image": null,
+   "date_published": "2026-11-30T06:36:28+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Neue Deister-Zeitung on MSN"
+  },
+  {
+   "id": "5a816bee229c0e89",
+   "url": "https://www.sueddeutsche.de/panorama/unfall-an-den-gleisen-frau-von-strassenbahn-erfasst-und-lebensgefaehrlich-verletzt-dpa.urn-newsml-dpa-com-20090101-261130-930-73298",
+   "title": "Accident on the tracks",
+   "content_text": "A 22-year-old is hit head-on by a tram and trapped under the train. The fire department has to come to the rescue.",
+   "image": "https://www.sueddeutsche.de/2026/11/30/2abf3ab6-d5e7-4746-b427-ca7788f7f70c.jpg?q=60&fm=webp&width=1200&rect=undefined%2Cundefined%2Cundefined%2Cundefined",
+   "date_published": "2026-11-30T04:59:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Süddeutsche.de"
+  },
+  {
+   "id": "8e2ff54601a2db3b",
+   "url": "https://www.clickorlando.com/news/local/2026/11/30/driver-extricated-after-crash-closes-ocala-intersection/",
+   "title": "Driver extricated after crash closes Ocala intersection",
+   "content_text": "Crews responded to the intersection of North Pine Avenue and NW 10th Street just after 7 a.m. on Monday, where they found a Jeep with significant front-end damage, and power lines and traffic signals scattered across the intersection and over the vehicle.",
+   "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/H3RY77TMVVD4VAFDOTUUXYES5U.png?api_key=clickorlando_488cff2bcc157b2e",
+   "date_published": "2026-11-30T03:59:00+00:00",
+   "tags": [
+    "Canada",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "WKMG"
+  },
+  {
+   "id": "5eb999fc6a5e3fa6",
+   "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/person-trapped-in-vehicle-after-pongakawa-crash-taken-to-hospital-in-serious-condition/XV5RMMWZFFFDLKPTWNMZSZJSCU/",
+   "title": "Person trapped in vehicle after Pōngakawa crash taken to hospital in serious condition",
+   "content_text": "A person trapped in a vehicle after a single-vehicle crash in Pōngakawa has been taken to Tauranga Hospital in a serious condition. Fire and Emergency New Zealand was called to Old Coach Rd about ...",
+   "image": "https://www.nzherald.co.nz/resizer/v2/LBA6SOSF7RAHZFLEYESQ62WKGA.JPG?auth=c74fb9cbe06dc60a562c4a434f38e9029fe09d53d389b698cfb1277d5d6d123f&width=1200&height=675&quality=70&focal=2339%2C1391&smart=false",
+   "date_published": "2026-11-29T21:35:00+00:00",
+   "tags": [
+    "New Zealand",
+    "trapped"
+   ],
+   "_source": "NZ Herald"
+  },
+  {
+   "id": "3cb7e4e8982260b1",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWDgza1otaHRxcU9BSWltZE1uWENqa3FaV21lZEkwd21NNDFJMU9OejVNWElEckpfQkdBWFlKcXUyb2U3eGpUQ3J5TjFVNTVhbG13dW02ZzJkejQ4anhaRzlSanlTVXpOOS1UcW4tRk9vNlRZV0pBV2JoaUdBSGxDdExmNGwtY2lnZkVBcjNIOWN6Z0NNa0N4dUY2cVhIbUVwakJkdHY3NURkcF9JNTFiYjZsSkFlWFdnRTYwWl8tNG5ZOUJtRUxLamln?oc=5",
+   "title": "Collision between car and truck leaves man injured and trapped in wreckage on BR-280",
+   "content_text": "Collision between car and truck leaves man injured and trapped in wreckage on BR-280 Portal São Bento Notícias",
+   "image": null,
+   "date_published": "2026-11-29T21:00:00+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Portal São Bento Notícias"
+  },
+  {
+   "id": "dd507e4c3947ae09",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb3hZMVhkVmVGVXplN1M4cXBTRmJsSWJMVmw4eno0NXF3LTVReWRFUDl6TFl0c0oyRkJzMzFMc0JCR0hLdTN6THdmM0hISjY4bDRPZW5jd2NaLV9VTXRjUGdHWjE4QVNrS1h0VC1jYlBLZkt3anFwWHJhNGpYa1U1b0gtdXo1ZGUzTUtrMFpOa2NzUFN0M3ZYSWNkOVNrdkh6ZUJaMUIwS3d1ZXJsbXUteXl6YWk4cVE?oc=5",
+   "title": "Firefighters rescue driver trapped after crash on the Hermosillo-Ures highway",
+   "content_text": "Firefighters rescue driver trapped after crash on the Hermosillo-Ures highway SonoraPresente",
+   "image": null,
+   "date_published": "2026-11-29T20:28:23+00:00",
+   "tags": [
+    "Australia",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "SonoraPresente"
+  },
+  {
+   "id": "e764f3f2bb4b0fa5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDFBUDZuU0J5SHRSNUVWdHpwbUZLRmxpekFHcDd1aGcyTXQ5OHpPdVlVTzJqVzdkdU5EM3VQVVZaUnRHV3JveDk0Q1dNcTBwVlU3X0tqN1NrNlF5aU00TFRHV2lVQUdoSXF5cXhrSHg5RXBaR0VWTGlKQk9EdGtoY2x6TUVVWDVZVGlfVE9zOU5vN0M2MVNrSHpKUWxwdHIwVzFxN3BR?oc=5",
+   "title": "Accident near Woppenroth: Car trapped between trees – fire departments on duty - blue light report",
+   "content_text": "Accident near Woppenroth: car trapped between trees – fire brigades on duty blue light report",
+   "image": null,
+   "date_published": "2026-11-29T14:30:30+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Blaulicht-Report"
+  },
+  {
+   "id": "441336ba17ec5522",
+   "url": "https://www.msn.com/de-de/nachrichten/other/transporter-zwischen-kvb-bahn-und-baum-eingekeilt-feuerwehr-greift-zu-besonderer-rettungsmethode/ar-AA2ivzTJ",
+   "title": "Transporter wedged between KVB railway and tree: Fire brigade uses special rescue method",
+   "content_text": "After an accident with a KVB train in Cologne, the fire department had to resort to a special rescue method to free a trapped driver.",
+   "image": null,
+   "date_published": "2026-11-29T12:44:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "TAG24 on MSN"
+  },
+  {
+   "id": "13d69ebe60e6a7c9",
+   "url": "https://hoodline.com/2026/11/maury-county-fire-department-posts-about-vehicle-extrication/",
+   "title": "Maury County Fire Department Posts About Vehicle Extrication",
+   "content_text": "Crews cut a path through the woods and pried a door off to rescue a trapped driver near Columbia.",
+   "image": "https://img.hoodline.com/2026/11/maury-county-fire-department-posts-about-vehicle-extrication.webp",
+   "date_published": "2026-11-29T12:22:00+00:00",
+   "tags": [
+    "USA",
+    "extrication",
+    "fire department"
+   ],
+   "_source": "Hoodline"
+  },
+  {
+   "id": "ca04a3c0eca4a587",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tZC1oWV9ja040dDZzR1BWN042VU5KYnpDbHlPUkFxVUNQTUoxVXZFR2JkVGdyX1g0MTdsY09uRFRTeTNJMld4T2dpQ0F3cEZFZ3NzNU9hZnduSzZoRHQ0Sw?oc=5",
+   "title": "Fire brigade frees seriously injured person after accident on A57",
+   "content_text": "Fire brigade frees seriously injured person after accident on A57 SuaraGarut.ID",
+   "image": null,
+   "date_published": "2026-11-29T10:17:31+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "SuaraGarut.ID"
+  },
+  {
+   "id": "d533f77f018ad8c6",
+   "url": "https://actu.fr/occitanie/plaisance-du-touch_31424/grave-accident-pres-de-toulouse-deux-personnes-grievement-blessees-des-operations-de-desincarceration-sont-en-cours_65115314.html",
+   "title": "Serious accident near Toulouse: three people seriously injured, two victims extricated",
+   "content_text": "Sunday November 29, 2026, a serious traffic accident occurred in Plaisance-du-Touch, near Toulouse. Four people were injured, two of them seriously.",
+   "image": null,
+   "date_published": "2026-11-29T09:07:00+00:00",
+   "tags": [
+    "France",
+    "désincarcér",
+    "incarcéré"
+   ],
+   "_source": "Actu.fr"
+  },
+  {
+   "id": "9b1890f18f25a465",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdjFKSmxuejdmdENrZU5QZmsyMF81QnZQajVvU2t2cG1jQWU5cWRrOFVMMGp6cnVQMkEzUDUybG9zakdENHQ4OGNqUHoyT0FTVmRyUWNrQmx6S1BiYkhaMzIxT2Y2QWsxUHF5MXVYcVdDaVktNzFkUHN5SGVvYXVERl9OTQ?oc=5",
+   "title": "'Trapped' person escapes from car following North Yorkshire crash",
+   "content_text": "'Trapped' person escapes from car following North Yorkshire crash Yahoo News UK",
+   "image": null,
+   "date_published": "2026-11-29T07:26:00+00:00",
+   "tags": [
+    "Ireland",
+    "trapped"
+   ],
+   "_source": "Yahoo News UK"
+  },
+  {
+   "id": "a63ac2031651bf36",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbHRFLWQ4VnBmVHI5WllDLUxJUFVaTlB1cFpza0pWb0QyRUhZQVdKa1pIaDM5a3NwUnpmSGlaeGotaFFwRjh5TG45bGZNYnJBQm9XR0lCd2JuRDEwTW5OUzRZQ3NydGNrX1hFZ01kU1dxUmY4SDFaRERlQVhra0Q5TlRRZzMyekt1aXVXNFFGY1lDRlNlOE5Qem1FdXBJYjBDakdZLW8wNmxibUlHTFVQV0pWRGw0dE55UWtaeEZyd1ZacjgtT1BLUWRMUndFbFJ2QVcxWFBjd0F5c1pXcVE?oc=5",
+   "title": "Phelan, CA – Driver Airlifted after Rear-Ending Semi-Truck on Highway 138The wreck was reported to authorities around 6:37 p.m. on November 28, 2026,…",
+   "content_text": "Phelan, CA – Driver Airlifted after Rear-Ending Semi-Truck on Highway 138The wreck was reported to authorities around 6:37 p.m. on November 28, 2026, on Highway 138 near Kruse Road and Dusty Road. Phelan, CA – The driver of a car was trapped after Facebook",
+   "image": null,
+   "date_published": "2026-11-29T06:17:24+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Facebook"
+  },
+  {
+   "id": "60d4ab46adfc65ce",
+   "url": "https://noticiasciudadanas.com/atrapado-colision-dos-vehiculos-en-la-a-3/",
+   "title": "An injured person trapped after a collision between two vehicles on the A-3 as it passes through Ribarroja de Túria",
+   "content_text": "Members of the Valéncia Provincial Firefighters Consortium from the Chiva and Paterna parks intervened yesterday in the rescue...",
+   "image": null,
+   "date_published": "2026-11-29T03:49:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad",
+    "bomberos"
+   ],
+   "_source": "Noticias Ciudadanas"
+  },
+  {
+   "id": "da0ae21dae780f83",
+   "url": "https://www.lokalplus.nrw/aus-der-region/schwerer-verkehrsunfall-mit-sieben-verletzten-auf-der-b-236-105629",
+   "title": "Serious traffic accident with seven injured on the B 236",
+   "content_text": "Plettenberg. The Plettenberg fire department was alerted to a serious traffic accident with people trapped on the B 236 in Plettenberg-Ohle on Saturday, November 28th, around 5:30 p.m. There were seven injured.",
+   "image": "https://media1.lokalplus.nrw/articles/2026/11/105629/49590-90524-a-1000747.webp",
+   "date_published": "2026-11-29T03:20:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "LokalPlus Nachrichten"
+  },
+  {
+   "id": "7eb12141ff474189",
+   "url": "https://www.goettinger-tageblatt.de/lokales/goettingen-lk/bovenden/unfall-an-burg-plesse-feuerwehr-befreit-eingeklemmte-person-aus-auto-WIMDFGXIWZCIBPBTZVTXLDMQCY.html",
+   "title": "Accident at Plesse Castle: Fire brigade frees trapped person from car",
+   "content_text": "On Saturday night, a car crashed into a tree at the entrance to Plesse Castle in Bovenden. The vehicle was on a slope and was in danger of slipping. One in three occupants was a...",
+   "image": null,
+   "date_published": "2026-11-29T02:54:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Göttinger Tageblatt"
+  },
+  {
+   "id": "816bc4dfda9c1317",
+   "url": "https://www.ciociariaoggi.it/gallery/cronaca/320236/auto-incastratatra-il-guardrail-e-la-barriera-intervengono-i-vigili-del-fuoco.html",
+   "title": "Car stuck between the guardrail and the barrier, firefighters intervene",
+   "content_text": "Intervention by the Fire Brigade of the Frosinone Provincial Command, this morning, along the A1 motorway, heading south, at km 624+400, due to a road accident involving only one ...",
+   "image": "https://ciociariaoggi.cdn.m33cloud.com/resizer/600/315/true/2026_11_29/WhatsApp_Image_2026-11-29_at_08.04.56-2-1795937848335.jpeg--.webp?1795937848471",
+   "date_published": "2026-11-29T00:40:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "CiociariaOggi.it"
+  },
+  {
+   "id": "935b6cbe21ac8f55",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVkk5SlkzcTJzSGN1YThTWmVrbDFlVGpmNXNJOHdHZEJoSEVObjFaY2VPbzlQRUZDUlAzeWFWV2VJSXpMSW8xN2hQQ3g4bHlyd2tSQV9TSE9OVUtKb1NCVDI3TzdKQUcwczhqUWdueDhJbnZlOGJsbFJudGxvYVNzYkc5Smxoa2YySVBqTldVTTlvazVJ?oc=5",
+   "title": "Driver Freed From Car After Modesto Tree Crash",
+   "content_text": "Driver Freed From Car After Modesto Tree Crash Wisevoter",
+   "image": null,
+   "date_published": "2026-11-29T00:04:28+00:00",
+   "tags": [
+    "Canada",
+    "freed from"
+   ],
+   "_source": "Wisevoter"
+  },
+  {
+   "id": "f560662c188e5c48",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb2pWYW55TGtHajc3cU1VdDVHcUlHUmZpWDhzcm5iU0FiR0pMSl8waU1INHQtNFZEQzlHVEs0X2FtMUdnUjN0NUlSZTFLcENUWXBIMWxMWks4S19lZU13bkNSREZCdHU0TVBCbHpjeTRqOHpoN1N4ekNwOThfWXlObDZPZFNTQ0U0SE9jQzhQOWhoMWxZcWlKN19uS2NUemR6LXQxTHFGa3JoZjRfNDdSQ0Z0b0lCRHdiNHBuenAtUW0tbDlFMmoya0JkNDlrNXRja2c?oc=5",
+   "title": "Fond du Lac firefighters free man trapped in overturned vehicle",
+   "content_text": "Fond du Lac firefighters free man trapped in overturned vehicle Fond du Lac Reporter",
+   "image": null,
+   "date_published": "2026-11-28T21:14:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Fond du Lac Reporter"
+  },
+  {
+   "id": "9cbcad51d8007e57",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOXYzWno3OVdJdUZvS0FmOGdBN1QzSldYbGZVaFlYSEJpOWR5S1lFZDZ1SDEydUlHVFdEeWllalVaQVJGUVVZeGxfUWJRMElCRVJBa1VGbmRKTjJhY2ZZTW51anJiS2V6N3REUkZFQ3dZZWplc0g5dURRVkRvMjhSeGd2VEVmLW5EdnpkaVBSSmlMYzZLZk16azF5SnN0aUg5LXBqdElWVjFDam4tRDBkRGpHbXZBdw?oc=5",
+   "title": "Neuss fire brigade frees seriously injured car driver after traffic accident on A 57 - tixio",
+   "content_text": "Neuss fire brigade frees seriously injured car driver after traffic accident on A 57 tixio - News",
+   "image": null,
+   "date_published": "2026-11-28T20:12:18+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "tixio - Nachrichten"
+  },
+  {
+   "id": "5f50638af1d13714",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnpuZEJ1cFl5MUtjbC1OdUM4X04tVGkyOEdXUGdZazFkMXNIaEJRcnR6azNrT0JZWjVsWVdDeGppWjhpMFBTemFXZHdBRDIwUWtpbVQtWEJSM0dnWDRiUzh0Um9pQnQ3Q3ZyaUhMR0xLTFBlX0RHTlBjZm0zRGFEekhtX3hRRXVUNVo4Tm9YLWJpQjBUV3p4aHQ0cm5DUnp3YjhkeEZXVkppYzNMYUFiUU9zRlRQcGFyYnUxTWFBajdoZ2hiR1d1ZGdIZVY0VUY3RkFJc21TZ2l6SUE4VUJMeTEyeEkyUnJTdF81RUo5b1lmLTZfVGY1UU1B?oc=5",
+   "title": "Dog left unable to walk after he and owner were trapped in rolled-over car in crash that shut down Route 45 near Gurnee",
+   "content_text": "Dog left unable to walk after he and owner were trapped in rolled-over car in crash that shut down Route 45 near Gurnee Lake and McHenry County Scanner",
+   "image": null,
+   "date_published": "2026-11-28T19:54:49+00:00",
+   "tags": [
+    "Australia",
+    "trapped"
+   ],
+   "_source": "Lake and McHenry County Scanner"
+  },
+  {
+   "id": "bfac9298ec8828cc",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYXNPcGNBZDdUWnlLVUNQanltVUxuaWNZWU5naXJhalJXT2FMMDR5eHUyWXhGVXhxNmJFNjRySmxRZXRsbS1yYkctOEVydnpKS2dKTDRrdnNEcGk0N3ExUmRJSWFEc2Y1dG5VcEJBVHZrMjNmdmlpek5SQk1BSy1KMXZ0c0p3RTB6elZwd3lJd2o0cEl0RWtvM0RqcmRrSDlkSW5tQ2Vva0FYWXpK?oc=5",
+   "title": "Serious accident in central Saxony: driver trapped in car",
+   "content_text": "Serious accident in central Saxony: driver trapped in car BLICK.de",
+   "image": null,
+   "date_published": "2026-11-28T18:42:24+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "BLICK.de"
+  },
+  {
+   "id": "5249d96ab5d82354",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR2VnWDgyUUtBVFBiLVg1d3FOTFVwejVxcXhSRjdlWEZGZzJmODhmZzNEMHNWNVFldVFHS0NsR3dvczZicjV0emZuUUxIeGtiTHR2QmVBVVI5UDdiX2FMZVhmYTBZRFFXZHNMS3owSXRsNmF2dWFXdGpiRDdwX19Va1FKcHVoLUIzc3JLR2FWOW90NnRuMi1zdVhCb1VtYmhhaVE3SXJmSXFUN28tWkl5N18zVDJsMnlON0xDcWp0bWhSTDdQdnF6MGtneUpJcFFMRlE?oc=5",
+   "title": "FW-NE: Car hits truck on the A57 | Fire brigade frees seriously injured driver - ad-hoc-news.de",
+   "content_text": "FW-NE: Car hits truck on the A57 | Fire brigade frees seriously injured driver ad-hoc-news.de",
+   "image": null,
+   "date_published": "2026-11-28T17:36:10+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "ad-hoc-news.de"
+  },
+  {
+   "id": "a401a63d281667a9",
+   "url": "https://www.ad.nl/112-nieuws-rotterdam/automobilist-ruim-een-uur-bekneld-na-botsing-met-tram-in-rotterdam-brandweer-knipt-auto-open~ac4429dd/",
+   "title": "Motorist trapped for more than an hour after collision with tram in Rotterdam, fire brigade cuts open car",
+   "content_text": "A motorist was trapped in his car for more than an hour on Saturday evening after a collision with a tram at the intersection of Laan op Zuid and Rosestraat in Rotterdam. Firefighters had to remove several doors and the roof of the car to free the victim. The motorist was rushed to hospital.",
+   "image": "https://images.ad.nl/Y2I4NDZiNzdmMWFlZGNkYzkzNzYvZGlvLzI4MDgyMTczNi9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-hulpdiensten-ter-plekke",
+   "date_published": "2026-11-28T16:06:00+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld",
+    "brandweer"
+   ],
+   "_source": "AD.nl"
+  },
+  {
+   "id": "3c8d8f50e6660af5",
+   "url": "https://www.express.de/nrw/a57-bei-neuss-apple-watch-setzt-notruf-nach-schwerem-unfall-ab-1427545",
+   "title": "A57 near Neuss: Apple Watch sends emergency call after serious accident",
+   "content_text": "A car crashed under a truck on the A57 near Neuss on Saturday morning. The driver was trapped - his Apple Watch made the first emergency call.",
+   "image": "https://static.express.de/__images/2026/11/28/5813ff76-6f1e-4832-bbe3-2f51b43de5fd.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+   "date_published": "2026-11-28T11:58:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "EXPRESS"
+  },
+  {
+   "id": "ffcffb5f1f4c0387",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaUlxWFM1ZkhjY2U1TU5oeTVFNzNNY05YQjBNaVlETl8yT1Q0YkVCUHl1M2t1MXNXeTB3Qmwwb09hN2dOek03VWxsdWxiTzliUUo5ZkhZSW9SSm9BX1NRbzFicW42cFZ2Sk10Q3hsM2FCMVN5OG5MNy16bkhkeHRFYnFkR2N1MlBiS1piU3lpckVEVDNSeW9JVHg4TmJkYUdUeWpIUzREekVtLVU1QVpmWXVlLTRDRjVuQkxNR3J5UkNfQVQwRWo1UXotYk5EdEljelVLQUhIcEVsSHRmUk9kMWQyRXpUUWhZTjB3LUdvU25rYWp1LU5KMXdmRQ?oc=5",
+   "title": "Helicopter, extrication, traffic jams: a serious accident on the Pénétrante paralyzes traffic in Melun",
+   "content_text": "Helicopter, extrication, traffic jams: a serious accident on the Pénétrante paralyzes traffic in Melun Actu.fr",
+   "image": null,
+   "date_published": "2026-11-28T09:50:00+00:00",
+   "tags": [
+    "France",
+    "désincarcér"
+   ],
+   "_source": "Actu.fr"
+  },
+  {
+   "id": "d5e3d1fbc6b35a48",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTJvc1poUEdGWlhzVDBGY0F1cmdGODVmc21aUXB3RS1FZHc2S04xZTQ1OFY2X2stbzRadHZKRnZHdU1scEVOU1dQeWRNRXo3ODhWdnJPTUNWUVVDUC1EOGtTeE11aERZMVE3dlZWbkx5bzAtVTZFREpjd2hQSy1KVzN6X1VKM0hSaTRNdWJHZ0puQUxrdVFvajlMdklMNzNwUE9aN2FBaGpySnVsT2NCUi02eFhKX2xNNkpBM1hlRkhnWHZVTTBxd0RpYw?oc=5",
+   "title": "North Rhine-Westphalia: Serious accident on the A57 near Neuss: car is trapped under a truck",
+   "content_text": "North Rhine-Westphalia: Serious accident on A57 near Neuss: car is trapped under a truck tagesschau.de",
+   "image": null,
+   "date_published": "2026-11-28T09:37:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "tagesschau.de"
+  },
+  {
+   "id": "7a711bc04eed1938",
+   "url": "https://www.qdpnews.it/comuni/treviso-hinterland/quinto-di-treviso/auto-incastrate-dopo-lo-schianto-intervengono-i-vigili-del-fuoco-tre-feriti/",
+   "title": "Cars stuck after the crash, firefighters intervene: three injured",
+   "content_text": "In the early afternoon of today, the firefighters intervened in via Monsignor Lorenzo Tognana, in Quinto di Treviso, for a road accident involving two cars. Following the impact, the vehicles were involved in a collision which required the intervention of the fire brigade teams…",
+   "image": "https://www.qdpnews.it/wp-content/uploads/2026/11/quinto-di-treviso-incidente-vigili-del-fuoco-28112026.jpg",
+   "date_published": "2026-11-28T08:30:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Qdpnews"
+  },
+  {
+   "id": "4d5668baa7902a21",
+   "url": "https://www.ad.nl/winterswijk/ernstig-ongeluk-op-n319-bij-winterswijk-inzittenden-bekneld-in-auto~a327908d/",
+   "title": "Serious accident on N319 near Winterswijk, passengers trapped in car",
+   "content_text": "At least one person was seriously injured in a serious traffic accident on the Groenloseweg (N319) near Winterswijk on Friday evening. A van and a passenger car collided. Several occupants became trapped in the car.",
+   "image": "https://images.ad.nl/OTg1MDBhNWQ1OGM5NmQ5MTY3NjgvZGlvLzI4MDc5NzE2OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-auto-zat-flink-in-de-kreukels",
+   "date_published": "2026-11-28T07:37:29+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "AD.nl"
+  },
+  {
+   "id": "3dad82d992ce3b60",
+   "url": "https://www.msn.com/en-us/news/other/jaws-of-life-used-to-free-drivers-after-three-vehicle-crash-at-windham-intersection/ar-AA2iqOVv",
+   "title": "Jaws of life used to free drivers after three-vehicle crash at Windham intersection",
+   "content_text": "Windham police say a 3-vehicle crash at Roosevelt Trail and Pope Road trapped two drivers, requiring jaws of life. Six were hospitalized with non-life-threatening injuries as investigators probe a ...",
+   "image": null,
+   "date_published": "2026-11-28T07:04:25+00:00",
+   "tags": [
+    "USA",
+    "jaws of life",
+    "trapped"
+   ],
+   "_source": "WGME on MSN"
+  },
+  {
+   "id": "8cf412f4e572aa9c",
+   "url": "https://www.newbedfordguide.com/rt-24-rollover-requires-jaws-life-transport-onenew-bedfords-st-lukes/2026/11/28",
+   "title": "One Trapped In Berkley Rollover; Transported To New Bedford’s St. Luke’s Hospital",
+   "content_text": "BERKLEY — Berkley Fire/Rescue crews responded early Saturday morning to a rollover crash on Route 24 North that required vehicle stabilization and patient extri…",
+   "image": "https://www.newbedfordguide.com/wp-content/uploads/2026/11/berkely-fire-dept-photo-rollover2.jpg",
+   "date_published": "2026-11-28T06:12:00+00:00",
+   "tags": [
+    "Canada",
+    "trapped"
+   ],
+   "_source": "New Bedford Guide"
+  },
+  {
+   "id": "bb7a5d38693d8c73",
+   "url": "https://www.usatoday.com/story/news/traffic/2026/11/28/firefighters-free-trapped-driver-after-head-on-crash-on-highway-74/92993942007/",
+   "title": "Firefighters free trapped driver after head-on crash on Highway 74",
+   "content_text": "A medical helicopter flew one driver for treatment after a crash east of Pinyon seriously injured both drivers.",
+   "image": null,
+   "date_published": "2026-11-28T03:37:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "USA TODAY"
+  },
+  {
+   "id": "8f7ed98f75d93856",
+   "url": "https://www1.wdr.de/nrw/verkehr/unfall-pkw-lkw-a57-neuss-100.html",
+   "title": "Serious accident on the A57 near Neuss: car is trapped under a truck",
+   "content_text": "A car was trapped under a truck on the A57 near Neuss. After hours of rescue, the route is open again.",
+   "image": "https://www1.wdr.de/nrw/bielefeld/schuesse-schutzgeld-festnahme100~_v-gseagaleriexl.jpg",
+   "date_published": "2026-11-28T02:37:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "WDR"
+  },
+  {
+   "id": "a87a0a6e8e238a1b",
+   "url": "https://ms-aktuell.de/welt/unfall-a57-neuss-28-11-2026/",
+   "title": "Serious accident on the A57 near Neuss: Fire brigade frees trapped driver",
+   "content_text": "A car falls under a truck on the A57 near Neuss. The fire department has to free the seriously injured driver. The highway is open again.",
+   "image": "https://ms-aktuell.de/wp-content/uploads/2023/07/technology-g04fd6cc6a_1280.jpg",
+   "date_published": "2026-11-28T02:10:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Münster Aktuell"
+  },
+  {
+   "id": "5fd70e688e3db772",
+   "url": "https://www.ilgazzettino.it/nordest/treviso/vittorio_veneto_incidente_ferito_treviso-9918502.html",
+   "title": "Hits a parked car and overturns: injured driver stuck in the passenger compartment VIDEO",
+   "content_text": "VITTORIO VENETO (TREVISO) - Road accident on the evening of Friday 27 November around 10.10 pm in via Gherardo da Camino, in Vittorio Veneto. For reasons under investigation,...",
+   "image": "https://statics.cedscdn.it/photos/MED_HIGH/2026/11/28/9918502_28081756_vittorio_veneto_incidente_stradale.jpg",
+   "date_published": "2026-11-28T00:49:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Il Gazzettino"
+  },
+  {
+   "id": "a18f4b7f0041ebe2",
+   "url": "https://drimble.nl/regio/noord-holland/noordkop/108733763/inzittende-bekneld-bij-aanrijding-tussen-auto-en-bestelbus-in-middenmeer.html",
+   "title": "Passenger trapped in collision between car and van in Middenmeer",
+   "content_text": "A passenger of a passenger car was trapped on Friday evening in a collision with a van on the Schagerweg (N248) in Middenmeer. The emergency services responded around 6:36 p.m. The fire brigade was deployed to free the occupant. Both vehicles r",
+   "image": "https://drimble.nl//images/anp/311344130.jpg",
+   "date_published": "2026-11-27T23:44:52+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "Noordkop247"
+  },
+  {
+   "id": "e384889cb592ba75",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPejg5cGYxakNPSlJOWlV1blBBY2FERVZpMlBBcUROZFRnU3ZLX1d6MkpjSkh6bXZHdkZKZkpoSS1wdHczVnlBUEozNEZVT215Mkt0SDY2OEt1UGZrSmdNcDk4MnBldFduaDlZN1JyRHV5b2NrM2x2aEVTM2lmZXh4ZEFZNEQwMmdnQ2FIRTFlNTFnZXFNMXNOT0NXVjNXb1NGM2tjZkdlREx6aHpQUTZIWUU3NGFIOHZCR3pHbXdhOFJYUzRjRkRndjFmOEZIdVFIa3ByMEVDNnJlNlVvQlcyT3k4OWZzdlZCOVNEeDZJY1dndw?oc=5",
+   "title": "Elderly man airlifted with serious injuries after being trapped in work van that crashed into tree in Bull Valley",
+   "content_text": "Elderly man airlifted with serious injuries after being trapped in work van that crashed into tree in Bull Valley Lake and McHenry County Scanner",
+   "image": null,
+   "date_published": "2026-11-27T23:12:53+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Lake and McHenry County Scanner"
+  },
+  {
+   "id": "5871a18bb5f2dc62",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWFoxVVN6WUUtUHpJU1ZkVG9kS01aUFRITE5kX1ZiU1RST0Y0RDNLLUtWMzE2OS0xc2dfeU9IaXgtRndHR0p1OWdmRmdjbHJOYXEydHBEdmxsRVJXVGVMaUwxa2VQWDh0Z1FvbjF3RDN0YUdoV2dYSjBoblUtOW92eEVsNmFTYURYbWpibHhnUkYyRnhzWnA1aEtBdmdlbmEwaktxMTB4ZmV0amZ0aGFJV3llWDkyY0JqSzhGVDhITkhGdzZaMHlqOWJ3?oc=5",
+   "title": "“There are accidents here every week”: father demands traffic lights after son gets stuck in wreckage on the Neva",
+   "content_text": "“There are accidents here every week”: father demands signage after son gets stuck in ironworks in Neva CGN",
+   "image": null,
+   "date_published": "2026-11-27T22:01:00+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "CGN"
+  },
+  {
+   "id": "a2c8b9ab89510c9b",
+   "url": "https://www.hartvannederland.nl/112/ongeluk/artikelen/noord-holland-middenmeer-twee-personen-bekneld-ongeval-bestuurder-onwel",
+   "title": "Two people trapped after Middenmeer accident, driver unwell",
+   "content_text": "Accident in Middenmeer: ​​two people trapped after collision between van and car on N248. Driver unwell, seven occupants involved. Fire brigade frees victims.",
+   "image": "https://images.talpa.digital/fetch/w_1200,h_627,c_fill,q_auto,f_webp/https://images.ctfassets.net/mwdlh7x5m54h/36paFsnG90FfJYRSxh6rwJ/5418d5ab5a339e8fa7d09c2dc545f01b/poster-7mvbvo0836w.jpg",
+   "date_published": "2026-11-27T21:27:02+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "Hart van Nederland"
+  },
+  {
+   "id": "aa28e673b939c14a",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd2l6VUJxVllodV8zY2tyNXV2eklNT0ZVVmpYanZDY1VaZVRSRDFTRzZrbnJuVzJlWTl3dm95emRueGJHNkZORzk3WjVxLWpZQ1lfMl9FT3JFamhoMFhGUVoxeXZXaU94SjhpNWFlY0xWUW9ER2paNlVId1RuVXk0MjlhRG5pcUFuOEQ3ejhZb28xRHpuZnlsYXpTWXNhekxvS25FQlg1MDNEekQyYVd3V3V2bGFlSlVuajEw?oc=5",
+   "title": "Berkeley Man Pinned Under Parked Car After San Pablo Avenue Crash, Rushed to Trauma Center",
+   "content_text": "Berkeley Man Pinned Under Parked Car After San Pablo Avenue Crash, Rushed to Trauma Center Hoodline",
+   "image": null,
+   "date_published": "2026-11-27T20:09:20+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Hoodline"
+  },
+  {
+   "id": "7ff648dd9d4e8a86",
+   "url": "https://www.lfv-sbg.at/einsatz/verkehrsunfall-mit-eingeklemmter-person-am-katschberg/",
+   "title": "Traffic accident with a trapped person on Katschberg",
+   "content_text": "After a vehicle crash on Katschberg, fire departments freed a trapped person under difficult winter conditions.",
+   "image": "https://lfv-sbg-at.b-cdn.net/wp-content/uploads/2026/11/absturz-7.jpeg",
+   "date_published": "2026-11-27T19:31:48+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "LFV Salzburg"
+  },
+  {
+   "id": "22ed064b3cd43cab",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFBwa2tBTEFwV3dXamlIR19wWDU5Z1hqbGFTZE85MGt3bGlzbUN1OWNneDZya044SVU3Z1JMMjBKOEdNTy1RVHF5NzFQcm1HUS1ZVnNwaE5iTW1ZNk8xN3ZiT1owTmlOSDA3eTRxTHp0UU9wQXNiSG8yWjVTa3E1cW0zdkJSYkM4cjh0Z29CX1gzcXZvMUpwTk0waXc5QUdMMDJjRXVtOA?oc=5",
+   "title": "Fatal frontal crash in Villingen-Schwenningen: Fire brigade has to free a trapped driver",
+   "content_text": "Fatal frontal crash in Villingen-Schwenningen: Fire brigade has to free trapped driver Joyn",
+   "image": null,
+   "date_published": "2026-11-27T18:44:27+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Joyn"
+  },
+  {
+   "id": "50fe4778c2b04f4c",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUEyWUc1NmU4MzQ4MEo2OFFPUmFsekNwQ3dYNlV5dHc0cVdWX2JtV2puVTIyQTJSaFVJeXlMSjQ4ZmpkTXZhUlVrMjdwLVNrcGpJdGdkZHFULU9DM0V5dlFIMGxEdDJibUdzVWtZa1ZIdVNPR2YxbmRITzJmWTVHTThUaHgtTkQ0ZzdvODRxT2hNbkpTTUpiZkl0Z1pSYmw4bnR0T1BEYTNHVFY4NlZzdzd1SQ?oc=5",
+   "title": "Man pinned inside car in Cutler Bay crash that left car mangled",
+   "content_text": "Man pinned inside car in Cutler Bay crash that left car mangled WPLG Local 10",
+   "image": null,
+   "date_published": "2026-11-27T18:00:28+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "WPLG Local 10"
+  },
+  {
+   "id": "e89a9e7b18d9fdf3",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNXJQVlNEbDZtVnljRHNZbFdwal9peEIxb2R4Yk9vNzE3X1ZCcHRKN3A1U0dmbTVyeFVzTWhtNVgtdU5GS1kzN1k5WHduVUxCWmprejFDdWQyendXbVZIVkJWczNzNUF5Rm55UkRKMWEwTWxrVFpaU1dyTjNCSGVibVNaYWxxX25wZTcwT0E5SERBS2RKdV9tclJpN2NxeTJB?oc=5",
+   "title": "Cutler Bay crash leaves person pinned, car mangled",
+   "content_text": "Cutler Bay crash leaves person pinned, car mangled WPLG Local 10",
+   "image": null,
+   "date_published": "2026-11-27T17:58:35+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "WPLG Local 10"
+  },
+  {
+   "id": "bdf9ab2c8b1fa3b6",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6MGdJYlhzWmI1VTg1S2J4T3dCX3h4QUlmTnRDOXdDRmxkbFhCZEZhQ0xtaVVDZWZCQjRuZVJ2eGg2Tl9vcjl5YkhTSUlxS0lXNDN4WXl0VUxxSTh3eXczOTg0V0ZHWlU?oc=5",
+   "title": "Fire brigade frees trapped truck driver after accident on A8",
+   "content_text": "Fire brigade frees trapped truck driver after accident on A8 SuaraGarut.ID",
+   "image": null,
+   "date_published": "2026-11-27T16:55:30+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "SuaraGarut.ID"
+  },
+  {
+   "id": "ad6af82f5363ce0d",
+   "url": "https://hoodline.com/2026/11/williamson-county-crash-traps-passenger-shuts-down-hillsboro-road/",
+   "title": "Williamson County Crash Traps Passenger, Shuts Down Hillsboro Road",
+   "content_text": "A passenger was seriously injured and left trapped inside a mangled vehicle after a single-car crash at Hillsboro Road and East Moran Road in Williamson County on Friday afternoon. The car slammed ...",
+   "image": "https://img.hoodline.com/2026/11/williamson-county-crash-traps-passenger-shuts-down-hillsboro-road.webp",
+   "date_published": "2026-11-27T16:00:00+00:00",
+   "tags": [
+    "Ireland",
+    "trapped"
+   ],
+   "_source": "Hoodline"
+  },
+  {
+   "id": "f690f2bf4befe585",
+   "url": "https://hoodline.com/2026/11/cutler-bay-wrong-way-crash-rips-car-apart-driver-airlifted-in-critical-condition/",
+   "title": "Cutler Bay Wrong-Way Crash Rips Car Apart, Driver Airlifted in Critical Condition",
+   "content_text": "A wrong-way driver in Cutler Bay ended up pinned in a mangled car at a construction site. He's expected to survive.",
+   "image": "https://img.hoodline.com/2026/11/cutler-bay-wrong-way-crash-rips-car-apart-driver-airlifted-in-critical-condition.webp",
+   "date_published": "2026-11-27T15:05:00+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Hoodline"
+  },
+  {
+   "id": "fc56a003ff4e4a65",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYWs2YlFMdFV2MGpidXh5NUIzbGFPTmt6dVRlT1VyN1J3azNiTnNYZHZRSWEtT25DdkpfOEpwY1BlVTdfUFQ3dDNnWE9sZFVrbnJoVF91QVp4QUhLaXlHRXFIWWFYazNiTEhLOUVYRVhJR3dqT0k1UHNRcDg5UnJ3SVNkM1dET3BOWGlLdHNUNHFpWTRCZ0E3VnRJMjBWUDJYUlQxVUIwd3ZwT2otNmdZa0J4TFI1ZE5PelRJVTM3Y0NsZzV3Qmc?oc=5",
+   "title": "Firefighters rescue driver trapped in car after accident",
+   "content_text": "Firefighters rescue driver trapped in car after accident This is News",
+   "image": null,
+   "date_published": "2026-11-27T14:12:00+00:00",
+   "tags": [
+    "Brazil",
+    "bombeiros",
+    "preso às ferragens"
+   ],
+   "_source": "Isso É Notícia"
+  },
+  {
+   "id": "419ec752265df4bf",
+   "url": "https://www.ideal.es/jaen/jaen/rescatados-dos-jovenes-atrapados-coche-tras-sufrir-20261127135443-nt.html",
+   "title": "Two young people trapped in the car rescued after suffering an accident on the A-316 in Jaén",
+   "content_text": "Two young people trapped in the car rescued after suffering an accident on the A-316 in Jaén Ideal",
+   "image": null,
+   "date_published": "2026-11-27T12:54:44+00:00",
+   "tags": [
+    "Spain",
+    "atrapad"
+   ],
+   "_source": "Ideal"
+  },
+  {
+   "id": "713bfd5e06dae38f",
+   "url": "https://williamsonsource.com/passenger-extricated-from-vehicle-after-thanksgiving-morning-crash/",
+   "title": "Passenger Extricated From Vehicle After Thanksgiving Morning Crash",
+   "content_text": "A passenger was extricated after a Thanksgiving morning crash. Fire crews used specialized equipment to rescue the entrapped individual.",
+   "image": "https://williamsonsource.com/wp-content/uploads/2026/11/arrington-crash.jpg",
+   "date_published": "2026-11-27T11:32:00+00:00",
+   "tags": [
+    "Canada",
+    "entrapped",
+    "fire crews",
+    "trapped"
+   ],
+   "_source": "Williamson Source"
+  },
+  {
+   "id": "07aa839ad1665b75",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUxZYzMyWW1oX3RWVHpKMkNaX2dnZDVBS0xjSnFxNTR4emszRlI3OXQxLXBlT2c4WHZTOXNjaDBFLXR0OGk5eUdhMEluUkRCdWhxS3o1eWtua0QyVUxsbjJJR0ZNWnhUN2NRUTFHZjZrWHRWMmRUZ0JLUV9vLUVzMl81cFFraGhrMnZRcjA4LUt2eFRzSHRzT3ZYYWpuQnY5T2c?oc=5",
+   "title": "Three-vehicle accident leaves driver trapped in wreckage",
+   "content_text": "Three-vehicle accident leaves driver trapped in wreckage Guararema News",
+   "image": null,
+   "date_published": "2026-11-27T09:45:00+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Guararema News"
+  },
+  {
+   "id": "9fb44f2a794003c5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRU14YkxjX0xuNFhOczVwOW9Pd0Y5LXdUbEE4YmlSMTd3M3dkT2MwQjN3Mkt0S2VyeHB0SElqZTJJM2xRRWtNRzBBLVV1N2FJbTROQWhLel9NMlJkaWxxRGdfR3M5RmN4LXk1X2pKdElkTU5uVGVZM2FsWDltRDktYzhyX3pLS0VONFFEN09LSTNtNUNzLWlXTGV1YjdpWXEzT2c1ckN3OXhsYmxLVkFoS29YVExockYyd3poUnFzM1RSdw?oc=5",
+   "title": "Crash while attempting to overtake on federal highway – driver trapped in car",
+   "content_text": "Crash while attempting to overtake on federal highway – driver trapped in car inFranken.de",
+   "image": null,
+   "date_published": "2026-11-27T08:54:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "inFranken.de"
+  },
+  {
+   "id": "18c03ec25572853c",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb0VTXzdNR3VjbXlGT1g4Sk5pdUtQZmEwdjVFeGZUZDRHN1ZaRk9oVFk5VG1GTW00M0dYa2N6d3gxdE9qMjA4alpsVU05bGt6ZXdHVmZ4MmstTUNXU1Q4OXNBcm9BMVVQbUJkSWJMZmNyMFNuX2E1b2hXaWpUU0VYU2RIeWwxdGRqQm1vZUFuSUdWLVM1dF9RTFA1bmNyaXBTYlRQSjFUbk9XS1lYZHdxal9JYnZZYkpSdEtnYWZFeUJyVUE?oc=5",
+   "title": "Car overturns in the ditch along the Chiese in Asola: 40-year-old stuck in the passenger compartment",
+   "content_text": "Car overturns in the ditch along the Chiese in Asola: 40-year-old stuck in the passenger compartment Prima Mantova",
+   "image": null,
+   "date_published": "2026-11-27T08:53:22+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Prima Mantova"
+  },
+  {
+   "id": "5bf3e3199e4858cc",
+   "url": "https://www.braunschweiger-zeitung.de/niedersachsen/peine/article413795431/unfall-mit-lkw-feuerwehr-befreit-eingeklemmten-autofahrer-in-peine.html",
+   "title": "Truck accident: Fire brigade frees trapped driver in Peine",
+   "content_text": "A car and a truck collide in Peine on Thursday. The fire department arrives and has to cut the injured driver out of the wreckage.",
+   "image": "https://img.sparknews.funkemedien.de/413789924/413789924_1795788007_v16_9_1600.jpeg",
+   "date_published": "2026-11-27T07:00:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Braunschweiger Zeitung"
+  },
+  {
+   "id": "dc67d6f17a71057c",
+   "url": "https://serviciosemergencia.es/noticia/5335-la-coordinacion-entre-el-servicio-de-urgencias-canario-y-los-bomberos-en-accidentes-de-trafico-es-clave-cuando-hay-heridos-o-personas-atrapadas/",
+   "title": "Coordination between the Canary Islands Emergency Service and firefighters in traffic accidents is key when there are injured people or trapped people",
+   "content_text": "The Canary Islands Emergency Service participates in a rescue and release simulation of two traffic accident victims in a joint maneuver with Tenerife Firefighters, the Civil Guard and the Local Police of La Orotava.",
+   "image": "https://serviciosemergencia.es/wp-content/uploads/2026/11/171126-Simulacro-de-accidente-de-trafico-2.jpeg",
+   "date_published": "2026-11-27T07:00:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad",
+    "bomberos",
+    "excarcel"
+   ],
+   "_source": "Servicios Emergencia"
+  },
+  {
+   "id": "753bf6ae135c8c1f",
+   "url": "https://www.salzburg24.at/news/salzburg/pongau/autos-kollidieren-in-bad-hofgastein-feuerwehr-befreit-eingeklemmte-person-art-346062",
+   "title": "Cars collide in Bad Hofgastein",
+   "content_text": "A collision between two cars occurred on Thursday on Gasteiner Straße (B167) in Bad Hofgastein. Several people suffered injuries, one person had to be freed from their vehicle by the Bad Hofgastein volunteer fire department.",
+   "image": "https://www.salzburg24.at/storage/image/2/3/5/5/1165532_vu-bad-hofgastein_metadaten_1H2opO_qyxUJc.jpg",
+   "date_published": "2026-11-27T06:26:00+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "SALZBURG24"
+  },
+  {
+   "id": "cb557a23ccb7085e",
+   "url": "https://hoodline.com/2026/11/trapped-passenger-freed-after-thanksgiving-crash-on-horton-highway-near-arrington/",
+   "title": "Trapped Passenger Freed After Thanksgiving Crash on Horton Highway Near Arrington",
+   "content_text": "A chainsaw, hydraulic cutters, and a Stokes basket — that's what it took to free a trapped passenger on Thanksgiving morning near Arrington.",
+   "image": "https://img.hoodline.com/2026/11/trapped-passenger-freed-after-thanksgiving-crash-on-horton-highway-near-arrington.webp",
+   "date_published": "2026-11-27T06:17:00+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Hoodline"
+  },
+  {
+   "id": "f7daaedfe9d6a2b5",
+   "url": "https://www.frankenpost.de/inhalt.auto-uebersehen-frau-nach-unfall-auf-b289-eingeklemmt.7a70a0a5-90e5-488a-b27a-5a73e27af8d0.html",
+   "title": "Car overlooked woman trapped after accident on B289",
+   "content_text": "Flying debris also damaged the car of a 56-year-old woman who was driving behind the man. Overall, there was damage of around 35,000 euros. While the accident was being recorded, the B289 was...",
+   "image": "https://www.frankenpost.de/media.media.a703a565-1897-406c-b433-89baf0cfdcc2.original1024.jpg",
+   "date_published": "2026-11-27T01:04:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Frankenpost"
+  },
+  {
+   "id": "fc7c562595c271eb",
+   "url": "https://www.ad.nl/112-nieuws-westerkwartier/automobilist-bekneld-na-botsing-tegen-boom-in-opende~a443ab75/",
+   "title": "Motorist trapped after collision with tree in Opende",
+   "content_text": "A motorist was injured on Thursday evening after his car crashed into a tree on the Provincialeweg in Opende. The driver became trapped in the vehicle and had to be freed by the fire brigade.",
+   "image": "https://images.ad.nl/NmJiZGZhNWE2OWI5OTcxOGQ2YmIvZGlvLzI4MDc1ODU0NC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-bestuurder-botste-tegen-een-boom",
+   "date_published": "2026-11-26T16:37:29+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "AD.nl"
+  },
+  {
+   "id": "3325cd1dfc649b2e",
+   "url": "https://testonoticias.com.br/destaques/acidente-rio-dos-cedros-sc-110-motorista-ferido/",
+   "title": "Three-vehicle accident leaves driver trapped in wreckage",
+   "content_text": "Accident in Rio dos Cedros involved two cars and a truck this Thursday (26), on SC-110, in Rio dos Cedros.",
+   "image": "https://cdn.testonoticias.com.br/wp-content/uploads/2026/11/acidente-Rio-dos-Cedros.webp",
+   "date_published": "2026-11-26T13:41:00+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Testo Notícias"
+  },
+  {
+   "id": "409cbab23d3dac92",
+   "url": "https://radiogold.it/news-pavia/453254-incidente-voghera-auto-furgoncino-vigili-fuoco-liberano-uomo-incastrato-abitacolo/",
+   "title": "Collision between car and van in Voghera. Firefighters rescue man stuck in car",
+   "content_text": "VOGHERA (PV) - Three people were involved in a road accident which occurred late this morning, around 11.20 am, along the road ...",
+   "image": "https://radiogold.it/wp-content/uploads/2026/11/IMG_9777_cleanup.png",
+   "date_published": "2026-11-26T07:44:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "RadioGold.it"
+  },
+  {
+   "id": "658462bf9a5beed3",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWExDaXRxaGVEUzBia2V4dHlwcmRSRFprWTZGbDZEd2tHR2pjelBYU016UkRuS0ZEQkVCTVgtaXNrM1hVTGtjNXdfcmdWa3Rpd3hoWm5xbFNULVFfT0RQZWoxc3Y5VVptc292dDNyNi1CMjdPSTRRRUE1X3VPaVNXTWlxd3pIcFVkVEZxbVl1UFZvam85WWFkM2tLeldEUV9keTY0M3Myd1pzQ2JjbWFIRUxYUXlLUWY1aDJrUXgwbHhsWXFjaTdESGdvNkxyalZaN0JpT0xYelA?oc=5",
+   "title": "Double accident in a few minutes along the same road: a man gets stuck between the sheets of the car",
+   "content_text": "Double accident in a few minutes along the same road: a man gets stuck between the sheets of the car OggiTreviso",
+   "image": null,
+   "date_published": "2026-11-26T06:23:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "OggiTreviso"
+  },
+  {
+   "id": "910b478f3b5cefd3",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQUI1bzJKMUdUMWVtREtXVnRBRjczanRqTi0wZkJNcGo5Rkdla29lWjJXVFE3dml2azlfWEtzaGJTSUxPV2RxLUpidGVnMEZEMFh1OEU3QVY2VlJSWkFKUDZRcVBSanZOQWhidkVFQmY0cGVYaVJYOUVESV9NZlVGbzlmYnRrYzV5UUFzUkdfRzZ5aVNM?oc=5",
+   "title": "18-year-old cyclist dead after being struck, trapped under school bus in downtown Toronto",
+   "content_text": "18-year-old cyclist dead after being struck, trapped under school bus in downtown Toronto CBC",
+   "image": null,
+   "date_published": "2026-11-25T21:59:41+00:00",
+   "tags": [
+    "Canada",
+    "trapped"
+   ],
+   "_source": "CBC"
+  },
+  {
+   "id": "d262b60c6f9f0d38",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc0k1cDU3VnllSzNiNEo1SkxFWk5CenVhd0VKT2FTdXZJTXFOTmRMMkNlSGhxM29DTVFvWE5menJzN2l4b2dUV0p3R2ptS0lXSWJqcm9CMTZxMnhGbVdsQUhVbldINlRZdzNjNmFjQUFLNUF2bEx1ZERUTnVlcWR5QXd2enE5WmxnWERxRm5XOFRJQjZaZENUQWRfR05jZHNQSXhNQlpB0gGrAUFVX3lxTE1GTGZ0Y2NYZ01XOGdmWWdSeGtlMGxvRW41LWNjdUF2cXA2LVNaX2FtcVFIYVgyUWNaZUZubmRmMkZTQmJUTnJGRWxHaURJTTFMREs2eWE4R0Y5NlB5NVBqZXZnZTNYZlk2WFV5NDFjcEhXMEZodVM0TVRvY29OWEJOUWJySnEyaDBaeFFIU01DSTg0alNOaHZRYkNkeHhzNjNkbDd1QUp4ZUp6OA?oc=5",
+   "title": "One dead after vehicle pinned between two semis in Boone County crash",
+   "content_text": "One dead after vehicle pinned between two semis in Boone County crash WHO13.com",
+   "image": null,
+   "date_published": "2026-11-25T20:01:28+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "WHO13.com"
+  },
+  {
+   "id": "a5e84e451884b54c",
+   "url": "https://www.notizie.it/disastro-stradale-a4-resta-imprigionato-lamiere-furgone/",
+   "title": "Accident on the A4 between truck and van, driver stuck between the sheets of metal",
+   "content_text": "Truck and van involved in a violent impact on the A4 motorway: the driver of the commercial vehicle was trapped and unconscious.",
+   "image": "https://static.adhubmedia.com/notizie_it/wp-content/uploads/2026/10/scomparsa-nel-nulla-si-cerca-aurora-la-disperazione-della-famiglia-data.jpg",
+   "date_published": "2026-11-25T12:04:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Notizie.it"
+  },
+  {
+   "id": "c3296527e5506cd6",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVlJBdVY1QktVbWV3RlVLVEczaUZOMlJRYmVmcEZra3hNRFNyRkdQMXJ3LWlzZlZtOGIxZ1ZiUGpyd1dpeFM3aktTWkxaQnN1ZlJfalMyaDI4X2N3ekc1MlJpeVpWcmhEWFpIaVhfQnoycTBxdVRsOEhGRl9UZThwTkRRYmFvenY5VU13aGFMVVpXSmhBSklaNklGSWJRZ0gzdE9wMUE0UUFWS0paMm52NVI1UzZyeklsTHBjR3AwQ3FIbXZLMDdXOA?oc=5",
+   "title": "2 People Trapped In Vehicles Following Bellmore Head On Collision - News12",
+   "content_text": "2 People Trapped In Vehicles Following Bellmore Head On Collision News12 | Long Island",
+   "image": null,
+   "date_published": "2026-11-25T10:02:55+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "News12 | Long Island"
+  },
+  {
+   "id": "18cfd7b644112721",
+   "url": "https://www.friulioggi.it/cronaca/ronchis-incidente-a4-tir-furgone-25-novembre-2026/",
+   "title": "Accident on the A4, collision between lorry and van: driver stuck between the sheets of metal",
+   "content_text": "Collision between an articulated lorry and a van on the A4, near Ronchis: the driver of the van, stuck in the passenger compartment, was rescued.",
+   "image": "https://www.friulioggi.it/wp-content/uploads/2021/05/Code-autostrada-A4.jpg",
+   "date_published": "2026-11-25T04:56:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli"
+  },
+  {
+   "id": "e586e80f63cb55e2",
+   "url": "https://longisland.news12.com/2026/11/25/2-people-trapped-in-vehicles-following-bellmore-head-on-collision/1ImtcNg1Gv40Ya54YwOYT5",
+   "title": "2 people trapped in vehicles following Bellmore head-on collision",
+   "content_text": "Upon arrival, first responders encountered a motor vehicle accident with occupants trapped in two SUVs, one of whom was heavily pinned, fire officials say.",
+   "image": "https://images-cf.news12static.com/3kqcuzntcg31/687OpFXdbfH2nfaIwn4YET/6c66b09d47ed1ff681283151b31e3d4f/Screenshot_2026-11-25_043238.png",
+   "date_published": "2026-11-24T20:37:00+00:00",
+   "tags": [
+    "USA",
+    "pinned",
+    "trapped"
+   ],
+   "_source": "News 12 - Long Island"
+  },
+  {
+   "id": "983fa967561b20ad",
+   "url": "https://sandhillssentinel.com/trapped-driver-extricated-airlifted-after-serious-crash-near-cameron/",
+   "title": "Trapped driver extricated, airlifted after crash near Cameron",
+   "content_text": "One person was airlifted to a trauma center Tuesday afternoon after a three-vehicle crash on U.S. 15-501 near Plain View Road.",
+   "image": "https://sandhillssentinel.com/wp-content/uploads/2026/11/accident-cypress-pointe-three-vehicle-CP.jpg",
+   "date_published": "2026-11-24T18:16:00+00:00",
+   "tags": [
+    "Canada",
+    "extricate",
+    "trapped"
+   ],
+   "_source": "Sandhills Sentinel"
+  },
+  {
+   "id": "d096b839e8554ff1",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZUx2alFoeERLRnl4V2ltXzFqbVhnblV1QndYMmZjWFBxZkZmNU1qZi0tcUJtdmhTZzF1VjBpSGJDZW4zTzdKd3prTm1IcFNyMDVkdTU1ajBNeGVRU3A1c21zWVVuWFBROU5uT29iUEZzNUNZZUNxMnFYUXAyYm9rQ0o2T0hKMHY1NU9ENFZodnVyX19IUDNuX19wVjNETUxfWDZnTC1pTVEta0lOR3ppUDR1OEI1aW9jOFRrTmd6QllJeF85cTJNUUczX3ZlSmRNSDNrMmphMFA0YU5DQXVN?oc=5",
+   "title": "Person trapped, badly hurt in crash with house-moving truck",
+   "content_text": "Person trapped, badly hurt in crash with house-moving truck NZ Herald",
+   "image": null,
+   "date_published": "2026-11-24T18:16:00+00:00",
+   "tags": [
+    "New Zealand",
+    "trapped"
+   ],
+   "_source": "NZ Herald"
+  }
+ ]
+}
