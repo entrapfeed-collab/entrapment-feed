@@ -1,5 +1,22 @@
 [
  {
+  "id": "8e220a7f04f5b064",
+  "title": "Red Bank firefighters rescue 2 trapped in Highway 27 crash",
+  "summary": "Red Bank firefighters rescue 2 trapped in Highway 27 crash WTVC",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVHBWd1lvSlY0RzRmZWdLcUlPaTdQeDFfcW9yTnlGcjZpZWxCakpucnZlbmhuMGt6NEdGV05PMmx6dElhV2JNTklkS3JiNVFBWGkxZGd5dEVYRTlrVzB2eGZaejFadXptc2VVS1hsNkU5SDNqa1JkclI3RlBsdUN0Rzl4WDRRZWFKUXZ4MzdKT3FBRkg5VU51RTl3?oc=5",
+  "source": "WTVC",
+  "region": "USA",
+  "published": "2026-12-02T20:10:37+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-02T21:12:48.265749+00:00",
+  "lang": "en"
+ },
+ {
   "id": "1c601d7253e584e1",
   "title": "Two injured in pile-up involving three cars on A15, one victim trapped",
   "summary": "Two people were injured on Wednesday afternoon in a pile-up involving three cars on the A15 near Elst. One of the victims was trapped in one of the vehicles and had to be freed by the fire brigade. Both injured people were taken to hospital by ambulance.",
@@ -124,7 +141,7 @@
   "region": "USA",
   "published": "2026-12-02T10:30:36+00:00",
   "image": "",
-  "score": 7,
+  "score": 9,
   "tags": [
    "trapped"
   ],
