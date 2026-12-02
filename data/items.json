@@ -1167,7 +1167,7 @@
   "region": "France",
   "published": "2026-11-28T09:50:00+00:00",
   "image": "",
-  "score": 6,
+  "score": 7,
   "tags": [
    "désincarcér"
   ],
@@ -1634,6 +1634,26 @@
   "lang": "es",
   "original_title": "Rescatados dos jóvenes atrapados en el coche tras sufrir un accidente en la A-316 de Jaén",
   "original_summary": "Rescatados dos jóvenes atrapados en el coche tras sufrir un accidente en la A-316 de Jaén Ideal",
+  "translated_from": "Spanish"
+ },
+ {
+  "id": "6d7a6ecb6c96bd88",
+  "title": "Firefighters rescue two young people trapped in a traffic accident on the A-316",
+  "summary": "Members of the Jaén City Council's Fire Prevention, Extinction and Rescue Service (SPEIS) have rescued two young people trapped in an accident...",
+  "url": "https://www.teleprensa.com/andalucia/jaen/bomberos-rescatan-dos-jovenes-atrapados-accidente-trafico-316/202611271142332569357.html",
+  "source": "Teleprensa",
+  "region": "Spain",
+  "published": "2026-11-27T11:42:33+00:00",
+  "image": "https://www.teleprensa.com/media/teleprensa/images/2026/11/27/2026112711423368770.jpg",
+  "score": 8,
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "first_seen": "2026-12-02T08:35:53.086809+00:00",
+  "lang": "es",
+  "original_title": "Los bomberos rescatan a dos jóvenes atrapados en un accidente de tráfico en la A-316",
+  "original_summary": "Efectivos del Servicio de Prevención, Extinción de Incendios y Salvamento (SPEIS) del Ayuntamiento de Jaén han rescatado a dos jóvenes atrapados por un accid...",
   "translated_from": "Spanish"
  },
  {
