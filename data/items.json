@@ -1,5 +1,65 @@
 [
  {
+  "id": "8b7b8353c8ecd9f2",
+  "title": "Three-way collision in Gorizia: firefighters extract driver stuck in the passenger compartment",
+  "summary": "Three-way collision in Gorizia: firefighters extract motorist stuck in passenger compartment Trieste Cafe",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUM1Rk5kTzdyWG9OOVJJMFoyZGdtdW1tVURTbnFURHdwcDBHVVd4N1lULTlZQllDd1RpamdPNWlrYWFydy1KODhJTUx6bU1SeFR6UURKYldEeG1EVVdUS2pPN1FXT05ZSm55RUFiLXFMZ1p5dUNEVWVRb1JZcjZsZFVJd0xTSTF6YlBNek5iaHFyXzhiRTYwdDJfeFRLc1RxalJRdlo1OUlTSmhrMEtGZER4U1FWemJTdV9yVlRuTERHZ3NCdFUwZm8wendyaXc0eXc?oc=5",
+  "source": "Trieste Cafe",
+  "region": "Italy",
+  "published": "2026-12-02T09:50:42+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-02T11:22:24.830753+00:00",
+  "lang": "it",
+  "original_title": "Scontro a tre a Gorizia: Vigili del fuoco estraggono automobilista incastrato nell'abitacolo",
+  "original_summary": "Scontro a tre a Gorizia: Vigili del fuoco estraggono automobilista incastrato nell'abitacolo Trieste Cafe",
+  "translated_from": "Italian"
+ },
+ {
+  "id": "af0ce705eeae39d9",
+  "title": "Collision between three cars, one ends up on its side: firefighters open an opening to free the stuck driver",
+  "summary": "GORIZIA - Road accident shortly after 8.30 am on 2 December at the intersection between via Manzoni and via Pitteri in Gorizia. Three cars were involved, one of which crashed...",
+  "url": "https://www.ilgazzettino.it/nordest/trieste/scontro_auto_ribaltata_ferito_gorizia-9926689.html",
+  "source": "Il Gazzettino",
+  "region": "Italy",
+  "published": "2026-12-02T02:53:00+00:00",
+  "image": "https://statics.cedscdn.it/photos/MED_HIGH/2026/12/02/9926689_02105257_incidente_gorizia_auto_ribaltata.jpg",
+  "score": 9,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-02T11:22:25.460401+00:00",
+  "lang": "it",
+  "original_title": "Scontro tra tre auto, una finisce su un fianco: i vigili del fuoco aprono un varco per liberare l’autista rimasto incastrato",
+  "original_summary": "GORIZIA - Incidente stradale poco dopo le 8.30 del 2 dicembre all’incrocio tra via Manzoni e via Pitteri a Gorizia. Sono rimaste coinvolte tre autovetture, una delle quali si è...",
+  "translated_from": "Italian"
+ },
+ {
+  "id": "29bb6d57432e2ce0",
+  "title": "An accident between a car and a truck results in one seriously injured",
+  "summary": "The Betanzos firefighters had to use extrication material to free the occupant of the car before being transferred to Chuac...",
+  "url": "https://www.laopinioncoruna.es/gran-coruna/2026/12/02/accidente-turismo-camion-salda-herido-137088520.html",
+  "source": "La Opinión A Coruña",
+  "region": "Spain",
+  "published": "2026-12-02T02:27:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "bomberos",
+   "excarcel"
+  ],
+  "first_seen": "2026-12-02T11:22:24.060706+00:00",
+  "lang": "es",
+  "original_title": "Un accidente entre un turismo y un camión se salda con un herido grave",
+  "original_summary": "Los bomberos de Betanzos tuvieron que emplear material de excarcelación para liberar al ocupante del turismo antes de ser trasladado al Chuac ...",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "3bf44fe080d837d0",
   "title": "Fort Pierce worker pinned under mobile carnival ride after trailer suspension fails",
   "summary": "Fort Pierce worker pinned under mobile carnival ride after trailer suspension fails WPEC",
@@ -14,6 +74,26 @@
   ],
   "first_seen": "2026-12-02T03:28:54.515448+00:00",
   "lang": "en"
+ },
+ {
+  "id": "3333d177cf6dfb75",
+  "title": "Accident between three cars in Gorizia, one overturns: driver pulled out of the wreckage",
+  "summary": "Accident in Gorizia between via Manzoni and via Pitteri: three cars involved, one overturns. The firefighters extract the driver.",
+  "url": "https://www.friulioggi.it/cronaca/incidente-gorizia-tre-auto-ribaltata/",
+  "source": "Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli",
+  "region": "Italy",
+  "published": "2026-12-02T00:30:00+00:00",
+  "image": "https://www.friulioggi.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-10.42.53.jpeg?v=1796204901",
+  "score": 9,
+  "tags": [
+   "estratt",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-02T11:22:25.460534+00:00",
+  "lang": "it",
+  "original_title": "Incidente tra tre auto a Gorizia, una si ribalta: conducente estratto dalle lamiere",
+  "original_summary": "Incidente a Gorizia tra via Manzoni e via Pitteri: tre auto coinvolte, una si ribalta. I Vigili del fuoco estraggono il conducente.",
+  "translated_from": "Italian"
  },
  {
   "id": "f6d317895deb7378",
@@ -207,6 +287,25 @@
   "original_title": "Un camión hormigonera vuelca, corta una carretera de Valencia y deja atrapado al conductor",
   "original_summary": "El conductor de un camión hormigonera ha tenido que ser rescatado este martes 1 de diciembre tras sufrir un accidente en la CV-355, en Aras de los Olmos.",
   "translated_from": "Spanish"
+ },
+ {
+  "id": "e2b1594b65744b55",
+  "title": "Violent collision between three cars in the city, one overturns and the driver remains stuck between the sheets of metal (PHOTO): rescue services in…",
+  "summary": "GORIZIA. Moments of fear this morning, December 2, in Gorizia, due to a serious accident involving three cars, one of which ended up upside down on its side with the driver ...",
+  "url": "https://www.ildolomiti.it/cronaca/2026/violento-scontro-fra-tre-auto-in-citta-una-si-ribalte-e-il-conducente-rimane-incastrato-tra-le-lamiere-foto-in-azione-i-vigili-del-fuoco-e-i-soccorsi",
+  "source": "il Dolomiti",
+  "region": "Italy",
+  "published": "2026-12-01T13:32:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-02T11:22:25.460681+00:00",
+  "lang": "it",
+  "original_title": "Violento scontro fra tre auto in città, una si ribalte e il conducente rimane incastrato tra le lamiere (FOTO): in azione i soccorsi",
+  "original_summary": "GORIZIA. Momenti di paura nella mattinata di oggi, 2 dicembre, a Gorizia, a causa di un grave incidente che ha coinvolto tre macchine, una delle quali è finita capovolta su un fianco con il conducente ...",
+  "translated_from": "Italian"
  },
  {
   "id": "a7315fe50e8f0ea4",
