@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "1c601d7253e584e1",
+   "url": "https://www.gelderlander.nl/112-nieuws-overbetuwe/twee-gewonden-bij-kettingbotsing-met-drie-autos-op-a15-een-slachtoffer-bekneld~a814ec67/",
+   "title": "Two injured in pile-up involving three cars on A15, one victim trapped",
+   "content_text": "Two people were injured on Wednesday afternoon in a pile-up involving three cars on the A15 near Elst. One of the victims was trapped in one of the vehicles and had to be freed by the fire brigade. Both injured people were taken to hospital by ambulance.",
+   "image": "https://images.gelderlander.nl/NGIxY2M1YjQxMDY1Y2NlYjRmZGYvZGlvLzI4MDk0NzY5Ni9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-auto-raakte-bij-het-ongeluk-fors-beschadigd",
+   "date_published": "2026-12-02T15:55:16+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "gelderlander.nl"
+  },
+  {
    "id": "f896da7ea014f775",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbi1qek5qMTZ2ZnJQQTc4b1VIajhkQTRNSlZiQnR1RmpwNGVRS3Q4OGFnSmVDdVV6ZExlbEQ4SHdzNnh3N1pzbklLWEc0bzVwVDBNVGZaNS1VSnVRbDVFR01RTkNZRkc1VUlhUVUyTHF3SDdvR05tZUJnUWRCX3JUZXZ0Mjc4T3ZpakdadFljeE1NdnpoQ0pnMlo0OWpqdy1odGl0aVYyd2lwdloyM3dnYkFpVWlJUXZwTzd6bU5zV2cyMnJvV2lUQ1dRLVZaQlBSYkg4?oc=5",
    "title": "Fire brigade frees injured driver from overturned truck: rescue operation in Wellinghofen",
@@ -75,6 +89,32 @@
    "_source": "FW-GL: Verkehrsunfall auf der A4 - Feuerwehr befreit zwei Personen aus verunfalltem Pkw"
   },
   {
+   "id": "5cbf221b8ff276b0",
+   "url": "https://www.msn.com/en-us/news/other/puyallup-officer-pulls-trapped-driver-from-burning-car-after-head-on-crash/ar-AA2iIVh3",
+   "title": "Puyallup officer pulls trapped driver from burning car after head-on crash",
+   "content_text": "Puyallup police officer pulls driver to safety from vehicle engulfed in flames after Tuesday night crash.",
+   "image": null,
+   "date_published": "2026-12-02T10:30:36+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "KIRO 7 News Seattle on MSN"
+  },
+  {
+   "id": "39c7ca9ddf3c2785",
+   "url": "https://www.fireworld.at/2026/12/02/d-eingeklemmte-und-eingeschlossene-person-nach-pkw-unfall-in-bergisch-gladbach/",
+   "title": "D: Person trapped and trapped after a car accident in Bergisch Gladbach",
+   "content_text": "BERGISCH GLADBACH (GERMANY): The fire and rescue control center of the Rheinisch-Bergischer Kreis was closed on Wednesday morning, December 2, 2026, at around 5:50 a.m. ...",
+   "image": "https://www.fireworld.at/wp-content/uploads/2026/12/GladbachVu.jpg",
+   "date_published": "2026-12-02T10:04:00+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt"
+   ],
+   "_source": "Fireworld.at"
+  },
+  {
    "id": "8b7b8353c8ecd9f2",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUM1Rk5kTzdyWG9OOVJJMFoyZGdtdW1tVURTbnFURHdwcDBHVVd4N1lULTlZQllDd1RpamdPNWlrYWFydy1KODhJTUx6bU1SeFR6UURKYldEeG1EVVdUS2pPN1FXT05ZSm55RUFiLXFMZ1p5dUNEVWVRb1JZcjZsZFVJd0xTSTF6YlBNek5iaHFyXzhiRTYwdDJfeFRLc1RxalJRdlo1OUlTSmhrMEtGZER4U1FWemJTdV9yVlRuTERHZ3NCdFUwZm8wendyaXc0eXc?oc=5",
    "title": "Three-way collision in Gorizia: firefighters extract driver stuck in the passenger compartment",
@@ -87,6 +127,19 @@
     "vigili del fuoco"
    ],
    "_source": "Trieste Cafe"
+  },
+  {
+   "id": "ddf7f746d83b3f07",
+   "url": "https://www.mittelbayerische.de/lokales/landkreis-schwandorf/unfall-mitten-im-schwandorfer-wohngebiet-19-jaehriger-eingeklemmt-und-verletzt-22550741",
+   "title": "Accident in the middle of the Schwandorf residential area: 19-year-old trapped and injured",
+   "content_text": "In the middle of a Schwandorf residential area, a serious traffic accident occurred on Wednesday around 4 p.m. at the Flurstrasse intersection...",
+   "image": "https://img.mittelbayerische.de/ezplatform/images/_aliases/detail_teaser_item_image_variation/0/1/5/6/459116510-1-ger-DE/4265f8526e3e-29-146065761.jpg",
+   "date_published": "2026-12-02T09:36:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Mittelbayerische.de"
   },
   {
    "id": "6117287df867ec40",
@@ -225,6 +278,20 @@
     "vigili del fuoco"
    ],
    "_source": "Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli"
+  },
+  {
+   "id": "596c2d53888f7d9e",
+   "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/incidente-a-gorizia-tre-auto-coinvolte-una-si-ribalta-887e8d2e-e0f6-4409-ab46-d3d5484c9745.html",
+   "title": "Accident in Gorizia, three cars involved: one overturns",
+   "content_text": "Collision at the intersection of via Manzoni and via Pitteri shortly after 8.30. Firefighters extract a motorist stuck in the passenger compartment...",
+   "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/02/1796224729584_inci_go.PNG",
+   "date_published": "2026-12-02T00:30:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "RaiNews"
   },
   {
    "id": "f6d317895deb7378",
@@ -487,6 +554,19 @@
     "feuerwehr"
    ],
    "_source": "Wochenblatt Reporter"
+  },
+  {
+   "id": "550d22046e16828f",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZThXWVFOMjJMaUZKU0FDdHdPT2lBZUhfN0VRUGVMZU1sNzQtWDFyd3prN1phaGhIVHVob3pIZjNvUThNWXE1TUp5Tks3Q0JMdXIwVjRMSFZVQThodTd1VWFELTZ6QmFZZmJad1VEal9vZG95a0tvdTdmQTFtMndMV0JMNFBiUlEyUklaZFd4NzhTM0YtMGZHTDBkNU93NjZBZ0E4akNDMm5DUWRjSGc?oc=5",
+   "title": "One person freed from vehicle after crash sparks emergency response",
+   "content_text": "One person freed from vehicle after crash sparks emergency response Telegraph and Argus",
+   "image": null,
+   "date_published": "2026-12-01T09:45:00+00:00",
+   "tags": [
+    "UK",
+    "freed from"
+   ],
+   "_source": "Telegraph and Argus"
   },
   {
    "id": "bfa98247f7be318a",
