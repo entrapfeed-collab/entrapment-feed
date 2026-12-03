@@ -1,5 +1,55 @@
 [
  {
+  "id": "9139fac22f2e8215",
+  "title": "Man pinned by car in horror bus stop crash in Oakleigh South",
+  "summary": "Man pinned by car in horror bus stop crash in Oakleigh South Herald Sun",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM1pjcWc0M3lnMVZqVHJEckNSdEpWYl83YWdWcDhnY1hFb1p5RGN5UlNXaHRmZlBQQk81LWlwWHotTXNxVXhfRTQ4Rk5DZEJnbEp2NjVETFp3N184SEFfLVJ0akpLWDMyV1BBSmxzVWFTNm9PeFRUTUFwSjZMWi12R1JkQm1BVkJOOHNucF9WYVhFeGVJSEIwRWZPM1AxOXhwMzJ0LVBlNXNtbWFTVkZVZGZaaVRmc2EtZzY3bnVEZzF1RjJsOU9MX1o2ZWNwZFR0d2xnSXM2YzVCN0RkTUlUTXJ2V3l5QQ?oc=5",
+  "source": "Herald Sun",
+  "region": "Australia",
+  "published": "2026-12-03T17:39:18+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "pinned"
+  ],
+  "first_seen": "2026-12-03T18:05:53.775743+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "33cb4347851af2dc",
+  "title": "Red Bank Firefighters Free Two Trapped in Highway 27 Crash",
+  "summary": "Red Bank Firefighters Free Two Trapped in Highway 27 Crash Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmR2LTZLaHBoNk80SVV2Tnp4VWNwM0ttOWZpazBkeVJNc2JoOTBlb2pPYjBLdXduTlZJU2ZkeFJYVmc2UE1oRGVoVU9ueHNtaXJqVk4xQVdsRE5xWEgySXNtS3BmdXBDWGt6MUFvaUg3LWxmblM2QWpwUi1ycl9tYkloV1FMVUZRNGZhVm80Y0JtdnBCWjFNR3hB?oc=5",
+  "source": "Hoodline",
+  "region": "USA",
+  "published": "2026-12-03T16:34:18+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-03T18:05:51.067123+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "c716dd13963a7620",
+  "title": "Off-duty Connecticut Firefighters Returning from Extrication Class Rescue Two from Burning SUV",
+  "summary": "Off-duty Connecticut Firefighters Returning from Extrication Class Rescue Two from Burning SUV Firehouse.com",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYU4tOFNRUC1abk43dHQ2eGVNbWV5OTBiNjhZbHlLTlhLLVRmMngyY2ZPTkRrbV9hMGtfNTJJT1gtblMyc1JLVExUQzNzNHZNcXFWS1kzbGRaZFBtQkx6UGF2QkJ4cllYeWZwQVZxS0l1cm5DOGRjeHd5aWRuQzFIenJ6WnAxeVhRakFibGxGRGQzM2N4R2tnTHJ5UVZ3MHFCeFB3Q1AyVWdLVUVFTjkxbks4MV9Zd2FfeW1LRW1SRUJaSEN4bzhfeGtvWjdrSE9VNlNuRDN3a2RXOUNhVHh6X1l1SWpaLW92N1g4?oc=5",
+  "source": "Firehouse.com",
+  "region": "USA",
+  "published": "2026-12-03T15:47:07+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "extrication",
+   "firefighters"
+  ],
+  "first_seen": "2026-12-03T18:05:52.362406+00:00",
+  "lang": "en"
+ },
+ {
   "id": "f2c66e23fa2c7ee0",
   "title": "Accident between Bretzenheim and Winzenheim: Fire brigade frees trapped person",
   "summary": "Accident between Bretzenheim and Winzenheim: Fire brigade frees trapped person at Antenne Bad Kreuznach",
@@ -55,6 +105,27 @@
   "original_title": "Unfallopfer in Autowrack eingeklemmt: Oberfränkische Feuerwehr schildert Rettungsaktion",
   "original_summary": "Unfallopfer in Autowrack eingeklemmt: Oberfränkische Feuerwehr schildert Rettungsaktion inFranken.de",
   "translated_from": "German"
+ },
+ {
+  "id": "de356aaceb409358",
+  "title": "South Channel. A man extricated from his car and evacuated after an accident",
+  "summary": "Firefighters from the south of La Manche intervened on Thursday, December 3, in Romagny-Fontenay following an accident between two vehicles. An injured man was trapped in his car.",
+  "url": "https://www.tendanceouest.com/actualite-444738-sud-manche-un-homme-desincarcere-de-sa-voiture-et-evacue-apres-un-accident",
+  "source": "tendanceouest.com",
+  "region": "France",
+  "published": "2026-12-03T07:29:00+00:00",
+  "image": "https://medias.tendanceouest.com/photos/1200/444738-un-violent-accident-s-est-produit-jeudi-3-decembre-dans-le-sud-de-la-manche?v=1796311858",
+  "score": 13,
+  "tags": [
+   "désincarcér",
+   "incarcéré",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-03T18:06:09.027052+00:00",
+  "lang": "fr",
+  "original_title": "Sud-Manche. Un homme désincarcéré de sa voiture et évacué après un accident",
+  "original_summary": "Les pompiers du sud de la Manche sont intervenus, jeudi 3 décembre, à Romagny-Fontenay suite à un accident entre deux véhicules. Un homme blessé s'est retrouvé bloqué dans sa voiture.",
+  "translated_from": "French"
  },
  {
   "id": "38d5a209b9838398",
