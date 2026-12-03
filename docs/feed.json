@@ -6,6 +6,21 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "f2c66e23fa2c7ee0",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX1duYVBVaHFLTE9jLWRaM3pOYTVka0tHeFV1bUVmckcwVkZ4dWZmVGhnRTQ0WTBEeHhpUnluVjJvQV9INTRwX3Nia2pXcVU0SDZrSkRqcnJMT0NrOVJ5VmJSTzllTkNjendBVzVRM0YwcWpROU1JeENMWXUxUXFSRWVHa2NEbGxYcW9BMm50NW5VSExoREozYWkwSWdfbGJZQVlYUkVPSnlQaGVXTjJzRQ?oc=5",
+   "title": "Accident between Bretzenheim and Winzenheim: Fire brigade frees trapped person",
+   "content_text": "Accident between Bretzenheim and Winzenheim: Fire brigade frees trapped person at Antenne Bad Kreuznach",
+   "image": null,
+   "date_published": "2026-12-03T13:30:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Antenne Bad Kreuznach"
+  },
+  {
    "id": "f912501bfcbba479",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdHZSd1c4NjJqWHVlSGpySTM4T1k1cVhVSTBMV2ZmS0xNdFhTVW03a0pWazcwbC04YXhucmJiVnVxRzJQOFd0ZFRSS3FPckl2Nm54S3FPVDVJSHBJRWtEWmltNVc4VDJoa3lxY3ZnVUF3el9HblZBR2VWbnRaODdsSGZwemVjQU5pRm5Oelg0R3VJclZTbFZBNUUzUGFfa1B1M1lQTGc5dncxNHVrZ3FNUklYY2pWYWZ2UkN4eHJidXNzelRG?oc=5",
    "title": "Driver Seriously Hurt Cut Out Of Vehicle In West Babylon Crash - News12",
@@ -31,6 +46,48 @@
     "feuerwehr"
    ],
    "_source": "inFranken.de"
+  },
+  {
+   "id": "38d5a209b9838398",
+   "url": "https://www.shropshirestar.com/news/two-cut-free-after-two-cars-and-lgv-collide-near-bridgnorth-9435318",
+   "title": "Two cut free after cars and LGV collide near Bridgnorth",
+   "content_text": "Two people had to be cut free from a car following a road traffic collision near Bridgnorth on Thursday afternoon. Get the latest headlines delivered straight to your inbox with the Shropshire Star’s ...",
+   "image": "https://www.shropshirestar.com/webimg/b25lY21zOjNkMGVkYTIzLWM0MDYtNDBjYS04M2FjLWU5YjZkZDE5ZjM4ODo0NWY5YjQwMC1mNGY5LTRhZTQtYmRlMS1kZWQ5OTFmOTY4MWQ=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
+   "date_published": "2026-12-03T06:00:00+00:00",
+   "tags": [
+    "UK",
+    "cut free"
+   ],
+   "_source": "Shropshire Star"
+  },
+  {
+   "id": "7164afaf5a3242f0",
+   "url": "https://www.nachrichten.at/oberoesterreich/innviertel/unfall-in-aspach-91-jaehriger-in-auto-eingeklemmt;art70,4239403",
+   "title": "Accident in Aspach: 91-year-old trapped in car",
+   "content_text": "ASPACH. A 91-year-old was injured in a collision between a car and a truck on Thursday. The fire department had to free the man from the wreckage.",
+   "image": "https://www4.nachrichten.at/images/og_image/?ogimg=https://www.nachrichten.at/storage/image/3/4/9/8/3668943_facebook_1H2pcz_QxiO1I.jpg",
+   "date_published": "2026-12-03T05:33:00+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "nachrichten.at"
+  },
+  {
+   "id": "4287286de933aed5",
+   "url": "https://www.msn.com/de-at/nachrichten/other/crash-mit-lkw-lenker-in-autowrack-eingeklemmt/ar-AA2iMhOg",
+   "title": "Crash with truck",
+   "content_text": "Serious accident in Aspach: A 91-year-old driver was trapped in the wreckage of a car after a crash with a truck and was freed by the fire department. Dramatic scenes on Thursday in the Braunau district: A 9...",
+   "image": null,
+   "date_published": "2026-12-03T04:20:44+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Heute on MSN"
   },
   {
    "id": "fd6021a315723428",

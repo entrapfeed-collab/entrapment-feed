@@ -1,5 +1,26 @@
 [
  {
+  "id": "f2c66e23fa2c7ee0",
+  "title": "Accident between Bretzenheim and Winzenheim: Fire brigade frees trapped person",
+  "summary": "Accident between Bretzenheim and Winzenheim: Fire brigade frees trapped person at Antenne Bad Kreuznach",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX1duYVBVaHFLTE9jLWRaM3pOYTVka0tHeFV1bUVmckcwVkZ4dWZmVGhnRTQ0WTBEeHhpUnluVjJvQV9INTRwX3Nia2pXcVU0SDZrSkRqcnJMT0NrOVJ5VmJSTzllTkNjendBVzVRM0YwcWpROU1JeENMWXUxUXFSRWVHa2NEbGxYcW9BMm50NW5VSExoREozYWkwSWdfbGJZQVlYUkVPSnlQaGVXTjJzRQ?oc=5",
+  "source": "Antenne Bad Kreuznach",
+  "region": "Germany",
+  "published": "2026-12-03T13:30:00+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-03T15:38:13.282250+00:00",
+  "lang": "de",
+  "original_title": "Unfall zwischen Bretzenheim und Winzenheim: Feuerwehr befreit eingeklemmte Person",
+  "original_summary": "Unfall zwischen Bretzenheim und Winzenheim: Feuerwehr befreit eingeklemmte Person Antenne Bad Kreuznach",
+  "translated_from": "German"
+ },
+ {
   "id": "f912501bfcbba479",
   "title": "Driver Seriously Hurt Cut Out Of Vehicle In West Babylon Crash - News12",
   "summary": "Driver Seriously Hurt Cut Out Of Vehicle In West Babylon Crash News12 | Long Island",
@@ -33,6 +54,63 @@
   "lang": "de",
   "original_title": "Unfallopfer in Autowrack eingeklemmt: Oberfränkische Feuerwehr schildert Rettungsaktion",
   "original_summary": "Unfallopfer in Autowrack eingeklemmt: Oberfränkische Feuerwehr schildert Rettungsaktion inFranken.de",
+  "translated_from": "German"
+ },
+ {
+  "id": "38d5a209b9838398",
+  "title": "Two cut free after cars and LGV collide near Bridgnorth",
+  "summary": "Two people had to be cut free from a car following a road traffic collision near Bridgnorth on Thursday afternoon. Get the latest headlines delivered straight to your inbox with the Shropshire Star’s ...",
+  "url": "https://www.shropshirestar.com/news/two-cut-free-after-two-cars-and-lgv-collide-near-bridgnorth-9435318",
+  "source": "Shropshire Star",
+  "region": "UK",
+  "published": "2026-12-03T06:00:00+00:00",
+  "image": "https://www.shropshirestar.com/webimg/b25lY21zOjNkMGVkYTIzLWM0MDYtNDBjYS04M2FjLWU5YjZkZDE5ZjM4ODo0NWY5YjQwMC1mNGY5LTRhZTQtYmRlMS1kZWQ5OTFmOTY4MWQ=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
+  "score": 7,
+  "tags": [
+   "cut free"
+  ],
+  "first_seen": "2026-12-03T15:38:05.279237+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "7164afaf5a3242f0",
+  "title": "Accident in Aspach: 91-year-old trapped in car",
+  "summary": "ASPACH. A 91-year-old was injured in a collision between a car and a truck on Thursday. The fire department had to free the man from the wreckage.",
+  "url": "https://www.nachrichten.at/oberoesterreich/innviertel/unfall-in-aspach-91-jaehriger-in-auto-eingeklemmt;art70,4239403",
+  "source": "nachrichten.at",
+  "region": "Austria",
+  "published": "2026-12-03T05:33:00+00:00",
+  "image": "https://www4.nachrichten.at/images/og_image/?ogimg=https://www.nachrichten.at/storage/image/3/4/9/8/3668943_facebook_1H2pcz_QxiO1I.jpg",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-03T15:38:13.954791+00:00",
+  "lang": "de",
+  "original_title": "Unfall in Aspach: 91-Jähriger in Auto eingeklemmt",
+  "original_summary": "ASPACH. Bei einem Zusammenstoß zwischen einem Auto und einem Lastwagen wurde am Donnerstag ein 91-Jähriger verletzt. Die Feuerwehr musste den Mann aus dem Wrack befreien.",
+  "translated_from": "German"
+ },
+ {
+  "id": "4287286de933aed5",
+  "title": "Crash with truck",
+  "summary": "Serious accident in Aspach: A 91-year-old driver was trapped in the wreckage of a car after a crash with a truck and was freed by the fire department. Dramatic scenes on Thursday in the Braunau district: A 9...",
+  "url": "https://www.msn.com/de-at/nachrichten/other/crash-mit-lkw-lenker-in-autowrack-eingeklemmt/ar-AA2iMhOg",
+  "source": "Heute on MSN",
+  "region": "Austria",
+  "published": "2026-12-03T04:20:44+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-03T15:38:15.388569+00:00",
+  "lang": "de",
+  "original_title": "Crash mit Lkw",
+  "original_summary": "Schwerer Unfall in Aspach: Ein 91-jähriger Lenker wurde nach einem Crash mit einem Lkw im Autowrack eingeklemmt und von der Feuerwehr befreit. Dramatische Szenen am Donnerstag im Bezirk Braunau: Ein 9 ...",
   "translated_from": "German"
  },
  {
