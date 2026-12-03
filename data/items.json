@@ -1,5 +1,22 @@
 [
  {
+  "id": "48fbd2d50883b123",
+  "title": "Pontiac man extricated from vehicle in rollover crash",
+  "summary": "Pontiac man extricated from vehicle in rollover crash Houghton Lake Resorter",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFRzdllaR0dudGVHS1l6U0xYNHRlb2tWbnBGQS16R2JTZ0FFZ3dSMFl1LWhKODZrQ2xrbFloYzV3aG5XV29kcTlPalA3UWR2QmppdV9ZSzZ1WkdDRjg5TDRsd25LQ1RuWjM5YXlDVEdHLXBZYnk2Q0lqaDJFaW9fVkJITXpHR000cmotSnRtNDk3Q2dqUEJzdGRaM0M2aFo2MkE?oc=5",
+  "source": "Houghton Lake Resorter",
+  "region": "USA",
+  "published": "2026-12-03T00:22:03+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-03T03:42:53.379903+00:00",
+  "lang": "en"
+ },
+ {
   "id": "8e220a7f04f5b064",
   "title": "Red Bank firefighters rescue 2 trapped in Highway 27 crash",
   "summary": "Red Bank firefighters rescue 2 trapped in Highway 27 crash WTVC",
@@ -71,6 +88,23 @@
    "trapped"
   ],
   "first_seen": "2026-12-02T14:18:46.891565+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "09e92a8e669d619c",
+  "title": "Woman trapped, hospitalized after driver allegedly blows stop sign and crashes into her car in rural McHenry County",
+  "summary": "A woman had to be freed by firefighters and was taken to the hospital after a driver ran a stop sign and crashed into her car, sending both sedans into a field near Union Tuesday morning, authorities said.",
+  "url": "https://www.lakemchenryscanner.com/2026/12/02/woman-trapped-hospitalized-after-driver-allegedly-blows-stop-sign-and-crashes-into-her-car-in-rural-mchenry-county/",
+  "source": "Lake and McHenry County Scanner",
+  "region": "USA",
+  "published": "2026-12-02T12:52:00+00:00",
+  "image": "https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/Marengo-176-Union-Crash-12-1-26-0002-0f4c6e13.jpg",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-03T03:42:52.712467+00:00",
   "lang": "en"
  },
  {
@@ -1891,7 +1925,7 @@
   "region": "USA",
   "published": "2026-11-27T23:12:53+00:00",
   "image": "",
-  "score": 6,
+  "score": 13,
   "tags": [
    "trapped"
   ],

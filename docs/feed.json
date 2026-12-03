@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "48fbd2d50883b123",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFRzdllaR0dudGVHS1l6U0xYNHRlb2tWbnBGQS16R2JTZ0FFZ3dSMFl1LWhKODZrQ2xrbFloYzV3aG5XV29kcTlPalA3UWR2QmppdV9ZSzZ1WkdDRjg5TDRsd25LQ1RuWjM5YXlDVEdHLXBZYnk2Q0lqaDJFaW9fVkJITXpHR000cmotSnRtNDk3Q2dqUEJzdGRaM0M2aFo2MkE?oc=5",
+   "title": "Pontiac man extricated from vehicle in rollover crash",
+   "content_text": "Pontiac man extricated from vehicle in rollover crash Houghton Lake Resorter",
+   "image": null,
+   "date_published": "2026-12-03T00:22:03+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "Houghton Lake Resorter"
+  },
+  {
    "id": "8e220a7f04f5b064",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVHBWd1lvSlY0RzRmZWdLcUlPaTdQeDFfcW9yTnlGcjZpZWxCakpucnZlbmhuMGt6NEdGV05PMmx6dElhV2JNTklkS3JiNVFBWGkxZGd5dEVYRTlrVzB2eGZaejFadXptc2VVS1hsNkU5SDNqa1JkclI3RlBsdUN0Rzl4WDRRZWFKUXZ4MzdKT3FBRkg5VU51RTl3?oc=5",
    "title": "Red Bank firefighters rescue 2 trapped in Highway 27 crash",
@@ -60,6 +74,20 @@
     "trapped"
    ],
    "_source": "Hoodline"
+  },
+  {
+   "id": "09e92a8e669d619c",
+   "url": "https://www.lakemchenryscanner.com/2026/12/02/woman-trapped-hospitalized-after-driver-allegedly-blows-stop-sign-and-crashes-into-her-car-in-rural-mchenry-county/",
+   "title": "Woman trapped, hospitalized after driver allegedly blows stop sign and crashes into her car in rural McHenry County",
+   "content_text": "A woman had to be freed by firefighters and was taken to the hospital after a driver ran a stop sign and crashed into her car, sending both sedans into a field near Union Tuesday morning, authorities said.",
+   "image": "https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/Marengo-176-Union-Crash-12-1-26-0002-0f4c6e13.jpg",
+   "date_published": "2026-12-02T12:52:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Lake and McHenry County Scanner"
   },
   {
    "id": "8934b7e60f3ba0ca",
