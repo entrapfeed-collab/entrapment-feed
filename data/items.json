@@ -1,5 +1,24 @@
 [
  {
+  "id": "4d1d2a0054f5919b",
+  "title": "Two injured after being trapped in a van in a traffic accident in Ribarroja de Túria",
+  "summary": "VALENCIA. Two people had to be rescued by emergency services after suffering a traffic accident in the...",
+  "url": "https://noticiasciudadanas.com/atrapados-furgoneta-accidente-trafico/",
+  "source": "Noticias Ciudadanas",
+  "region": "Spain",
+  "published": "2026-12-04T07:52:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "atrapad"
+  ],
+  "first_seen": "2026-12-04T17:14:39.820399+00:00",
+  "lang": "es",
+  "original_title": "Dos heridos tras quedar atrapados en una furgoneta en un accidente de tráfico en Ribarroja de Túria",
+  "original_summary": "VALÉNCIA. Dos personas tuvieron que ser rescatadas por los servicios de emergencia tras sufrir un accidente de tráfico en el ...",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "be59056b598a4cf5",
   "title": "Berlin fire department has to cut family out of car: Five-year-old child seriously injured in accident with BVG bus",
   "summary": "A car driver and a bus collide at an intersection. Several people are injured. The man and his family are trapped in the car.",
@@ -109,6 +128,25 @@
   "lang": "de",
   "original_title": "Auto und BVG-Bus stoßen in Berlin-Hermsdorf zusammen",
   "original_summary": "Am späten Donnerstagnachmittag gab es an der Ecke Burgfrauenstraße/Silvesterweg einen schweren Unfall. Vier Personen wurden verletzt, eine lebensgefährlich.",
+  "translated_from": "German"
+ },
+ {
+  "id": "6deaf7c1f3ee8c68",
+  "title": "Fatal accident on the B2 in Franconia: 30-year-old is trapped in a wrecked car and dies in hospital",
+  "summary": "Ellingen - On Friday, a woman was trapped in her vehicle in an accident in the Weißenburg-Gunzenhausen district. She was taken to a hospital, where she died a few hours later.",
+  "url": "https://www.nordbayern.de/franken/weissenburg-gunzenhausen/polizeibericht/todlicher-unfall-auf-der-b2-30-jahrige-wird-in-autowrack-eingeklemmt-und-stirbt-im-krankenhaus-1.15382362",
+  "source": "nordbayern.de",
+  "region": "Germany",
+  "published": "2026-12-03T19:50:00+00:00",
+  "image": "https://images.nordbayern.de/image/contentid/policy:1.15382363:1796403048/ARCHIV__08022024_Berlin_Ein_Rettungswagen_der.jpg?f=2%3A1&h=630&m=FIT&w=1260&%24p%24f%24h%24m%24w=7e2391b",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-04T17:13:55.755110+00:00",
+  "lang": "de",
+  "original_title": "Tödlicher Unfall auf der B2 in Franken: 30-Jährige wird in Autowrack eingeklemmt und stirbt im Krankenhaus",
+  "original_summary": "Ellingen - Am Freitag ist eine Frau bei einem Unfall im Landkreis Weißenburg-Gunzenhausen in ihrem Fahrzeug eingeklemmt worden. Sie wurde in ein Krankenhaus gebracht, wo sie wenige Stunden später verstarb.",
   "translated_from": "German"
  },
  {

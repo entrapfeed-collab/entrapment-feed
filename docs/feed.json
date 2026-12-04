@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "4d1d2a0054f5919b",
+   "url": "https://noticiasciudadanas.com/atrapados-furgoneta-accidente-trafico/",
+   "title": "Two injured after being trapped in a van in a traffic accident in Ribarroja de Túria",
+   "content_text": "VALENCIA. Two people had to be rescued by emergency services after suffering a traffic accident in the...",
+   "image": null,
+   "date_published": "2026-12-04T07:52:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad"
+   ],
+   "_source": "Noticias Ciudadanas"
+  },
+  {
    "id": "be59056b598a4cf5",
    "url": "https://www.tagesspiegel.de/berlin/berliner-feuerwehr-muss-familie-aus-auto-schneiden-funfjahriges-kind-bei-unfall-mit-bvg-bus-schwer-verletzt-16365301.html",
    "title": "Berlin fire department has to cut family out of car: Five-year-old child seriously injured in accident with BVG bus",
@@ -86,6 +99,19 @@
     "eingeklemmt"
    ],
    "_source": "Berliner Morgenpost on MSN"
+  },
+  {
+   "id": "6deaf7c1f3ee8c68",
+   "url": "https://www.nordbayern.de/franken/weissenburg-gunzenhausen/polizeibericht/todlicher-unfall-auf-der-b2-30-jahrige-wird-in-autowrack-eingeklemmt-und-stirbt-im-krankenhaus-1.15382362",
+   "title": "Fatal accident on the B2 in Franconia: 30-year-old is trapped in a wrecked car and dies in hospital",
+   "content_text": "Ellingen - On Friday, a woman was trapped in her vehicle in an accident in the Weißenburg-Gunzenhausen district. She was taken to a hospital, where she died a few hours later.",
+   "image": "https://images.nordbayern.de/image/contentid/policy:1.15382363:1796403048/ARCHIV__08022024_Berlin_Ein_Rettungswagen_der.jpg?f=2%3A1&h=630&m=FIT&w=1260&%24p%24f%24h%24m%24w=7e2391b",
+   "date_published": "2026-12-03T19:50:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "nordbayern.de"
   },
   {
    "id": "9139fac22f2e8215",
