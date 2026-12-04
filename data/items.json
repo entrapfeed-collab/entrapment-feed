@@ -34,6 +34,25 @@
   "lang": "en"
  },
  {
+  "id": "5a6f570021b1ac8d",
+  "title": "Car and BVG bus collide in Berlin-Hermsdorf",
+  "summary": "Late on Thursday afternoon there was a serious accident on the corner of Burgfrauenstrasse and Silvesterweg. Four people were injured, one critically.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/auto-und-bvg-bus-sto%C3%9Fen-in-berlin-hermsdorf-zusammen-mensch-eingeklemmt/ar-AA2iQfqf",
+  "source": "Berliner Morgenpost on MSN",
+  "region": "Germany",
+  "published": "2026-12-03T22:00:01+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-04T07:30:18.041742+00:00",
+  "lang": "de",
+  "original_title": "Auto und BVG-Bus stoßen in Berlin-Hermsdorf zusammen",
+  "original_summary": "Am späten Donnerstagnachmittag gab es an der Ecke Burgfrauenstraße/Silvesterweg einen schweren Unfall. Vier Personen wurden verletzt, eine lebensgefährlich.",
+  "translated_from": "German"
+ },
+ {
   "id": "9139fac22f2e8215",
   "title": "Man pinned by car in horror bus stop crash in Oakleigh South",
   "summary": "Man pinned by car in horror bus stop crash in Oakleigh South Herald Sun",
@@ -65,6 +84,26 @@
   ],
   "first_seen": "2026-12-03T18:05:51.067123+00:00",
   "lang": "en"
+ },
+ {
+  "id": "68fcdfaef4945a38",
+  "title": "Crash between Cavaglià and Santhià: motorist trapped",
+  "summary": "Road accident. The firefighters responded to the scene. Crash between Cavaglià and Santhià: motorist stuck ...",
+  "url": "https://laprovinciadibiella.it/basso-biellese/schianto-tra-cavaglia-e-santhia-automobilista-incastrato/",
+  "source": "La Provincia di Biella",
+  "region": "Italy",
+  "published": "2026-12-03T16:00:00+00:00",
+  "image": "https://laprovinciadibiella.it/wp-content/uploads/2026/12/ac41662a-daab-4d29-9a40-f12712db6b3c.jpg",
+  "score": 9,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-04T07:30:25.765891+00:00",
+  "lang": "it",
+  "original_title": "Schianto tra Cavaglià e Santhià: automobilista incastrato",
+  "original_summary": "Incidente stradale. Sul posto sono intervenuti i vigili del fuoco. Schianto tra Cavaglià e Santhià: automobilista incastrato ...",
+  "translated_from": "Italian"
  },
  {
   "id": "c716dd13963a7620",
