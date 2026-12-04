@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "6692489ff0e2a06c",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOclJRaXMwNG82Um52ZE5aQWl5WXd0TVdtXzRFREhxTWFGMnBjWlVTQkhRNDUwREFueFFHc2JkVHItbDB1RDc2c3VuU2doWmNadzZ2UVdMOHdQNEo1b3lJMlgya2tKWHRVeXA1OU51bFBkdVAyR3dFalRNTWFfdVA2V0p1MUsya2llN0U5LXRUNjRGTW8?oc=5",
+   "title": "Man Still Talking As He's Cut From Mangled Car In Montgomery County Trash Truck Crash (PHOTOS)",
+   "content_text": "Man Still Talking As He's Cut From Mangled Car In Montgomery County Trash Truck Crash (PHOTOS) DailyVoice.com",
+   "image": null,
+   "date_published": "2026-12-04T00:21:42+00:00",
+   "tags": [
+    "UK",
+    "cut from"
+   ],
+   "_source": "DailyVoice.com"
+  },
+  {
    "id": "9139fac22f2e8215",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM1pjcWc0M3lnMVZqVHJEckNSdEpWYl83YWdWcDhnY1hFb1p5RGN5UlNXaHRmZlBQQk81LWlwWHotTXNxVXhfRTQ4Rk5DZEJnbEp2NjVETFp3N184SEFfLVJ0akpLWDMyV1BBSmxzVWFTNm9PeFRUTUFwSjZMWi12R1JkQm1BVkJOOHNucF9WYVhFeGVJSEIwRWZPM1AxOXhwMzJ0LVBlNXNtbWFTVkZVZGZaaVRmc2EtZzY3bnVEZzF1RjJsOU9MX1o2ZWNwZFR0d2xnSXM2YzVCN0RkTUlUTXJ2V3l5QQ?oc=5",
    "title": "Man pinned by car in horror bus stop crash in Oakleigh South",
@@ -185,6 +198,19 @@
    "_source": "nachrichten.at"
   },
   {
+   "id": "3d106e4349d9f465",
+   "url": "https://www.radiograz.at/schwerer-verkehrsunfall-in-aspach-91-jaehriger-eingeklemmt-26566/",
+   "title": "Serious traffic accident in Aspach – 91-year-old trapped",
+   "content_text": "On December 3, 2026, a traffic accident occurred in the Braunau district. A 91-year-old from the Ried district was driving a car on the L507 in Aspach and intended to go to the intersection with the B141...",
+   "image": null,
+   "date_published": "2026-12-03T05:24:00+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt"
+   ],
+   "_source": "radiograz.at"
+  },
+  {
    "id": "4287286de933aed5",
    "url": "https://www.msn.com/de-at/nachrichten/other/crash-mit-lkw-lenker-in-autowrack-eingeklemmt/ar-AA2iMhOg",
    "title": "Crash with truck",
@@ -226,6 +252,19 @@
     "feuerwehr"
    ],
    "_source": "inFranken.de"
+  },
+  {
+   "id": "b247bb8b443a720e",
+   "url": "https://www.deltafm.fr/grand-fort-philippe-une-conductrice-incarceree-apres-un-accident",
+   "title": "Grand-Fort-Philippe: a 54-year-old woman injured in an accident",
+   "content_text": "Info Delta FM - An accident between two cars occurred this morning around 9:20 a.m., route de Gravelines, in Grand-Fort-Philippe. A 54-year-old woman is incarcerated, conscious.",
+   "image": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/filters:format(jpeg)/medias/ZXlfPmROz9/image/bocid-t-435ecfac8370-format16by9.jpg",
+   "date_published": "2026-12-03T01:02:00+00:00",
+   "tags": [
+    "France",
+    "incarcéré"
+   ],
+   "_source": "Delta FM"
   },
   {
    "id": "48fbd2d50883b123",
