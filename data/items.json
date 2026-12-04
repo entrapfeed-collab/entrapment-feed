@@ -1,5 +1,41 @@
 [
  {
+  "id": "07f8574b0970080f",
+  "title": "Driver extricated, critically injured in rollover crash in Henderson",
+  "summary": "Driver extricated, critically injured in rollover crash in Henderson FOX5 Vegas",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSm8zV0pWQmRGajdwb0tsYUhDdDRZS3Qwdk1vNnBtX3FNT1FCQlZmM3JIZWRVT29ZMmNMbUh1VWpfaHdPaUV0ZHFNaC1zaWVSRTdneHhoOUV1NXJpeG5Md0xnR1dwZTAxYmdIVmZiWXNaeEVpWVZGa2ZXY2Y0TDFMdnh6X20tOEc4aHRuN05BUVBnQWN3NGJ0SVlBSU44eEdQ?oc=5",
+  "source": "FOX5 Vegas",
+  "region": "Canada",
+  "published": "2026-12-04T17:16:00+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-04T18:08:15.404773+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "d9461fb2a4ea40ba",
+  "title": "Fatal accident on the B2: 30-year-old is trapped in the wrecked car and dies in hospital",
+  "summary": "On Friday, a woman was trapped in her vehicle in an accident in the Weißenburg-Gunzenhausen district. She was taken to a hospital, where she died a few hours later.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/t%C3%B6dlicher-unfall-auf-der-b2-30-j%C3%A4hrige-wird-in-autowrack-eingeklemmt-und-stirbt-im-krankenhaus/ar-AA2iRPBf",
+  "source": "Nordbayern on MSN",
+  "region": "Germany",
+  "published": "2026-12-04T08:50:19+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-04T18:08:20.084346+00:00",
+  "lang": "de",
+  "original_title": "Tödlicher Unfall auf der B2: 30-Jährige wird in Autowrack eingeklemmt und stirbt im Krankenhaus",
+  "original_summary": "Am Freitag ist eine Frau bei einem Unfall im Landkreis Weißenburg-Gunzenhausen in ihrem Fahrzeug eingeklemmt worden. Sie wurde in ein Krankenhaus gebracht, wo sie wenige Stunden später verstarb.",
+  "translated_from": "German"
+ },
+ {
   "id": "4d1d2a0054f5919b",
   "title": "Two injured after being trapped in a van in a traffic accident in Ribarroja de Túria",
   "summary": "VALENCIA. Two people had to be rescued by emergency services after suffering a traffic accident in the...",
@@ -128,6 +164,27 @@
   "lang": "de",
   "original_title": "Auto und BVG-Bus stoßen in Berlin-Hermsdorf zusammen",
   "original_summary": "Am späten Donnerstagnachmittag gab es an der Ecke Burgfrauenstraße/Silvesterweg einen schweren Unfall. Vier Personen wurden verletzt, eine lebensgefährlich.",
+  "translated_from": "German"
+ },
+ {
+  "id": "4fe45ccf3bcd04f8",
+  "title": "Serious accident on the B 156 near Sdier: Two drivers trapped and seriously injured",
+  "summary": "Two vehicles collided near Sdier. Both drivers were seriously injured and had to be freed by the fire department. The police are looking for witnesses.",
+  "url": "https://www.diesachsen.de/bautzen-news/schwerer-unfall-auf-der-b-156-bei-sdier-zwei-fahrer-eingeklemmt-und-schwer-verle-3209029",
+  "source": "Die Sachsen News",
+  "region": "Germany",
+  "published": "2026-12-03T20:15:00+00:00",
+  "image": "https://cdn.pblzr.de/e08acf9f-4dbb-4687-ab91-95afdc6aa0ce/2026/12/henning-w-dlrg-4114112-1_W.jpg",
+  "score": 11,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-04T18:08:21.441128+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf der B 156 bei Sdier: Zwei Fahrer eingeklemmt und schwer verletzt",
+  "original_summary": "Zwei Fahrzeuge kollidierten bei Sdier. Beide Fahrer wurden schwer verletzt und mussten von der Feuerwehr befreit werden. Die Polizei sucht Zeugen.",
   "translated_from": "German"
  },
  {
