@@ -1,5 +1,25 @@
 [
  {
+  "id": "5f007b97d5d6c871",
+  "title": "Tremendous crash between three trucks on the motorway, one vehicle catches fire (PHOTO): driver stuck between the sheets of metal saved by…",
+  "summary": "Tremendous crash between three trucks on the motorway, one vehicle catches fire (PHOTO): driver stuck between the sheets of metal saved by firefighters and traffic blocked in the Dolomites",
+  "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdGw3U0p6RnRIemRlOHRKU3hDWnZfXzZ4R2FLOTRvMktwbm95N1lTX0kzUHAxVzBIMWZsNGNPOXhDTUo4ekJkY2I0bjdreGExR1AwaGJCY3hNVG96NU0xcFNmdnRPRXgxTmhmSzdEY3BGZ2FibDVVbWdRTkRLSjRUUlNrcEdkbWVqQlhzaVNtWUk0V2Nmdjc2WElWRlpQSmlDNFlsSFJFTS1kb2xmNGNFN3NMUlpmOW5EaW51ZkFOTWRtZ2JDcmRoaW5fOXhhRDNocGt5aGdhZzQ3MG42TjgzRGhEdkNyMlZMSy1XX2RnUV9QdThYM0RSRjVOeEYwc2l1MUdPb1hXa2YxNEFDT1cxLTdMRmhnbWVoa2tsQg?oc=5",
+  "source": "il Dolomiti",
+  "region": "Italy",
+  "published": "2026-12-04T20:00:57+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-04T20:17:58.212401+00:00",
+  "lang": "it",
+  "original_title": "Tremendo schianto fra tre camion in autostrada, un mezzo prende fuoco (FOTO): autista incastrato tra le lamiere salvato dai vigili del fuoco e…",
+  "original_summary": "Tremendo schianto fra tre camion in autostrada, un mezzo prende fuoco (FOTO): autista incastrato tra le lamiere salvato dai vigili del fuoco e traffico bloccato il Dolomiti",
+  "translated_from": "Italian"
+ },
+ {
   "id": "07f8574b0970080f",
   "title": "Driver extricated, critically injured in rollover crash in Henderson",
   "summary": "Driver extricated, critically injured in rollover crash in Henderson FOX5 Vegas",
@@ -15,6 +35,25 @@
   ],
   "first_seen": "2026-12-04T18:08:15.404773+00:00",
   "lang": "en"
+ },
+ {
+  "id": "72bbb6454e9d7ead",
+  "title": "Serious accident leaves several injured",
+  "summary": "Four people were injured in a collision between a car and a truck. The driver was trapped in his vehicle.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-fordert-mehrere-verletzte-lebensgefahr-nicht-ausgeschlossen/ar-AA2iSOMc",
+  "source": "wa.de on MSN",
+  "region": "Switzerland",
+  "published": "2026-12-04T11:23:41+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-04T20:17:53.213106+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall fordert mehrere Verletzte",
+  "original_summary": "Bei einem Zusammenstoß zwischen einem Pkw und einem Lkw haben sich vier Menschen verletzt. Der Fahrer war in seinem Fahrzeug eingeklemmt.",
+  "translated_from": "German"
  },
  {
   "id": "d9461fb2a4ea40ba",
@@ -33,6 +72,25 @@
   "lang": "de",
   "original_title": "Tödlicher Unfall auf der B2: 30-Jährige wird in Autowrack eingeklemmt und stirbt im Krankenhaus",
   "original_summary": "Am Freitag ist eine Frau bei einem Unfall im Landkreis Weißenburg-Gunzenhausen in ihrem Fahrzeug eingeklemmt worden. Sie wurde in ein Krankenhaus gebracht, wo sie wenige Stunden später verstarb.",
+  "translated_from": "German"
+ },
+ {
+  "id": "2da87f7a0b0364c0",
+  "title": "Car accident near Hebertshausen: 21-year-old burns to death in Toyota",
+  "summary": "After a serious accident, witnesses try to free a trapped 21-year-old from his car - without success. Then the car catches fire.",
+  "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101562120/autounfall-bei-hebertshausen-21-jaehriger-verbrennt-in-toyota.html",
+  "source": "t-online",
+  "region": "Germany",
+  "published": "2026-12-04T08:17:00+00:00",
+  "image": "https://images.t-online.de/2026/12/aoy517deR28q/0x64:800x450/fit-in/1200x0/feuerwehrleute-im-einsatz-fuer-den-21-jaehrigen-kam-jede-hilfe-zu-spaet.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-04T20:17:53.212955+00:00",
+  "lang": "de",
+  "original_title": "Autounfall bei Hebertshausen: 21-Jähriger verbrennt in Toyota",
+  "original_summary": "Nach einem schweren Unfall versuchen Zeugen, einen eingeklemmten 21-Jährigen aus seinem Auto zu befreien – ohne Erfolg. Dann gerät der Wagen in Brand.",
   "translated_from": "German"
  },
  {
@@ -146,6 +204,25 @@
   ],
   "first_seen": "2026-12-04T02:24:42.494103+00:00",
   "lang": "en"
+ },
+ {
+  "id": "4ae8fe9076ec9350",
+  "title": "Three cars involved and several injured in accident on the A31",
+  "summary": "There was a traffic accident on the A31 between Dorsten and Bottrop in the evening. One person was trapped.",
+  "url": "https://www1.wdr.de/nrw/ruhrgebiet/bottrop/unfall-autobahn-verletzte-bottrop-100.html",
+  "source": "WDR",
+  "region": "Germany",
+  "published": "2026-12-03T22:35:00+00:00",
+  "image": "https://www1.wdr.de/nrw/ruhrgebiet/bottrop/unfall-autobahn-verletzte-bottrop-102~_v-gseagaleriexl.png",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-04T20:17:50.405503+00:00",
+  "lang": "de",
+  "original_title": "Drei beteiligte Autos und mehrere Verletzte bei Unfall auf der A31",
+  "original_summary": "Auf der A31 ist es am Abend zwischen Dorsten und Bottrop zu einem Verkehrsunfall gekommen. Dabei wurde eine Person eingeklemmt.",
+  "translated_from": "German"
  },
  {
   "id": "5a6f570021b1ac8d",
