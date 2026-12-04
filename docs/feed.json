@@ -21,6 +21,33 @@
    "_source": "Facebook"
   },
   {
+   "id": "52dacb3c8202e724",
+   "url": "https://byc-news.de/schwerer-unfall-auf-der-k49-bei-winzenheim/",
+   "title": "Serious accident on the K49 near Winzenheim",
+   "content_text": "A 39-year-old driver was seriously injured in an accident on the K49 between Winzenheim and Bretzenheim. The fire department freed her from her Fiat.",
+   "image": "https://byc-news.de/wp-content/uploads/2021/11/Rettungsdienst-und-Feuerwehr.jpg",
+   "date_published": "2026-12-04T01:03:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "BYC-News"
+  },
+  {
+   "id": "8f2004065f0fa394",
+   "url": "https://www.msn.com/pl-pl/wiadomosci/other/auto-uderzy%C5%82o-w-drzewo-kierowca-by%C5%82-zakleszczony-w-pojedzie-i-trafi%C5%82-do-szpitala/ar-AA2iQeJu",
+   "title": "The car hit a tree. The driver was trapped in the vehicle and was taken to hospital",
+   "content_text": "The passenger car hit a tree and landed in a roadside ditch. The driver, who was trapped in the car as a result of the accident, was taken to hospital.",
+   "image": null,
+   "date_published": "2026-12-04T00:44:49+00:00",
+   "tags": [
+    "Poland",
+    "zakleszcz"
+   ],
+   "_source": "Dziennik Bałtycki on MSN"
+  },
+  {
    "id": "6692489ff0e2a06c",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOclJRaXMwNG82Um52ZE5aQWl5WXd0TVdtXzRFREhxTWFGMnBjWlVTQkhRNDUwREFueFFHc2JkVHItbDB1RDc2c3VuU2doWmNadzZ2UVdMOHdQNEo1b3lJMlgya2tKWHRVeXA1OU51bFBkdVAyR3dFalRNTWFfdVA2V0p1MUsya2llN0U5LXRUNjRGTW8?oc=5",
    "title": "Man Still Talking As He's Cut From Mangled Car In Montgomery County Trash Truck Crash (PHOTOS)",
@@ -129,6 +156,19 @@
     "feuerwehr"
    ],
    "_source": "Antenne Bad Kreuznach"
+  },
+  {
+   "id": "413275ec984da69f",
+   "url": "https://www.sueddeutsche.de/panorama/verkehr-bvg-bus-kollidiert-mit-auto-vier-schwerverletzte-dpa.urn-newsml-dpa-com-20090101-261203-930-93118",
+   "title": "Traffic",
+   "content_text": "Berlin (dpa/bb) - Four people were injured in an accident between a bus and a car in Berlin, one of them critically. He was freed from the car in the afternoon because he...",
+   "image": "https://www.sueddeutsche.de/2026/12/03/15d582e2-61c4-43c4-9b43-93a30a24a637.jpg?q=60&fm=webp&width=1200&rect=undefined%2Cundefined%2Cundefined%2Cundefined",
+   "date_published": "2026-12-03T11:47:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit"
+   ],
+   "_source": "Süddeutsche.de"
   },
   {
    "id": "87566a0d27eb2b97",

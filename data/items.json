@@ -18,6 +18,45 @@
   "lang": "en"
  },
  {
+  "id": "52dacb3c8202e724",
+  "title": "Serious accident on the K49 near Winzenheim",
+  "summary": "A 39-year-old driver was seriously injured in an accident on the K49 between Winzenheim and Bretzenheim. The fire department freed her from her Fiat.",
+  "url": "https://byc-news.de/schwerer-unfall-auf-der-k49-bei-winzenheim/",
+  "source": "BYC-News",
+  "region": "Germany",
+  "published": "2026-12-04T01:03:00+00:00",
+  "image": "https://byc-news.de/wp-content/uploads/2021/11/Rettungsdienst-und-Feuerwehr.jpg",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-04T09:20:15.661925+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf der K49 bei Winzenheim",
+  "original_summary": "Bei einem Unfall auf der K49 zwischen Winzenheim und Bretzenheim wurde eine 39-jährige Autofahrerin schwer verletzt. Die Feuerwehr befreite sie aus ihrem Fiat.",
+  "translated_from": "German"
+ },
+ {
+  "id": "8f2004065f0fa394",
+  "title": "The car hit a tree. The driver was trapped in the vehicle and was taken to hospital",
+  "summary": "The passenger car hit a tree and landed in a roadside ditch. The driver, who was trapped in the car as a result of the accident, was taken to hospital.",
+  "url": "https://www.msn.com/pl-pl/wiadomosci/other/auto-uderzy%C5%82o-w-drzewo-kierowca-by%C5%82-zakleszczony-w-pojedzie-i-trafi%C5%82-do-szpitala/ar-AA2iQeJu",
+  "source": "Dziennik Bałtycki on MSN",
+  "region": "Poland",
+  "published": "2026-12-04T00:44:49+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "zakleszcz"
+  ],
+  "first_seen": "2026-12-04T09:20:27.087342+00:00",
+  "lang": "pl",
+  "original_title": "Auto uderzyło w drzewo. Kierowca był zakleszczony w pojedzie i trafił do szpitala",
+  "original_summary": "Samochód osobowy uderzył w drzewo i wylądował w przydrożnym rowie. Kierowca, który wskutek wypadku był zakleszczony w aucie trafił do szpitala.",
+  "translated_from": "Polish"
+ },
+ {
   "id": "6692489ff0e2a06c",
   "title": "Man Still Talking As He's Cut From Mangled Car In Montgomery County Trash Truck Crash (PHOTOS)",
   "summary": "Man Still Talking As He's Cut From Mangled Car In Montgomery County Trash Truck Crash (PHOTOS) DailyVoice.com",
@@ -158,6 +197,25 @@
   "lang": "de",
   "original_title": "Unfall zwischen Bretzenheim und Winzenheim: Feuerwehr befreit eingeklemmte Person",
   "original_summary": "Unfall zwischen Bretzenheim und Winzenheim: Feuerwehr befreit eingeklemmte Person Antenne Bad Kreuznach",
+  "translated_from": "German"
+ },
+ {
+  "id": "413275ec984da69f",
+  "title": "Traffic",
+  "summary": "Berlin (dpa/bb) - Four people were injured in an accident between a bus and a car in Berlin, one of them critically. He was freed from the car in the afternoon because he...",
+  "url": "https://www.sueddeutsche.de/panorama/verkehr-bvg-bus-kollidiert-mit-auto-vier-schwerverletzte-dpa.urn-newsml-dpa-com-20090101-261203-930-93118",
+  "source": "Süddeutsche.de",
+  "region": "Germany",
+  "published": "2026-12-03T11:47:00+00:00",
+  "image": "https://www.sueddeutsche.de/2026/12/03/15d582e2-61c4-43c4-9b43-93a30a24a637.jpg?q=60&fm=webp&width=1200&rect=undefined%2Cundefined%2Cundefined%2Cundefined",
+  "score": 7,
+  "tags": [
+   "befreit"
+  ],
+  "first_seen": "2026-12-04T09:20:15.662440+00:00",
+  "lang": "de",
+  "original_title": "Verkehr",
+  "original_summary": "Berlin (dpa/bb) - Bei einem Unfall zwischen einem Bus und einem Auto in Berlin sind vier Menschen verletzt worden, einer davon lebensgefährlich. Er wurde am Nachmittag aus dem Auto befreit, weil er ...",
   "translated_from": "German"
  },
  {
