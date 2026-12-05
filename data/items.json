@@ -19,6 +19,43 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "2dd2bbe332f82394",
+  "title": "Driver trapped in wreck near Walmart",
+  "summary": "A driver was trapped in a two-vehicle wreck near Walmart on Saturday morning during the holiday shopping season. Firefighters used hydraulic tools to remove the trapped driver from a car with heavy ...",
+  "url": "https://sandhillssentinel.com/driver-trapped-in-wreck-near-walmart/",
+  "source": "Sandhills Sentinel",
+  "region": "USA",
+  "published": "2026-12-05T07:06:00+00:00",
+  "image": "https://sandhillssentinel.com/wp-content/uploads/2026/12/Accident-Southern-Pines-near-Walmart-11-SHS.jpg",
+  "score": 9,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-05T15:54:41.075870+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "1ccfbf710f983828",
+  "title": "Driver is arrested after collision between two cars; See video",
+  "summary": "A serious accident involving two vehicles mobilized teams from the Federal District Military Fire Department (CBMDF) this Saturday morning (5), on BR-040, close to the Solarius monument, with ...",
+  "url": "https://perrenguematogrosso.com/noticia/77202/motorista-fica-encarcerado-apos-colisao-entre-dois-carros-veja-video",
+  "source": "Perrengue MT",
+  "region": "Brazil",
+  "published": "2026-12-05T02:54:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "bombeiros",
+   "encarcerad"
+  ],
+  "first_seen": "2026-12-05T15:55:03.218493+00:00",
+  "lang": "pt",
+  "original_title": "Motorista fica encarcerado após colisão entre dois carros; Veja vídeo",
+  "original_summary": "Um grave acidente envolvendo dois veículos mobilizou equipes do Corpo de Bombeiros Militar do Distrito Federal (CBMDF) na manhã deste sábado (5), na BR-040, nas proximidades do monumento Solarius, con ...",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "2a09769b0747463b",
   "title": "Accident on Neudörpener Straße in Dörpen: Caddy driver trapped after collision with truck",
   "summary": "In an accident on Neudörpener Straße in Dörpen on Friday evening, December 4th, 2026, a driver was trapped in his car. His VW Caddy was at Pelleweg […] ...",
@@ -36,6 +73,22 @@
   "original_title": "Unfall Neudörpener Straße in Dörpen: Caddy-Fahrer nach Zusammenstoß mit Lkw eingeklemmt",
   "original_summary": "Bei einem Unfall auf der Neudörpener Straße in Dörpen ist am Freitagabend, 4. Dezember 2026, ein Autofahrer in seinem Wagen eingeklemmt worden. Sein VW Caddy war in Höhe des Pellewegs […] ...",
   "translated_from": "German"
+ },
+ {
+  "id": "b2625b12bcd450b3",
+  "title": "Lowell Driver Freed From Rolled SUV After Broadway and Fletcher Crash",
+  "summary": "A man was hospitalized Thursday morning after the SUV he was driving rolled onto its side following a two-vehicle crash at the intersection of Broadway and Fletcher streets in Lowell, trapping him ...",
+  "url": "https://hoodline.com/2026/12/lowell-driver-freed-from-rolled-suv-after-broadway-and-fletcher-crash/",
+  "source": "Hoodline",
+  "region": "Ireland",
+  "published": "2026-12-05T02:35:00+00:00",
+  "image": "https://img.hoodline.com/2026/12/lowell-driver-freed-from-rolled-suv-after-broadway-and-fletcher-crash-1.webp",
+  "score": 7,
+  "tags": [
+   "freed from"
+  ],
+  "first_seen": "2026-12-05T15:54:52.823603+00:00",
+  "lang": "en"
  },
  {
   "id": "fad3e8b74e58c167",
@@ -241,6 +294,25 @@
   "original_title": "Accident sur l’A27 à hauteur de Dison : les pompiers procèdent à la désincarcération d’une victime",
   "original_summary": "Les pompiers de la zone de secours Vesdre-Hoëgne & Plateau sont en intervention ce samedi matin sur l’autoroute A27, en direction de Saint-Vith, à la suite d’un accident de la circulation.",
   "translated_from": "French"
+ },
+ {
+  "id": "2888506638971303",
+  "title": "Serious accident in Dörpen: Driver trapped in VW Caddy after collision with truck!",
+  "summary": "Serious accident in Dörpen: Driver trapped in VW Caddy after collision with truck! Serious accident in Dörpen: driver after collision with L ...",
+  "url": "https://nordnews.de/schwerer-unfall-in-doerpen-fahrer-nach-kollision-mit-lkw-im-vw-caddy-eingeklemmt/",
+  "source": "NordNews.de",
+  "region": "Germany",
+  "published": "2026-12-04T11:45:00+00:00",
+  "image": "https://nordnews.de/wp-content/uploads/2026/12/904e8e48-5f6e-4c52-9c29-701a881e58cf.jpeg",
+  "score": 6,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-05T15:54:54.111050+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall in Dörpen: Fahrer nach Kollision mit Lkw im VW Caddy eingeklemmt!",
+  "original_summary": "Schwerer Unfall in Dörpen: Fahrer nach Kollision mit Lkw im VW Caddy eingeklemmt! Schwerer Unfall in Dörpen: Fahrer nach Kollision mit L ...",
+  "translated_from": "German"
  },
  {
   "id": "72bbb6454e9d7ead",
@@ -3653,83 +3725,5 @@
   ],
   "first_seen": "2026-12-01T15:16:10.956258+00:00",
   "lang": "en"
- },
- {
-  "id": "57c00e590f7bbbb9",
-  "title": "Handlebar jammed - delivery truck fell five meters from the Tauern motorway",
-  "summary": "Handlebar jammed - delivery truck fell five meters from Tauernautobahn Kronen Zeitung",
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9OUTZLazBvTmYwOWdzYU5iaHVNUUJHMkViWnJ2bmFtbzM1ZXVOR2tjNS1BWi1oUnh5ZTZpS1pWVEg1dw?oc=5",
-  "source": "Kronen Zeitung",
-  "region": "Austria",
-  "published": "2026-11-25T07:31:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-02T06:13:38.797988+00:00",
-  "lang": "de",
-  "original_title": "Lenker eingeklemmt - Lieferwagen stürzte fünf Meter von Tauernautobahn",
-  "original_summary": "Lenker eingeklemmt - Lieferwagen stürzte fünf Meter von Tauernautobahn Kronen Zeitung",
-  "translated_from": "German"
- },
- {
-  "id": "03a14f72a570db3f",
-  "title": "Accident on the Tauern Autobahn nearwerfen: Fire brigade frees the driver through the windshield",
-  "summary": "Accident on the Tauern Autobahn nearwerfen: Fire brigade frees driver through windshield salzburg24",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRVJ3TlVBSE5vcDhJWk9STmpHdFJnNllsMFJZSGhUT3VFRVpSVkxBY1ZLTmdtUU10WEphbE5tcmNLSURzR0RrNTFiajV2aGZTTDRmRXZ3U0R4ZmdGS1BlWG9peTQ0Rk1mWWxSOVlrcEFqcWtTdy11ZnEyMFJaWTBDS2VyMTNIZklzS29uZTdRMmlxMUFRa3RvU2xpaVJxZFJoQ3Nxb3lCek1fWWk2bWtQV0NPLWk2U3FJS2dsZ0Z5d21XNnE4cHNsX3RYT2tqR2NwcVl1UjgySlNuNXJ6S0pseA?oc=5",
-  "source": "salzburg24",
-  "region": "Austria",
-  "published": "2026-11-25T06:26:00+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-02T03:29:08.577113+00:00",
-  "lang": "de",
-  "original_title": "Unfall auf der Tauernautobahn bei Werfen: Feuerwehr befreit Lenker durch Windschutzscheibe",
-  "original_summary": "Unfall auf der Tauernautobahn bei Werfen: Feuerwehr befreit Lenker durch Windschutzscheibe salzburg24",
-  "translated_from": "German"
- },
- {
-  "id": "18cfd7b644112721",
-  "title": "Accident on the A4, collision between lorry and van: driver stuck between the sheets of metal",
-  "summary": "Collision between an articulated lorry and a van on the A4, near Ronchis: the driver of the van, stuck in the passenger compartment, was rescued.",
-  "url": "https://www.friulioggi.it/cronaca/ronchis-incidente-a4-tir-furgone-25-novembre-2026/",
-  "source": "Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli",
-  "region": "Italy",
-  "published": "2026-11-25T04:56:00+00:00",
-  "image": "https://www.friulioggi.it/wp-content/uploads/2021/05/Code-autostrada-A4.jpg",
-  "score": 7,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-01T15:16:31.320647+00:00",
-  "lang": "it",
-  "original_title": "Incidente in A4, scontro tra tir e furgone: autista incastrato tra le lamiere",
-  "original_summary": "Scontro tra un autoarticolato e un furgone in A4, all’altezza di Ronchis: il conducente del furgone, incastrato nell’abitacolo, è stato soccorso.",
-  "translated_from": "Italian"
- },
- {
-  "id": "6510e6f84f613735",
-  "title": "An accident with a tractor in Vinaròs triggers an emergency rescue",
-  "summary": "Members of the Castellón Provincial Firefighters Consortium mobilized this Tuesday in the municipality of Vinaròs to rescue a person who was trapped after the overturning of a truck.",
-  "url": "https://castellondiario.com/un-accidente-con-un-tractor-en-vinaros-activa-un-rescate-de-emergencia/",
-  "source": "Castellón Diario",
-  "region": "Spain",
-  "published": "2026-11-25T02:53:00+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "atrapad",
-   "bomberos"
-  ],
-  "first_seen": "2026-12-01T19:36:40.183096+00:00",
-  "lang": "es",
-  "original_title": "Un accidente con un tractor en Vinaròs activa un rescate de emergencia",
-  "original_summary": "Efectivos del Consorcio Provincial de Bomberos de Castellón se han movilizado este martes en el término municipal de Vinaròs para rescatar a una persona que ha quedado atrapada tras el vuelco de un tr ...",
-  "translated_from": "Spanish"
  }
 ]
