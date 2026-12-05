@@ -47,6 +47,20 @@
    "_source": "Notizie.it"
   },
   {
+   "id": "e190874d9bedfb69",
+   "url": "https://www.notizie.it/en/Piles-of-sheet-metal-after-the-crash-on-Via-Nazionale:-dramatic-toll/",
+   "title": "Piles of wreckage after the crash on Via Nazionale: the dramatic toll.",
+   "content_text": "Tragedy on the roads of Tavagnacco: firefighters intervene with shears and spreaders to free a trapped driver.",
+   "image": null,
+   "date_published": "2026-12-05T00:33:00+00:00",
+   "tags": [
+    "Italy",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Notizie.it"
+  },
+  {
    "id": "b9c6334175305583",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnl6S0ZnYnk5aUd2c29IVFpwU2g4dXo0eGxhS2JOTUc3ak0zc25GaldOQjE2YWI1VWFXVTNSY05XTkxEVmRHdDRUNEFkWnlFQVVFRy1uLWtVQTA5MUVxXzJQSFZIdTdzSDA2b3NMWTJ3S2dRR0RHSzhvYVI4LVZsT0Y4ZWVtUDZ4ZDcwbWV6WTYxNnRZV1UzWDN2dzBScVVUMEVmNXZJc0U0N3ptTWlJZjkxMVl4WFZudVNOTnpWb1ZkTWgxUFp4S3B5OGZNZWRsQjk2ODI2N3MwekJpeEdaMFVGaXk4MnM?oc=5",
    "title": "TRAFFIC ADVISORY - NORTH HIGHWAY 57 Please avoid the area of North Highway 57 and Stonesedge Boulevard in Little River, as all lanes of North Highway…",
@@ -419,6 +433,19 @@
    "_source": "Antenne Bad Kreuznach"
   },
   {
+   "id": "2d4b8e41fdf2b9df",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPamgxYkI2NUhzX0xLRXFTa05obEd3TWtRcTJvbjl4bTJOaUZvRDNRQUlOUlRWbWdqNzNlODRxZUtwNmdjMW90RlY5S0R6aXRqVWh2VERRYl96cGhXSkxybjEwV2lPdno2V2h2S1hqZUd5LUZHQmtWNlZsbHdYRi1YVFllcXFfR1hsbHN6OWU1QktQVk5sdEJxd3ozYncxZjZtYXFtVEU3Z2NoczhQMFBmaE5TdVVSX1lZcERtOGhMVHZNVjdPVEwyNjdXYw?oc=5",
+   "title": "Serious accident in Aspach: Car driver (91) trapped after collision with truck",
+   "content_text": "Serious accident in Aspach: Car driver (91) trapped after collision with truck Tips.at",
+   "image": null,
+   "date_published": "2026-12-03T12:11:47+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt"
+   ],
+   "_source": "Tips.at"
+  },
+  {
    "id": "413275ec984da69f",
    "url": "https://www.sueddeutsche.de/panorama/verkehr-bvg-bus-kollidiert-mit-auto-vier-schwerverletzte-dpa.urn-newsml-dpa-com-20090101-261203-930-93118",
    "title": "Traffic",
@@ -566,6 +593,19 @@
     "eingeklemmt"
    ],
    "_source": "radiograz.at"
+  },
+  {
+   "id": "c0d68189942d9373",
+   "url": "https://www.meinbezirk.at/braunau/c-lokales/91-jaehriger-bei-kollision-in-aspach-schwer-verletzt_a9051893",
+   "title": "91-year-old seriously injured in collision in Aspach",
+   "content_text": "A 91-year-old driver was seriously injured in a serious traffic accident in Aspach on December 3rd. After colliding with a truck, the man was trapped in his vehicle and had to be freed by the fire department.",
+   "image": "https://media04.meinbezirk.at/article/2026/12/03/7/53757647_XXL.webp",
+   "date_published": "2026-12-03T05:18:00+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt"
+   ],
+   "_source": "MeinBezirk.at"
   },
   {
    "id": "4287286de933aed5",

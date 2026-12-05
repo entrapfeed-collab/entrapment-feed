@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 05 Dec 2026 11:58:49 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 13:12:01 +0000</lastBuildDate>
 <item>
 <title>Person cut free as emergency services rush to crash near Broseley</title>
 <link>https://www.shropshirestar.com/news/telford/broseley/person-cut-free-as-emergency-services-rush-to-crash-near-broseley-9487689</link>
@@ -32,6 +32,14 @@
 <pubDate>Sat, 05 Dec 2026 00:33:00 +0000</pubDate>
 <category>Italy</category>
 <description>[Italy] Tragic traffic accident in Tavagnacco: Firefighters free a trapped driver with scissors and spreaders. (Source: Notizie.it)</description>
+</item>
+<item>
+<title>Piles of wreckage after the crash on Via Nazionale: the dramatic toll.</title>
+<link>https://www.notizie.it/en/Piles-of-sheet-metal-after-the-crash-on-Via-Nazionale:-dramatic-toll/</link>
+<guid isPermaLink="false">e190874d9bedfb69</guid>
+<pubDate>Sat, 05 Dec 2026 00:33:00 +0000</pubDate>
+<category>Italy</category>
+<description>[Italy] Tragedy on the roads of Tavagnacco: firefighters intervene with shears and spreaders to free a trapped driver. (Source: Notizie.it)</description>
 </item>
 <item>
 <title>TRAFFIC ADVISORY - NORTH HIGHWAY 57 Please avoid the area of North Highway 57 and Stonesedge Boulevard in Little River, as all lanes of North Highway…</title>
@@ -268,6 +276,14 @@
 <description>[Germany] Accident between Bretzenheim and Winzenheim: Fire brigade frees trapped person at Antenne Bad Kreuznach (Source: Antenne Bad Kreuznach)</description>
 </item>
 <item>
+<title>Serious accident in Aspach: Car driver (91) trapped after collision with truck</title>
+<link>https://news.google.com/rss/articles/CBMiywFBVV95cUxPamgxYkI2NUhzX0xLRXFTa05obEd3TWtRcTJvbjl4bTJOaUZvRDNRQUlOUlRWbWdqNzNlODRxZUtwNmdjMW90RlY5S0R6aXRqVWh2VERRYl96cGhXSkxybjEwV2lPdno2V2h2S1hqZUd5LUZHQmtWNlZsbHdYRi1YVFllcXFfR1hsbHN6OWU1QktQVk5sdEJxd3ozYncxZjZtYXFtVEU3Z2NoczhQMFBmaE5TdVVSX1lZcERtOGhMVHZNVjdPVEwyNjdXYw?oc=5</link>
+<guid isPermaLink="false">2d4b8e41fdf2b9df</guid>
+<pubDate>Thu, 03 Dec 2026 12:11:47 +0000</pubDate>
+<category>Austria</category>
+<description>[Austria] Serious accident in Aspach: Car driver (91) trapped after collision with truck Tips.at (Source: Tips.at)</description>
+</item>
+<item>
 <title>Traffic</title>
 <link>https://www.sueddeutsche.de/panorama/verkehr-bvg-bus-kollidiert-mit-auto-vier-schwerverletzte-dpa.urn-newsml-dpa-com-20090101-261203-930-93118</link>
 <guid isPermaLink="false">413275ec984da69f</guid>
@@ -370,6 +386,16 @@
 <pubDate>Thu, 03 Dec 2026 05:24:00 +0000</pubDate>
 <category>Austria</category>
 <description>[Austria] On December 3, 2026, a traffic accident occurred in the Braunau district. A 91-year-old from the Ried district was driving a car on the L507 in Aspach and intended to go to the intersection with the B141... (Source: radiograz.at)</description>
+</item>
+<item>
+<title>91-year-old seriously injured in collision in Aspach</title>
+<link>https://www.meinbezirk.at/braunau/c-lokales/91-jaehriger-bei-kollision-in-aspach-schwer-verletzt_a9051893</link>
+<guid isPermaLink="false">c0d68189942d9373</guid>
+<pubDate>Thu, 03 Dec 2026 05:18:00 +0000</pubDate>
+<category>Austria</category>
+<description>[Austria] A 91-year-old driver was seriously injured in a serious traffic accident in Aspach on December 3rd. After colliding with a truck, the man was trapped in his vehicle and had to be freed by the fire department. (Source: MeinBezirk.at)</description>
+<media:content url="https://media04.meinbezirk.at/article/2026/12/03/7/53757647_XXL.webp" medium="image"/>
+<enclosure url="https://media04.meinbezirk.at/article/2026/12/03/7/53757647_XXL.webp" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Crash with truck</title>

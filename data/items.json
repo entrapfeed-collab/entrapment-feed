@@ -56,6 +56,23 @@
   "translated_from": "German"
  },
  {
+  "id": "e190874d9bedfb69",
+  "title": "Piles of wreckage after the crash on Via Nazionale: the dramatic toll.",
+  "summary": "Tragedy on the roads of Tavagnacco: firefighters intervene with shears and spreaders to free a trapped driver.",
+  "url": "https://www.notizie.it/en/Piles-of-sheet-metal-after-the-crash-on-Via-Nazionale:-dramatic-toll/",
+  "source": "Notizie.it",
+  "region": "Italy",
+  "published": "2026-12-05T00:33:00+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-05T13:11:40.916597+00:00",
+  "lang": "en"
+ },
+ {
   "id": "b9c6334175305583",
   "title": "TRAFFIC ADVISORY - NORTH HIGHWAY 57 Please avoid the area of North Highway 57 and Stonesedge Boulevard in Little River, as all lanes of North Highway…",
   "summary": "TRAFFIC ADVISORY - NORTH HIGHWAY 57 Please avoid the area of North Highway 57 and Stonesedge Boulevard in Little River, as all lanes of North Highway 57 traffic are currently blocked due to response to a reported two-vehicle crash incident with reported entrapment in both vehicles. Horry County Fire Rescue crews deployed extrication operations to remove the entrapped. The roadway is expected to be blocked for an extended duration. Critical injuries are reported. Three people are being transported to the hospital with injuries at this time. HCFR was dispatched at 6:50 p.m. South Carolina Highwa",
@@ -563,6 +580,25 @@
   "translated_from": "German"
  },
  {
+  "id": "2d4b8e41fdf2b9df",
+  "title": "Serious accident in Aspach: Car driver (91) trapped after collision with truck",
+  "summary": "Serious accident in Aspach: Car driver (91) trapped after collision with truck Tips.at",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPamgxYkI2NUhzX0xLRXFTa05obEd3TWtRcTJvbjl4bTJOaUZvRDNRQUlOUlRWbWdqNzNlODRxZUtwNmdjMW90RlY5S0R6aXRqVWh2VERRYl96cGhXSkxybjEwV2lPdno2V2h2S1hqZUd5LUZHQmtWNlZsbHdYRi1YVFllcXFfR1hsbHN6OWU1QktQVk5sdEJxd3ozYncxZjZtYXFtVEU3Z2NoczhQMFBmaE5TdVVSX1lZcERtOGhMVHZNVjdPVEwyNjdXYw?oc=5",
+  "source": "Tips.at",
+  "region": "Austria",
+  "published": "2026-12-03T12:11:47+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-05T13:11:41.682945+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall in Aspach: Pkw-Lenker (91) nach Kollision mit Lkw eingeklemmt",
+  "original_summary": "Schwerer Unfall in Aspach: Pkw-Lenker (91) nach Kollision mit Lkw eingeklemmt Tips.at",
+  "translated_from": "German"
+ },
+ {
   "id": "413275ec984da69f",
   "title": "Traffic",
   "summary": "Berlin (dpa/bb) - Four people were injured in an accident between a bus and a car in Berlin, one of them critically. He was freed from the car in the afternoon because he...",
@@ -766,6 +802,25 @@
   "lang": "de",
   "original_title": "Schwerer Verkehrsunfall in Aspach – 91-Jähriger eingeklemmt",
   "original_summary": "Am 3. Dezember 2026 ereignete sich im Bezirk Braunau ein Verkehrsunfall. Ein 91-Jähriger aus dem Bezirk Ried fuhr mit einem PKW auf der L507 in Aspach und beabsichtigte, an der Kreuzung zur B141 nach ...",
+  "translated_from": "German"
+ },
+ {
+  "id": "c0d68189942d9373",
+  "title": "91-year-old seriously injured in collision in Aspach",
+  "summary": "A 91-year-old driver was seriously injured in a serious traffic accident in Aspach on December 3rd. After colliding with a truck, the man was trapped in his vehicle and had to be freed by the fire department.",
+  "url": "https://www.meinbezirk.at/braunau/c-lokales/91-jaehriger-bei-kollision-in-aspach-schwer-verletzt_a9051893",
+  "source": "MeinBezirk.at",
+  "region": "Austria",
+  "published": "2026-12-03T05:18:00+00:00",
+  "image": "https://media04.meinbezirk.at/article/2026/12/03/7/53757647_XXL.webp",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-05T13:11:43.748476+00:00",
+  "lang": "de",
+  "original_title": "91-Jähriger bei Kollision in Aspach schwer verletzt",
+  "original_summary": "Bei einem schweren Verkehrsunfall in Aspach ist am 3. Dezember ein 91-jähriger Autofahrer schwer verletzt worden. Nach der Kollision mit einem Lkw wurde der Mann in seinem Fahrzeug eingeklemmt und musste von der Feuerwehr befreit werden.",
   "translated_from": "German"
  },
  {
