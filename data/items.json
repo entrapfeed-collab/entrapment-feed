@@ -19,6 +19,26 @@
   "translated_from": "German"
  },
  {
+  "id": "d972e59986c2c809",
+  "title": "Pile of rubble after the accident on the Via Nazionale: the dramatic extent of the disaster.",
+  "summary": "Tragic traffic accident in Tavagnacco: Firefighters free a trapped driver with scissors and spreaders.",
+  "url": "https://www.notizie.it/de/Berge-von-Blechteilen-nach-dem-Unfall-auf-der-Via-Nazionale:-dramatische-Folgen/",
+  "source": "Notizie.it",
+  "region": "Italy",
+  "published": "2026-12-05T00:33:00+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-05T10:00:49.890909+00:00",
+  "lang": "de",
+  "original_title": "Trümmerhaufen nach dem Unfall auf der Via Nazionale: das dramatische Ausmaß der Katastrophe.",
+  "original_summary": "Tragischer Verkehrsunfall in Tavagnacco: Feuerwehrleute befreien einen eingeklemmten Fahrer mit Scheren und Spreizern.",
+  "translated_from": "German"
+ },
+ {
   "id": "b9c6334175305583",
   "title": "TRAFFIC ADVISORY - NORTH HIGHWAY 57 Please avoid the area of North Highway 57 and Stonesedge Boulevard in Little River, as all lanes of North Highway…",
   "summary": "TRAFFIC ADVISORY - NORTH HIGHWAY 57 Please avoid the area of North Highway 57 and Stonesedge Boulevard in Little River, as all lanes of North Highway 57 traffic are currently blocked due to response to a reported two-vehicle crash incident with reported entrapment in both vehicles. Horry County Fire Rescue crews deployed extrication operations to remove the entrapped. The roadway is expected to be blocked for an extended duration. Critical injuries are reported. Three people are being transported to the hospital with injuries at this time. HCFR was dispatched at 6:50 p.m. South Carolina Highwa",
@@ -90,6 +110,26 @@
   ],
   "first_seen": "2026-12-04T18:08:15.404773+00:00",
   "lang": "en"
+ },
+ {
+  "id": "a0526d67279e5e59",
+  "title": "Accident on the A27 near Dison: firefighters extricate a victim",
+  "summary": "Firefighters from the Vesdre-Hoëgne & Plateau emergency zone are responding this Saturday morning on the A27 motorway, towards Saint-Vith, following a traffic accident.",
+  "url": "https://www.sudinfo.be/id1235734/article/2026-12-05/accident-sur-la27-hauteur-de-dison-les-pompiers-procedent-la-desincarceration",
+  "source": "Sudinfo.be",
+  "region": "Belgium",
+  "published": "2026-12-04T12:20:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-05T10:00:53.992181+00:00",
+  "lang": "fr",
+  "original_title": "Accident sur l’A27 à hauteur de Dison : les pompiers procèdent à la désincarcération d’une victime",
+  "original_summary": "Les pompiers de la zone de secours Vesdre-Hoëgne & Plateau sont en intervention ce samedi matin sur l’autoroute A27, en direction de Saint-Vith, à la suite d’un accident de la circulation.",
+  "translated_from": "French"
  },
  {
   "id": "72bbb6454e9d7ead",
@@ -259,6 +299,26 @@
   ],
   "first_seen": "2026-12-04T02:24:42.494103+00:00",
   "lang": "en"
+ },
+ {
+  "id": "1c81c5f143a6ae1b",
+  "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
+  "summary": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+  "source": "SWR",
+  "region": "Germany",
+  "published": "2026-12-03T23:00:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-05T10:00:49.237010+00:00",
+  "lang": "de",
+  "original_title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
+  "original_summary": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR",
+  "translated_from": "German"
  },
  {
   "id": "4ae8fe9076ec9350",
