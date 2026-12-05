@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "f1a19165d219891a",
+   "url": "https://www.morgenpost.de/berlin/article413814734/berlin-brandenburg-polizei-blaulicht-news-aktuell-unfall-friedrichshagen-person-auto.html",
+   "title": "Accident in Berlin-Friedrichshagen: person trapped under vehicle",
+   "content_text": "There was a serious accident in east Berlin on Friday evening. One person was trapped under a car. The blue light news in the blog.",
+   "image": "https://img.sparknews.funkemedien.de/413864476/413864476_1796457362_v16_9_1600.jpeg",
+   "date_published": "2026-12-05T00:56:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Berliner Morgenpost"
+  },
+  {
    "id": "b9c6334175305583",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnl6S0ZnYnk5aUd2c29IVFpwU2g4dXo0eGxhS2JOTUc3ak0zc25GaldOQjE2YWI1VWFXVTNSY05XTkxEVmRHdDRUNEFkWnlFQVVFRy1uLWtVQTA5MUVxXzJQSFZIdTdzSDA2b3NMWTJ3S2dRR0RHSzhvYVI4LVZsT0Y4ZWVtUDZ4ZDcwbWV6WTYxNnRZV1UzWDN2dzBScVVUMEVmNXZJc0U0N3ptTWlJZjkxMVl4WFZudVNOTnpWb1ZkTWgxUFp4S3B5OGZNZWRsQjk2ODI2N3MwekJpeEdaMFVGaXk4MnM?oc=5",
    "title": "TRAFFIC ADVISORY - NORTH HIGHWAY 57 Please avoid the area of North Highway 57 and Stonesedge Boulevard in Little River, as all lanes of North Highway…",
