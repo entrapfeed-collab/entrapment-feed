@@ -19,6 +19,25 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "2a09769b0747463b",
+  "title": "Accident on Neudörpener Straße in Dörpen: Caddy driver trapped after collision with truck",
+  "summary": "In an accident on Neudörpener Straße in Dörpen on Friday evening, December 4th, 2026, a driver was trapped in his car. His VW Caddy was at Pelleweg […] ...",
+  "url": "https://regionalupdate.de/2026/12/05/unfall-neudoerpener-strasse-doerpen-caddy-lkw-eingeklemmt/",
+  "source": "Regionalupdate.de",
+  "region": "Germany",
+  "published": "2026-12-05T02:50:00+00:00",
+  "image": "https://regionalupdate.de/wp-content/uploads/2026/12/904e8e48-5f6e-4c52-9c29-701a881e58cf-1600x900-1.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-05T14:57:25.869663+00:00",
+  "lang": "de",
+  "original_title": "Unfall Neudörpener Straße in Dörpen: Caddy-Fahrer nach Zusammenstoß mit Lkw eingeklemmt",
+  "original_summary": "Bei einem Unfall auf der Neudörpener Straße in Dörpen ist am Freitagabend, 4. Dezember 2026, ein Autofahrer in seinem Wagen eingeklemmt worden. Sein VW Caddy war in Höhe des Pellewegs […] ...",
+  "translated_from": "German"
+ },
+ {
   "id": "fad3e8b74e58c167",
   "title": "Person cut free as emergency services rush to crash near Broseley",
   "summary": "A casualty was cut free from a vehicle after a crash in the Broseley area last night. Paramedics, police and firefighters rushed to Shirlett after an emergency call was made at around 9.05pm yesterday ...",
@@ -147,6 +166,26 @@
   "original_title": "Tremendo schianto fra tre camion in autostrada, un mezzo prende fuoco (FOTO): autista incastrato tra le lamiere salvato dai vigili del fuoco e…",
   "original_summary": "Tremendo schianto fra tre camion in autostrada, un mezzo prende fuoco (FOTO): autista incastrato tra le lamiere salvato dai vigili del fuoco e traffico bloccato il Dolomiti",
   "translated_from": "Italian"
+ },
+ {
+  "id": "67ebd60eaa78c6c1",
+  "title": "Busy Saturday for firefighters: after Dison, a second extrication is underway in Lontzen",
+  "summary": "The firefighters of the VHP Zone intervene, as part of the fastest adequate assistance, rue de Montzen in Lontzen for a traffic accident involving a vehicle. An extrication maneuver...",
+  "url": "https://www.sudinfo.be/id1235836/article/2026-12-05/samedi-charge-pour-les-pompiers-apres-dison-une-deuxieme-desincarceration-est-en",
+  "source": "Sudinfo.be",
+  "region": "Belgium",
+  "published": "2026-12-04T17:35:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-05T14:57:29.889848+00:00",
+  "lang": "fr",
+  "original_title": "Samedi chargé pour les pompiers : après Dison, une deuxième désincarcération est en cours à Lontzen",
+  "original_summary": "Les pompiers de la Zone VHP interviennent, dans le cadre de l’aide adéquate la plus rapide, rue de Montzen à Lontzen pour un accident de circulation impliquant un véhicule. Une manœuvre de désincarcér ...",
+  "translated_from": "French"
  },
  {
   "id": "b67412937e628e29",
@@ -3692,39 +3731,5 @@
   "original_title": "Un accidente con un tractor en Vinaròs activa un rescate de emergencia",
   "original_summary": "Efectivos del Consorcio Provincial de Bomberos de Castellón se han movilizado este martes en el término municipal de Vinaròs para rescatar a una persona que ha quedado atrapada tras el vuelco de un tr ...",
   "translated_from": "Spanish"
- },
- {
-  "id": "e586e80f63cb55e2",
-  "title": "2 people trapped in vehicles following Bellmore head-on collision",
-  "summary": "Upon arrival, first responders encountered a motor vehicle accident with occupants trapped in two SUVs, one of whom was heavily pinned, fire officials say.",
-  "url": "https://longisland.news12.com/2026/11/25/2-people-trapped-in-vehicles-following-bellmore-head-on-collision/1ImtcNg1Gv40Ya54YwOYT5",
-  "source": "News 12 - Long Island",
-  "region": "USA",
-  "published": "2026-11-24T20:37:00+00:00",
-  "image": "https://images-cf.news12static.com/3kqcuzntcg31/687OpFXdbfH2nfaIwn4YET/6c66b09d47ed1ff681283151b31e3d4f/Screenshot_2026-11-25_043238.png",
-  "score": 11,
-  "tags": [
-   "pinned",
-   "trapped"
-  ],
-  "first_seen": "2026-12-01T15:16:11.698379+00:00",
-  "lang": "en"
- },
- {
-  "id": "983fa967561b20ad",
-  "title": "Trapped driver extricated, airlifted after crash near Cameron",
-  "summary": "One person was airlifted to a trauma center Tuesday afternoon after a three-vehicle crash on U.S. 15-501 near Plain View Road.",
-  "url": "https://sandhillssentinel.com/trapped-driver-extricated-airlifted-after-serious-crash-near-cameron/",
-  "source": "Sandhills Sentinel",
-  "region": "Canada",
-  "published": "2026-11-24T18:16:00+00:00",
-  "image": "https://sandhillssentinel.com/wp-content/uploads/2026/11/accident-cypress-pointe-three-vehicle-CP.jpg",
-  "score": 10,
-  "tags": [
-   "extricate",
-   "trapped"
-  ],
-  "first_seen": "2026-12-01T15:16:18.910721+00:00",
-  "lang": "en"
  }
 ]
