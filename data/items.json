@@ -19,6 +19,27 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "b2970d93d774cc5c",
+  "title": "Person trapped: Serious accident on Ahrensburger Straße",
+  "summary": "Three injured, two of them seriously: Two cars collided head-on on Ahrensburger Straße near Hammoor on Saturday. One person had to be rescued from a wreck by the fire department.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/person-eingeklemmt-schwerer-unfall-auf-der-ahrensburger-stra%C3%9Fe/ar-AA2iVTb5",
+  "source": "LN - Lübecker Nachrichten on MSN",
+  "region": "Germany",
+  "published": "2026-12-05T11:59:00+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-05T20:00:45.316538+00:00",
+  "lang": "de",
+  "original_title": "Person eingeklemmt: Schwerer Unfall auf der Ahrensburger Straße",
+  "original_summary": "Drei Verletzte, zwei davon schwer: Auf der Ahrensburger Straße bei Hammoor kollidierten am Samstag zwei Autos frontal. Eine Person musste von der Feuerwehr aus einem Wrack befreit werden.",
+  "translated_from": "German"
+ },
+ {
   "id": "2dd2bbe332f82394",
   "title": "Driver trapped in wreck near Walmart",
   "summary": "A driver was trapped in a two-vehicle wreck near Walmart on Saturday morning during the holiday shopping season. Firefighters used hydraulic tools to remove the trapped driver from a car with heavy ...",
@@ -3709,21 +3730,5 @@
   "original_title": "Incidente sull’A4 tra camion e furgone, autista incastrato tra le lamiere",
   "original_summary": "Camion e furgone coinvolti in un violento impatto sull’autostrada A4: il conducente del veicolo commerciale rimasto incastrato e privo di coscienza.",
   "translated_from": "Italian"
- },
- {
-  "id": "c3296527e5506cd6",
-  "title": "2 People Trapped In Vehicles Following Bellmore Head On Collision - News12",
-  "summary": "2 People Trapped In Vehicles Following Bellmore Head On Collision News12 | Long Island",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVlJBdVY1QktVbWV3RlVLVEczaUZOMlJRYmVmcEZra3hNRFNyRkdQMXJ3LWlzZlZtOGIxZ1ZiUGpyd1dpeFM3aktTWkxaQnN1ZlJfalMyaDI4X2N3ekc1MlJpeVpWcmhEWFpIaVhfQnoycTBxdVRsOEhGRl9UZThwTkRRYmFvenY5VU13aGFMVVpXSmhBSklaNklGSWJRZ0gzdE9wMUE0UUFWS0paMm52NVI1UzZyeklsTHBjR3AwQ3FIbXZLMDdXOA?oc=5",
-  "source": "News12 | Long Island",
-  "region": "USA",
-  "published": "2026-11-25T10:02:55+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-01T15:16:10.956258+00:00",
-  "lang": "en"
  }
 ]
