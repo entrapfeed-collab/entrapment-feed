@@ -228,6 +228,19 @@
    "_source": "FOX5 Vegas"
   },
   {
+   "id": "6802ae538806fbe8",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUcxSEZBMFEzeUNveF82bENDUnNiZUVvVFpTVHNVOFZEQlc0Q091dGRMbEVnZlBpeGpCQTZFREl3UUhjWTVJWFZOVE1Bd293aHA2RjNPS3hKemlDT0hjRlNBVUl0MHp5NU5tZ0NOZ285eG9ydHFDWlNZdTlqZm9zNFYydUpDSWNpRUNaV0ZhUmFDeU1YaG4wV3ViZ0RDc1N4dVY3MGFMcnhBNTh0?oc=5",
+   "title": "Man Trapped in Rollover Crash Rescued at Lowell (MA) Intersection",
+   "content_text": "Man Trapped in Rollover Crash Rescued at Lowell (MA) Intersection NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-04T13:27:06+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
    "id": "a0526d67279e5e59",
    "url": "https://www.sudinfo.be/id1235734/article/2026-12-05/accident-sur-la27-hauteur-de-dison-les-pompiers-procedent-la-desincarceration",
    "title": "Accident on the A27 near Dison: firefighters extricate a victim",
@@ -2724,19 +2737,6 @@
     "estratt"
    ],
    "_source": "Targatocn.it"
-  },
-  {
-   "id": "a5e84e451884b54c",
-   "url": "https://www.notizie.it/disastro-stradale-a4-resta-imprigionato-lamiere-furgone/",
-   "title": "Accident on the A4 between truck and van, driver stuck between the sheets of metal",
-   "content_text": "Truck and van involved in a violent impact on the A4 motorway: the driver of the commercial vehicle was trapped and unconscious.",
-   "image": "https://static.adhubmedia.com/notizie_it/wp-content/uploads/2026/10/scomparsa-nel-nulla-si-cerca-aurora-la-disperazione-della-famiglia-data.jpg",
-   "date_published": "2026-11-25T12:04:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "Notizie.it"
   }
  ]
 }
