@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "fad3e8b74e58c167",
+   "url": "https://www.shropshirestar.com/news/telford/broseley/person-cut-free-as-emergency-services-rush-to-crash-near-broseley-9487689",
+   "title": "Person cut free as emergency services rush to crash near Broseley",
+   "content_text": "A casualty was cut free from a vehicle after a crash in the Broseley area last night. Paramedics, police and firefighters rushed to Shirlett after an emergency call was made at around 9.05pm yesterday ...",
+   "image": "https://www.shropshirestar.com/jpim-static/image/2026/11/19/11/03/West-Midlands-Ambulance.jpg?width=1200&auto=webp&quality=75&trim=0,1,0,0&crop=",
+   "date_published": "2026-12-05T01:20:00+00:00",
+   "tags": [
+    "UK",
+    "cut free",
+    "firefighters"
+   ],
+   "_source": "Shropshire Star"
+  },
+  {
    "id": "f1a19165d219891a",
    "url": "https://www.morgenpost.de/berlin/article413814734/berlin-brandenburg-polizei-blaulicht-news-aktuell-unfall-friedrichshagen-person-auto.html",
    "title": "Accident in Berlin-Friedrichshagen: person trapped under vehicle",
@@ -46,6 +60,19 @@
     "trapped"
    ],
    "_source": "Facebook"
+  },
+  {
+   "id": "eb5af2a463575eed",
+   "url": "https://polizei.news/2026/12/05/auto-und-linienbus-kollidieren-fuenfjaehriges-kind-und-zwei-erwachsene-eingeklemmt/",
+   "title": "Car and bus collide",
+   "content_text": "(Berlin-Hermsdorf, Berlin). Yesterday afternoon a traffic accident occurred in Hermsdorf in which four people were injured. Police.news | Germany | Berlin The most important things at a glance...",
+   "image": null,
+   "date_published": "2026-12-04T21:13:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "polizei"
   },
   {
    "id": "5f007b97d5d6c871",
