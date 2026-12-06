@@ -1,5 +1,43 @@
 [
  {
+  "id": "813a7709b454f10d",
+  "title": "(update with video) – Criciúma: accident leaves victim incarcerated",
+  "summary": "Driver of a Jeep Renegade is trapped inside the car after falling in a forested area, on the banks of the Otávio Dassoler highway",
+  "url": "https://tnsul.com/2026/12/05/atualizacao-com-video-criciuma-acidente-deixa-vitima-encarcerada/",
+  "source": "TN Sul",
+  "region": "Brazil",
+  "published": "2026-12-06T00:07:36+00:00",
+  "image": "https://tnsul.com/wp-content/uploads/2026/12/acidente-sao-simao-foto-bombeiros-militares-3.jpg",
+  "score": 6,
+  "tags": [
+   "encarcerad"
+  ],
+  "first_seen": "2026-12-06T01:20:23.954104+00:00",
+  "lang": "pt",
+  "original_title": "(atualização com vídeo) – Criciúma: acidente deixa vítima encarcerada",
+  "original_summary": "Condutor de um Jeep Renegade fica preso dentro do carro, após queda em área de mata, às margens da rodovia Otávio Dassoler",
+  "translated_from": "Portuguese"
+ },
+ {
+  "id": "8bdd3135d32f5778",
+  "title": "(update with video)",
+  "summary": "Driver of a Jeep Renegade is trapped inside the car, after falling in a forested area, on the banks of the Otávio Dassoler highway...",
+  "url": "https://tnsul.com/2026/12/05/atualizacao-com-video-criciuma-acidente-deixa-vitima-encarcerada/",
+  "source": "TN Sul",
+  "region": "Brazil",
+  "published": "2026-12-05T14:02:00+00:00",
+  "image": "https://tnsul.com/wp-content/uploads/2026/12/acidente-sao-simao-foto-bombeiros-militares-3.jpg",
+  "score": 7,
+  "tags": [
+   "encarcerad"
+  ],
+  "first_seen": "2026-12-06T01:20:24.523179+00:00",
+  "lang": "pt",
+  "original_title": "(atualização com vídeo)",
+  "original_summary": "Condutor de um Jeep Renegade fica preso dentro do carro, após queda em área de mata, às margens da rodovia Otávio Dassoler ...",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "88bddfd39edb604c",
   "title": "Driver is unconscious and trapped in the wreckage after car rolls over in MG-050",
   "summary": "Driver is unconscious and trapped in the wreckage after car rolls over in MG-050 G1",
@@ -3692,40 +3730,5 @@
   ],
   "first_seen": "2026-12-01T15:16:18.193114+00:00",
   "lang": "en"
- },
- {
-  "id": "d262b60c6f9f0d38",
-  "title": "One dead after vehicle pinned between two semis in Boone County crash",
-  "summary": "One dead after vehicle pinned between two semis in Boone County crash WHO13.com",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc0k1cDU3VnllSzNiNEo1SkxFWk5CenVhd0VKT2FTdXZJTXFOTmRMMkNlSGhxM29DTVFvWE5menJzN2l4b2dUV0p3R2ptS0lXSWJqcm9CMTZxMnhGbVdsQUhVbldINlRZdzNjNmFjQUFLNUF2bEx1ZERUTnVlcWR5QXd2enE5WmxnWERxRm5XOFRJQjZaZENUQWRfR05jZHNQSXhNQlpB0gGrAUFVX3lxTE1GTGZ0Y2NYZ01XOGdmWWdSeGtlMGxvRW41LWNjdUF2cXA2LVNaX2FtcVFIYVgyUWNaZUZubmRmMkZTQmJUTnJGRWxHaURJTTFMREs2eWE4R0Y5NlB5NVBqZXZnZTNYZlk2WFV5NDFjcEhXMEZodVM0TVRvY29OWEJOUWJySnEyaDBaeFFIU01DSTg0alNOaHZRYkNkeHhzNjNkbDd1QUp4ZUp6OA?oc=5",
-  "source": "WHO13.com",
-  "region": "USA",
-  "published": "2026-11-25T20:01:28+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-01T15:16:10.956594+00:00",
-  "lang": "en"
- },
- {
-  "id": "7b3b507a510822c4",
-  "title": "Genola, collision between two cars in via Roma: a driver pulled from the wreckage",
-  "summary": "Accident at 5.35pm at the entrance to the town coming from Fossano. The injured person was entrusted to 118 and transported to Savigliano hospital; road closed during rescue operations",
-  "url": "https://www.targatocn.it/2026/11/25/leggi-notizia/argomenti/cronaca-1/articolo/genola-scontro-tra-due-auto-in-via-roma-un-conducente-estratto-dalle-lamiere.html",
-  "source": "Targatocn.it",
-  "region": "Italy",
-  "published": "2026-11-25T18:52:00+00:00",
-  "image": "https://www.targatocn.it/fileadmin/archivio/targatocn/2026/04/vigili_del_fuoco_notte_generica_via_avezzana_3.jpg",
-  "score": 6,
-  "tags": [
-   "estratt"
-  ],
-  "first_seen": "2026-12-01T17:00:02.477504+00:00",
-  "lang": "it",
-  "original_title": "Genola, scontro tra due auto in via Roma: un conducente estratto dalle lamiere",
-  "original_summary": "Incidente alle 17.35 all’ingresso del paese arrivando da Fossano. La persona ferita è stata affidata al 118 e trasportata all’ospedale di Savigliano; strada chiusa durante i soccorsi",
-  "translated_from": "Italian"
  }
 ]
