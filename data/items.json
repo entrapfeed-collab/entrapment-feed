@@ -1,5 +1,24 @@
 [
  {
+  "id": "c035b96e2a5fced1",
+  "title": "Driver is trapped in wreckage after car crashes into embankment in Irineópolis",
+  "summary": "Driver is trapped in wreckage after car crashes into embankment in Irineópolis TopElegance",
+  "url": "https://www.topelegance.com.br/transito/motorista-fica-preso-as-ferragens-apos-carro-bater-em-barranco-em-irineopolis",
+  "source": "TopElegance",
+  "region": "Brazil",
+  "published": "2026-12-06T09:16:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-06T09:59:45.051183+00:00",
+  "lang": "pt",
+  "original_title": "Motorista fica preso às ferragens após carro bater em barranco em Irineópolis",
+  "original_summary": "Motorista fica preso às ferragens após carro bater em barranco em Irineópolis TopElegance",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "4e7adbcf2d6c0a98",
   "title": "Driver is trapped in wreckage after car crashes into embankment in Irineópolis",
   "summary": "The accident happened around 10pm this Saturday (5), on Avenida 22 de Julho, close to the Casarão Domit Museum; The victim was unconscious and had to be extricated using hydraulic tools by the Fire Department.",
@@ -3712,24 +3731,5 @@
   "original_title": "Dal Nord/Ovest: Incidente sulla SP3 a Buronzo, automobilista estratto dalle lamiere dai Vigili del Fuoco",
   "original_summary": "Dal Nord/Ovest: Incidente sulla SP3 a Buronzo, automobilista estratto dalle lamiere dai Vigili del Fuoco Newsbiella.it",
   "translated_from": "Italian"
- },
- {
-  "id": "3325cd1dfc649b2e",
-  "title": "Three-vehicle accident leaves driver trapped in wreckage",
-  "summary": "Accident in Rio dos Cedros involved two cars and a truck this Thursday (26), on SC-110, in Rio dos Cedros.",
-  "url": "https://testonoticias.com.br/destaques/acidente-rio-dos-cedros-sc-110-motorista-ferido/",
-  "source": "Testo Notícias",
-  "region": "Brazil",
-  "published": "2026-11-26T13:41:00+00:00",
-  "image": "https://cdn.testonoticias.com.br/wp-content/uploads/2026/11/acidente-Rio-dos-Cedros.webp",
-  "score": 7,
-  "tags": [
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-01T15:16:32.745630+00:00",
-  "lang": "pt",
-  "original_title": "Acidente entre três veículos deixa motorista preso às ferragens",
-  "original_summary": "Acidente em Rio dos Cedros envolveu dois carros e um caminhão nesta quinta-feira (26), na SC-110, em Rio dos Cedros.",
-  "translated_from": "Portuguese"
  }
 ]
