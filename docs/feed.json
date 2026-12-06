@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "4db810b7174ea2c4",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZzNyUmNyUXVabGVGN1JiOHM4NXNXU1VBV04yWGVGcmkyV1FYNVFtTFJEU3ZVdXBEZXBZRDdKdmJheFUtUUM3c3dSS0xzMlE0S3dBejhhQWVsZ2Fhb0VPaDBySVhJb2xLTVRoNG4wS3Z4M3hSSnRlSHZlVGtsMmJXb0ZwV05BZDF5MFZ4MmpINk9ZZzk4UVhJSw?oc=5",
+   "title": "Poodle rescued by Cambridge firefighters after becoming trapped in car",
+   "content_text": "Poodle rescued by Cambridge firefighters after becoming trapped in car Ely Standard",
+   "image": null,
+   "date_published": "2026-12-06T09:58:50+00:00",
+   "tags": [
+    "UK",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Ely Standard"
+  },
+  {
    "id": "c035b96e2a5fced1",
    "url": "https://www.topelegance.com.br/transito/motorista-fica-preso-as-ferragens-apos-carro-bater-em-barranco-em-irineopolis",
    "title": "Driver is trapped in wreckage after car crashes into embankment in Irineópolis",
@@ -2724,20 +2738,6 @@
     "bekneld"
    ],
    "_source": "AD.nl"
-  },
-  {
-   "id": "f528374c9c873082",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNREJLVGlzX2tqMHRFN1J5dnJESnE0QmNDUzNiLWNPemxzN1hKc05HeUdLcXZ0cWRmdjdJWTJSMTB0dHlQQk9Dd210VEp3NkFXRTNJdDRsclVCSEFyUUlkd05MQ2p3UkEwSl9wSFFUTmdNN211WGRFOHhlZ2RxRmtUQUdYbTh5X2ZMcnpoYi1GYVVJTGtYZ2VkcGZuNXJxdEFzYUFuVTlSRF9IUFAxX0xwaTRzLUJ3cDNwYzJMQ2hUQWktTllpRUJEOGFZV1ZPMmlJTmtEbWxEc2xSM2pVMkdhd2xER1R6OG1GeExqaDFzQ2RTbFlfMTRkSWFFNFdSUFBMN00zRXlINVduZFhWVUNCT1ZvQzVTUGRVZk9XcDRnZEfSAZMCQVVfeXFMTUctUXpVZ2ROUXNJUmxZZ2FEbXowMGJmNlBSUWstU2RsMWQ2UlVpMjlXb281YnVsMDNpS0ppQU9IZmc1QlRpWDNsdWhfa2tlbG43M0V3MzZyMDZTdUp0RERQbGpCRF9nMVlLT3FDYmFKaEZyd29PVGMzWTNTU01Lcmk4Rnl6RUF6Ukc5Z09RUThqRThneFhPanRRYTRIUnNLWlN5NWxHVlgtSWpHdGJkY0dNdnpBTFkwVl9SNjlhaW1LMGpkTDhaNUVlWnNlQlNJV0RRUUlPMUwwb0VfUDFoS0dZd1JfSENUQjU3MmFvQzhBR3hpalEwUnh3QnhaMmFiUFNMZFRSZ203TnV0ajl2N3NXOFE?oc=5",
-   "title": "From the North/West: Accident on the SP3 in Buronzo, driver pulled from the wreckage by the Fire Brigade",
-   "content_text": "From the North/West: Accident on the SP3 in Buronzo, driver pulled from the wreckage by the Fire Brigade Newsbiella.it",
-   "image": null,
-   "date_published": "2026-11-26T16:18:00+00:00",
-   "tags": [
-    "Italy",
-    "estratt",
-    "vigili del fuoco"
-   ],
-   "_source": "Newsbiella.it"
   }
  ]
 }
