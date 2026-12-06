@@ -1,5 +1,24 @@
 [
  {
+  "id": "4e7adbcf2d6c0a98",
+  "title": "Driver is trapped in wreckage after car crashes into embankment in Irineópolis",
+  "summary": "The accident happened around 10pm this Saturday (5), on Avenida 22 de Julho, close to the Casarão Domit Museum; The victim was unconscious and had to be extricated using hydraulic tools by the Fire Department.",
+  "url": "https://canoinhasonline.com.br/2026/12/condutor-fica-preso-as-ferragens-apos-carro-bater-contra-barranco-em-irineopolis.html",
+  "source": "Canoinhas Online",
+  "region": "Brazil",
+  "published": "2026-12-06T03:16:26+00:00",
+  "image": "https://canoinhasonline.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-23.38.06.jpeg",
+  "score": 6,
+  "tags": [
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-06T04:04:10.951165+00:00",
+  "lang": "pt",
+  "original_title": "Condutor fica preso às ferragens após carro bater contra barranco em Irineópolis",
+  "original_summary": "Acidente aconteceu por volta das 22h deste sábado (5), na Avenida 22 de Julho, próximo ao Museu Casarão Domit; vítima estava inconsciente e precisou ser desencarcerada com ferramentas hidráulicas pelo Corpo de Bombeiros.",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "813a7709b454f10d",
   "title": "(update with video) – Criciúma: accident leaves victim incarcerated",
   "summary": "Driver of a Jeep Renegade is trapped inside the car after falling in a forested area, on the banks of the Otávio Dassoler highway",
@@ -3709,25 +3728,5 @@
   ],
   "first_seen": "2026-12-01T19:36:21.409795+00:00",
   "lang": "en"
- },
- {
-  "id": "409cbab23d3dac92",
-  "title": "Collision between car and van in Voghera. Firefighters rescue man stuck in car",
-  "summary": "VOGHERA (PV) - Three people were involved in a road accident which occurred late this morning, around 11.20 am, along the road ...",
-  "url": "https://radiogold.it/news-pavia/453254-incidente-voghera-auto-furgoncino-vigili-fuoco-liberano-uomo-incastrato-abitacolo/",
-  "source": "RadioGold.it",
-  "region": "Italy",
-  "published": "2026-11-26T07:44:00+00:00",
-  "image": "https://radiogold.it/wp-content/uploads/2026/11/IMG_9777_cleanup.png",
-  "score": 9,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-01T15:16:31.320989+00:00",
-  "lang": "it",
-  "original_title": "Scontro tra auto e furgoncino a Voghera. Vigili del Fuoco soccorrono uomo rimasto incastrato nella vettura",
-  "original_summary": "VOGHERA (PV) - Tre persone sono rimaste coinvolte in un incidente stradale avvenuto nella tarda mattinata di oggi, intorno alle 11.20, lungo strada ...",
-  "translated_from": "Italian"
  }
 ]

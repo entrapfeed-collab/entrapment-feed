@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "4e7adbcf2d6c0a98",
+   "url": "https://canoinhasonline.com.br/2026/12/condutor-fica-preso-as-ferragens-apos-carro-bater-contra-barranco-em-irineopolis.html",
+   "title": "Driver is trapped in wreckage after car crashes into embankment in Irineópolis",
+   "content_text": "The accident happened around 10pm this Saturday (5), on Avenida 22 de Julho, close to the Casarão Domit Museum; The victim was unconscious and had to be extricated using hydraulic tools by the Fire Department.",
+   "image": "https://canoinhasonline.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-23.38.06.jpeg",
+   "date_published": "2026-12-06T03:16:26+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Canoinhas Online"
+  },
+  {
    "id": "813a7709b454f10d",
    "url": "https://tnsul.com/2026/12/05/atualizacao-com-video-criciuma-acidente-deixa-vitima-encarcerada/",
    "title": "(update with video) – Criciúma: accident leaves victim incarcerated",
@@ -2725,20 +2738,6 @@
     "trapped"
    ],
    "_source": "WCTI on MSN"
-  },
-  {
-   "id": "409cbab23d3dac92",
-   "url": "https://radiogold.it/news-pavia/453254-incidente-voghera-auto-furgoncino-vigili-fuoco-liberano-uomo-incastrato-abitacolo/",
-   "title": "Collision between car and van in Voghera. Firefighters rescue man stuck in car",
-   "content_text": "VOGHERA (PV) - Three people were involved in a road accident which occurred late this morning, around 11.20 am, along the road ...",
-   "image": "https://radiogold.it/wp-content/uploads/2026/11/IMG_9777_cleanup.png",
-   "date_published": "2026-11-26T07:44:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "RadioGold.it"
   }
  ]
 }
