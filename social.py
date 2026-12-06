@@ -108,6 +108,10 @@ def make_card(item: dict, out: Path, brand: str) -> None:
            font=_font("SemiBold", 28), fill=MUTE)
     d.text((pad, fy + 80), "Full report → link in bio", font=_font("Bold", 34), fill=INK)
     d.text((pad, fy + 130), brand, font=_font("Regular", 26), fill=MUTE)
+    badge_path = ROOT / "assets" / "gvei_badge.png"
+    if badge_path.exists():
+        b = Image.open(badge_path).convert("RGBA").resize((140, 140), Image.LANCZOS)
+        img.paste(b, (W - pad - 140, 44), b)
     img.save(out, "JPEG", quality=88, optimize=True)
 
 
@@ -174,7 +178,10 @@ def build_social(items: list[dict], cfg: dict, docs: Path) -> None:
     brand = cfg.get("social_brand", cfg["feed_title"])
     cards = docs / "cards"
     cards.mkdir(exist_ok=True)
-    picked = [i for i in items if i["score"] >= min_s][: cfg.get("social_max_items", 60)]
+    # Only items that link straight to the publisher: Google News redirect links
+    # give Facebook a Google preview instead of the incident photo.
+    picked = [i for i in items
+              if i["score"] >= min_s and "news.google." not in i["url"]][: cfg.get("social_max_items", 60)]
 
     ig, fb = [], []
     for i in picked:
