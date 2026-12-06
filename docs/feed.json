@@ -6,6 +6,32 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "4285c5098d17772e",
+   "url": "https://www.msn.com/en-us/news/other/1-injured-in-2-vehicle-crash-with-entrapment-on-forestbrook-road/ar-AA2iYQtz",
+   "title": "1 injured in 2-vehicle crash with entrapment on Forestbrook Road",
+   "content_text": "1 injured in 2-vehicle crash with entrapment on Forestbrook Road WPDE",
+   "image": null,
+   "date_published": "2026-12-06T15:36:08+00:00",
+   "tags": [
+    "USA",
+    "entrapment"
+   ],
+   "_source": "WPDE"
+  },
+  {
+   "id": "0ac14bd5a08d2c4d",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW5wVWVLY3VfTkZnNFdOcHRfaVAyRjJudG1JXzMtVHFLd25pQjZnMDFHaTBsSU12MlFWbmFhLVBsM28xM0t2aFh2VnlDRjg5M0tZUzc3djlISzd1VEo3TUdnOXhuTlJzU3JRc0U4MllIZEFveHM0NmM1d1JTVXhlaWx4Q0tCbmRKSXVZdjBtRlNpNFAzeVJOQWJJMDlONmFIdUhQNDAxWQ?oc=5",
+   "title": "Bicyclist Pinned Under Truck in San Antonio Crash",
+   "content_text": "Bicyclist Pinned Under Truck in San Antonio Crash Hoodline",
+   "image": null,
+   "date_published": "2026-12-06T15:07:59+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Hoodline"
+  },
+  {
    "id": "706bab15199b7c02",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaU1BSlV5ZTB1Snl3V2czY1FIVVE2ZF9Ic3hUenc3TGhZTWhSM1RlT1dUdko3Nkt4MzJpOV9vS3VfV1NIMnV5cmlCYWxrMVUtZV9nSk01Q3o1RERBNXNqTVRtVC1COHFqWUgzYm9TY3VJQ0hWQ2hwcllMTlRCcTQ0Z0E1SnJtLS1EbkhBZmtheHdrSHBkZ3BlMFd4VkJvajZtNFBLZ2pwa29fSlQ1T2ZadUR1OFZKTWFhMDdZbEdoR2poWTRnb2hDNU5R?oc=5",
    "title": "Firefighters rescue a woman trapped after a crash between two cars in Alameda de Valencia",
@@ -98,6 +124,19 @@
     "preso às ferragens"
    ],
    "_source": "TopElegance"
+  },
+  {
+   "id": "f02d6941db99a5e5",
+   "url": "https://jornaldemafra.pt/trabalhador-da-laso-encontrado-sem-vida-em-viatura-imobilizada-na-a28/",
+   "title": "Laso worker found dead in immobilized vehicle on the A28",
+   "content_text": "Laso worker found dead body, trapped in road sign van. GNR seeks to find out what caused the incident.",
+   "image": null,
+   "date_published": "2026-12-06T06:42:00+00:00",
+   "tags": [
+    "Portugal",
+    "encarcerad"
+   ],
+   "_source": "Jornal de Mafra"
   },
   {
    "id": "751aab1073ea9f99",
@@ -2695,49 +2734,6 @@
     "eingeklemmt"
    ],
    "_source": "inFranken.de"
-  },
-  {
-   "id": "18c03ec25572853c",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb0VTXzdNR3VjbXlGT1g4Sk5pdUtQZmEwdjVFeGZUZDRHN1ZaRk9oVFk5VG1GTW00M0dYa2N6d3gxdE9qMjA4alpsVU05bGt6ZXdHVmZ4MmstTUNXU1Q4OXNBcm9BMVVQbUJkSWJMZmNyMFNuX2E1b2hXaWpUU0VYU2RIeWwxdGRqQm1vZUFuSUdWLVM1dF9RTFA1bmNyaXBTYlRQSjFUbk9XS1lYZHdxal9JYnZZYkpSdEtnYWZFeUJyVUE?oc=5",
-   "title": "Car overturns in the ditch along the Chiese in Asola: 40-year-old stuck in the passenger compartment",
-   "content_text": "Car overturns in the ditch along the Chiese in Asola: 40-year-old stuck in the passenger compartment Prima Mantova",
-   "image": null,
-   "date_published": "2026-11-27T08:53:22+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "Prima Mantova"
-  },
-  {
-   "id": "5bf3e3199e4858cc",
-   "url": "https://www.braunschweiger-zeitung.de/niedersachsen/peine/article413795431/unfall-mit-lkw-feuerwehr-befreit-eingeklemmten-autofahrer-in-peine.html",
-   "title": "Truck accident: Fire brigade frees trapped driver in Peine",
-   "content_text": "A car and a truck collide in Peine on Thursday. The fire department arrives and has to cut the injured driver out of the wreckage.",
-   "image": "https://img.sparknews.funkemedien.de/413789924/413789924_1795788007_v16_9_1600.jpeg",
-   "date_published": "2026-11-27T07:00:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Braunschweiger Zeitung"
-  },
-  {
-   "id": "dc67d6f17a71057c",
-   "url": "https://serviciosemergencia.es/noticia/5335-la-coordinacion-entre-el-servicio-de-urgencias-canario-y-los-bomberos-en-accidentes-de-trafico-es-clave-cuando-hay-heridos-o-personas-atrapadas/",
-   "title": "Coordination between the Canary Islands Emergency Service and firefighters in traffic accidents is key when there are injured people or trapped people",
-   "content_text": "The Canary Islands Emergency Service participates in a rescue and release simulation of two traffic accident victims in a joint maneuver with Tenerife Firefighters, the Civil Guard and the Local Police of La Orotava.",
-   "image": "https://serviciosemergencia.es/wp-content/uploads/2026/11/171126-Simulacro-de-accidente-de-trafico-2.jpeg",
-   "date_published": "2026-11-27T07:00:00+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "Servicios Emergencia"
   }
  ]
 }
