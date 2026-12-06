@@ -6,6 +6,33 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "d256d6e25693dd71",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORzRsNTdlVTdJLVRSUnVkQXdRSjZLNEw1cnN6WnZ2akZReEJXSjZEbDhfWEg2dG9SdGVqOG40M1VnbDZuT2ozN3poem44TEx4eXJZQ0k0N1BndFdEMG9OSjNEd0c3MXhFMjlGR1VWNXVjUU83UC1qcDJ3Qk5Kak9qY09FQVhERm85bzZTaG9rdVBGVGF4T2d2b2xRcW1Pc25FanZ6TE5XR1c3OFlVR3FQdi1ncnB1LU1NMDFUdG4yYUVWaHRfYWNiclJub24?oc=5",
+   "title": "Firefighters free person trapped under bus in Wellington's Karori, using airbags",
+   "content_text": "Firefighters free person trapped under bus in Wellington's Karori, using airbags RNZ",
+   "image": null,
+   "date_published": "2026-12-06T23:47:13+00:00",
+   "tags": [
+    "New Zealand",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "RNZ"
+  },
+  {
+   "id": "4285ad7486201016",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXVSYXJiZEt5ME1vdFdIQTcwTERpNGp3VmJhSXN0N0dFT1dwQmFxeElrYjZWcTNJVm1ibFlhYkxPcndzZE5oXzByemg4RzQzZ0N6MFA2YVRQbm05RFEwQTRvSFZpZDZzYUdtM2p4TWY4ZDQ3YjRBSHlLeEh4R1JCS09kRDllODRmcFliOGdRY0NTa1h6WHc?oc=5",
+   "title": "Car Left Barely Recognizable After Gaithersburg Crash Leaves Three Hurt, One Trapped (PHOTOS)",
+   "content_text": "Car Left Barely Recognizable After Gaithersburg Crash Leaves Three Hurt, One Trapped (PHOTOS) DailyVoice.com",
+   "image": null,
+   "date_published": "2026-12-06T23:25:00+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "DailyVoice.com"
+  },
+  {
    "id": "f8a13f78ce62fbd3",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbGMxazdDcG1TRi14NE9pbkxxMWhnS0dzUmVnbU5RUHpZOG9HQ2w2OEN1Y2h4SERFcDlweExMY1dwRURGQ0NKZXVfdGdVQWRWM09LMlpBSHl0a1hCRGx4VHhadV9QdkJMZjQ4aXEtck1kUTdNN243TVlHb1lKZ0FYc2NtS2pycTNVRl9CWGltaDdNMDNJRk1RS090eTNZSUlfN2hBcFlmNE1HTXlmdFJLYk1XV1VSS1pVbndxLXFNMW5SVjh1cXRlcEpEQjJhLVh5STN3MnlnSTFTVnNGcHBZ?oc=5",
    "title": "Oceanside, CA – 1 Severely Injured in Car Crash on College Boulevard and Marron DrivePreliminary reports indicate that a woman was driving a Nissan…",
@@ -2708,34 +2735,6 @@
     "pinned"
    ],
    "_source": "WPLG Local 10"
-  },
-  {
-   "id": "bdf9ab2c8b1fa3b6",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6MGdJYlhzWmI1VTg1S2J4T3dCX3h4QUlmTnRDOXdDRmxkbFhCZEZhQ0xtaVVDZWZCQjRuZVJ2eGg2Tl9vcjl5YkhTSUlxS0lXNDN4WXl0VUxxSTh3eXczOTg0V0ZHWlU?oc=5",
-   "title": "Fire brigade frees trapped truck driver after accident on A8",
-   "content_text": "Fire brigade frees trapped truck driver after accident on A8 SuaraGarut.ID",
-   "image": null,
-   "date_published": "2026-11-27T16:55:30+00:00",
-   "tags": [
-    "Austria",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "SuaraGarut.ID"
-  },
-  {
-   "id": "ad6af82f5363ce0d",
-   "url": "https://hoodline.com/2026/11/williamson-county-crash-traps-passenger-shuts-down-hillsboro-road/",
-   "title": "Williamson County Crash Traps Passenger, Shuts Down Hillsboro Road",
-   "content_text": "A passenger was seriously injured and left trapped inside a mangled vehicle after a single-car crash at Hillsboro Road and East Moran Road in Williamson County on Friday afternoon. The car slammed ...",
-   "image": "https://img.hoodline.com/2026/11/williamson-county-crash-traps-passenger-shuts-down-hillsboro-road.webp",
-   "date_published": "2026-11-27T16:00:00+00:00",
-   "tags": [
-    "Ireland",
-    "trapped"
-   ],
-   "_source": "Hoodline"
   }
  ]
 }
