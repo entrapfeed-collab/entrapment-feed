@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 07:20:06 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 08:59:31 +0000</lastBuildDate>
 <item>
 <title>Driver is trapped in wreckage after car crashes into embankment in Irineópolis</title>
 <link>https://canoinhasonline.com.br/2026/12/condutor-fica-preso-as-ferragens-apos-carro-bater-contra-barranco-em-irineopolis.html</link>
@@ -58,6 +58,14 @@
 <pubDate>Sat, 05 Dec 2026 11:59:00 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Three injured, two of them seriously: Two cars collided head-on on Ahrensburger Straße near Hammoor on Saturday. One person had to be rescued from a wreck by the fire department. (Source: LN - Lübecker Nachrichten on MSN)</description>
+</item>
+<item>
+<title>Extrication, chimney fires, building fires... Firefighters from the emergency zone in the province of Luxembourg had several interventions</title>
+<link>https://www.sudinfo.be/id1236218/article/2026-12-06/desincarceration-feux-de-cheminee-feu-de-batiment-les-pompiers-de-la-zone-de</link>
+<guid isPermaLink="false">645df96361bac6eb</guid>
+<pubDate>Sat, 05 Dec 2026 11:08:00 +0000</pubDate>
+<category>Belgium</category>
+<description>[Belgium] Since Friday evening, firefighters from the emergency zone in the province of Luxembourg have had around ten missions under their belt. (Source: Sudinfo.be)</description>
 </item>
 <item>
 <title>Driver trapped in wreck near Walmart</title>
@@ -1756,13 +1764,5 @@
 <description>[Brazil] Accident in Rio dos Cedros involved two cars and a truck this Thursday (26), on SC-110, in Rio dos Cedros. (Source: Testo Notícias)</description>
 <media:content url="https://cdn.testonoticias.com.br/wp-content/uploads/2026/11/acidente-Rio-dos-Cedros.webp" medium="image"/>
 <enclosure url="https://cdn.testonoticias.com.br/wp-content/uploads/2026/11/acidente-Rio-dos-Cedros.webp" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Driver rescued from vehicle in creek after crash, fire department says</title>
-<link>https://www.msn.com/en-us/news/other/driver-rescued-from-vehicle-in-creek-after-crash-fire-department-says/ar-AA2ii537</link>
-<guid isPermaLink="false">004707a4c0b254cb</guid>
-<pubDate>Thu, 26 Nov 2026 07:48:24 +0000</pubDate>
-<category>USA</category>
-<description>[USA] Rose Hill Fire crews rushed to an early Thursday crash after reports a driver was trapped. They found a vehicle in a creek, pulled the driver out, and handed them to EMS as Magnolia units assisted. (Source: WCTI on MSN)</description>
 </item>
 </channel></rss>

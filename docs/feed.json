@@ -87,6 +87,20 @@
    "_source": "LN - Lübecker Nachrichten on MSN"
   },
   {
+   "id": "645df96361bac6eb",
+   "url": "https://www.sudinfo.be/id1236218/article/2026-12-06/desincarceration-feux-de-cheminee-feu-de-batiment-les-pompiers-de-la-zone-de",
+   "title": "Extrication, chimney fires, building fires... Firefighters from the emergency zone in the province of Luxembourg had several interventions",
+   "content_text": "Since Friday evening, firefighters from the emergency zone in the province of Luxembourg have had around ten missions under their belt.",
+   "image": null,
+   "date_published": "2026-12-05T11:08:00+00:00",
+   "tags": [
+    "Belgium",
+    "désincarcér",
+    "pompiers"
+   ],
+   "_source": "Sudinfo.be"
+  },
+  {
    "id": "2dd2bbe332f82394",
    "url": "https://sandhillssentinel.com/driver-trapped-in-wreck-near-walmart/",
    "title": "Driver trapped in wreck near Walmart",
@@ -2724,20 +2738,6 @@
     "preso às ferragens"
    ],
    "_source": "Testo Notícias"
-  },
-  {
-   "id": "004707a4c0b254cb",
-   "url": "https://www.msn.com/en-us/news/other/driver-rescued-from-vehicle-in-creek-after-crash-fire-department-says/ar-AA2ii537",
-   "title": "Driver rescued from vehicle in creek after crash, fire department says",
-   "content_text": "Rose Hill Fire crews rushed to an early Thursday crash after reports a driver was trapped. They found a vehicle in a creek, pulled the driver out, and handed them to EMS as Magnolia units assisted.",
-   "image": null,
-   "date_published": "2026-11-26T07:48:24+00:00",
-   "tags": [
-    "USA",
-    "fire department",
-    "trapped"
-   ],
-   "_source": "WCTI on MSN"
   }
  ]
 }
