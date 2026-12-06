@@ -123,6 +123,26 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "042d9c067af91d64",
+  "title": "Serious accident on the A25 in Hamburg causes life-threatening injuries",
+  "summary": "A car crashes into a guardrail on the A25 in Hamburg. The fire department frees the driver who was critically injured. The highway is closed.",
+  "url": "https://ms-aktuell.de/welt/unfall-a25-hamburg-06-12-2026/",
+  "source": "Münster Aktuell",
+  "region": "Germany",
+  "published": "2026-12-06T10:09:00+00:00",
+  "image": "https://ms-aktuell.de/wp-content/uploads/2023/07/technology-g04fd6cc6a_1280.jpg",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-06T18:59:10.420344+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf der A25 in Hamburg fordert lebensgefährlich Verletzten",
+  "original_summary": "Ein Auto prallt auf der A25 in Hamburg gegen eine Leitplanke. Die Feuerwehr befreit den lebensgefährlich verletzten Fahrer. Die Autobahn wird gesperrt.",
+  "translated_from": "German"
+ },
+ {
   "id": "4db810b7174ea2c4",
   "title": "Poodle rescued by Cambridge firefighters after becoming trapped in car",
   "summary": "Poodle rescued by Cambridge firefighters after becoming trapped in car Ely Standard",
@@ -141,8 +161,8 @@
  },
  {
   "id": "e391770bdf9ed7e6",
-  "title": "Incidente mortale in Basilicata, persone incastrate tra le lamiere: l’intervento dei Vigili del Fuoco",
-  "summary": "Intorno alle ore 14:45 di oggi 6 dicembre 2026, due squadre dei Vigili del Fuoco del Comando di Matera sono intervenute lungo la Strada Statale 7 \"Via ...",
+  "title": "Fatal accident in Basilicata, people stuck between the sheets of metal: the intervention of the Fire Brigade",
+  "summary": "Around 2.45pm today 6 December 2026, two teams of the Fire Brigade from the Matera Command intervened along State Road 7 \"Via ...",
   "url": "https://www.potenzanews.net/incidente-mortale-in-basilicata-persone-incastrate-tra-le-lamiere-lintervento-dei-vigili-del-fuoco/",
   "source": "Potenza News",
   "region": "Italy",
@@ -153,7 +173,11 @@
    "incastrat",
    "vigili del fuoco"
   ],
-  "first_seen": "2026-12-06T17:53:36.735105+00:00"
+  "first_seen": "2026-12-06T17:53:36.735105+00:00",
+  "lang": "it",
+  "original_title": "Incidente mortale in Basilicata, persone incastrate tra le lamiere: l’intervento dei Vigili del Fuoco",
+  "original_summary": "Intorno alle ore 14:45 di oggi 6 dicembre 2026, due squadre dei Vigili del Fuoco del Comando di Matera sono intervenute lungo la Strada Statale 7 \"Via ...",
+  "translated_from": "Italian"
  },
  {
   "id": "c035b96e2a5fced1",
@@ -187,7 +211,8 @@
   "tags": [
    "trapped"
   ],
-  "first_seen": "2026-12-06T16:56:12.287677+00:00"
+  "first_seen": "2026-12-06T16:56:12.287677+00:00",
+  "lang": "en"
  },
  {
   "id": "0498815d0d540b48",
@@ -203,7 +228,8 @@
    "extrication",
    "trapped"
   ],
-  "first_seen": "2026-12-06T16:56:20.920856+00:00"
+  "first_seen": "2026-12-06T16:56:20.920856+00:00",
+  "lang": "en"
  },
  {
   "id": "f02d6941db99a5e5",
@@ -281,6 +307,25 @@
   "original_title": "(atualização com vídeo) – Criciúma: acidente deixa vítima encarcerada",
   "original_summary": "Condutor de um Jeep Renegade fica preso dentro do carro, após queda em área de mata, às margens da rodovia Otávio Dassoler",
   "translated_from": "Portuguese"
+ },
+ {
+  "id": "24c31a91102f49ca",
+  "title": "Crashed head-on into trees: handlebar (49) trapped",
+  "summary": "Serious traffic accident on Sunday morning in Tyrol. A German (49) drove his car off the road and crashed head-on into a...",
+  "url": "https://www.krone.at/4404587",
+  "source": "Kronen Zeitung",
+  "region": "Austria",
+  "published": "2026-12-05T21:17:00+00:00",
+  "image": "https://imgl.krone.at/scaled/4404595/vb8f5b2/og_image.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-06T18:59:08.966738+00:00",
+  "lang": "de",
+  "original_title": "Frontal in Bäume gekracht: Lenker (49) eingeklemmt",
+  "original_summary": "Schwerer Verkehrsunfall am Sonntagvormittag in Tirol. Ein Deutscher (49) kam mit seinem Auto von der Straße ab und prallte frontal in eine ...",
+  "translated_from": "German"
  },
  {
   "id": "934f23a11f2715ed",
@@ -3667,44 +3712,5 @@
   "original_title": "Corpo de Bombeiros resgata motorista preso às ferragens de carro após acidente",
   "original_summary": "Corpo de Bombeiros resgata motorista preso às ferragens de carro após acidente Isso É Notícia",
   "translated_from": "Portuguese"
- },
- {
-  "id": "419ec752265df4bf",
-  "title": "Two young people trapped in the car rescued after suffering an accident on the A-316 in Jaén",
-  "summary": "Two young people trapped in the car rescued after suffering an accident on the A-316 in Jaén Ideal",
-  "url": "https://www.ideal.es/jaen/jaen/rescatados-dos-jovenes-atrapados-coche-tras-sufrir-20261127135443-nt.html",
-  "source": "Ideal",
-  "region": "Spain",
-  "published": "2026-11-27T12:54:44+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "atrapad"
-  ],
-  "first_seen": "2026-12-01T15:16:29.227273+00:00",
-  "lang": "es",
-  "original_title": "Rescatados dos jóvenes atrapados en el coche tras sufrir un accidente en la A-316 de Jaén",
-  "original_summary": "Rescatados dos jóvenes atrapados en el coche tras sufrir un accidente en la A-316 de Jaén Ideal",
-  "translated_from": "Spanish"
- },
- {
-  "id": "6d7a6ecb6c96bd88",
-  "title": "Firefighters rescue two young people trapped in a traffic accident on the A-316",
-  "summary": "Members of the Jaén City Council's Fire Prevention, Extinction and Rescue Service (SPEIS) have rescued two young people trapped in an accident...",
-  "url": "https://www.teleprensa.com/andalucia/jaen/bomberos-rescatan-dos-jovenes-atrapados-accidente-trafico-316/202611271142332569357.html",
-  "source": "Teleprensa",
-  "region": "Spain",
-  "published": "2026-11-27T11:42:33+00:00",
-  "image": "https://www.teleprensa.com/media/teleprensa/images/2026/11/27/2026112711423368770.jpg",
-  "score": 8,
-  "tags": [
-   "atrapad",
-   "bomberos"
-  ],
-  "first_seen": "2026-12-02T08:35:53.086809+00:00",
-  "lang": "es",
-  "original_title": "Los bomberos rescatan a dos jóvenes atrapados en un accidente de tráfico en la A-316",
-  "original_summary": "Efectivos del Servicio de Prevención, Extinción de Incendios y Salvamento (SPEIS) del Ayuntamiento de Jaén han rescatado a dos jóvenes atrapados por un accid...",
-  "translated_from": "Spanish"
  }
 ]

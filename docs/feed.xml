@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 17:53:42 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 18:59:30 +0000</lastBuildDate>
 <item>
 <title>1 injured in 2-vehicle crash with entrapment on Forestbrook Road</title>
 <link>https://www.msn.com/en-us/news/other/1-injured-in-2-vehicle-crash-with-entrapment-on-forestbrook-road/ar-AA2iYQtz</link>
@@ -62,6 +62,16 @@
 <description>[Brazil] (Video) Car falls into an 8-meter cliff and man is trapped in the wreckage in Criciúma Içara News (Source: Içara News)</description>
 </item>
 <item>
+<title>Serious accident on the A25 in Hamburg causes life-threatening injuries</title>
+<link>https://ms-aktuell.de/welt/unfall-a25-hamburg-06-12-2026/</link>
+<guid isPermaLink="false">042d9c067af91d64</guid>
+<pubDate>Sun, 06 Dec 2026 10:09:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] A car crashes into a guardrail on the A25 in Hamburg. The fire department frees the driver who was critically injured. The highway is closed. (Source: Münster Aktuell)</description>
+<media:content url="https://ms-aktuell.de/wp-content/uploads/2023/07/technology-g04fd6cc6a_1280.jpg" medium="image"/>
+<enclosure url="https://ms-aktuell.de/wp-content/uploads/2023/07/technology-g04fd6cc6a_1280.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
 <title>Poodle rescued by Cambridge firefighters after becoming trapped in car</title>
 <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNZzNyUmNyUXVabGVGN1JiOHM4NXNXU1VBV04yWGVGcmkyV1FYNVFtTFJEU3ZVdXBEZXBZRDdKdmJheFUtUUM3c3dSS0xzMlE0S3dBejhhQWVsZ2Fhb0VPaDBySVhJb2xLTVRoNG4wS3Z4M3hSSnRlSHZlVGtsMmJXb0ZwV05BZDF5MFZ4MmpINk9ZZzk4UVhJSw?oc=5</link>
 <guid isPermaLink="false">4db810b7174ea2c4</guid>
@@ -70,12 +80,12 @@
 <description>[UK] Poodle rescued by Cambridge firefighters after becoming trapped in car Ely Standard (Source: Ely Standard)</description>
 </item>
 <item>
-<title>Incidente mortale in Basilicata, persone incastrate tra le lamiere: l’intervento dei Vigili del Fuoco</title>
+<title>Fatal accident in Basilicata, people stuck between the sheets of metal: the intervention of the Fire Brigade</title>
 <link>https://www.potenzanews.net/incidente-mortale-in-basilicata-persone-incastrate-tra-le-lamiere-lintervento-dei-vigili-del-fuoco/</link>
 <guid isPermaLink="false">e391770bdf9ed7e6</guid>
 <pubDate>Sun, 06 Dec 2026 09:32:00 +0000</pubDate>
 <category>Italy</category>
-<description>[Italy] Intorno alle ore 14:45 di oggi 6 dicembre 2026, due squadre dei Vigili del Fuoco del Comando di Matera sono intervenute lungo la Strada Statale 7 &quot;Via ... (Source: Potenza News)</description>
+<description>[Italy] Around 2.45pm today 6 December 2026, two teams of the Fire Brigade from the Matera Command intervened along State Road 7 &quot;Via ... (Source: Potenza News)</description>
 <media:content url="https://www.potenzanews.net/wp-content/uploads/2026/12/VF-3.jpg" medium="image"/>
 <enclosure url="https://www.potenzanews.net/wp-content/uploads/2026/12/VF-3.jpg" type="image/jpeg" length="0"/>
 </item>
@@ -142,6 +152,16 @@
 <description>[Brazil] Driver of a Jeep Renegade is trapped inside the car after falling in a forested area, on the banks of the Otávio Dassoler highway (Source: TN Sul)</description>
 <media:content url="https://tnsul.com/wp-content/uploads/2026/12/acidente-sao-simao-foto-bombeiros-militares-3.jpg" medium="image"/>
 <enclosure url="https://tnsul.com/wp-content/uploads/2026/12/acidente-sao-simao-foto-bombeiros-militares-3.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Crashed head-on into trees: handlebar (49) trapped</title>
+<link>https://www.krone.at/4404587</link>
+<guid isPermaLink="false">24c31a91102f49ca</guid>
+<pubDate>Sat, 05 Dec 2026 21:17:00 +0000</pubDate>
+<category>Austria</category>
+<description>[Austria] Serious traffic accident on Sunday morning in Tyrol. A German (49) drove his car off the road and crashed head-on into a... (Source: Kronen Zeitung)</description>
+<media:content url="https://imgl.krone.at/scaled/4404595/vb8f5b2/og_image.jpg" medium="image"/>
+<enclosure url="https://imgl.krone.at/scaled/4404595/vb8f5b2/og_image.jpg" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Handlebar trapped and seriously injured after frontal crash with tree</title>
@@ -1736,23 +1756,5 @@
 <pubDate>Fri, 27 Nov 2026 14:12:00 +0000</pubDate>
 <category>Brazil</category>
 <description>[Brazil] Firefighters rescue driver trapped in car after accident This is News (Source: Isso É Notícia)</description>
-</item>
-<item>
-<title>Two young people trapped in the car rescued after suffering an accident on the A-316 in Jaén</title>
-<link>https://www.ideal.es/jaen/jaen/rescatados-dos-jovenes-atrapados-coche-tras-sufrir-20261127135443-nt.html</link>
-<guid isPermaLink="false">419ec752265df4bf</guid>
-<pubDate>Fri, 27 Nov 2026 12:54:44 +0000</pubDate>
-<category>Spain</category>
-<description>[Spain] Two young people trapped in the car rescued after suffering an accident on the A-316 in Jaén Ideal (Source: Ideal)</description>
-</item>
-<item>
-<title>Firefighters rescue two young people trapped in a traffic accident on the A-316</title>
-<link>https://www.teleprensa.com/andalucia/jaen/bomberos-rescatan-dos-jovenes-atrapados-accidente-trafico-316/202611271142332569357.html</link>
-<guid isPermaLink="false">6d7a6ecb6c96bd88</guid>
-<pubDate>Fri, 27 Nov 2026 11:42:33 +0000</pubDate>
-<category>Spain</category>
-<description>[Spain] Members of the Jaén City Council&#x27;s Fire Prevention, Extinction and Rescue Service (SPEIS) have rescued two young people trapped in an accident... (Source: Teleprensa)</description>
-<media:content url="https://www.teleprensa.com/media/teleprensa/images/2026/11/27/2026112711423368770.jpg" medium="image"/>
-<enclosure url="https://www.teleprensa.com/media/teleprensa/images/2026/11/27/2026112711423368770.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>
