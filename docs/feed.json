@@ -6,6 +6,21 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "f8a13f78ce62fbd3",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbGMxazdDcG1TRi14NE9pbkxxMWhnS0dzUmVnbU5RUHpZOG9HQ2w2OEN1Y2h4SERFcDlweExMY1dwRURGQ0NKZXVfdGdVQWRWM09LMlpBSHl0a1hCRGx4VHhadV9QdkJMZjQ4aXEtck1kUTdNN243TVlHb1lKZ0FYc2NtS2pycTNVRl9CWGltaDdNMDNJRk1RS090eTNZSUlfN2hBcFlmNE1HTXlmdFJLYk1XV1VSS1pVbndxLXFNMW5SVjh1cXRlcEpEQjJhLVh5STN3MnlnSTFTVnNGcHBZ?oc=5",
+   "title": "Oceanside, CA – 1 Severely Injured in Car Crash on College Boulevard and Marron DrivePreliminary reports indicate that a woman was driving a Nissan…",
+   "content_text": "Oceanside, CA – 1 Severely Injured in Car Crash on College Boulevard and Marron DrivePreliminary reports indicate that a woman was driving a Nissan Rogue northbound on College Boulevard when she made a left turn into an apartment complex and was struck by a northbound Chevrolet pickup truck. Oceanside, CA – One person was hospitalized with major injuries after a crash that happened in Oceanside on Friday night, according to the Oceanside Police Department. The crash took place at around 10 p.m. December 4, in the area of College Boulevard and Marron Drive. Preliminary reports indicate that a w",
+   "image": null,
+   "date_published": "2026-12-06T18:34:28+00:00",
+   "tags": [
+    "Canada",
+    "extricate",
+    "extricated",
+    "fire department"
+   ],
+   "_source": "Facebook"
+  },
+  {
    "id": "4285c5098d17772e",
    "url": "https://www.msn.com/en-us/news/other/1-injured-in-2-vehicle-crash-with-entrapment-on-forestbrook-road/ar-AA2iYQtz",
    "title": "1 injured in 2-vehicle crash with entrapment on Forestbrook Road",
@@ -2720,20 +2735,6 @@
     "pinned"
    ],
    "_source": "Hoodline"
-  },
-  {
-   "id": "fc56a003ff4e4a65",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYWs2YlFMdFV2MGpidXh5NUIzbGFPTmt6dVRlT1VyN1J3azNiTnNYZHZRSWEtT25DdkpfOEpwY1BlVTdfUFQ3dDNnWE9sZFVrbnJoVF91QVp4QUhLaXlHRXFIWWFYazNiTEhLOUVYRVhJR3dqT0k1UHNRcDg5UnJ3SVNkM1dET3BOWGlLdHNUNHFpWTRCZ0E3VnRJMjBWUDJYUlQxVUIwd3ZwT2otNmdZa0J4TFI1ZE5PelRJVTM3Y0NsZzV3Qmc?oc=5",
-   "title": "Firefighters rescue driver trapped in car after accident",
-   "content_text": "Firefighters rescue driver trapped in car after accident This is News",
-   "image": null,
-   "date_published": "2026-11-27T14:12:00+00:00",
-   "tags": [
-    "Brazil",
-    "bombeiros",
-    "preso às ferragens"
-   ],
-   "_source": "Isso É Notícia"
   }
  ]
 }
