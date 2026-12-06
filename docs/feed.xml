@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 10:59:04 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 11:56:54 +0000</lastBuildDate>
 <item>
 <title>Poodle rescued by Cambridge firefighters after becoming trapped in car</title>
 <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNZzNyUmNyUXVabGVGN1JiOHM4NXNXU1VBV04yWGVGcmkyV1FYNVFtTFJEU3ZVdXBEZXBZRDdKdmJheFUtUUM3c3dSS0xzMlE0S3dBejhhQWVsZ2Fhb0VPaDBySVhJb2xLTVRoNG4wS3Z4M3hSSnRlSHZlVGtsMmJXb0ZwV05BZDF5MFZ4MmpINk9ZZzk4UVhJSw?oc=5</link>
@@ -20,6 +20,14 @@
 <pubDate>Sun, 06 Dec 2026 09:16:00 +0000</pubDate>
 <category>Brazil</category>
 <description>[Brazil] Driver is trapped in wreckage after car crashes into embankment in Irineópolis TopElegance (Source: TopElegance)</description>
+</item>
+<item>
+<title>Accident on the B502: Man trapped in wreckage, fire department rescues him</title>
+<link>https://www.kn-online.de/lokales/ploen/unfall-auf-der-b502-mann-in-wrack-eingeklemmt-feuerwehr-rettet-ihn-XOZ3Y6FF7NEHHG3ASQPMIFKUQQ.html</link>
+<guid isPermaLink="false">751aab1073ea9f99</guid>
+<pubDate>Sun, 06 Dec 2026 03:29:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Two injured, closed for hours: A serious accident occurred on the B502. One person was trapped in the wreckage. (Source: Kieler Nachrichten)</description>
 </item>
 <item>
 <title>Driver is trapped in wreckage after car crashes into embankment in Irineópolis</title>
@@ -1752,15 +1760,5 @@
 <pubDate>Thu, 26 Nov 2026 22:27:00 +0000</pubDate>
 <category>Brazil</category>
 <description>[Brazil] Man is arrested after accident involving three vehicles in Rio dos Cedros Portal São Bento Notícias (Source: Portal São Bento Notícias)</description>
-</item>
-<item>
-<title>Motorist trapped after collision with tree in Opende</title>
-<link>https://www.ad.nl/112-nieuws-westerkwartier/automobilist-bekneld-na-botsing-tegen-boom-in-opende~a443ab75/</link>
-<guid isPermaLink="false">fc7c562595c271eb</guid>
-<pubDate>Thu, 26 Nov 2026 16:37:29 +0000</pubDate>
-<category>Netherlands</category>
-<description>[Netherlands] A motorist was injured on Thursday evening after his car crashed into a tree on the Provincialeweg in Opende. The driver became trapped in the vehicle and had to be freed by the fire brigade. (Source: AD.nl)</description>
-<media:content url="https://images.ad.nl/NmJiZGZhNWE2OWI5OTcxOGQ2YmIvZGlvLzI4MDc1ODU0NC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-bestuurder-botste-tegen-een-boom" medium="image"/>
-<enclosure url="https://images.ad.nl/NmJiZGZhNWE2OWI5OTcxOGQ2YmIvZGlvLzI4MDc1ODU0NC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-bestuurder-botste-tegen-een-boom" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>
