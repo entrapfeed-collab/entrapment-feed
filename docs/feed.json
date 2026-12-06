@@ -6,6 +6,32 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "ca3ee1e2591981ae",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaUdMN3JVMldHeTNzaU1UdDBKRDBFY2padi1heEFkRmNzelEwUFUzTnprNUJPWTNmVHB0Wm4tcWRwR2RldG45TVhRM2ZMTkxFdGpwVmtwekU3Q2pxd0pkNHliWllFZ2ZTaF9mSVZwR3A5UXppRWFTTGM3VW1HRmJxZ0IyZWUybUFrbjIxVDZLeEFvZmY2ZzY4eFRDUXRUT2lkWlpLdmNtWmI4ejRUMjhpVWw2c1U1OXBnM0U0M3FVVnZMUGpoSFhNSE1aMHRUM0lORDBNSW53?oc=5",
+   "title": "Bicyclist pinned under truck after crash on San Antonio's northwest side, SAPD says",
+   "content_text": "Bicyclist pinned under truck after crash on San Antonio's northwest side, SAPD says kens5.com",
+   "image": null,
+   "date_published": "2026-12-06T12:40:08+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "kens5.com"
+  },
+  {
+   "id": "86d87875dd691bf3",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVFBoWFlMZkJ3Z0syRzBaWnVUTnFwVFp4MU9YMWFudWRfVzc1NWd1elJhTjFUcXZSbzdVampXRlM5ZWQ1OFhQcXYtZWhpX2RUbE5mTkg5cnlpR3pRZGtTTjRWUDV4TkxLVV9BWEt5N1duUjluZ0JNU0RQS3BLbldrLTN2Q1pNdlNNd1lkRFFGVHc0TU1RX2YtX25OeWxocW9qbER6OUlvazVHSUVvdG9hRg?oc=5",
+   "title": "(Video) Car falls into an 8-meter cliff and man is trapped in the wreckage in Criciúma",
+   "content_text": "(Video) Car falls into an 8-meter cliff and man is trapped in the wreckage in Criciúma Içara News",
+   "image": null,
+   "date_published": "2026-12-06T12:03:12+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Içara News"
+  },
+  {
    "id": "4db810b7174ea2c4",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZzNyUmNyUXVabGVGN1JiOHM4NXNXU1VBV04yWGVGcmkyV1FYNVFtTFJEU3ZVdXBEZXBZRDdKdmJheFUtUUM3c3dSS0xzMlE0S3dBejhhQWVsZ2Fhb0VPaDBySVhJb2xLTVRoNG4wS3Z4M3hSSnRlSHZlVGtsMmJXb0ZwV05BZDF5MFZ4MmpINk9ZZzk4UVhJSw?oc=5",
    "title": "Poodle rescued by Cambridge firefighters after becoming trapped in car",
@@ -2712,32 +2738,6 @@
     "zakleszcz"
    ],
    "_source": "Onet"
-  },
-  {
-   "id": "f7daaedfe9d6a2b5",
-   "url": "https://www.frankenpost.de/inhalt.auto-uebersehen-frau-nach-unfall-auf-b289-eingeklemmt.7a70a0a5-90e5-488a-b27a-5a73e27af8d0.html",
-   "title": "Car overlooked woman trapped after accident on B289",
-   "content_text": "Flying debris also damaged the car of a 56-year-old woman who was driving behind the man. Overall, there was damage of around 35,000 euros. While the accident was being recorded, the B289 was...",
-   "image": "https://www.frankenpost.de/media.media.a703a565-1897-406c-b433-89baf0cfdcc2.original1024.jpg",
-   "date_published": "2026-11-27T01:04:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Frankenpost"
-  },
-  {
-   "id": "868987e3da9b1a56",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUjEwa1owaVU1ZGQ3UjFTRjF1Ui02LVlFYWVQUXVQNlMtRmwxNlRydnB2em5oUzJGS2xxOVhyUzkxM0F4a24yNmxUTXJIVUxsOWtxZ29HMWY5LXV6OGNXUHJ1OENyZFUtazJpYnQ3M29vSHh5M09jTUJSeUF2czBwMnpSNFFwRlozenFzR3dQUjEyVHlwT0VXaDU1ZHRwN2R5MTdsQTIwQ2VMN2ZKWUsxX21YWWE1M1E3MXRYSkJ6SlFCb1ZLb3RHZQ?oc=5",
-   "title": "Man is arrested after accident involving three vehicles in Rio dos Cedros",
-   "content_text": "Man is arrested after accident involving three vehicles in Rio dos Cedros Portal São Bento Notícias",
-   "image": null,
-   "date_published": "2026-11-26T22:27:00+00:00",
-   "tags": [
-    "Brazil",
-    "encarcerad"
-   ],
-   "_source": "Portal São Bento Notícias"
   }
  ]
 }
