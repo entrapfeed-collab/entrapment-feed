@@ -1,5 +1,25 @@
 [
  {
+  "id": "706bab15199b7c02",
+  "title": "Firefighters rescue a woman trapped after a crash between two cars in Alameda de Valencia",
+  "summary": "Firefighters rescue a woman trapped after a crash between two cars in Alameda de Valencia Valencia News",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaU1BSlV5ZTB1Snl3V2czY1FIVVE2ZF9Ic3hUenc3TGhZTWhSM1RlT1dUdko3Nkt4MzJpOV9vS3VfV1NIMnV5cmlCYWxrMVUtZV9nSk01Q3o1RERBNXNqTVRtVC1COHFqWUgzYm9TY3VJQ0hWQ2hwcllMTlRCcTQ0Z0E1SnJtLS1EbkhBZmtheHdrSHBkZ3BlMFd4VkJvajZtNFBLZ2pwa29fSlQ1T2ZadUR1OFZKTWFhMDdZbEdoR2poWTRnb2hDNU5R?oc=5",
+  "source": "Valencia Noticias",
+  "region": "Spain",
+  "published": "2026-12-06T14:12:14+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "first_seen": "2026-12-06T14:57:40.732805+00:00",
+  "lang": "es",
+  "original_title": "Los bomberos rescatan a una mujer atrapada tras un choque entre dos coches en la Alameda de Valencia",
+  "original_summary": "Los bomberos rescatan a una mujer atrapada tras un choque entre dos coches en la Alameda de Valencia Valencia Noticias",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "21afe0a39873e1a8",
   "title": "Fire crews free bicyclist pinned under truck after Northwest Side crash",
   "summary": "Fire crews free bicyclist pinned under truck after Northwest Side crash WOAI",
@@ -15,6 +35,25 @@
   ],
   "first_seen": "2026-12-06T14:11:07.678379+00:00",
   "lang": "en"
+ },
+ {
+  "id": "6371292ae3ec695a",
+  "title": "Traffic accident in Rinn: Driver trapped and seriously injured after head-on crash into tree",
+  "summary": "Traffic accident in Rinn: Driver trapped and seriously injured after head-on crash into tree MeinBezirk.at",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGVpdGVyMkpkaFkyX1QycDE2YW4wT3lpaU5RMUQ4R2w3dVZZdVhERzlrclN2VFNYMEc3Z01DM2JMQVZuekR4aVpzNU1zS0t6ZFJCdTRYbzJ1SGZwMDlVU0tKMzZSbUdXNlpFOURHWVpkM3QxLXh2bTh1d05pOXRpT2pRRU1aLUprN04tRDJ2OVlSOE1fdFNFRjJRQ2U5VDhEcFQ0ZnNsczZZbWw0X09UTFBSLVAyMmJNZjRZ?oc=5",
+  "source": "MeinBezirk.at",
+  "region": "Austria",
+  "published": "2026-12-06T13:28:29+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-06T14:57:34.509089+00:00",
+  "lang": "de",
+  "original_title": "Verkehrsunfall in Rinn: Lenker nach Frontalcrash mit Baum eingeklemmt und schwer verletzt",
+  "original_summary": "Verkehrsunfall in Rinn: Lenker nach Frontalcrash mit Baum eingeklemmt und schwer verletzt MeinBezirk.at",
+  "translated_from": "German"
  },
  {
   "id": "ca3ee1e2591981ae",
@@ -3686,42 +3725,5 @@
   "original_title": "La coordinación entre el Servicio de Urgencias Canario y los bomberos en accidentes de tráfico es clave cuando hay heridos o personas atrapadas",
   "original_summary": "El Servicio de Urgencias Canario participa en un simulacro de rescate y excarcelación de dos víctimas de accidente de tráfico en una maniobra conjunta con Bomberos de Tenerife, Guardia Civil y Policía Local de La Orotava.",
   "translated_from": "Spanish"
- },
- {
-  "id": "753bf6ae135c8c1f",
-  "title": "Cars collide in Bad Hofgastein",
-  "summary": "A collision between two cars occurred on Thursday on Gasteiner Straße (B167) in Bad Hofgastein. Several people suffered injuries, one person had to be freed from their vehicle by the Bad Hofgastein volunteer fire department.",
-  "url": "https://www.salzburg24.at/news/salzburg/pongau/autos-kollidieren-in-bad-hofgastein-feuerwehr-befreit-eingeklemmte-person-art-346062",
-  "source": "SALZBURG24",
-  "region": "Austria",
-  "published": "2026-11-27T06:26:00+00:00",
-  "image": "https://www.salzburg24.at/storage/image/2/3/5/5/1165532_vu-bad-hofgastein_metadaten_1H2opO_qyxUJc.jpg",
-  "score": 12,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-01T15:16:24.423442+00:00",
-  "lang": "de",
-  "original_title": "Autos kollidieren in Bad Hofgastein",
-  "original_summary": "Zu einer Kollision zweier Autos kam es am Donnerstag auf der Gasteiner Straße (B167) in Bad Hofgastein . Mehrere Personen erlitten Verletzungen, eine Person musste von der Freiwilligen Feuerwehr Bad Hofgastein aus ihrem Fahrzeug befreit werden.",
-  "translated_from": "German"
- },
- {
-  "id": "cb557a23ccb7085e",
-  "title": "Trapped Passenger Freed After Thanksgiving Crash on Horton Highway Near Arrington",
-  "summary": "A chainsaw, hydraulic cutters, and a Stokes basket — that's what it took to free a trapped passenger on Thanksgiving morning near Arrington.",
-  "url": "https://hoodline.com/2026/11/trapped-passenger-freed-after-thanksgiving-crash-on-horton-highway-near-arrington/",
-  "source": "Hoodline",
-  "region": "USA",
-  "published": "2026-11-27T06:17:00+00:00",
-  "image": "https://img.hoodline.com/2026/11/trapped-passenger-freed-after-thanksgiving-crash-on-horton-highway-near-arrington.webp",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-01T15:16:11.698895+00:00",
-  "lang": "en"
  }
 ]

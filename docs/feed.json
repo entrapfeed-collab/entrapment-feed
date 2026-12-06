@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "706bab15199b7c02",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaU1BSlV5ZTB1Snl3V2czY1FIVVE2ZF9Ic3hUenc3TGhZTWhSM1RlT1dUdko3Nkt4MzJpOV9vS3VfV1NIMnV5cmlCYWxrMVUtZV9nSk01Q3o1RERBNXNqTVRtVC1COHFqWUgzYm9TY3VJQ0hWQ2hwcllMTlRCcTQ0Z0E1SnJtLS1EbkhBZmtheHdrSHBkZ3BlMFd4VkJvajZtNFBLZ2pwa29fSlQ1T2ZadUR1OFZKTWFhMDdZbEdoR2poWTRnb2hDNU5R?oc=5",
+   "title": "Firefighters rescue a woman trapped after a crash between two cars in Alameda de Valencia",
+   "content_text": "Firefighters rescue a woman trapped after a crash between two cars in Alameda de Valencia Valencia News",
+   "image": null,
+   "date_published": "2026-12-06T14:12:14+00:00",
+   "tags": [
+    "Spain",
+    "atrapad",
+    "bomberos"
+   ],
+   "_source": "Valencia Noticias"
+  },
+  {
    "id": "21afe0a39873e1a8",
    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNdURMTFVRR0F2cl9CRmdYYWJlSU1yZUozeS1JUWVCU3J6RHkxQ0hCYzJ3TDhZOEgyeUZMUUgtdzlLUk9pWmhPQzhrcTVKVWNmOW5qNWZpRjhuVDI4cFJzZDFsWGhWMUxSckNFSDliWGZnbFQ1VUNORnRqTnRGTG9QNm1SVUVSeWVWcHVvYXdnOHIxc1NwSFRBNmFUWV9YOV8yNkIxV3NpVlh0VjVXWkxqaDRZNDdEM3hZRzlpS2ZEaGNDQnM3bGVrSnJHVEoyc0k2X0ZSMU1YSHotRTB3S0hwVXBjR2FoNEZMMUphdTVTRF9ndnlrajV1a001bTdiT05tMUZ3alBvQnQ5Q1Vnb0F4VnBwSU5ZYTFkQWY4aUtTSWpnWW1UeHZidEZR?oc=5",
    "title": "Fire crews free bicyclist pinned under truck after Northwest Side crash",
@@ -18,6 +32,19 @@
     "pinned"
    ],
    "_source": "WOAI"
+  },
+  {
+   "id": "6371292ae3ec695a",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGVpdGVyMkpkaFkyX1QycDE2YW4wT3lpaU5RMUQ4R2w3dVZZdVhERzlrclN2VFNYMEc3Z01DM2JMQVZuekR4aVpzNU1zS0t6ZFJCdTRYbzJ1SGZwMDlVU0tKMzZSbUdXNlpFOURHWVpkM3QxLXh2bTh1d05pOXRpT2pRRU1aLUprN04tRDJ2OVlSOE1fdFNFRjJRQ2U5VDhEcFQ0ZnNsczZZbWw0X09UTFBSLVAyMmJNZjRZ?oc=5",
+   "title": "Traffic accident in Rinn: Driver trapped and seriously injured after head-on crash into tree",
+   "content_text": "Traffic accident in Rinn: Driver trapped and seriously injured after head-on crash into tree MeinBezirk.at",
+   "image": null,
+   "date_published": "2026-12-06T13:28:29+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt"
+   ],
+   "_source": "MeinBezirk.at"
   },
   {
    "id": "ca3ee1e2591981ae",
@@ -2711,34 +2738,6 @@
     "excarcel"
    ],
    "_source": "Servicios Emergencia"
-  },
-  {
-   "id": "753bf6ae135c8c1f",
-   "url": "https://www.salzburg24.at/news/salzburg/pongau/autos-kollidieren-in-bad-hofgastein-feuerwehr-befreit-eingeklemmte-person-art-346062",
-   "title": "Cars collide in Bad Hofgastein",
-   "content_text": "A collision between two cars occurred on Thursday on Gasteiner Straße (B167) in Bad Hofgastein. Several people suffered injuries, one person had to be freed from their vehicle by the Bad Hofgastein volunteer fire department.",
-   "image": "https://www.salzburg24.at/storage/image/2/3/5/5/1165532_vu-bad-hofgastein_metadaten_1H2opO_qyxUJc.jpg",
-   "date_published": "2026-11-27T06:26:00+00:00",
-   "tags": [
-    "Austria",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "SALZBURG24"
-  },
-  {
-   "id": "cb557a23ccb7085e",
-   "url": "https://hoodline.com/2026/11/trapped-passenger-freed-after-thanksgiving-crash-on-horton-highway-near-arrington/",
-   "title": "Trapped Passenger Freed After Thanksgiving Crash on Horton Highway Near Arrington",
-   "content_text": "A chainsaw, hydraulic cutters, and a Stokes basket — that's what it took to free a trapped passenger on Thanksgiving morning near Arrington.",
-   "image": "https://img.hoodline.com/2026/11/trapped-passenger-freed-after-thanksgiving-crash-on-horton-highway-near-arrington.webp",
-   "date_published": "2026-11-27T06:17:00+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "Hoodline"
   }
  ]
 }
