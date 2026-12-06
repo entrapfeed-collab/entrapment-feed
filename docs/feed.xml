@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 16:56:38 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 17:53:42 +0000</lastBuildDate>
 <item>
 <title>1 injured in 2-vehicle crash with entrapment on Forestbrook Road</title>
 <link>https://www.msn.com/en-us/news/other/1-injured-in-2-vehicle-crash-with-entrapment-on-forestbrook-road/ar-AA2iYQtz</link>
@@ -68,6 +68,16 @@
 <pubDate>Sun, 06 Dec 2026 09:58:50 +0000</pubDate>
 <category>UK</category>
 <description>[UK] Poodle rescued by Cambridge firefighters after becoming trapped in car Ely Standard (Source: Ely Standard)</description>
+</item>
+<item>
+<title>Incidente mortale in Basilicata, persone incastrate tra le lamiere: l’intervento dei Vigili del Fuoco</title>
+<link>https://www.potenzanews.net/incidente-mortale-in-basilicata-persone-incastrate-tra-le-lamiere-lintervento-dei-vigili-del-fuoco/</link>
+<guid isPermaLink="false">e391770bdf9ed7e6</guid>
+<pubDate>Sun, 06 Dec 2026 09:32:00 +0000</pubDate>
+<category>Italy</category>
+<description>[Italy] Intorno alle ore 14:45 di oggi 6 dicembre 2026, due squadre dei Vigili del Fuoco del Comando di Matera sono intervenute lungo la Strada Statale 7 &quot;Via ... (Source: Potenza News)</description>
+<media:content url="https://www.potenzanews.net/wp-content/uploads/2026/12/VF-3.jpg" medium="image"/>
+<enclosure url="https://www.potenzanews.net/wp-content/uploads/2026/12/VF-3.jpg" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Driver is trapped in wreckage after car crashes into embankment in Irineópolis</title>
@@ -1744,15 +1754,5 @@
 <description>[Spain] Members of the Jaén City Council&#x27;s Fire Prevention, Extinction and Rescue Service (SPEIS) have rescued two young people trapped in an accident... (Source: Teleprensa)</description>
 <media:content url="https://www.teleprensa.com/media/teleprensa/images/2026/11/27/2026112711423368770.jpg" medium="image"/>
 <enclosure url="https://www.teleprensa.com/media/teleprensa/images/2026/11/27/2026112711423368770.jpg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Passenger Extricated From Vehicle After Thanksgiving Morning Crash</title>
-<link>https://williamsonsource.com/passenger-extricated-from-vehicle-after-thanksgiving-morning-crash/</link>
-<guid isPermaLink="false">713bfd5e06dae38f</guid>
-<pubDate>Fri, 27 Nov 2026 11:32:00 +0000</pubDate>
-<category>Canada</category>
-<description>[Canada] A passenger was extricated after a Thanksgiving morning crash. Fire crews used specialized equipment to rescue the entrapped individual. (Source: Williamson Source)</description>
-<media:content url="https://williamsonsource.com/wp-content/uploads/2026/11/arrington-crash.jpg" medium="image"/>
-<enclosure url="https://williamsonsource.com/wp-content/uploads/2026/11/arrington-crash.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>
