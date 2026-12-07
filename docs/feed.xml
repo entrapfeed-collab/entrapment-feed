@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 03:07:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 04:23:28 +0000</lastBuildDate>
 <item>
 <title>Crews free trapped person after crash on Great Seneca Highway in Gaithersburg</title>
 <link>https://news.google.com/rss/articles/CBMi_gFBVV95cUxQejR2Ym5hZ1Bqdm9XSlkzSVpZRW4xQnN3dFhsZkphZTBSRkc1Wk1ULVgxTlZXUFZpQnJmdWRGNDBZZExiUGlSUlZQcEVVdHdPa1NHdV9zLXloeXJCemF6OGZVZ3c0NXhyWlFJRnJ3UWRnb3M2UWhJT0FxcW8zcTFYNkRDaGlseHdFWmZPU2laU25lSjFhRm1NeGVia3FBcm9ibzVZUzFTVGRrS2dNOG5panhtd0FONmVWb0ItXzJYNER2RHdYZjlIMXdoXzZQdXFNemtLU3J5TlJWSmIwVUMwczRYTGdPV0pTNHNmOFppb1ZhTDlla2QxRGlsc3MzUQ?oc=5</link>
@@ -60,6 +60,14 @@
 <pubDate>Sun, 06 Dec 2026 15:36:08 +0000</pubDate>
 <category>USA</category>
 <description>[USA] 1 injured in 2-vehicle crash with entrapment on Forestbrook Road WPDE (Source: WPDE)</description>
+</item>
+<item>
+<title>Three injured in Great Seneca Highway crash in Gaithersburg</title>
+<link>https://www.msn.com/en-us/news/other/three-injured-in-great-seneca-highway-crash-in-gaithersburg/ar-AA2iZa5l</link>
+<guid isPermaLink="false">1fd9674f79d2bcee</guid>
+<pubDate>Sun, 06 Dec 2026 15:25:00 +0000</pubDate>
+<category>USA</category>
+<description>[USA] A car was left barely recognizable, and one person had to be freed from the wreckage following a violent collision in Maryland on Sunday evening. Three people were injured in a two-car crash reported ... (Source: Daily Voice on MSN)</description>
 </item>
 <item>
 <title>Bicyclist Pinned Under Truck in San Antonio Crash</title>
@@ -1742,15 +1750,5 @@
 <pubDate>Fri, 27 Nov 2026 20:04:00 +0000</pubDate>
 <category>Netherlands</category>
 <description>[Netherlands] Heart of the Netherlands - Late Edition: Accident near Middenmeer, two people trapped VIEW (Source: KIJK)</description>
-</item>
-<item>
-<title>Traffic accident with a trapped person on Katschberg</title>
-<link>https://www.lfv-sbg.at/einsatz/verkehrsunfall-mit-eingeklemmter-person-am-katschberg/</link>
-<guid isPermaLink="false">7ff648dd9d4e8a86</guid>
-<pubDate>Fri, 27 Nov 2026 19:31:48 +0000</pubDate>
-<category>Austria</category>
-<description>[Austria] After a vehicle crash on Katschberg, fire departments freed a trapped person under difficult winter conditions. (Source: LFV Salzburg)</description>
-<media:content url="https://lfv-sbg-at.b-cdn.net/wp-content/uploads/2026/11/absturz-7.jpeg" medium="image"/>
-<enclosure url="https://lfv-sbg-at.b-cdn.net/wp-content/uploads/2026/11/absturz-7.jpeg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>

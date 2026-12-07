@@ -8,7 +8,7 @@
   "region": "Australia",
   "published": "2026-12-07T01:22:43+00:00",
   "image": "",
-  "score": 6,
+  "score": 7,
   "tags": [
    "trapped"
   ],
@@ -115,6 +115,22 @@
    "entrapment"
   ],
   "first_seen": "2026-12-06T15:54:24.857285+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "1fd9674f79d2bcee",
+  "title": "Three injured in Great Seneca Highway crash in Gaithersburg",
+  "summary": "A car was left barely recognizable, and one person had to be freed from the wreckage following a violent collision in Maryland on Sunday evening. Three people were injured in a two-car crash reported ...",
+  "url": "https://www.msn.com/en-us/news/other/three-injured-in-great-seneca-highway-crash-in-gaithersburg/ar-AA2iZa5l",
+  "source": "Daily Voice on MSN",
+  "region": "USA",
+  "published": "2026-12-06T15:25:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "freed from"
+  ],
+  "first_seen": "2026-12-07T04:23:03.859024+00:00",
   "lang": "en"
  },
  {
@@ -3689,25 +3705,5 @@
   "original_title": "Hart van Nederland - Late Editie: Ongeval bij Middenmeer, twee personen bekneld",
   "original_summary": "Hart van Nederland - Late Editie: Ongeval bij Middenmeer, twee personen bekneld KIJK",
   "translated_from": "Dutch"
- },
- {
-  "id": "7ff648dd9d4e8a86",
-  "title": "Traffic accident with a trapped person on Katschberg",
-  "summary": "After a vehicle crash on Katschberg, fire departments freed a trapped person under difficult winter conditions.",
-  "url": "https://www.lfv-sbg.at/einsatz/verkehrsunfall-mit-eingeklemmter-person-am-katschberg/",
-  "source": "LFV Salzburg",
-  "region": "Austria",
-  "published": "2026-11-27T19:31:48+00:00",
-  "image": "https://lfv-sbg-at.b-cdn.net/wp-content/uploads/2026/11/absturz-7.jpeg",
-  "score": 8,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-01T15:16:23.789746+00:00",
-  "lang": "de",
-  "original_title": "Verkehrsunfall mit eingeklemmter Person am Katschberg",
-  "original_summary": "Nach einem Fahrzeugabsturz am Katschberg befreiten Feuerwehren eine eingeklemmte Person unter schwierigen winterlichen Bedingungen.",
-  "translated_from": "German"
  }
 ]

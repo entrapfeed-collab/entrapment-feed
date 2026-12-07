@@ -100,6 +100,19 @@
    "_source": "WPDE"
   },
   {
+   "id": "1fd9674f79d2bcee",
+   "url": "https://www.msn.com/en-us/news/other/three-injured-in-great-seneca-highway-crash-in-gaithersburg/ar-AA2iZa5l",
+   "title": "Three injured in Great Seneca Highway crash in Gaithersburg",
+   "content_text": "A car was left barely recognizable, and one person had to be freed from the wreckage following a violent collision in Maryland on Sunday evening. Three people were injured in a two-car crash reported ...",
+   "image": null,
+   "date_published": "2026-12-06T15:25:00+00:00",
+   "tags": [
+    "USA",
+    "freed from"
+   ],
+   "_source": "Daily Voice on MSN"
+  },
+  {
    "id": "0ac14bd5a08d2c4d",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW5wVWVLY3VfTkZnNFdOcHRfaVAyRjJudG1JXzMtVHFLd25pQjZnMDFHaTBsSU12MlFWbmFhLVBsM28xM0t2aFh2VnlDRjg5M0tZUzc3djlISzd1VEo3TUdnOXhuTlJzU3JRc0U4MllIZEFveHM0NmM1d1JTVXhlaWx4Q0tCbmRKSXVZdjBtRlNpNFAzeVJOQWJJMDlONmFIdUhQNDAxWQ?oc=5",
    "title": "Bicyclist Pinned Under Truck in San Antonio Crash",
@@ -2720,20 +2733,6 @@
     "bekneld"
    ],
    "_source": "KIJK"
-  },
-  {
-   "id": "7ff648dd9d4e8a86",
-   "url": "https://www.lfv-sbg.at/einsatz/verkehrsunfall-mit-eingeklemmter-person-am-katschberg/",
-   "title": "Traffic accident with a trapped person on Katschberg",
-   "content_text": "After a vehicle crash on Katschberg, fire departments freed a trapped person under difficult winter conditions.",
-   "image": "https://lfv-sbg-at.b-cdn.net/wp-content/uploads/2026/11/absturz-7.jpeg",
-   "date_published": "2026-11-27T19:31:48+00:00",
-   "tags": [
-    "Austria",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "LFV Salzburg"
   }
  ]
 }
