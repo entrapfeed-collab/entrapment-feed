@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 13:29:55 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 15:16:16 +0000</lastBuildDate>
 <item>
 <title>Man pinned under SUV after driver crashes into gate in Northwest DC</title>
 <link>https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ21pcVJFTzdjZkZMeW5XMEY5b1lmRG9rTGZfUjd4Wnlva2VqRnBKYUhKWE54UDRmRnRyYUpOcTVmelQwZ1NNZUd3OUVDS0dZS3JMOWY2T3RBOWVjSjEtVDk3TTZaRHhkWWYwcjh2eHE0enFBaWNaTWU2UTAtanRDSnpuM2RPMjZ1U3Vuak1DVDdyV0NraXllMHBJUEhYanh3eGpOdC16RFk2Tl9saldkdy04Q3EtWF9iNnluQkw3X3ZvX0szcEhQMG50YXg4dWlBdWZYU29YcDBCcTU1dVI3SGNSYlRmZGY4RjVUaTdWZTZTWEQwekxKZlVPYnVYNzJhbE14dzR1blRKQQ?oc=5</link>
@@ -54,6 +54,14 @@
 <pubDate>Mon, 07 Dec 2026 05:20:10 +0000</pubDate>
 <category>USA</category>
 <description>[USA] Bicyclist Pinned Under Truck After Northwest Side Crash, Pulled Out by SAFD Hoodline (Source: Hoodline)</description>
+</item>
+<item>
+<title>Staffolo, collision between trucks: driver stuck in the passenger compartment and removed by the police. Air ambulance in action</title>
+<link>https://www.msn.com/it-it/notizie/other/staffolo-tamponamento-tra-camion-conducente-incastrato-nellabitacolo-ed-estratto-dai-vigili-eliambulanza-in-azione/ar-AA2j1LYv</link>
+<guid isPermaLink="false">5e0a503f66a68c83</guid>
+<pubDate>Mon, 07 Dec 2026 03:28:39 +0000</pubDate>
+<category>Italy</category>
+<description>[Italy] STAFFOLO - Bad accident in Staffolo, the Coste area: where, for reasons still under investigation by the police, a rear-end collision occurred ... (Source: Corriere Adriatico on MSN)</description>
 </item>
 <item>
 <title>Majano, collision between two cars in the night: one injured person stuck in the passenger compartment</title>
@@ -1736,15 +1744,5 @@
 <pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
 <category>USA</category>
 <description>[USA] Motorcyclist seriously injured after being trapped under minivan in Cromwell crash, officials say Norwalk Hour (Source: Norwalk Hour)</description>
-</item>
-<item>
-<title>Serious accident on N319 near Winterswijk, passengers trapped in car</title>
-<link>https://www.ad.nl/winterswijk/ernstig-ongeluk-op-n319-bij-winterswijk-inzittenden-bekneld-in-auto~a327908d/</link>
-<guid isPermaLink="false">4d5668baa7902a21</guid>
-<pubDate>Sat, 28 Nov 2026 07:37:29 +0000</pubDate>
-<category>Netherlands</category>
-<description>[Netherlands] At least one person was seriously injured in a serious traffic accident on the Groenloseweg (N319) near Winterswijk on Friday evening. A van and a passenger car collided. Several occupants became trapped in the car. (Source: AD.nl)</description>
-<media:content url="https://images.ad.nl/OTg1MDBhNWQ1OGM5NmQ5MTY3NjgvZGlvLzI4MDc5NzE2OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-auto-zat-flink-in-de-kreukels" medium="image"/>
-<enclosure url="https://images.ad.nl/OTg1MDBhNWQ1OGM5NmQ5MTY3NjgvZGlvLzI4MDc5NzE2OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-auto-zat-flink-in-de-kreukels" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>
