@@ -11,6 +11,7 @@ Social outputs for the entrapment feed.
 from __future__ import annotations
 
 import html
+import json
 import re
 from datetime import datetime, timezone
 from email.utils import format_datetime
@@ -202,8 +203,29 @@ def build_social(items: list[dict], cfg: dict, docs: Path) -> None:
     _rss(docs / "feed-instagram.xml", cfg, cfg["feed_title"] + " (Instagram)", ig)
     _rss(docs / "feed-facebook.xml", cfg, cfg["feed_title"] + " (Facebook)", fb)
 
-    keep = {f"{i['id']}.jpg" for i in items}
+    # Keep every card for at least CARD_KEEP_DAYS after it first appeared, even if the
+    # item has dropped out of the feed. Zapier's Delay queue can publish an item
+    # days after it was picked up, and Instagram fetches the image at that moment;
+    # deleting the card early makes the publish fail with "Not Found".
+    # File mtimes are reset on every Actions checkout, so first-seen dates are
+    # tracked in cards/index.json instead.
+    keep_days = cfg.get("card_keep_days", 21)
+    idx_path = cards / "index.json"
+    try:
+        seen = json.loads(idx_path.read_text(encoding="utf-8"))
+    except Exception:
+        seen = {}
+    now = datetime.now(timezone.utc)
     for f in cards.glob("*.jpg"):
-        if f.name not in keep:
-            f.unlink()
+        seen.setdefault(f.name, now.isoformat())
+    current = {f"{i['id']}.jpg" for i in items}
+    for name in list(seen):
+        path = cards / name
+        age = (now - datetime.fromisoformat(seen[name])).days
+        if name not in current and age > keep_days:
+            path.unlink(missing_ok=True)
+            del seen[name]
+        elif not path.exists():
+            del seen[name]
+    idx_path.write_text(json.dumps(seen, indent=0, sort_keys=True), encoding="utf-8")
     print(f"✓ social: {len(picked)} items → feed-instagram.xml, feed-facebook.xml, cards/")
