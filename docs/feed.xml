@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 21:05:53 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 22:10:45 +0000</lastBuildDate>
 <item>
 <title>Woman cut free from car and taken to hospital after M6 crash</title>
 <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUVGdFJSV0FVYlBob2V0ZmxaMWl6V0didVJfcnVKYzI1NW50X2RtTHpEampNemlTVzdlMF81dTkxUVNLT2p1OHhiQWo0UDEtdXdaZU1QMURpUC1IMGMxNDh3d3p5b05SUDlzQ1VNRWhNRzVzcWRReGtvclR1VFZBVmlTbExOX004Tnc5aE1udDM?oc=5</link>
@@ -46,6 +46,14 @@
 <pubDate>Mon, 07 Dec 2026 17:51:29 +0000</pubDate>
 <category>USA</category>
 <description>[USA] Scioto Township firefighters train in vehicle extrication Scioto Valley Guardian (Source: Scioto Valley Guardian)</description>
+</item>
+<item>
+<title>Trapped person freed after collision between beet harvester and shed in Lewedorp</title>
+<link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPSjJvT25FNW04VjU3MmlYUWlFSTZoNnNQekVSQ3RsWDhSbDV2UElBRkpSZTU3Y1U3Y1FTYlBQVWdReFlVTk02ZXpvZ2lHUjNFd1FTNmpubnB1dU1BcGFNMjBVaG1fTmt4bl90U3FsSGl3LVUxeXg2OXdaLXpiTkhTNzJzejNCclZ5Q1VGdy1wLWVnUXNxZDFCaHNQZzQ?oc=5</link>
+<guid isPermaLink="false">7bed813fe05f62c1</guid>
+<pubDate>Mon, 07 Dec 2026 17:32:00 +0000</pubDate>
+<category>Netherlands</category>
+<description>[Netherlands] Trapped person freed after beet harvester collided with shed in Lewedorp Head Topics (Source: Head Topics)</description>
 </item>
 <item>
 <title>Anneke&#x27;s car got stuck in the ditch and had to be freed by the fire brigade. &#x27;The 112 operator also said: &#x27;You sound so down to earth&#x27;</title>
@@ -1736,13 +1744,5 @@
 <description>[Germany] Plettenberg. The Plettenberg fire department was alerted to a serious traffic accident with people trapped on the B 236 in Plettenberg-Ohle on Saturday, November 28th, around 5:30 p.m. There were seven injured. (Source: LokalPlus Nachrichten)</description>
 <media:content url="https://media1.lokalplus.nrw/articles/2026/11/105629/49590-90524-a-1000747.webp" medium="image"/>
 <enclosure url="https://media1.lokalplus.nrw/articles/2026/11/105629/49590-90524-a-1000747.webp" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Accident at Plesse Castle: Fire brigade frees trapped person from car</title>
-<link>https://www.goettinger-tageblatt.de/lokales/goettingen-lk/bovenden/unfall-an-burg-plesse-feuerwehr-befreit-eingeklemmte-person-aus-auto-WIMDFGXIWZCIBPBTZVTXLDMQCY.html</link>
-<guid isPermaLink="false">7eb12141ff474189</guid>
-<pubDate>Sun, 29 Nov 2026 02:54:00 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] On Saturday night, a car crashed into a tree at the entrance to Plesse Castle in Bovenden. The vehicle was on a slope and was in danger of slipping. One in three occupants was a... (Source: Göttinger Tageblatt)</description>
 </item>
 </channel></rss>

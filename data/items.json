@@ -85,6 +85,26 @@
   "lang": "en"
  },
  {
+  "id": "7bed813fe05f62c1",
+  "title": "Trapped person freed after collision between beet harvester and shed in Lewedorp",
+  "summary": "Trapped person freed after beet harvester collided with shed in Lewedorp Head Topics",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSjJvT25FNW04VjU3MmlYUWlFSTZoNnNQekVSQ3RsWDhSbDV2UElBRkpSZTU3Y1U3Y1FTYlBQVWdReFlVTk02ZXpvZ2lHUjNFd1FTNmpubnB1dU1BcGFNMjBVaG1fTmt4bl90U3FsSGl3LVUxeXg2OXdaLXpiTkhTNzJzejNCclZ5Q1VGdy1wLWVnUXNxZDFCaHNQZzQ?oc=5",
+  "source": "Head Topics",
+  "region": "Netherlands",
+  "published": "2026-12-07T17:32:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-07T22:10:33.832325+00:00",
+  "lang": "nl",
+  "original_title": "Beknelde persoon bevrijd na aanrijding bietenrooier met schuur in Lewedorp",
+  "original_summary": "Beknelde persoon bevrijd na aanrijding bietenrooier met schuur in Lewedorp Head Topics",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "2888c3480b34fed7",
   "title": "Anneke's car got stuck in the ditch and had to be freed by the fire brigade. 'The 112 operator also said: 'You sound so down to earth'",
   "summary": "Anneke's car got stuck in the ditch and had to be freed by the fire brigade. 'The 112 operator also said: 'You sound so down to earth' Noordhollands Dagblad",
@@ -3684,27 +3704,6 @@
   "lang": "de",
   "original_title": "Schwerer Verkehrsunfall mit sieben Verletzten auf der B 236",
   "original_summary": "Plettenberg. Die Feuerwehr Plettenberg ist am Samstag, 28. November, gegen 17.30 Uhr zu einem schweren Verkehrsunfall mit eingeklemmten Personen auf die B 236 in Plettenberg-Ohle alarmiert worden. Es gab sieben Verletzte.",
-  "translated_from": "German"
- },
- {
-  "id": "7eb12141ff474189",
-  "title": "Accident at Plesse Castle: Fire brigade frees trapped person from car",
-  "summary": "On Saturday night, a car crashed into a tree at the entrance to Plesse Castle in Bovenden. The vehicle was on a slope and was in danger of slipping. One in three occupants was a...",
-  "url": "https://www.goettinger-tageblatt.de/lokales/goettingen-lk/bovenden/unfall-an-burg-plesse-feuerwehr-befreit-eingeklemmte-person-aus-auto-WIMDFGXIWZCIBPBTZVTXLDMQCY.html",
-  "source": "Göttinger Tageblatt",
-  "region": "Germany",
-  "published": "2026-11-29T02:54:00+00:00",
-  "image": "",
-  "score": 13,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-01T15:16:22.939456+00:00",
-  "lang": "de",
-  "original_title": "Unfall an Burg Plesse: Feuerwehr befreit eingeklemmte Person aus Auto",
-  "original_summary": "In der Nacht zu Samstag ist an der Zufahrt zur Burg Plesse in Bovenden ein Auto gegen einen Baum gefahren. Das Fahrzeug befand sich in Hanglage und drohte abzurutschen. Einer von drei Insassen war ein ...",
   "translated_from": "German"
  }
 ]
