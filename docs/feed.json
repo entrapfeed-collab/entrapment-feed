@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "929c5b93ebac2c7f",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQejR2Ym5hZ1Bqdm9XSlkzSVpZRW4xQnN3dFhsZkphZTBSRkc1Wk1ULVgxTlZXUFZpQnJmdWRGNDBZZExiUGlSUlZQcEVVdHdPa1NHdV9zLXloeXJCemF6OGZVZ3c0NXhyWlFJRnJ3UWRnb3M2UWhJT0FxcW8zcTFYNkRDaGlseHdFWmZPU2laU25lSjFhRm1NeGVia3FBcm9ibzVZUzFTVGRrS2dNOG5panhtd0FONmVWb0ItXzJYNER2RHdYZjlIMXdoXzZQdXFNemtLU3J5TlJWSmIwVUMwczRYTGdPV0pTNHNmOFppb1ZhTDlla2QxRGlsc3MzUQ?oc=5",
+   "title": "Crews free trapped person after crash on Great Seneca Highway in Gaithersburg",
+   "content_text": "Crews free trapped person after crash on Great Seneca Highway in Gaithersburg WJLA",
+   "image": null,
+   "date_published": "2026-12-07T01:22:43+00:00",
+   "tags": [
+    "Australia",
+    "trapped"
+   ],
+   "_source": "WJLA"
+  },
+  {
    "id": "65efc2a7393734fb",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUFSOFUtbE42YVlEYkhHOG9mWmtzSTdwNE5uZU1kZ01OZUpPRW1XdW0waFpNbjdYckpYeGVBWTBWRzFsM3N2R2FjZ3RhVm5pWUI4TWJNUDdGV2YzTGk2STI3d2tZNkhZYTVEZ21NdjVCUzY5UG9pck5VdVVCUWQ2ZWM1Wll0R1lERnQ2cEJYdkE5SWpmcWo1YXgyRGc5dGxnM1oyTHpMVmc3Uk1Z?oc=5",
    "title": "Major accident on Route 138 in Baie-Saint-Paul: use of extrication pliers.",
@@ -2721,20 +2734,6 @@
     "feuerwehr"
    ],
    "_source": "LFV Salzburg"
-  },
-  {
-   "id": "22ed064b3cd43cab",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFBwa2tBTEFwV3dXamlIR19wWDU5Z1hqbGFTZE85MGt3bGlzbUN1OWNneDZya044SVU3Z1JMMjBKOEdNTy1RVHF5NzFQcm1HUS1ZVnNwaE5iTW1ZNk8xN3ZiT1owTmlOSDA3eTRxTHp0UU9wQXNiSG8yWjVTa3E1cW0zdkJSYkM4cjh0Z29CX1gzcXZvMUpwTk0waXc5QUdMMDJjRXVtOA?oc=5",
-   "title": "Fatal frontal crash in Villingen-Schwenningen: Fire brigade has to free a trapped driver",
-   "content_text": "Fatal frontal crash in Villingen-Schwenningen: Fire brigade has to free trapped driver Joyn",
-   "image": null,
-   "date_published": "2026-11-27T18:44:27+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Joyn"
   }
  ]
 }
