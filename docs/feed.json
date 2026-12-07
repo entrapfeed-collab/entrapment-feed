@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "193705a46e7d649b",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW5wVWVLY3VfTkZnNFdOcHRfaVAyRjJudG1JXzMtVHFLd25pQjZnMDFHaTBsSU12MlFWbmFhLVBsM28xM0t2aFh2VnlDRjg5M0tZUzc3djlISzd1VEo3TUdnOXhuTlJzU3JRc0U4MllIZEFveHM0NmM1d1JTVXhlaWx4Q0tCbmRKSXVZdjBtRlNpNFAzeVJOQWJJMDlONmFIdUhQNDAxWQ?oc=5",
+   "title": "Bicyclist Pinned Under Truck After Northwest Side Crash, Pulled Out by SAFD",
+   "content_text": "Bicyclist Pinned Under Truck After Northwest Side Crash, Pulled Out by SAFD Hoodline",
+   "image": null,
+   "date_published": "2026-12-07T05:20:10+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Hoodline"
+  },
+  {
    "id": "929c5b93ebac2c7f",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQejR2Ym5hZ1Bqdm9XSlkzSVpZRW4xQnN3dFhsZkphZTBSRkc1Wk1ULVgxTlZXUFZpQnJmdWRGNDBZZExiUGlSUlZQcEVVdHdPa1NHdV9zLXloeXJCemF6OGZVZ3c0NXhyWlFJRnJ3UWRnb3M2UWhJT0FxcW8zcTFYNkRDaGlseHdFWmZPU2laU25lSjFhRm1NeGVia3FBcm9ibzVZUzFTVGRrS2dNOG5panhtd0FONmVWb0ItXzJYNER2RHdYZjlIMXdoXzZQdXFNemtLU3J5TlJWSmIwVUMwczRYTGdPV0pTNHNmOFppb1ZhTDlla2QxRGlsc3MzUQ?oc=5",
    "title": "Crews free trapped person after crash on Great Seneca Highway in Gaithersburg",
@@ -2719,20 +2732,6 @@
     "pinned"
    ],
    "_source": "Hoodline"
-  },
-  {
-   "id": "3760f4b51f129047",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOE9sODQxVVdpTHVVZDVuLUFlbE9pRk5RWWhuWG9YeGdvcXlmclY4LW4tcVk0SU5CQlc2RmtqbDR3WXdya1J5b2VFMkZhTUV1MlJNMEVrV0VKZExPVDh2QzlDZXVlaFJ0MmYtWjBhRHROY0wzTHJjOGFxZHh5eHhHQW5B?oc=5",
-   "title": "Heart of the Netherlands - Late Edition: Accident near Middenmeer, two people trapped",
-   "content_text": "Heart of the Netherlands - Late Edition: Accident near Middenmeer, two people trapped VIEW",
-   "image": null,
-   "date_published": "2026-11-27T20:04:00+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "KIJK"
   }
  ]
 }
