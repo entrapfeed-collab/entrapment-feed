@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "e8f2c99cbf34f72a",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa3dCeS1GaHVLQUUyang4cjFZN21lbjNta3hsdmhNbFlMel9pQjI2dUR2R0JDa3NMaXlQYnlkUEwzYXpiWWZ6WDNwbW9GOTEyQkRYY1l4MzZTMnJ6NjQ4TGZhSlB1bVkzODVTdDRtYm15UVFPemw5bmllY21BcnJkQnJvUzNCSnBONTlLZGNwSG0tMnBWUEFXVEJxb2plWjNldTVhcw?oc=5",
+   "title": "COLLISION BETWEEN TWO TRUCKS - Collision between trucks on BR-364 takes the life of a driver who was trapped in the wreckage",
+   "content_text": "COLLISION BETWEEN TWO TRUCKS - Collision between trucks on BR-364 takes the life of a driver who was trapped in the wreckage Diário da Serra",
+   "image": null,
+   "date_published": "2026-12-07T09:00:00+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Diário da Serra"
+  },
+  {
    "id": "193705a46e7d649b",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW5wVWVLY3VfTkZnNFdOcHRfaVAyRjJudG1JXzMtVHFLd25pQjZnMDFHaTBsSU12MlFWbmFhLVBsM28xM0t2aFh2VnlDRjg5M0tZUzc3djlISzd1VEo3TUdnOXhuTlJzU3JRc0U4MllIZEFveHM0NmM1d1JTVXhlaWx4Q0tCbmRKSXVZdjBtRlNpNFAzeVJOQWJJMDlONmFIdUhQNDAxWQ?oc=5",
    "title": "Bicyclist Pinned Under Truck After Northwest Side Crash, Pulled Out by SAFD",
@@ -2722,19 +2735,6 @@
     "bekneld"
    ],
    "_source": "Noordkop247"
-  },
-  {
-   "id": "e384889cb592ba75",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPejg5cGYxakNPSlJOWlV1blBBY2FERVZpMlBBcUROZFRnU3ZLX1d6MkpjSkh6bXZHdkZKZkpoSS1wdHczVnlBUEozNEZVT215Mkt0SDY2OEt1UGZrSmdNcDk4MnBldFduaDlZN1JyRHV5b2NrM2x2aEVTM2lmZXh4ZEFZNEQwMmdnQ2FIRTFlNTFnZXFNMXNOT0NXVjNXb1NGM2tjZkdlREx6aHpQUTZIWUU3NGFIOHZCR3pHbXdhOFJYUzRjRkRndjFmOEZIdVFIa3ByMEVDNnJlNlVvQlcyT3k4OWZzdlZCOVNEeDZJY1dndw?oc=5",
-   "title": "Elderly man airlifted with serious injuries after being trapped in work van that crashed into tree in Bull Valley",
-   "content_text": "Elderly man airlifted with serious injuries after being trapped in work van that crashed into tree in Bull Valley Lake and McHenry County Scanner",
-   "image": null,
-   "date_published": "2026-11-27T23:12:53+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "Lake and McHenry County Scanner"
   }
  ]
 }
