@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 06:25:21 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 08:53:09 +0000</lastBuildDate>
 <item>
 <title>Bicyclist Pinned Under Truck After Northwest Side Crash, Pulled Out by SAFD</title>
 <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW5wVWVLY3VfTkZnNFdOcHRfaVAyRjJudG1JXzMtVHFLd25pQjZnMDFHaTBsSU12MlFWbmFhLVBsM28xM0t2aFh2VnlDRjg5M0tZUzc3djlISzd1VEo3TUdnOXhuTlJzU3JRc0U4MllIZEFveHM0NmM1d1JTVXhlaWx4Q0tCbmRKSXVZdjBtRlNpNFAzeVJOQWJJMDlONmFIdUhQNDAxWQ?oc=5</link>
@@ -30,6 +30,14 @@
 <description>[France] Major accident on Route 138 in Baie-Saint-Paul: use of extrication pliers. Media Photos Charlevoix (Source: Média Photos Charlevoix)</description>
 </item>
 <item>
+<title>﻿Serious accident on the B443: Fire brigade frees trapped driver</title>
+<link>https://www.haz.de/lokales/umland/laatzen/unfall-auf-b443-strasse-zwischen-pattensen-und-sehnde-voll-gesperrt-6FU5MZ2LJJAQJOK2RQGDU5DYMU.html</link>
+<guid isPermaLink="false">c3263342a30819cf</guid>
+<pubDate>Sun, 06 Dec 2026 23:51:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Nothing works on the B443 between Pattensen and Sehnde on Monday morning: The road is closed in both directions between Koldingen and the junction to Gleidingen. The police are on site and... (Source: HAZ – Hannoversche Allgemeine)</description>
+</item>
+<item>
 <title>Firefighters free person trapped under bus in Wellington&#x27;s Karori, using airbags</title>
 <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxORzRsNTdlVTdJLVRSUnVkQXdRSjZLNEw1cnN6WnZ2akZReEJXSjZEbDhfWEg2dG9SdGVqOG40M1VnbDZuT2ozN3poem44TEx4eXJZQ0k0N1BndFdEMG9OSjNEd0c3MXhFMjlGR1VWNXVjUU83UC1qcDJ3Qk5Kak9qY09FQVhERm85bzZTaG9rdVBGVGF4T2d2b2xRcW1Pc25FanZ6TE5XR1c3OFlVR3FQdi1ncnB1LU1NMDFUdG4yYUVWaHRfYWNiclJub24?oc=5</link>
 <guid isPermaLink="false">d256d6e25693dd71</guid>
@@ -44,6 +52,14 @@
 <pubDate>Sun, 06 Dec 2026 23:25:00 +0000</pubDate>
 <category>USA</category>
 <description>[USA] Car Left Barely Recognizable After Gaithersburg Crash Leaves Three Hurt, One Trapped (PHOTOS) DailyVoice.com (Source: DailyVoice.com)</description>
+</item>
+<item>
+<title>Serious accident early in the morning: Fire brigade frees trapped driver from VW Golf</title>
+<link>https://polizei.news/2026/12/07/schwerer-unfall-am-fruehen-morgen-feuerwehr-befreit-eingeklemmten-fahrer-aus-vw-golf/</link>
+<guid isPermaLink="false">132a10f2083e58ef</guid>
+<pubDate>Sun, 06 Dec 2026 23:12:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] (Pattensen-Koldingen, Lower Saxony). After the collision between two cars, the local fire departments in Koldingen, Reden and Pattensen were alerted on December 7th, 2026 at around 5:30 a.m. The report that a car was on the spot... (Source: polizei)</description>
 </item>
 <item>
 <title>Oceanside, CA – 1 Severely Injured in Car Crash on College Boulevard and Marron DrivePreliminary reports indicate that a woman was driving a Nissan…</title>
@@ -1276,6 +1292,16 @@
 <description>[Australia] Body-cam footage shows the moment two JSO officers stopped to free a trapped truck driver after a crash on I-95 News4JAX (Source: News4JAX)</description>
 </item>
 <item>
+<title>Serious accident with crushing; car stuck under truck</title>
+<link>https://112nieuws.net/2026/12/01/zwaar-ongeval-met-beknelling-auto-vast-onder-vrachtwagen/</link>
+<guid isPermaLink="false">efd0d9b40d2db84e</guid>
+<pubDate>Tue, 01 Dec 2026 01:06:00 +0000</pubDate>
+<category>Netherlands</category>
+<description>[Netherlands] The emergency services have been deployed en masse to a serious traffic accident on the Burgemeester Elsenweg in Naaldwijk. The accident happened around 9:05 am. (Source: 112 Nieuws Nederland)</description>
+<media:content url="https://112nieuws.net/wp-content/uploads/2026/12/TG_1796113592_6b0e84b828833-blurred-scaled.jpg" medium="image"/>
+<enclosure url="https://112nieuws.net/wp-content/uploads/2026/12/TG_1796113592_6b0e84b828833-blurred-scaled.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
 <title>Accident between a van and a truck in Cártama: one injured and three kilometers of traffic jams</title>
 <link>https://www.malagahoy.es/malaga/accidente-furgoneta-camion-cartama-retenciones-malaga_0_2008627865.html</link>
 <guid isPermaLink="false">7085e922406f3e97</guid>
@@ -1724,31 +1750,5 @@
 <pubDate>Fri, 27 Nov 2026 23:12:53 +0000</pubDate>
 <category>USA</category>
 <description>[USA] Elderly man airlifted with serious injuries after being trapped in work van that crashed into tree in Bull Valley Lake and McHenry County Scanner (Source: Lake and McHenry County Scanner)</description>
-</item>
-<item>
-<title>“There are accidents here every week”: father demands traffic lights after son gets stuck in wreckage on the Neva</title>
-<link>https://news.google.com/rss/articles/CBMiygFBVV95cUxPWFoxVVN6WUUtUHpJU1ZkVG9kS01aUFRITE5kX1ZiU1RST0Y0RDNLLUtWMzE2OS0xc2dfeU9IaXgtRndHR0p1OWdmRmdjbHJOYXEydHBEdmxsRVJXVGVMaUwxa2VQWDh0Z1FvbjF3RDN0YUdoV2dYSjBoblUtOW92eEVsNmFTYURYbWpibHhnUkYyRnhzWnA1aEtBdmdlbmEwaktxMTB4ZmV0amZ0aGFJV3llWDkyY0JqSzhGVDhITkhGdzZaMHlqOWJ3?oc=5</link>
-<guid isPermaLink="false">5871a18bb5f2dc62</guid>
-<pubDate>Fri, 27 Nov 2026 22:01:00 +0000</pubDate>
-<category>Brazil</category>
-<description>[Brazil] “There are accidents here every week”: father demands signage after son gets stuck in ironworks in Neva CGN (Source: CGN)</description>
-</item>
-<item>
-<title>Two people trapped after Middenmeer accident, driver unwell</title>
-<link>https://www.hartvannederland.nl/112/ongeluk/artikelen/noord-holland-middenmeer-twee-personen-bekneld-ongeval-bestuurder-onwel</link>
-<guid isPermaLink="false">a2c8b9ab89510c9b</guid>
-<pubDate>Fri, 27 Nov 2026 21:27:02 +0000</pubDate>
-<category>Netherlands</category>
-<description>[Netherlands] Accident in Middenmeer: ​​two people trapped after collision between van and car on N248. Driver unwell, seven occupants involved. Fire brigade frees victims. (Source: Hart van Nederland)</description>
-<media:content url="https://images.talpa.digital/fetch/w_1200,h_627,c_fill,q_auto,f_webp/https://images.ctfassets.net/mwdlh7x5m54h/36paFsnG90FfJYRSxh6rwJ/5418d5ab5a339e8fa7d09c2dc545f01b/poster-7mvbvo0836w.jpg" medium="image"/>
-<enclosure url="https://images.talpa.digital/fetch/w_1200,h_627,c_fill,q_auto,f_webp/https://images.ctfassets.net/mwdlh7x5m54h/36paFsnG90FfJYRSxh6rwJ/5418d5ab5a339e8fa7d09c2dc545f01b/poster-7mvbvo0836w.jpg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Berkeley Man Pinned Under Parked Car After San Pablo Avenue Crash, Rushed to Trauma Center</title>
-<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd2l6VUJxVllodV8zY2tyNXV2eklNT0ZVVmpYanZDY1VaZVRSRDFTRzZrbnJuVzJlWTl3dm95emRueGJHNkZORzk3WjVxLWpZQ1lfMl9FT3JFamhoMFhGUVoxeXZXaU94SjhpNWFlY0xWUW9ER2paNlVId1RuVXk0MjlhRG5pcUFuOEQ3ejhZb28xRHpuZnlsYXpTWXNhekxvS25FQlg1MDNEekQyYVd3V3V2bGFlSlVuajEw?oc=5</link>
-<guid isPermaLink="false">aa28e673b939c14a</guid>
-<pubDate>Fri, 27 Nov 2026 20:09:20 +0000</pubDate>
-<category>USA</category>
-<description>[USA] Berkeley Man Pinned Under Parked Car After San Pablo Avenue Crash, Rushed to Trauma Center Hoodline (Source: Hoodline)</description>
 </item>
 </channel></rss>
