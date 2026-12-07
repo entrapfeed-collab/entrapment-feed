@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "a8ef63c9f07473f1",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblBKdVE1eG5oWGlJTmRpX01ERjVLRnc5TXE4NHFwSzR5WmZydTlwQVVHT29SazdoQkt2c1diNEFPbThPY3dLX2Vta25mM1BmVmxoY09ETHpIZ2dfTU1rbzl5TjdnOTNEYjlkUkR5S0FoRjkzd0ExS3VsX2o1c0RtcUJWOG5kVGZrbjAwSmJndTF4QQ?oc=5",
+   "title": "Firefighters Cut Roof Off SUV To Rescue Trapped Occupant In Surprise",
+   "content_text": "Firefighters Cut Roof Off SUV To Rescue Trapped Occupant In Surprise onscene.tv",
+   "image": null,
+   "date_published": "2026-12-07T23:00:59+00:00",
+   "tags": [
+    "Ireland",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "onscene.tv"
+  },
+  {
    "id": "eb3e11cac1047159",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUVGdFJSV0FVYlBob2V0ZmxaMWl6V0didVJfcnVKYzI1NW50X2RtTHpEampNemlTVzdlMF81dTkxUVNLT2p1OHhiQWo0UDEtdXdaZU1QMURpUC1IMGMxNDh3d3p5b05SUDlzQ1VNRWhNRzVzcWRReGtvclR1VFZBVmlTbExOX004Tnc5aE1udDM?oc=5",
    "title": "Woman cut free from car and taken to hospital after M6 crash",
@@ -295,6 +309,19 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUFSOFUtbE42YVlEYkhHOG9mWmtzSTdwNE5uZU1kZ01OZUpPRW1XdW0waFpNbjdYckpYeGVBWTBWRzFsM3N2R2FjZ3RhVm5pWUI4TWJNUDdGV2YzTGk2STI3d2tZNkhZYTVEZ21NdjVCUzY5UG9pck5VdVVCUWQ2ZWM1Wll0R1lERnQ2cEJYdkE5SWpmcWo1YXgyRGc5dGxnM1oyTHpMVmc3Uk1Z?oc=5",
    "title": "Major accident on Route 138 in Baie-Saint-Paul: use of extrication pliers.",
    "content_text": "Major accident on Route 138 in Baie-Saint-Paul: use of extrication pliers. Media Photos Charlevoix",
+   "image": null,
+   "date_published": "2026-12-06T23:53:56+00:00",
+   "tags": [
+    "France",
+    "désincarcér"
+   ],
+   "_source": "Média Photos Charlevoix"
+  },
+  {
+   "id": "aa51a8c68785bf0a",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUFSOFUtbE42YVlEYkhHOG9mWmtzSTdwNE5uZU1kZ01OZUpPRW1XdW0waFpNbjdYckpYeGVBWTBWRzFsM3N2R2FjZ3RhVm5pWUI4TWJNUDdGV2YzTGk2STI3d2tZNkhZYTVEZ21NdjVCUzY5UG9pck5VdVVCUWQ2ZWM1Wll0R1lERnQ2cEJYdkE5SWpmcWo1YXgyRGc5dGxnM1oyTHpMVmc3Uk1Z?oc=5",
+   "title": "UPDATE - Large accident on Route 138 in Baie-Saint-Paul: use of extrication pliers.",
+   "content_text": "UPDATE - Large accident on Route 138 in Baie-Saint-Paul: use of extrication pliers. Media Photos Charlevoix",
    "image": null,
    "date_published": "2026-12-06T23:53:56+00:00",
    "tags": [
@@ -2708,34 +2735,6 @@
     "trapped"
    ],
    "_source": "Facebook"
-  },
-  {
-   "id": "60d4ab46adfc65ce",
-   "url": "https://noticiasciudadanas.com/atrapado-colision-dos-vehiculos-en-la-a-3/",
-   "title": "An injured person trapped after a collision between two vehicles on the A-3 as it passes through Ribarroja de Túria",
-   "content_text": "Members of the Valéncia Provincial Firefighters Consortium from the Chiva and Paterna parks intervened yesterday in the rescue...",
-   "image": null,
-   "date_published": "2026-11-29T03:49:00+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos"
-   ],
-   "_source": "Noticias Ciudadanas"
-  },
-  {
-   "id": "da0ae21dae780f83",
-   "url": "https://www.lokalplus.nrw/aus-der-region/schwerer-verkehrsunfall-mit-sieben-verletzten-auf-der-b-236-105629",
-   "title": "Serious traffic accident with seven injured on the B 236",
-   "content_text": "Plettenberg. The Plettenberg fire department was alerted to a serious traffic accident with people trapped on the B 236 in Plettenberg-Ohle on Saturday, November 28th, around 5:30 p.m. There were seven injured.",
-   "image": "https://media1.lokalplus.nrw/articles/2026/11/105629/49590-90524-a-1000747.webp",
-   "date_published": "2026-11-29T03:20:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "LokalPlus Nachrichten"
   }
  ]
 }
