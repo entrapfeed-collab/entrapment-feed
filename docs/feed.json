@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "65efc2a7393734fb",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUFSOFUtbE42YVlEYkhHOG9mWmtzSTdwNE5uZU1kZ01OZUpPRW1XdW0waFpNbjdYckpYeGVBWTBWRzFsM3N2R2FjZ3RhVm5pWUI4TWJNUDdGV2YzTGk2STI3d2tZNkhZYTVEZ21NdjVCUzY5UG9pck5VdVVCUWQ2ZWM1Wll0R1lERnQ2cEJYdkE5SWpmcWo1YXgyRGc5dGxnM1oyTHpMVmc3Uk1Z?oc=5",
+   "title": "Major accident on Route 138 in Baie-Saint-Paul: use of extrication pliers.",
+   "content_text": "Major accident on Route 138 in Baie-Saint-Paul: use of extrication pliers. Media Photos Charlevoix",
+   "image": null,
+   "date_published": "2026-12-06T23:53:56+00:00",
+   "tags": [
+    "France",
+    "désincarcér"
+   ],
+   "_source": "Média Photos Charlevoix"
+  },
+  {
    "id": "d256d6e25693dd71",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORzRsNTdlVTdJLVRSUnVkQXdRSjZLNEw1cnN6WnZ2akZReEJXSjZEbDhfWEg2dG9SdGVqOG40M1VnbDZuT2ozN3poem44TEx4eXJZQ0k0N1BndFdEMG9OSjNEd0c3MXhFMjlGR1VWNXVjUU83UC1qcDJ3Qk5Kak9qY09FQVhERm85bzZTaG9rdVBGVGF4T2d2b2xRcW1Pc25FanZ6TE5XR1c3OFlVR3FQdi1ncnB1LU1NMDFUdG4yYUVWaHRfYWNiclJub24?oc=5",
    "title": "Firefighters free person trapped under bus in Wellington's Karori, using airbags",
@@ -46,6 +59,19 @@
     "fire department"
    ],
    "_source": "Facebook"
+  },
+  {
+   "id": "f2879a9993b99c4b",
+   "url": "https://www.msn.com/en-us/news/other/car-crash-leaves-1-trapped-3-injured-in-gaithersburg/ar-AA2iZukL",
+   "title": "Car crash leaves 1 trapped, 3 injured in Gaithersburg",
+   "content_text": "Three people were injured after two cars crashed at an intersection in Montgomery County.",
+   "image": null,
+   "date_published": "2026-12-06T16:11:17+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "DC News Now on MSN"
   },
   {
    "id": "4285c5098d17772e",
@@ -2709,32 +2735,6 @@
     "feuerwehr"
    ],
    "_source": "Joyn"
-  },
-  {
-   "id": "50fe4778c2b04f4c",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUEyWUc1NmU4MzQ4MEo2OFFPUmFsekNwQ3dYNlV5dHc0cVdWX2JtV2puVTIyQTJSaFVJeXlMSjQ4ZmpkTXZhUlVrMjdwLVNrcGpJdGdkZHFULU9DM0V5dlFIMGxEdDJibUdzVWtZa1ZIdVNPR2YxbmRITzJmWTVHTThUaHgtTkQ0ZzdvODRxT2hNbkpTTUpiZkl0Z1pSYmw4bnR0T1BEYTNHVFY4NlZzdzd1SQ?oc=5",
-   "title": "Man pinned inside car in Cutler Bay crash that left car mangled",
-   "content_text": "Man pinned inside car in Cutler Bay crash that left car mangled WPLG Local 10",
-   "image": null,
-   "date_published": "2026-11-27T18:00:28+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "WPLG Local 10"
-  },
-  {
-   "id": "e89a9e7b18d9fdf3",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNXJQVlNEbDZtVnljRHNZbFdwal9peEIxb2R4Yk9vNzE3X1ZCcHRKN3A1U0dmbTVyeFVzTWhtNVgtdU5GS1kzN1k5WHduVUxCWmprejFDdWQyendXbVZIVkJWczNzNUF5Rm55UkRKMWEwTWxrVFpaU1dyTjNCSGVibVNaYWxxX25wZTcwT0E5SERBS2RKdV9tclJpN2NxeTJB?oc=5",
-   "title": "Cutler Bay crash leaves person pinned, car mangled",
-   "content_text": "Cutler Bay crash leaves person pinned, car mangled WPLG Local 10",
-   "image": null,
-   "date_published": "2026-11-27T17:58:35+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "WPLG Local 10"
   }
  ]
 }

@@ -1,5 +1,24 @@
 [
  {
+  "id": "65efc2a7393734fb",
+  "title": "Major accident on Route 138 in Baie-Saint-Paul: use of extrication pliers.",
+  "summary": "Major accident on Route 138 in Baie-Saint-Paul: use of extrication pliers. Media Photos Charlevoix",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUFSOFUtbE42YVlEYkhHOG9mWmtzSTdwNE5uZU1kZ01OZUpPRW1XdW0waFpNbjdYckpYeGVBWTBWRzFsM3N2R2FjZ3RhVm5pWUI4TWJNUDdGV2YzTGk2STI3d2tZNkhZYTVEZ21NdjVCUzY5UG9pck5VdVVCUWQ2ZWM1Wll0R1lERnQ2cEJYdkE5SWpmcWo1YXgyRGc5dGxnM1oyTHpMVmc3Uk1Z?oc=5",
+  "source": "Média Photos Charlevoix",
+  "region": "France",
+  "published": "2026-12-06T23:53:56+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "désincarcér"
+  ],
+  "first_seen": "2026-12-07T01:23:03.759626+00:00",
+  "lang": "fr",
+  "original_title": "Gros accident sur la route 138 à Baie-Saint-Paul : recours aux pinces de désincarcération.",
+  "original_summary": "Gros accident sur la route 138 à Baie-Saint-Paul : recours aux pinces de désincarcération. Média Photos Charlevoix",
+  "translated_from": "French"
+ },
+ {
   "id": "d256d6e25693dd71",
   "title": "Firefighters free person trapped under bus in Wellington's Karori, using airbags",
   "summary": "Firefighters free person trapped under bus in Wellington's Karori, using airbags RNZ",
@@ -48,6 +67,22 @@
    "fire department"
   ],
   "first_seen": "2026-12-06T21:55:51.768749+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "f2879a9993b99c4b",
+  "title": "Car crash leaves 1 trapped, 3 injured in Gaithersburg",
+  "summary": "Three people were injured after two cars crashed at an intersection in Montgomery County.",
+  "url": "https://www.msn.com/en-us/news/other/car-crash-leaves-1-trapped-3-injured-in-gaithersburg/ar-AA2iZukL",
+  "source": "DC News Now on MSN",
+  "region": "USA",
+  "published": "2026-12-06T16:11:17+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-07T01:22:46.095302+00:00",
   "lang": "en"
  },
  {
@@ -3678,37 +3713,5 @@
   "original_title": "Tödlicher Frontalcrash in Villingen-Schwenningen: Feuerwehr muss eingeklemmten Autofahrer befreien",
   "original_summary": "Tödlicher Frontalcrash in Villingen-Schwenningen: Feuerwehr muss eingeklemmten Autofahrer befreien Joyn",
   "translated_from": "German"
- },
- {
-  "id": "50fe4778c2b04f4c",
-  "title": "Man pinned inside car in Cutler Bay crash that left car mangled",
-  "summary": "Man pinned inside car in Cutler Bay crash that left car mangled WPLG Local 10",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUEyWUc1NmU4MzQ4MEo2OFFPUmFsekNwQ3dYNlV5dHc0cVdWX2JtV2puVTIyQTJSaFVJeXlMSjQ4ZmpkTXZhUlVrMjdwLVNrcGpJdGdkZHFULU9DM0V5dlFIMGxEdDJibUdzVWtZa1ZIdVNPR2YxbmRITzJmWTVHTThUaHgtTkQ0ZzdvODRxT2hNbkpTTUpiZkl0Z1pSYmw4bnR0T1BEYTNHVFY4NlZzdzd1SQ?oc=5",
-  "source": "WPLG Local 10",
-  "region": "USA",
-  "published": "2026-11-27T18:00:28+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-01T15:16:10.957661+00:00",
-  "lang": "en"
- },
- {
-  "id": "e89a9e7b18d9fdf3",
-  "title": "Cutler Bay crash leaves person pinned, car mangled",
-  "summary": "Cutler Bay crash leaves person pinned, car mangled WPLG Local 10",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNXJQVlNEbDZtVnljRHNZbFdwal9peEIxb2R4Yk9vNzE3X1ZCcHRKN3A1U0dmbTVyeFVzTWhtNVgtdU5GS1kzN1k5WHduVUxCWmprejFDdWQyendXbVZIVkJWczNzNUF5Rm55UkRKMWEwTWxrVFpaU1dyTjNCSGVibVNaYWxxX25wZTcwT0E5SERBS2RKdV9tclJpN2NxeTJB?oc=5",
-  "source": "WPLG Local 10",
-  "region": "USA",
-  "published": "2026-11-27T17:58:35+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-01T15:16:10.956054+00:00",
-  "lang": "en"
  }
 ]
