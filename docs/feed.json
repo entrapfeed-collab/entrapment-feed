@@ -90,6 +90,20 @@
    "_source": "Lovin Malta"
   },
   {
+   "id": "38509f9796587859",
+   "url": "https://www.msn.com/en-us/news/other/firefighters-cut-open-mclaren-600lt-to-free-trapped-owner/ar-AA2j6S3d",
+   "title": "Firefighters Cut Open McLaren 600LT to Free Trapped Owner",
+   "content_text": "A video is making the rounds online where a McLaren 600LT trapped someone inside the car, requiring emergency workers to destroy the car.",
+   "image": null,
+   "date_published": "2026-12-08T04:30:00+00:00",
+   "tags": [
+    "Ireland",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Autoblog on MSN"
+  },
+  {
    "id": "89bc051a5b5c2e11",
    "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-auf-a31-drei-lkw-krachen-am-stauende-ineinander-fahrer-eingeklemmt/ar-AA2j6k3i",
    "title": "Serious accident on the A31: Three trucks crash into each other at the end of the traffic jam",
@@ -249,6 +263,19 @@
     "bekneld"
    ],
    "_source": "Head Topics"
+  },
+  {
+   "id": "b685a8ad1d3da7c2",
+   "url": "https://www.pnp.de/lokales/landkreis-freyung-grafenau/schwerer-verkehrsunfall-in-saldenburg-fahrer-nach-medizinischem-problem-im-auto-eingeklemmt-22589960",
+   "title": "Serious accident in Saldenburg: Driver trapped in car after medical problem",
+   "content_text": "There was a serious traffic accident on Tuesday afternoon around 1 p.m. on Bayerwaldstrasse in Saldenburg (Freyung-G district...",
+   "image": "https://img.pnp.de/ezplatform/images/_aliases/detail_teaser_item_image_variation/7/2/8/7/459867827-3-ger-DE/c00741ec555c-29-146296325.jpg",
+   "date_published": "2026-12-07T17:13:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Pnp.de"
   },
   {
    "id": "516cfc470910f65b",
@@ -2706,33 +2733,6 @@
     "feuerwehr"
    ],
    "_source": "Frankfurter Rundschau on MSN"
-  },
-  {
-   "id": "1f125e54863a4c60",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qZzBQckRBTEtJcWRMQUVQVDRRVkFpOUxVMkUtVFpnaUN2MnhMMkxZSmRQdkVEVm92U00zR09Gek4tUmhuZ0p6aDVBMk15ZENfR3JEZ3BTRkdVanlTelNWRDBBVFNhbUp6TGlRaDZZTQ?oc=5",
-   "title": "Serious crash in Emmen: motorist trapped after colliding with two trees",
-   "content_text": "Serious crash in Emmen: motorist trapped after colliding with two trees 112 Drenthe",
-   "image": null,
-   "date_published": "2026-11-30T07:54:23+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "112 Drenthe"
-  },
-  {
-   "id": "c11c54fdba178a9d",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnhJQmpic0RnVHBLR0RGV2p3MlR0T1h3RnNrSGNLTVdXVHRDMnp2akdFZUthWG9vM1oydHBxNEtfampQcDFEcUpTVmtQOWhtc19DVkFrLUhlTUdsN1Z1ck8tdG96LTQ0Ym9yaHFkMnNHZHBCSURRMHpCNjV6a2pVM0FYbDZaaU9z?oc=5",
-   "title": "Person in hospital after being left trapped in vehicle following crash in Yorkshire",
-   "content_text": "Person in hospital after being left trapped in vehicle following crash in Yorkshire The York Press",
-   "image": null,
-   "date_published": "2026-11-30T07:45:34+00:00",
-   "tags": [
-    "UK",
-    "trapped"
-   ],
-   "_source": "The York Press"
   }
  ]
 }

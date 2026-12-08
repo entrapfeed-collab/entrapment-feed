@@ -117,6 +117,23 @@
   "lang": "en"
  },
  {
+  "id": "38509f9796587859",
+  "title": "Firefighters Cut Open McLaren 600LT to Free Trapped Owner",
+  "summary": "A video is making the rounds online where a McLaren 600LT trapped someone inside the car, requiring emergency workers to destroy the car.",
+  "url": "https://www.msn.com/en-us/news/other/firefighters-cut-open-mclaren-600lt-to-free-trapped-owner/ar-AA2j6S3d",
+  "source": "Autoblog on MSN",
+  "region": "Ireland",
+  "published": "2026-12-08T04:30:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-08T15:14:38.742655+00:00",
+  "lang": "en"
+ },
+ {
   "id": "89bc051a5b5c2e11",
   "title": "Serious accident on the A31: Three trucks crash into each other at the end of the traffic jam",
   "summary": "There was a serious accident on the A31 on Tuesday morning. Several trucks are involved. The motorway is closed in the direction of Meppen.",
@@ -333,6 +350,25 @@
   "original_title": "Beknelde persoon bevrijd na aanrijding bietenrooier met schuur in Lewedorp",
   "original_summary": "Beknelde persoon bevrijd na aanrijding bietenrooier met schuur in Lewedorp Head Topics",
   "translated_from": "Dutch"
+ },
+ {
+  "id": "b685a8ad1d3da7c2",
+  "title": "Serious accident in Saldenburg: Driver trapped in car after medical problem",
+  "summary": "There was a serious traffic accident on Tuesday afternoon around 1 p.m. on Bayerwaldstrasse in Saldenburg (Freyung-G district...",
+  "url": "https://www.pnp.de/lokales/landkreis-freyung-grafenau/schwerer-verkehrsunfall-in-saldenburg-fahrer-nach-medizinischem-problem-im-auto-eingeklemmt-22589960",
+  "source": "Pnp.de",
+  "region": "Germany",
+  "published": "2026-12-07T17:13:00+00:00",
+  "image": "https://img.pnp.de/ezplatform/images/_aliases/detail_teaser_item_image_variation/7/2/8/7/459867827-3-ger-DE/c00741ec555c-29-146296325.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-08T15:14:40.077109+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall in Saldenburg: Fahrer nach medizinischem Problem im Auto eingeklemmt",
+  "original_summary": "Zu einem schweren Verkehrsunfall ist es am Dienstagnachmittag gegen 13 Uhr auf der Bayerwaldstraße in Saldenburg (Landkreis Freyung-G ...",
+  "translated_from": "German"
  },
  {
   "id": "516cfc470910f65b",
@@ -3678,41 +3714,5 @@
   "original_title": "Schwerer Unfall im Frankfurter Ostend: Person von Straßenbahn erfasst und eingeklemmt",
   "original_summary": "Im Frankfurter Stadtteil Ostend ist am Montagmittag eine Person von einer Straßenbahn erfasst worden. Die Feuerwehr befreite das schwer verletzte Unfallopfer.",
   "translated_from": "German"
- },
- {
-  "id": "1f125e54863a4c60",
-  "title": "Serious crash in Emmen: motorist trapped after colliding with two trees",
-  "summary": "Serious crash in Emmen: motorist trapped after colliding with two trees 112 Drenthe",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qZzBQckRBTEtJcWRMQUVQVDRRVkFpOUxVMkUtVFpnaUN2MnhMMkxZSmRQdkVEVm92U00zR09Gek4tUmhuZ0p6aDVBMk15ZENfR3JEZ3BTRkdVanlTelNWRDBBVFNhbUp6TGlRaDZZTQ?oc=5",
-  "source": "112 Drenthe",
-  "region": "Netherlands",
-  "published": "2026-11-30T07:54:23+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-01T16:59:59.627184+00:00",
-  "lang": "nl",
-  "original_title": "Zware crash in Emmen: automobilist bekneld na botsing tegen twee bomen",
-  "original_summary": "Zware crash in Emmen: automobilist bekneld na botsing tegen twee bomen 112 Drenthe",
-  "translated_from": "Dutch"
- },
- {
-  "id": "c11c54fdba178a9d",
-  "title": "Person in hospital after being left trapped in vehicle following crash in Yorkshire",
-  "summary": "Person in hospital after being left trapped in vehicle following crash in Yorkshire The York Press",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnhJQmpic0RnVHBLR0RGV2p3MlR0T1h3RnNrSGNLTVdXVHRDMnp2akdFZUthWG9vM1oydHBxNEtfampQcDFEcUpTVmtQOWhtc19DVkFrLUhlTUdsN1Z1ck8tdG96LTQ0Ym9yaHFkMnNHZHBCSURRMHpCNjV6a2pVM0FYbDZaaU9z?oc=5",
-  "source": "The York Press",
-  "region": "UK",
-  "published": "2026-11-30T07:45:34+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-01T16:59:40.972814+00:00",
-  "lang": "en"
  }
 ]
