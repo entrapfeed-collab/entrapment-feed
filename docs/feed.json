@@ -90,6 +90,19 @@
    "_source": "Lovin Malta"
   },
   {
+   "id": "bffde6d97da41d5c",
+   "url": "https://www.yahoo.com/news/articles/jaws-life-used-free-two-152705485.html",
+   "title": "Jaws of Life used to free two people after crash on Maysville Pike",
+   "content_text": "A two-vehicle accident on Dec. 6 required two Zanesville residents be freed using the Jaws of Life. They were transported to Genesis Hospital.",
+   "image": "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "date_published": "2026-12-08T07:27:00+00:00",
+   "tags": [
+    "USA",
+    "jaws of life"
+   ],
+   "_source": "Yahoo News"
+  },
+  {
    "id": "38509f9796587859",
    "url": "https://www.msn.com/en-us/news/other/firefighters-cut-open-mclaren-600lt-to-free-trapped-owner/ar-AA2j6S3d",
    "title": "Firefighters Cut Open McLaren 600LT to Free Trapped Owner",
@@ -2718,21 +2731,6 @@
     "feuerwehr"
    ],
    "_source": "die neue welle"
-  },
-  {
-   "id": "a94a53d79a449658",
-   "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-im-frankfurter-ostend-person-von-stra%C3%9Fenbahn-erfasst-und-eingeklemmt/ar-AA2iyILL",
-   "title": "Serious accident in Frankfurt's Ostend: person hit by tram and trapped",
-   "content_text": "A person was hit by a tram in Frankfurt's Ostend district on Monday afternoon. The fire department freed the seriously injured accident victim.",
-   "image": null,
-   "date_published": "2026-11-30T08:43:56+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Frankfurter Rundschau on MSN"
   }
  ]
 }

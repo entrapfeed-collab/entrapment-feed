@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 15:15:01 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 16:18:42 +0000</lastBuildDate>
 <item>
 <title>Fire brigade frees trapped cyclist under car in Maassluis</title>
 <link>https://www.rodi.nl/maassluis/112-nieuws/124543/brandweer-bevrijdt-beknelde-fietser-onder-auto-in-maassluis</link>
@@ -54,6 +54,16 @@
 <description>[USA] The Civil Protection Department has shared photos of its emergency response to an early morning collision involving two cars in Kappara, which left three men injured. Firefighters from Fire Station 11 responded to the incident just before 4.00am this morning in Triq Mikiel Anton Vassalli. View this post on Instagram A post shared … Continued (Source: Lovin Malta)</description>
 <media:content url="https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-13-1024x536.jpg" medium="image"/>
 <enclosure url="https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-13-1024x536.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Jaws of Life used to free two people after crash on Maysville Pike</title>
+<link>https://www.yahoo.com/news/articles/jaws-life-used-free-two-152705485.html</link>
+<guid isPermaLink="false">bffde6d97da41d5c</guid>
+<pubDate>Tue, 08 Dec 2026 07:27:00 +0000</pubDate>
+<category>USA</category>
+<description>[USA] A two-vehicle accident on Dec. 6 required two Zanesville residents be freed using the Jaws of Life. They were transported to Genesis Hospital. (Source: Yahoo News)</description>
+<media:content url="https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png" medium="image"/>
+<enclosure url="https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Firefighters Cut Open McLaren 600LT to Free Trapped Owner</title>
@@ -1738,13 +1748,5 @@
 <pubDate>Mon, 30 Nov 2026 09:04:00 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Tram accident in Karlsruhe – fire brigade frees trapped person the new wave (Source: die neue welle)</description>
-</item>
-<item>
-<title>Serious accident in Frankfurt&#x27;s Ostend: person hit by tram and trapped</title>
-<link>https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-im-frankfurter-ostend-person-von-stra%C3%9Fenbahn-erfasst-und-eingeklemmt/ar-AA2iyILL</link>
-<guid isPermaLink="false">a94a53d79a449658</guid>
-<pubDate>Mon, 30 Nov 2026 08:43:56 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] A person was hit by a tram in Frankfurt&#x27;s Ostend district on Monday afternoon. The fire department freed the seriously injured accident victim. (Source: Frankfurter Rundschau on MSN)</description>
 </item>
 </channel></rss>
