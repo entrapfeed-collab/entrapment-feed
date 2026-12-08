@@ -160,6 +160,25 @@
   "translated_from": "Dutch"
  },
  {
+  "id": "516cfc470910f65b",
+  "title": "FW Alpen: Traffic accident on the A57",
+  "summary": "Alps - Operation keyword: H3 Report image: Person trapped Date: December 6th, 2026 Time: 1:31 p.m. Location: A57, ...",
+  "url": "https://www.nachrichten-heute.net/1802327-fw-alpen-verkehrsunfall-auf-der-a57.html",
+  "source": "nachrichten-heute.net",
+  "region": "Germany",
+  "published": "2026-12-07T16:00:00+00:00",
+  "image": "https://www.nachrichten-heute.net/wp-content/uploads/2026/12/fw-alpen-verkehrsunfall-auf-der-a57.jpeg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-08T09:18:19.143780+00:00",
+  "lang": "de",
+  "original_title": "FW Alpen: Verkehrsunfall auf der A57",
+  "original_summary": "Alpen – Einsatzstichwort: H3 Meldebild: Person eingeklemmt Datum: 06.12.2026 Uhrzeit: 13:31 Uhr Einsatzort: A57, ...",
+  "translated_from": "German"
+ },
+ {
   "id": "2888c3480b34fed7",
   "title": "Anneke's car got stuck in the ditch and had to be freed by the fire brigade. 'The 112 operator also said: 'You sound so down to earth'",
   "summary": "Anneke's car got stuck in the ditch and had to be freed by the fire brigade. 'The 112 operator also said: 'You sound so down to earth' Noordhollands Dagblad",
@@ -3686,25 +3705,5 @@
   ],
   "first_seen": "2026-12-01T19:59:52.833193+00:00",
   "lang": "en"
- },
- {
-  "id": "441336ba17ec5522",
-  "title": "Transporter wedged between KVB railway and tree: Fire brigade uses special rescue method",
-  "summary": "After an accident with a KVB train in Cologne, the fire department had to resort to a special rescue method to free a trapped driver.",
-  "url": "https://www.msn.com/de-de/nachrichten/other/transporter-zwischen-kvb-bahn-und-baum-eingekeilt-feuerwehr-greift-zu-besonderer-rettungsmethode/ar-AA2ivzTJ",
-  "source": "TAG24 on MSN",
-  "region": "Germany",
-  "published": "2026-11-29T12:44:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-01T15:16:22.939027+00:00",
-  "lang": "de",
-  "original_title": "Transporter zwischen KVB-Bahn und Baum eingekeilt: Feuerwehr greift zu besonderer Rettungsmethode",
-  "original_summary": "Nach einem Unfall mit einer KVB-Bahn in Köln musste die Feuerwehr auf eine besondere Rettungsmethode zurückgreifen, um einen eingeklemmten Fahrer zu befreien.",
-  "translated_from": "German"
  }
 ]
