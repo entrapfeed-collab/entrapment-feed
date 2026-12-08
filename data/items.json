@@ -501,6 +501,22 @@
   "translated_from": "German"
  },
  {
+  "id": "0fb8aa50813818b8",
+  "title": "Changé. Un automobiliste désincarcéré après une sortie de route",
+  "summary": "Changé. Un automobiliste désincarcéré après une sortie de route lecourrierdelamayenne.fr",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQclIwU0NWN25FY3RFRERBMkJ0UG9zVGJLS3VLZ0wyX0JMcE9WX1djX0JMRGdrQlktOHM2VjREYm5ITnM2NzBITWlERlA2S2paTVNIdElfbGVLNl9Qb0hHdk5DeVZaZHB0d3JWQWdMUzBVRU1uT3R4ZUxjb0xRcWpmUkNmdERWQkt1cURyQVJST2R2blhXSlhfdlQ0UXRBMzVPejVWVUJpY0RwTjhRR29mLWJNX3hwUQ?oc=5",
+  "source": "lecourrierdelamayenne.fr",
+  "region": "France",
+  "published": "2026-12-07T15:11:00+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "désincarcér",
+   "incarcéré"
+  ],
+  "first_seen": "2026-12-08T19:09:36.793041+00:00"
+ },
+ {
   "id": "dcd60a797310a1ef",
   "title": "Man pinned under SUV after driver crashes into gate in Northwest DC",
   "summary": "Man pinned under SUV after driver crashes into gate in Northwest DC WJLA",
@@ -618,7 +634,7 @@
   "region": "USA",
   "published": "2026-12-07T10:32:06+00:00",
   "image": "",
-  "score": 6,
+  "score": 9,
   "tags": [
    "trapped"
   ],
@@ -3688,23 +3704,6 @@
    "trapped"
   ],
   "first_seen": "2026-12-01T16:59:40.972360+00:00",
-  "lang": "en"
- },
- {
-  "id": "ea4f306f38739c87",
-  "title": "Firefighters person trapped in car following Moggerhanger crash",
-  "summary": "Firefighters person trapped in car following Moggerhanger crash Biggleswade Today",
-  "url": "https://www.msn.com/en-gb/news/other/firefighters-person-trapped-in-car-following-moggerhanger-crash/ar-AA2iy68C",
-  "source": "Biggleswade Today",
-  "region": "UK",
-  "published": "2026-11-30T14:18:00+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-04T23:00:41.235543+00:00",
   "lang": "en"
  }
 ]
