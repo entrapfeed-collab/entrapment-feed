@@ -178,6 +178,26 @@
   "lang": "en"
  },
  {
+  "id": "cf31787b052d8a0d",
+  "title": "Driver crashes into public bus: Fire brigade rescues trapped woman from wreckage",
+  "summary": "Driver crashes into public bus: Fire brigade rescues trapped woman from wreck NEWS5.de",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04Smw0dU8yNmxmTVFHM21NOEkzZndIWndoWnYxeEJKNXlyQ3pFbHZfU2N2TmNDSTg1aUVZbDhHWm1oZ05rYk9wazdmX25lWVFJSGg0?oc=5",
+  "source": "NEWS5.de",
+  "region": "Germany",
+  "published": "2026-12-07T15:27:52+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-08T04:15:28.357076+00:00",
+  "lang": "de",
+  "original_title": "Autofahrerin prallt in Linienbus: Feuerwehr rettet eingeklemmte Frau aus dem Wrack",
+  "original_summary": "Autofahrerin prallt in Linienbus: Feuerwehr rettet eingeklemmte Frau aus dem Wrack NEWS5.de",
+  "translated_from": "German"
+ },
+ {
   "id": "dcd60a797310a1ef",
   "title": "Man pinned under SUV after driver crashes into gate in Northwest DC",
   "summary": "Man pinned under SUV after driver crashes into gate in Northwest DC WJLA",
@@ -3685,25 +3705,5 @@
   "original_title": "Feuerwehr befreit Schwerverletzten nach Unfall auf A57",
   "original_summary": "Feuerwehr befreit Schwerverletzten nach Unfall auf A57 SuaraGarut.ID",
   "translated_from": "German"
- },
- {
-  "id": "d533f77f018ad8c6",
-  "title": "Serious accident near Toulouse: three people seriously injured, two victims extricated",
-  "summary": "Sunday November 29, 2026, a serious traffic accident occurred in Plaisance-du-Touch, near Toulouse. Four people were injured, two of them seriously.",
-  "url": "https://actu.fr/occitanie/plaisance-du-touch_31424/grave-accident-pres-de-toulouse-deux-personnes-grievement-blessees-des-operations-de-desincarceration-sont-en-cours_65115314.html",
-  "source": "Actu.fr",
-  "region": "France",
-  "published": "2026-11-29T09:07:00+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "désincarcér",
-   "incarcéré"
-  ],
-  "first_seen": "2026-12-01T15:16:27.257681+00:00",
-  "lang": "fr",
-  "original_title": "Grave accident près de Toulouse : trois personnes grièvement blessées, deux victimes désincarcérées",
-  "original_summary": "Dimanche 29 novembre 2026, un grave accident de la circulation s'est produit à Plaisance-du-Touch, près de Toulouse. Quatre personnes ont été blessées, dont deux grièvement.",
-  "translated_from": "French"
  }
 ]

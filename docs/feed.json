@@ -142,6 +142,20 @@
    "_source": "Hoodline"
   },
   {
+   "id": "cf31787b052d8a0d",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04Smw0dU8yNmxmTVFHM21NOEkzZndIWndoWnYxeEJKNXlyQ3pFbHZfU2N2TmNDSTg1aUVZbDhHWm1oZ05rYk9wazdmX25lWVFJSGg0?oc=5",
+   "title": "Driver crashes into public bus: Fire brigade rescues trapped woman from wreckage",
+   "content_text": "Driver crashes into public bus: Fire brigade rescues trapped woman from wreck NEWS5.de",
+   "image": null,
+   "date_published": "2026-12-07T15:27:52+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "NEWS5.de"
+  },
+  {
    "id": "dcd60a797310a1ef",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ21pcVJFTzdjZkZMeW5XMEY5b1lmRG9rTGZfUjd4Wnlva2VqRnBKYUhKWE54UDRmRnRyYUpOcTVmelQwZ1NNZUd3OUVDS0dZS3JMOWY2T3RBOWVjSjEtVDk3TTZaRHhkWWYwcjh2eHE0enFBaWNaTWU2UTAtanRDSnpuM2RPMjZ1U3Vuak1DVDdyV0NraXllMHBJUEhYanh3eGpOdC16RFk2Tl9saldkdy04Q3EtWF9iNnluQkw3X3ZvX0szcEhQMG50YXg4dWlBdWZYU29YcDBCcTU1dVI3SGNSYlRmZGY4RjVUaTdWZTZTWEQwekxKZlVPYnVYNzJhbE14dzR1blRKQQ?oc=5",
    "title": "Man pinned under SUV after driver crashes into gate in Northwest DC",
@@ -2722,20 +2736,6 @@
     "feuerwehr"
    ],
    "_source": "SuaraGarut.ID"
-  },
-  {
-   "id": "d533f77f018ad8c6",
-   "url": "https://actu.fr/occitanie/plaisance-du-touch_31424/grave-accident-pres-de-toulouse-deux-personnes-grievement-blessees-des-operations-de-desincarceration-sont-en-cours_65115314.html",
-   "title": "Serious accident near Toulouse: three people seriously injured, two victims extricated",
-   "content_text": "Sunday November 29, 2026, a serious traffic accident occurred in Plaisance-du-Touch, near Toulouse. Four people were injured, two of them seriously.",
-   "image": null,
-   "date_published": "2026-11-29T09:07:00+00:00",
-   "tags": [
-    "France",
-    "désincarcér",
-    "incarcéré"
-   ],
-   "_source": "Actu.fr"
   }
  ]
 }

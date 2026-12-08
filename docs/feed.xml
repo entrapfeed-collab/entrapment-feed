@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 03:06:17 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:15:43 +0000</lastBuildDate>
 <item>
 <title>Firefighters Cut Roof Off SUV To Rescue Trapped Occupant In Surprise</title>
 <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOblBKdVE1eG5oWGlJTmRpX01ERjVLRnc5TXE4NHFwSzR5WmZydTlwQVVHT29SazdoQkt2c1diNEFPbThPY3dLX2Vta25mM1BmVmxoY09ETHpIZ2dfTU1rbzl5TjdnOTNEYjlkUkR5S0FoRjkzd0ExS3VsX2o1c0RtcUJWOG5kVGZrbjAwSmJndTF4QQ?oc=5</link>
@@ -86,6 +86,14 @@
 <pubDate>Mon, 07 Dec 2026 15:30:28 +0000</pubDate>
 <category>USA</category>
 <description>[USA] Indianapolis Woman, 29, Dies After Car Pinned Under Semi on I-65 in Lebanon Hoodline (Source: Hoodline)</description>
+</item>
+<item>
+<title>Driver crashes into public bus: Fire brigade rescues trapped woman from wreckage</title>
+<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE04Smw0dU8yNmxmTVFHM21NOEkzZndIWndoWnYxeEJKNXlyQ3pFbHZfU2N2TmNDSTg1aUVZbDhHWm1oZ05rYk9wazdmX25lWVFJSGg0?oc=5</link>
+<guid isPermaLink="false">cf31787b052d8a0d</guid>
+<pubDate>Mon, 07 Dec 2026 15:27:52 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Driver crashes into public bus: Fire brigade rescues trapped woman from wreck NEWS5.de (Source: NEWS5.de)</description>
 </item>
 <item>
 <title>Man pinned under SUV after driver crashes into gate in Northwest DC</title>
@@ -1736,13 +1744,5 @@
 <pubDate>Sun, 29 Nov 2026 10:17:31 +0000</pubDate>
 <category>Austria</category>
 <description>[Austria] Fire brigade frees seriously injured person after accident on A57 SuaraGarut.ID (Source: SuaraGarut.ID)</description>
-</item>
-<item>
-<title>Serious accident near Toulouse: three people seriously injured, two victims extricated</title>
-<link>https://actu.fr/occitanie/plaisance-du-touch_31424/grave-accident-pres-de-toulouse-deux-personnes-grievement-blessees-des-operations-de-desincarceration-sont-en-cours_65115314.html</link>
-<guid isPermaLink="false">d533f77f018ad8c6</guid>
-<pubDate>Sun, 29 Nov 2026 09:07:00 +0000</pubDate>
-<category>France</category>
-<description>[France] Sunday November 29, 2026, a serious traffic accident occurred in Plaisance-du-Touch, near Toulouse. Four people were injured, two of them seriously. (Source: Actu.fr)</description>
 </item>
 </channel></rss>
