@@ -6,6 +6,21 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "83b03bcd92fe70f0",
+   "url": "https://www.rodi.nl/maassluis/112-nieuws/124543/brandweer-bevrijdt-beknelde-fietser-onder-auto-in-maassluis",
+   "title": "Fire brigade frees trapped cyclist under car in Maassluis",
+   "content_text": "Fire brigade frees trapped cyclist under car in Maassluis www.rodi.nl",
+   "image": null,
+   "date_published": "2026-12-08T11:50:31+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld",
+    "brandweer"
+   ],
+   "_source": "www.rodi.nl"
+  },
+  {
    "id": "e2b6be965c1c7635",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWt4YjlGQWd6Yk5wYWtxTlpkaU9LOEktbm9OejhVdG1rZFBIaEM1TXFZdU1QOFZneHlVS05GREU1anZOQjVQeTJJNnQ4amxVdGVDTjdRNmtzSlV5TVkzdWlveXRkWGNBczdobXNHTHVyTi1aOFlKRS1NTUhKM090WDI0cWo5WGFEazF1S1RZTVZvaXNWVnFtbmlPc3REYnJmVi1zZlVfSTQ3alk5ekpqakZQTkRRZGhKSTE3aWgxUHZOWFhCSXpLZ19hSU51c0VQblFv?oc=5",
    "title": "Teenager who was driving a car dies after getting stuck in the wreckage in an accident with a trailer on BR-282 in SC",
@@ -73,6 +88,20 @@
     "trapped"
    ],
    "_source": "Lovin Malta"
+  },
+  {
+   "id": "00bfb7068a82789b",
+   "url": "https://www.leinetal24.de/lokales/gronau/feuerwehr-und-polizei-in-gronau-im-einsatz-eingeklemmte-person-nach-verkehrsunfall-94628534.html",
+   "title": "Person trapped after a traffic accident",
+   "content_text": "The volunteer fire departments from Gronau and Banteln were alerted today, Tuesday, December 8th, at 9:09 a.m., together with the police and emergency services, to a traffic accident with a person trapped at the intersection of DÃ¶tzumer Strasse/Rhedener Landstrasse in Gronau.",
+   "image": "https://www.leinetal24.de/asset/auf-der-kreuzung-doetzumer-strasse-rhedener-landstrasse-in-gronau-ist-am-dienstagmorgen-ein-auto-mit-einem-lastkraftwagen-kollidiert-ag1ehbe5hkepdnui1sw0obt.webp",
+   "date_published": "2026-12-08T03:04:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "leinetal24"
   },
   {
    "id": "a8ef63c9f07473f1",
@@ -2707,33 +2736,6 @@
     "feuerwehr"
    ],
    "_source": "Süddeutsche.de"
-  },
-  {
-   "id": "8e2ff54601a2db3b",
-   "url": "https://www.clickorlando.com/news/local/2026/11/30/driver-extricated-after-crash-closes-ocala-intersection/",
-   "title": "Driver extricated after crash closes Ocala intersection",
-   "content_text": "Crews responded to the intersection of North Pine Avenue and NW 10th Street just after 7 a.m. on Monday, where they found a Jeep with significant front-end damage, and power lines and traffic signals scattered across the intersection and over the vehicle.",
-   "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/H3RY77TMVVD4VAFDOTUUXYES5U.png?api_key=clickorlando_488cff2bcc157b2e",
-   "date_published": "2026-11-30T03:59:00+00:00",
-   "tags": [
-    "Canada",
-    "extricate",
-    "extricated"
-   ],
-   "_source": "WKMG"
-  },
-  {
-   "id": "087fb8bb1b3445d4",
-   "url": "https://www.notizie.it/de/Tragödie-in-Italien:-Auto-verkeilt-sich-in-Leitplanke;-50-Jähriger-stirbt-eingeklemmt/",
-   "title": "Tragedy in Italy: Car gets wedged in guardrail, 50-year-old man dies trapped",
-   "content_text": "Fatal accident on the Romea motorway near Ravenna: Eduardo Vecchiettini, a resident of Lugo, died with his family. The cause of the accident is currently being determined.",
-   "image": null,
-   "date_published": "2026-11-30T01:49:00+00:00",
-   "tags": [
-    "Italy",
-    "eingeklemmt"
-   ],
-   "_source": "Notizie.it"
   }
  ]
 }
