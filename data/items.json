@@ -192,6 +192,25 @@
   "lang": "en"
  },
  {
+  "id": "ad2916d97c4888be",
+  "title": "Accident A31 near Emsbüren: Three trucks at the end of the traffic jam, driver trapped",
+  "summary": "Accident on the A31 near Emsbüren: Three trucks collide at the end of the traffic jam, two drivers are trapped. The motorway towards Emden was closed for hours.",
+  "url": "https://regionalupdate.de/2026/12/08/unfall-a31-bei-emsbueren-drei-lkw-am-stauende-fahrer-eingeklemmt/",
+  "source": "Regionalupdate.de",
+  "region": "Germany",
+  "published": "2026-12-08T07:00:00+00:00",
+  "image": "https://regionalupdate.de/wp-content/uploads/2025/09/Logo.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-08T23:07:56.708421+00:00",
+  "lang": "de",
+  "original_title": "Unfall A31 bei Emsbüren: Drei Lkw am Stauende, Fahrer eingeklemmt",
+  "original_summary": "Unfall auf der A31 bei Emsbüren: Drei Lkw kollidieren am Stauende, zwei Fahrer eingeklemmt. Die Autobahn Richtung Emden war stundenlang gesperrt.",
+  "translated_from": "German"
+ },
+ {
   "id": "38509f9796587859",
   "title": "Firefighters Cut Open McLaren 600LT to Free Trapped Owner",
   "summary": "A video is making the rounds online where a McLaren 600LT trapped someone inside the car, requiring emergency workers to destroy the car.",
@@ -3694,24 +3713,5 @@
   "original_title": "Inzittende raakt bekneld na botsing tussen twee auto’s",
   "original_summary": "Inzittende raakt bekneld na botsing tussen twee auto’s 112 Nederland",
   "translated_from": "Dutch"
- },
- {
-  "id": "2482982597f33a8a",
-  "title": "A woman was trapped in the car after an accident",
-  "summary": "A woman was trapped in the car after an accident DORMAGO",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkpNMklRQ2xnRU5YM3NFbGZzUTNyN0c1aHg1Q0VQNjZ4YzNIaUF5UElGZzJrZzN4Ny1LMUVNbEhBLUI2WjZqN1QxY0ZoalZzeEg1RXNDaWM5TjYwRl9wV0ZTYWxyQVpSWklwbThwUUtfbjI5QlpFSXQxQlFLRFRDYTRuWnpOUkdscUZaNWtBdVNTSklreVl0bkt3MWVpc3Q1MUE5SXRLN1VCbjJITnNSdGpaMS0?oc=5",
-  "source": "DORMAGO",
-  "region": "Germany",
-  "published": "2026-11-30T16:24:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-01T15:16:25.312352+00:00",
-  "lang": "de",
-  "original_title": "Eine Frau war nach Unfall im Pkw eingeklemmt",
-  "original_summary": "Eine Frau war nach Unfall im Pkw eingeklemmt DORMAGO",
-  "translated_from": "German"
  }
 ]

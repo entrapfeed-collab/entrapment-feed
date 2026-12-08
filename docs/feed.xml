@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 22:03:59 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 23:08:08 +0000</lastBuildDate>
 <item>
 <title>Serious accident in Emsbüren-Hesselte: Two people trapped in the car</title>
 <link>https://news.google.com/rss/articles/CBMizgFBVV95cUxPY0lid1VxSXVfX3lPaXl6RzhRUGxsVk1oTDBrSF81dzBnWkJKY1dXb3NOQUhNVmMyVFpHSWhmSFl6SHNnQ2RyWVd6eTNOZzhlYk4xQnQydkFQWkJMV3VvUjN6R1NabHJPUTI4TDdCTjMtTnNjd1BRYkU0MzFScVJ2TG9DV3ZWN3hEWm5ESl9BWGg4aExjMnBtZm9UN0FaNHRYblhLUWpnTFZ5YnNXa3VTUzd6Z0hvcWtJVHFrY3VDSmk5YnpfaGhzZmVwY21nZw?oc=5</link>
@@ -90,6 +90,16 @@
 <description>[USA] A two-vehicle accident on Dec. 6 required two Zanesville residents be freed using the Jaws of Life. They were transported to Genesis Hospital. (Source: Yahoo News)</description>
 <media:content url="https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png" medium="image"/>
 <enclosure url="https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Accident A31 near Emsbüren: Three trucks at the end of the traffic jam, driver trapped</title>
+<link>https://regionalupdate.de/2026/12/08/unfall-a31-bei-emsbueren-drei-lkw-am-stauende-fahrer-eingeklemmt/</link>
+<guid isPermaLink="false">ad2916d97c4888be</guid>
+<pubDate>Tue, 08 Dec 2026 07:00:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Accident on the A31 near Emsbüren: Three trucks collide at the end of the traffic jam, two drivers are trapped. The motorway towards Emden was closed for hours. (Source: Regionalupdate.de)</description>
+<media:content url="https://regionalupdate.de/wp-content/uploads/2025/09/Logo.jpg" medium="image"/>
+<enclosure url="https://regionalupdate.de/wp-content/uploads/2025/09/Logo.jpg" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Firefighters Cut Open McLaren 600LT to Free Trapped Owner</title>
@@ -1740,13 +1750,5 @@
 <pubDate>Mon, 30 Nov 2026 16:52:18 +0000</pubDate>
 <category>Netherlands</category>
 <description>[Netherlands] Passenger becomes trapped after collision between two cars 112 Netherlands (Source: 112 Nederland)</description>
-</item>
-<item>
-<title>A woman was trapped in the car after an accident</title>
-<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkpNMklRQ2xnRU5YM3NFbGZzUTNyN0c1aHg1Q0VQNjZ4YzNIaUF5UElGZzJrZzN4Ny1LMUVNbEhBLUI2WjZqN1QxY0ZoalZzeEg1RXNDaWM5TjYwRl9wV0ZTYWxyQVpSWklwbThwUUtfbjI5QlpFSXQxQlFLRFRDYTRuWnpOUkdscUZaNWtBdVNTSklreVl0bkt3MWVpc3Q1MUE5SXRLN1VCbjJITnNSdGpaMS0?oc=5</link>
-<guid isPermaLink="false">2482982597f33a8a</guid>
-<pubDate>Mon, 30 Nov 2026 16:24:00 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] A woman was trapped in the car after an accident DORMAGO (Source: DORMAGO)</description>
 </item>
 </channel></rss>
