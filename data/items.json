@@ -17,6 +17,25 @@
   "lang": "en"
  },
  {
+  "id": "721b38784846bc47",
+  "title": "Police News the Alps, December 8th, 2026: Traffic accident on the A57",
+  "summary": "As we understand it, the operational keyword is H3. According to the current status, one person is trapped. If I'm not mistaken, December 6th, 2026 is the correct date. If I'm not mistaken, it's...",
+  "url": "https://www.msn.com/de-de/nachrichten/other/polizei-news-die-alpen-081226-verkehrsunfall-auf-der-a57/ar-AA2j5ora",
+  "source": "news.de on MSN",
+  "region": "Germany",
+  "published": "2026-12-07T21:46:02+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-08T07:28:08.947606+00:00",
+  "lang": "de",
+  "original_title": "Polizei-News die Alpen, 08.12.26: Verkehrsunfall auf der A57",
+  "original_summary": "Nach unserem Verständnis lautet das Einsatzstichwort H3. Nach aktuellem Stand ist eine Person eingeklemmt. Wenn ich mich nicht irre, ist der 06.12.2026 das korrekte Datum. Wenn ich mich nicht irre, is ...",
+  "translated_from": "German"
+ },
+ {
   "id": "eb3e11cac1047159",
   "title": "Woman cut free from car and taken to hospital after M6 crash",
   "summary": "Woman cut free from car and taken to hospital after M6 crash Oldham Times",
@@ -1791,6 +1810,25 @@
   "original_title": "Tödlicher Unfall auf der B2 in Franken: 30-Jährige wird in Autowrack eingeklemmt und stirbt im Krankenhaus",
   "original_summary": "Ellingen - Am Freitag ist eine Frau bei einem Unfall im Landkreis Weißenburg-Gunzenhausen in ihrem Fahrzeug eingeklemmt worden. Sie wurde in ein Krankenhaus gebracht, wo sie wenige Stunden später verstarb.",
   "translated_from": "German"
+ },
+ {
+  "id": "5d5aaccd00708af6",
+  "title": "Violent collision between two cars, one person remains stuck in the passenger compartment: two injured",
+  "summary": "Accident between two cars in Nervesa della Battaglia, two injured. A person was removed from the cockpit by firefighters.",
+  "url": "https://www.nordest24.it/nervesa-della-battaglia-incidente-via-granze-due-auto-feriti",
+  "source": "Nordest24",
+  "region": "Italy",
+  "published": "2026-12-03T17:55:00+00:00",
+  "image": "https://cdn9.webmaster360.it/2026/12/covers/nce4W4Ij7266wjqqe09jmppFUuy74UelJeh6LDLg.png",
+  "score": 6,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-08T07:28:15.990317+00:00",
+  "lang": "it",
+  "original_title": "Violento scontro tra due auto, una persona rimane incastrata nell’abitacolo: due feriti",
+  "original_summary": "Incidente tra due auto a Nervesa della Battaglia, due feriti. Una persona estratta dall’abitacolo dai vigili del fuoco.",
+  "translated_from": "Italian"
  },
  {
   "id": "9139fac22f2e8215",
@@ -3667,43 +3705,6 @@
   "lang": "de",
   "original_title": "Transporter zwischen KVB-Bahn und Baum eingekeilt: Feuerwehr greift zu besonderer Rettungsmethode",
   "original_summary": "Nach einem Unfall mit einer KVB-Bahn in Köln musste die Feuerwehr auf eine besondere Rettungsmethode zurückgreifen, um einen eingeklemmten Fahrer zu befreien.",
-  "translated_from": "German"
- },
- {
-  "id": "13d69ebe60e6a7c9",
-  "title": "Maury County Fire Department Posts About Vehicle Extrication",
-  "summary": "Crews cut a path through the woods and pried a door off to rescue a trapped driver near Columbia.",
-  "url": "https://hoodline.com/2026/11/maury-county-fire-department-posts-about-vehicle-extrication/",
-  "source": "Hoodline",
-  "region": "USA",
-  "published": "2026-11-29T12:22:00+00:00",
-  "image": "https://img.hoodline.com/2026/11/maury-county-fire-department-posts-about-vehicle-extrication.webp",
-  "score": 7,
-  "tags": [
-   "extrication",
-   "fire department"
-  ],
-  "first_seen": "2026-12-01T15:16:10.209784+00:00",
-  "lang": "en"
- },
- {
-  "id": "ca04a3c0eca4a587",
-  "title": "Fire brigade frees seriously injured person after accident on A57",
-  "summary": "Fire brigade frees seriously injured person after accident on A57 SuaraGarut.ID",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tZC1oWV9ja040dDZzR1BWN042VU5KYnpDbHlPUkFxVUNQTUoxVXZFR2JkVGdyX1g0MTdsY09uRFRTeTNJMld4T2dpQ0F3cEZFZ3NzNU9hZnduSzZoRHQ0Sw?oc=5",
-  "source": "SuaraGarut.ID",
-  "region": "Austria",
-  "published": "2026-11-29T10:17:31+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-01T15:16:23.794496+00:00",
-  "lang": "de",
-  "original_title": "Feuerwehr befreit Schwerverletzten nach Unfall auf A57",
-  "original_summary": "Feuerwehr befreit Schwerverletzten nach Unfall auf A57 SuaraGarut.ID",
   "translated_from": "German"
  }
 ]

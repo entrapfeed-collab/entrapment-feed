@@ -20,6 +20,19 @@
    "_source": "onscene.tv"
   },
   {
+   "id": "721b38784846bc47",
+   "url": "https://www.msn.com/de-de/nachrichten/other/polizei-news-die-alpen-081226-verkehrsunfall-auf-der-a57/ar-AA2j5ora",
+   "title": "Police News the Alps, December 8th, 2026: Traffic accident on the A57",
+   "content_text": "As we understand it, the operational keyword is H3. According to the current status, one person is trapped. If I'm not mistaken, December 6th, 2026 is the correct date. If I'm not mistaken, it's...",
+   "image": null,
+   "date_published": "2026-12-07T21:46:02+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "news.de on MSN"
+  },
+  {
    "id": "eb3e11cac1047159",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUVGdFJSV0FVYlBob2V0ZmxaMWl6V0didVJfcnVKYzI1NW50X2RtTHpEampNemlTVzdlMF81dTkxUVNLT2p1OHhiQWo0UDEtdXdaZU1QMURpUC1IMGMxNDh3d3p5b05SUDlzQ1VNRWhNRzVzcWRReGtvclR1VFZBVmlTbExOX004Tnc5aE1udDM?oc=5",
    "title": "Woman cut free from car and taken to hospital after M6 crash",
@@ -1326,6 +1339,19 @@
     "eingeklemmt"
    ],
    "_source": "nordbayern.de"
+  },
+  {
+   "id": "5d5aaccd00708af6",
+   "url": "https://www.nordest24.it/nervesa-della-battaglia-incidente-via-granze-due-auto-feriti",
+   "title": "Violent collision between two cars, one person remains stuck in the passenger compartment: two injured",
+   "content_text": "Accident between two cars in Nervesa della Battaglia, two injured. A person was removed from the cockpit by firefighters.",
+   "image": "https://cdn9.webmaster360.it/2026/12/covers/nce4W4Ij7266wjqqe09jmppFUuy74UelJeh6LDLg.png",
+   "date_published": "2026-12-03T17:55:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Nordest24"
   },
   {
    "id": "9139fac22f2e8215",
@@ -2708,34 +2734,6 @@
     "feuerwehr"
    ],
    "_source": "TAG24 on MSN"
-  },
-  {
-   "id": "13d69ebe60e6a7c9",
-   "url": "https://hoodline.com/2026/11/maury-county-fire-department-posts-about-vehicle-extrication/",
-   "title": "Maury County Fire Department Posts About Vehicle Extrication",
-   "content_text": "Crews cut a path through the woods and pried a door off to rescue a trapped driver near Columbia.",
-   "image": "https://img.hoodline.com/2026/11/maury-county-fire-department-posts-about-vehicle-extrication.webp",
-   "date_published": "2026-11-29T12:22:00+00:00",
-   "tags": [
-    "USA",
-    "extrication",
-    "fire department"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "ca04a3c0eca4a587",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tZC1oWV9ja040dDZzR1BWN042VU5KYnpDbHlPUkFxVUNQTUoxVXZFR2JkVGdyX1g0MTdsY09uRFRTeTNJMld4T2dpQ0F3cEZFZ3NzNU9hZnduSzZoRHQ0Sw?oc=5",
-   "title": "Fire brigade frees seriously injured person after accident on A57",
-   "content_text": "Fire brigade frees seriously injured person after accident on A57 SuaraGarut.ID",
-   "image": null,
-   "date_published": "2026-11-29T10:17:31+00:00",
-   "tags": [
-    "Austria",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "SuaraGarut.ID"
   }
  ]
 }
