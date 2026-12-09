@@ -1,5 +1,24 @@
 [
  {
+  "id": "2c451179dfbb468c",
+  "title": "Driver is trapped in wreckage after car overturns on BR-101, in Laranjeiras",
+  "summary": "A man was trapped in the wreckage after the car he was in overturned on the BR-101, near the main entrance to Laranjeiras, on Tuesday morning...",
+  "url": "https://a8se.com/noticias/sergipe/2026/12/09/247525-motorista-fica-preso-as-ferragens-apos-carro-capotar-na-br-101-em-laranjeiras",
+  "source": "A8 Sergipe",
+  "region": "Brazil",
+  "published": "2026-12-09T17:19:38+00:00",
+  "image": "https://img.dhost.cloud/0MyXlBAxnm9wtLHdbwCVcK7877c=/1200x630/smart/https://cdn.a8se.com/images/4adb8/43cba2e7d4e1961dedc07baf1c6aba4b708.jpeg",
+  "score": 6,
+  "tags": [
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-09T17:40:07.914927+00:00",
+  "lang": "pt",
+  "original_title": "Motorista fica preso às ferragens após carro capotar na BR-101, em Laranjeiras",
+  "original_summary": "Um homem ficou preso às ferragens após o carro em que estava capotar na BR-101, nas proximidades da entrada principal de Laranjeiras, na manhã desta terça-feira...",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "bf85a4a6d235d579",
   "title": "Truck loaded with gas cylinder crashes into heavy vehicle in Morro dos Cavalos and driver is trapped in the wreckage",
   "summary": "Truck loaded with gas cylinder crashes into heavy vehicle in Morro dos Cavalos and driver is trapped in the wreckage Click Xaxim",
@@ -150,6 +169,26 @@
   "translated_from": "Italian"
  },
  {
+  "id": "da4376d81efe788f",
+  "title": "Another serious accident in the region: Fire brigade frees driver from van",
+  "summary": "Another serious accident occurred in the Zollernalb district on Wednesday: a van crashed on the district road between Schörzingen and Weilen u.d.R. against a tree.",
+  "url": "https://www.msn.com/de-ch/nachrichten/other/erneut-schwerer-unfall-in-der-region-feuerwehr-befreit-fahrer-aus-transporter/ar-AA2jct3n",
+  "source": "Schwäbische Zeitung on MSN",
+  "region": "Germany",
+  "published": "2026-12-09T09:10:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-09T17:39:58.403714+00:00",
+  "lang": "de",
+  "original_title": "Erneut schwerer Unfall in der Region: Feuerwehr befreit Fahrer aus Transporter",
+  "original_summary": "Erneut ist es am Mittwoch zu einem schweren Unfall im Zollernalbkreis gekommen: Ein Transporter krachte auf der Kreisstraße zwischen Schörzingen und Weilen u.d.R. gegen einen Baum.",
+  "translated_from": "German"
+ },
+ {
   "id": "af201603b79a4c26",
   "title": "Road rescue: 13 firefighters trained in extrication interventions",
   "summary": "Road rescue: 13 firefighters trained in extrication interventions Vosges Info",
@@ -170,6 +209,27 @@
   "translated_from": "French"
  },
  {
+  "id": "f4c13d5237dfc00a",
+  "title": "Couffouleux. Accident on the A68: a woman in cardio-respiratory arrest after several rollovers",
+  "summary": "A violent accident occurred this Wednesday, December 9, around 5:30 p.m., on the A68 motorway, near Couffouleux, between Albi and Toulouse. Two people were extricated by firefighters. A woman, in cardio-respiratory arrest, was declared dead despite resuscitation attempts.",
+  "url": "https://www.letarnlibre.com/actualite-15973-couffouleux-accident-sur-l-a68-une-femme-decede-apres-plusieurs-tonneaux",
+  "source": "letarnlibre.com",
+  "region": "France",
+  "published": "2026-12-09T08:57:00+00:00",
+  "image": "https://medias.letarnlibre.com/photos/1200/15973-l-accident-a-eu-lieu-sur-l-autoroute-a68-vers-17h30?v=1796837235",
+  "score": 13,
+  "tags": [
+   "désincarcér",
+   "incarcéré",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-09T17:40:02.698143+00:00",
+  "lang": "fr",
+  "original_title": "Couffouleux. Accident sur l'A68 : une femme en arrêt cardio-respiratoire après plusieurs tonneaux",
+  "original_summary": "Un violent accident s'est produit ce mercredi 9 décembre, vers 17h30, sur l'autoroute A68, à hauteur de Couffouleux, entre Albi et Toulouse. Deux personnes ont été désincarcérées par les pompiers. Une femme, en arrêt cardio-respiratoire, a été déclarée décédée malgré les tentatives de réanimation.",
+  "translated_from": "French"
+ },
+ {
   "id": "1f0abb26ca1cc896",
   "title": "OCCUPANT EXTRICATED FROM MOTOR VEHICLE COLLISION IN MCCULLY",
   "summary": "OCCUPANT EXTRICATED FROM MOTOR VEHICLE COLLISION IN MCCULLY Honolulu Fire Department (.gov)",
@@ -185,6 +245,22 @@
    "fire department"
   ],
   "first_seen": "2026-12-09T09:59:45.067511+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "903675f5e85e6d74",
+  "title": "1 rescued from vehicle after Montgomery County crash on southbound I-270",
+  "summary": "A person was rescued after a crash involving entrapment on southbound Interstate 270 in Montgomery County early Wednesday morning.",
+  "url": "https://www.msn.com/en-us/news/other/1-rescued-from-vehicle-after-montgomery-county-crash-on-southbound-i-270/ar-AA2jc6hX",
+  "source": "WJLA on MSN",
+  "region": "Canada",
+  "published": "2026-12-09T05:23:04+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "entrapment"
+  ],
+  "first_seen": "2026-12-09T17:39:53.935410+00:00",
   "lang": "en"
  },
  {
@@ -1062,6 +1138,22 @@
    "pinned"
   ],
   "first_seen": "2026-12-07T13:29:26.549121+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "01254f41b4c6aa24",
+  "title": "Two occupants freed from vehicle in New Salem rollover crash",
+  "summary": "Two occupants freed from vehicle in New Salem rollover crash WWLP",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX3phMy1uT1d1MjdGM2drWENIUXY2czY5eHBJT1dzcV9uWU4yTFdBSFU4MlRQaE5pXzYyY2Y1WDdwQTZPRG0teDNvenNlRVBUZGFmWnJ4Z0JVV2tGNl9lcUxhekRtdE5ZbVBLT2h3U3habG5MY2lhS3lSSHp2c2ZYTExQTkEyUUNxWkItN09Od21rZUV4bkpvRzJLTGMwTkJaV3lLdE5MY1JpNjdkczhKdHpTUVrSAboBQVVfeXFMT2ZwU3BZSWlIcU9naTc3N0Nld2xEYlR3bzBCekhWb2VwQXo2Vk1IQ3dyblpmVWlvNm1jZkdLLWR2RS1vN0FmVVMwM1I5UF84a25BSk5mc2laNXYyeV9rWTRiaXl3ZkdlaGVaVkpxREdGQ0FZREk0VWJTZlViaEpYeERQenpOWXBBOEJXc1JKTHJFbWl2QUpXUjM4bkw5V2pjcDRfZ3N0QXpfN1czRjVNRW4tWTJ6cUt2NG5B?oc=5",
+  "source": "WWLP",
+  "region": "Australia",
+  "published": "2026-12-07T11:15:29+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "freed from"
+  ],
+  "first_seen": "2026-12-09T17:39:51.925765+00:00",
   "lang": "en"
  },
  {
@@ -3641,95 +3733,5 @@
   "original_title": "Unfall auf B44 bei Bürstadt: Fahrer im Auto eingeklemmt",
   "original_summary": "Unfall auf B44 bei Bürstadt: Fahrer im Auto eingeklemmt Hit Radio FFH",
   "translated_from": "German"
- },
- {
-  "id": "e179544cf1ffe801",
-  "title": "VIDEO: Driver Freed From SUV After Sunrise Highway Crash In Bay Shore: FD",
-  "summary": "VIDEO: Driver Freed From SUV After Sunrise Highway Crash In Bay Shore: FD Patch",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlBCd0ZJNTBZTVhxV25rWWszMlI3RjJXN0E2ZlJSNzJpMXN5dVNBeHFYZUFEUFlMdE1JeVNCQm41MHA5MEhDNzYyUU9Vb2VVSTFnajJkaF9YR2RaUGkxUVUwck5Ucy1CdlhtTkpUZ3M4RzlXblJkZmJmSGg3X2lMYjRPYldHODZSRjVTU1dmYUd5OENBZlFjZ3hieUhHWVBk0gG8AUFVX3lxTE5hS185RHg2VWliWkZtLTVRWEVxUTdEOC1GaHIxWHN1VVpRYVRfTDl2VjVjbjNlclh1bElPR3E4aWZjYVZCcmRQdlhQbG1ybVpxVmhiQndWbmRiVFVvUEpsQWs2WGp2Qm9iYnJwNlAwWXZuWlNEY2ZSLXl1RGRhOU80djdFZFpHUFBEblo5b3pTSlUxZGZvSGZ1anVsQW9oUkxnUGY1Y3dCakd1WjdaQ0ZMSTlvM1dWY3RaMnM1?oc=5",
-  "source": "Patch",
-  "region": "USA",
-  "published": "2026-12-01T21:54:31+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "freed from"
-  ],
-  "first_seen": "2026-12-01T22:49:50.571968+00:00",
-  "lang": "en"
- },
- {
-  "id": "744803bbc9886af0",
-  "title": "FW-GL: Traffic accident on the A4",
-  "summary": "Bergisch Gladbach - The fire and rescue control center of the Rheinisch-Bergisches Kreis was informed by the police this Wednesday morning around 5:50 a.m. of a traffic accident on the...",
-  "url": "https://www.ad-hoc-news.de/polizeimeldungen/fw-gl-verkehrsunfall-auf-der-a4-feuerwehr-befreit-zwei-personen-aus-verunfalltem-pkw/70579334",
-  "source": "FW-GL: Verkehrsunfall auf der A4 - Feuerwehr befreit zwei Personen aus verunfalltem Pkw",
-  "region": "Germany",
-  "published": "2026-12-01T21:50:00+00:00",
-  "image": "https://mdb.ad-hoc-news.de/bild/bild-2865569_1200_675.webp",
-  "score": 9,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-02T14:18:59.534716+00:00",
-  "lang": "de",
-  "original_title": "FW-GL: Verkehrsunfall auf der A4",
-  "original_summary": "Bergisch Gladbach - Die Feuer- und Rettungsleitstelle des Rheinisch-Bergischen Kreises wurde am heutigen Mittwochmorgen gegen 5:50 Uhr durch die Polizei über einen Verkehrsunfall auf der ...",
-  "translated_from": "German"
- },
- {
-  "id": "025bd6c8c6b83ab5",
-  "title": "Person trapped in a traffic accident – ​​three calls for the fire department",
-  "summary": "Person trapped in a traffic accident – ​​three missions for the LokalKlick fire department",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVZqT2dIRFRUVVd6U1Nqcm5MUENONUgycUF2cDV6U042WERralVrdGVuTncxTEhTYnZQZGc3bktYcGlVUDJRZEtnTk5HVm1xMmx6bS04S3VIdVZNQUFQVmJHMW1CSzFLR0M1YjM3aWFtX0xHa3FlVFBrUXZFU0RaeDR3WHV4VFR2OGdoUWRfM1NLaHdyLUliLWFoY2hBRWVwMGNaUnNyRWxtZw?oc=5",
-  "source": "LokalKlick",
-  "region": "Germany",
-  "published": "2026-12-01T21:12:31+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-01T22:50:03.563330+00:00",
-  "lang": "de",
-  "original_title": "Person bei Verkehrsunfall eingeklemmt – Drei Einsätze für die Feuerwehr",
-  "original_summary": "Person bei Verkehrsunfall eingeklemmt – Drei Einsätze für die Feuerwehr LokalKlick",
-  "translated_from": "German"
- },
- {
-  "id": "f32a213b3d6cb7ea",
-  "title": "Firefighters free trapped senior after rollover crash in Little Havana",
-  "summary": "Firefighters free trapped senior after rollover crash in Little Havana WPLG Local 10",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTlqWTdKaFRqaERSWnZvUENxbGtRb3FJRm94a0N0TEpyV3dHWW9Ec0M1Q0JjcFlNSW51ZnJmck9lX2E1M1NhbHZWVDZ0LWNyRVZCd0VXRmp1NFBieGNqeGV0WG4tR19pa3NLSklWSWc4ZW1rRVRRVFE0dEUwdzByZlY3S28yXy1UdEVMQzZMbEhxV2lVSy13c2JRdlN3bVJPYm5YbUlBZVJGMjB2NU5sOTd2Yjhxb0Jz?oc=5",
-  "source": "WPLG Local 10",
-  "region": "USA",
-  "published": "2026-12-01T20:00:12+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-01T20:20:02.108816+00:00",
-  "lang": "en"
- },
- {
-  "id": "5a00eb38bee340a6",
-  "title": "Trapped Driver Rescued With Jaws Of Life After Bay Shore Highway Crash: FD",
-  "summary": "Trapped Driver Rescued With Jaws Of Life After Bay Shore Highway Crash: FD DailyVoice.com",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdXYtYS14aThDaGl3LWdoM19lZlRmbnJVb2pHS1NuLXlVOThJU0NmZUtCeFh5UmpNQ3Y2VHdHR1ZNSl9RemE1TW5DS3B6WkFnTlpIYkdaUG1iT24yVEZZWU1sMTlWSHZnZzdsUXBLWlNkREZyY0JIcGtsNUpibU5XMG9idllGemtzVy1KNVZB?oc=5",
-  "source": "DailyVoice.com",
-  "region": "USA",
-  "published": "2026-12-01T19:25:28+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "jaws of life",
-   "trapped"
-  ],
-  "first_seen": "2026-12-01T19:36:23.481989+00:00",
-  "lang": "en"
  }
 ]
