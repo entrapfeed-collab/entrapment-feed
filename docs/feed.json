@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "cd416ec03701445c",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc25BUUpiWXc2bGpGbXRONTNGdDdoNXZDT1ZlcTdTZmFidWZJdmtBNTRENFJBTFgyLWdkZnQ1TE43RXJGc2dlYi1uWDB0bnMzVGVwR0R4V1VUelJIX2JtV21udXZMUDMzOHdmUndRSlUxWGcwb2pGY051RXk5VVZhVzU4LXJ4SUdDX0RENm9lWmV1di1UYUNR?oc=5",
+   "title": "SES Crews Free Driver Trapped in Two-Car Crash",
+   "content_text": "SES Crews Free Driver Trapped in Two-Car Crash The Southern Wire",
+   "image": null,
+   "date_published": "2026-12-09T00:25:00+00:00",
+   "tags": [
+    "Australia",
+    "trapped"
+   ],
+   "_source": "The Southern Wire"
+  },
+  {
    "id": "d915609120738bd9",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY0lid1VxSXVfX3lPaXl6RzhRUGxsVk1oTDBrSF81dzBnWkJKY1dXb3NOQUhNVmMyVFpHSWhmSFl6SHNnQ2RyWVd6eTNOZzhlYk4xQnQydkFQWkJMV3VvUjN6R1NabHJPUTI4TDdCTjMtTnNjd1BRYkU0MzFScVJ2TG9DV3ZWN3hEWm5ESl9BWGg4aExjMnBtZm9UN0FaNHRYblhLUWpnTFZ5YnNXa3VTUzd6Z0hvcWtJVHFrY3VDSmk5YnpfaGhzZmVwY21nZw?oc=5",
    "title": "Serious accident in Emsbüren-Hesselte: Two people trapped in the car",
@@ -1408,6 +1421,19 @@
    "_source": "t-online"
   },
   {
+   "id": "3abe683ac039f571",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0plNXZSczhuX3lDSmNiOG1NWUJPSUJHRnVfQ0Mxbl9GNHlERzZpZEpHZ2RfV1lZeGU5VEwtYThqeUFCLTBlNzR6Zjcta3FqcnlLa1A2LVYtQlNGcmVUMENuTHZZanR5dGRGakVMckIyc3J3TC1NYk5tS3NSNjJwV1hMWklwT2NjeHlneG5IQWUzV0YtcWc?oc=5",
+   "title": "Accident with entrapment on the A15 near Hardinxveld-Giessendam",
+   "content_text": "Accident with entrapment on the A15 near Hardinxveld-Giessendam DrechtstedenVandaag",
+   "image": null,
+   "date_published": "2026-12-04T08:00:00+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel"
+   ],
+   "_source": "DrechtstedenVandaag"
+  },
+  {
    "id": "4d1d2a0054f5919b",
    "url": "https://noticiasciudadanas.com/atrapados-furgoneta-accidente-trafico/",
    "title": "Two injured after being trapped in a van in a traffic accident in Ribarroja de Túria",
@@ -2702,33 +2728,6 @@
     "atrapad"
    ],
    "_source": "Málaga Hoy"
-  },
-  {
-   "id": "2772694c14639408",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTFoSUhRUk5oYld3NU5FZncwaWVOZkxkeTJXeHZTYWxZSVBFYnFmTldZYktrNlRXNFg1WWZIR083T1cwVGFLVFE0dUplTmM3LWlNalZMZldIb2JJbUxiY0V1SzA4WVRWd1pYT2VLWkxTQzVVdzJIMmNtWFN3bEJPckVla2c2OUt0bTIyamRITlJGcnRwNlFubXZ4ZjNLTEtrbTNkUA?oc=5",
-   "title": "Several trapped when a car overturns in a spectacular accident in Valencia",
-   "content_text": "Several trapped when a car overturns in a spectacular accident in Valencia elperiodic.com",
-   "image": null,
-   "date_published": "2026-11-30T17:36:45+00:00",
-   "tags": [
-    "Spain",
-    "atrapad"
-   ],
-   "_source": "elperiodic.com"
-  },
-  {
-   "id": "93b1d2c511d34812",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejExaTYwVDM3ekt5Uy00Z0xiRWdFXzJqV0I2bHlNenlvQmRBc0hrcjhMRk9ZVFBsQ21LRmJEYzQ0a1BQQ1hudjlvaUl0M0FLRFVhMVktRFB0WFV5ajBSZVZSd0paZ1F4aDI0Y3Z3dzkzN2FUTEV1Y3YxUlNkUmFoQTBzY1JpdUhHdlBjeWI2R3VMTHc?oc=5",
-   "title": "Passenger is trapped after collision between two cars",
-   "content_text": "Passenger becomes trapped after collision between two cars 112 Netherlands",
-   "image": null,
-   "date_published": "2026-11-30T16:52:18+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "112 Nederland"
   }
  ]
 }
