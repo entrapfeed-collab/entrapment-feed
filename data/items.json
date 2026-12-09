@@ -16,6 +16,23 @@
   "lang": "en"
  },
  {
+  "id": "a9d287d6901d648e",
+  "title": "Extrication needed in accident with injuries in Evansville",
+  "summary": "EVANSVILLE, Ind. (WEHT) — An accident with injuries in Evansville trapped at least one person in their vehicle. Officials with Evansville Dispatch say they got a call about a crash at 7:27 p.m. on ...",
+  "url": "https://www.msn.com/en-us/news/other/extrication-needed-in-accident-with-injuries-in-evansville/ar-AA2j9C07",
+  "source": "WEHT Evansville on MSN",
+  "region": "USA",
+  "published": "2026-12-08T17:53:15+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "extrication",
+   "trapped"
+  ],
+  "first_seen": "2026-12-09T05:43:06.964229+00:00",
+  "lang": "en"
+ },
+ {
   "id": "d915609120738bd9",
   "title": "Serious accident in Emsbüren-Hesselte: Two people trapped in the car",
   "summary": "Serious accident in Emsbüren-Hesselte: Two people trapped in car noz.de",
@@ -3687,24 +3704,5 @@
   ],
   "first_seen": "2026-12-01T15:16:16.657309+00:00",
   "lang": "en"
- },
- {
-  "id": "efd0d9b40d2db84e",
-  "title": "Serious accident with crushing; car stuck under truck",
-  "summary": "The emergency services have been deployed en masse to a serious traffic accident on the Burgemeester Elsenweg in Naaldwijk. The accident happened around 9:05 am.",
-  "url": "https://112nieuws.net/2026/12/01/zwaar-ongeval-met-beknelling-auto-vast-onder-vrachtwagen/",
-  "source": "112 Nieuws Nederland",
-  "region": "Netherlands",
-  "published": "2026-12-01T01:06:00+00:00",
-  "image": "https://112nieuws.net/wp-content/uploads/2026/12/TG_1796113592_6b0e84b828833-blurred-scaled.jpg",
-  "score": 7,
-  "tags": [
-   "beknel"
-  ],
-  "first_seen": "2026-12-07T08:52:52.762587+00:00",
-  "lang": "nl",
-  "original_title": "Zwaar ongeval met beknelling; auto vast onder vrachtwagen",
-  "original_summary": "De hulpdiensten zijn massaal uitgerukt voor een ernstig verkeersongeval aan de Burgemeester Elsenweg in Naaldwijk. Het ongeval gebeurde rond 09:05 uur.",
-  "translated_from": "Dutch"
  }
 ]
