@@ -3111,6 +3111,26 @@
   "translated_from": "German"
  },
  {
+  "id": "744803bbc9886af0",
+  "title": "FW-GL: Traffic accident on the A4",
+  "summary": "The fire and rescue control center of the Rheinisch-Bergisches Kreis was informed by the police this Wednesday morning around 5:50 a.m. of a traffic accident on the federal highway 4 in the direction of ...",
+  "url": "https://www.nachrichten-heute.net/1798697-fw-gl-verkehrsunfall-auf-der-a4-feuerwehr-befreit-zwei-personen-aus-verunfalltem-pkw.html",
+  "source": "nachrichten-heute",
+  "region": "Austria",
+  "published": "2026-12-03T04:30:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-09T20:30:26.083952+00:00",
+  "lang": "de",
+  "original_title": "FW-GL: Verkehrsunfall auf der A4",
+  "original_summary": "Die Feuer- und Rettungsleitstelle des Rheinisch-Bergischen Kreises wurde am heutigen Mittwochmorgen gegen 5:50 Uhr durch die Polizei über einen Verkehrsunfall auf der Bundesautobahn 4 in Fahrtrichtung ...",
+  "translated_from": "German"
+ },
+ {
   "id": "4287286de933aed5",
   "title": "Crash with truck",
   "summary": "Serious accident in Aspach: A 91-year-old driver was trapped in the wreckage of a car after a crash with a truck and was freed by the fire department. Dramatic scenes on Thursday in the Braunau district: A 9...",
@@ -3714,24 +3734,5 @@
   "original_title": "Incidente a Gorizia, tre auto coinvolte: una si ribalta",
   "original_summary": "Scontro all’incrocio tra via Manzoni e via Pitteri poco dopo le 8.30. I Vigili del fuoco estraggono un automobilista rimasto incastrato nell’abitacolo ...",
   "translated_from": "Italian"
- },
- {
-  "id": "f6d317895deb7378",
-  "title": "Accident on B44 near Bürstadt: driver trapped in the car",
-  "summary": "Accident on B44 near Bürstadt: Driver trapped in car Hit Radio FFH",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0pfLVk2a2R2RUhKTFpaMnNNajRHMUsxVmxPTnluV2U1OWsxcjV1cm0tMjZmVlZZRXB2bUQ3VmhSRFc4NWo2T0YwV0Q2NGdpSlprT2Myb2NEa18tVmVQcDNfS1VoaUlJRUN6c0t0YUI4QzlzUlFENjFxVExSUk5QYnlFd1NQdXltYUdRY2hSWlphQzFQTVZMTncydHJDVXI3OVUzYW04and6STVWejVzYllKemFOa1U?oc=5",
-  "source": "Hit Radio FFH",
-  "region": "Germany",
-  "published": "2026-12-01T21:54:37+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-02T03:29:05.764834+00:00",
-  "lang": "de",
-  "original_title": "Unfall auf B44 bei Bürstadt: Fahrer im Auto eingeklemmt",
-  "original_summary": "Unfall auf B44 bei Bürstadt: Fahrer im Auto eingeklemmt Hit Radio FFH",
-  "translated_from": "German"
  }
 ]
