@@ -1,5 +1,24 @@
 [
  {
+  "id": "8c6eedb253fc7bff",
+  "title": "No people trapped: A vehicle was lying on its roof on the southern motorway",
+  "summary": "No people trapped: A vehicle was lying on its roof on the southern motorway MeinBezirk.at",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3F5emRpMW1ZQUU0ck85V1NuSllNb1k5S3YtMnNVYi1XWHFsTUFmU254R2pOdlZGbkJsNnNTbUVhaDVjejgwc1lhdjgweGVQVnhPU0VHUkRRczJOMDBfV1E5SDk1YlZvQldvNnYxYWwtLVJQVkNXUU5oanBwLWVCYlozdTU2TDE3cTZWX2NFOXRad0Vod2JUci03T01oSlotRC1OQkk3cTM?oc=5",
+  "source": "MeinBezirk.at",
+  "region": "Austria",
+  "published": "2026-12-09T22:13:14+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-09T22:21:05.519885+00:00",
+  "lang": "de",
+  "original_title": "Keine Personen eingeklemmt: Auf der Südautobahn lag ein Fahrzeug auf dem Dach",
+  "original_summary": "Keine Personen eingeklemmt: Auf der Südautobahn lag ein Fahrzeug auf dem Dach MeinBezirk.at",
+  "translated_from": "German"
+ },
+ {
   "id": "2c451179dfbb468c",
   "title": "Driver is trapped in wreckage after car overturns on BR-101, in Laranjeiras",
   "summary": "A man was trapped in the wreckage after the car he was in overturned on the BR-101, near the main entrance to Laranjeiras, on Tuesday morning...",
@@ -1230,6 +1249,26 @@
   "original_title": "COLISÃO ENTRE DUAS CARRETAS - Colisão entre carretas na BR-364 tira vida de motorista que ficou preso às ferragens",
   "original_summary": "COLISÃO ENTRE DUAS CARRETAS - Colisão entre carretas na BR-364 tira vida de motorista que ficou preso às ferragens Diário da Serra",
   "translated_from": "Portuguese"
+ },
+ {
+  "id": "9ccd3c2689923a6c",
+  "title": "The little dog Ringo stuck in a drainage ditch, saved by the firefighters",
+  "summary": "The little dog Ringo stuck in a drainage ditch, saved by the firefighters Il Resto del Carlino",
+  "url": "https://www.msn.com/it-it/lifestyle/other/il-cagnolino-ringo-incastrato-in-un-canale-di-scolo-salvato-dai-vigili-del-fuoco/ar-AA2j1rNY",
+  "source": "Il Resto del Carlino",
+  "region": "Italy",
+  "published": "2026-12-07T08:47:31+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-09T22:21:13.551905+00:00",
+  "lang": "it",
+  "original_title": "Il cagnolino Ringo incastrato in un canale di scolo, salvato dai vigili del fuoco",
+  "original_summary": "Il cagnolino Ringo incastrato in un canale di scolo, salvato dai vigili del fuoco Il Resto del Carlino",
+  "translated_from": "Italian"
  },
  {
   "id": "dcec9447d3b25dfe",
@@ -3694,45 +3733,5 @@
   ],
   "first_seen": "2026-12-02T03:28:54.515448+00:00",
   "lang": "en"
- },
- {
-  "id": "3333d177cf6dfb75",
-  "title": "Accident between three cars in Gorizia, one overturns: driver pulled out of the wreckage",
-  "summary": "Accident in Gorizia between via Manzoni and via Pitteri: three cars involved, one overturns. The firefighters extract the driver.",
-  "url": "https://www.friulioggi.it/cronaca/incidente-gorizia-tre-auto-ribaltata/",
-  "source": "Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli",
-  "region": "Italy",
-  "published": "2026-12-02T00:30:00+00:00",
-  "image": "https://www.friulioggi.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-10.42.53.jpeg?v=1796204901",
-  "score": 9,
-  "tags": [
-   "estratt",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-02T11:22:25.460534+00:00",
-  "lang": "it",
-  "original_title": "Incidente tra tre auto a Gorizia, una si ribalta: conducente estratto dalle lamiere",
-  "original_summary": "Incidente a Gorizia tra via Manzoni e via Pitteri: tre auto coinvolte, una si ribalta. I Vigili del fuoco estraggono il conducente.",
-  "translated_from": "Italian"
- },
- {
-  "id": "596c2d53888f7d9e",
-  "title": "Accident in Gorizia, three cars involved: one overturns",
-  "summary": "Collision at the intersection of via Manzoni and via Pitteri shortly after 8.30. Firefighters extract a motorist stuck in the passenger compartment...",
-  "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/incidente-a-gorizia-tre-auto-coinvolte-una-si-ribalta-887e8d2e-e0f6-4409-ab46-d3d5484c9745.html",
-  "source": "RaiNews",
-  "region": "Italy",
-  "published": "2026-12-02T00:30:00+00:00",
-  "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/02/1796224729584_inci_go.PNG",
-  "score": 9,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-02T19:08:23.651725+00:00",
-  "lang": "it",
-  "original_title": "Incidente a Gorizia, tre auto coinvolte: una si ribalta",
-  "original_summary": "Scontro all’incrocio tra via Manzoni e via Pitteri poco dopo le 8.30. I Vigili del fuoco estraggono un automobilista rimasto incastrato nell’abitacolo ...",
-  "translated_from": "Italian"
  }
 ]

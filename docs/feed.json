@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "8c6eedb253fc7bff",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3F5emRpMW1ZQUU0ck85V1NuSllNb1k5S3YtMnNVYi1XWHFsTUFmU254R2pOdlZGbkJsNnNTbUVhaDVjejgwc1lhdjgweGVQVnhPU0VHUkRRczJOMDBfV1E5SDk1YlZvQldvNnYxYWwtLVJQVkNXUU5oanBwLWVCYlozdTU2TDE3cTZWX2NFOXRad0Vod2JUci03T01oSlotRC1OQkk3cTM?oc=5",
+   "title": "No people trapped: A vehicle was lying on its roof on the southern motorway",
+   "content_text": "No people trapped: A vehicle was lying on its roof on the southern motorway MeinBezirk.at",
+   "image": null,
+   "date_published": "2026-12-09T22:13:14+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt"
+   ],
+   "_source": "MeinBezirk.at"
+  },
+  {
    "id": "2c451179dfbb468c",
    "url": "https://a8se.com/noticias/sergipe/2026/12/09/247525-motorista-fica-preso-as-ferragens-apos-carro-capotar-na-br-101-em-laranjeiras",
    "title": "Driver is trapped in wreckage after car overturns on BR-101, in Laranjeiras",
@@ -909,6 +922,20 @@
     "preso às ferragens"
    ],
    "_source": "Diário da Serra"
+  },
+  {
+   "id": "9ccd3c2689923a6c",
+   "url": "https://www.msn.com/it-it/lifestyle/other/il-cagnolino-ringo-incastrato-in-un-canale-di-scolo-salvato-dai-vigili-del-fuoco/ar-AA2j1rNY",
+   "title": "The little dog Ringo stuck in a drainage ditch, saved by the firefighters",
+   "content_text": "The little dog Ringo stuck in a drainage ditch, saved by the firefighters Il Resto del Carlino",
+   "image": null,
+   "date_published": "2026-12-07T08:47:31+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Il Resto del Carlino"
   },
   {
    "id": "dcec9447d3b25dfe",
@@ -2710,34 +2737,6 @@
     "pinned"
    ],
    "_source": "WPEC"
-  },
-  {
-   "id": "3333d177cf6dfb75",
-   "url": "https://www.friulioggi.it/cronaca/incidente-gorizia-tre-auto-ribaltata/",
-   "title": "Accident between three cars in Gorizia, one overturns: driver pulled out of the wreckage",
-   "content_text": "Accident in Gorizia between via Manzoni and via Pitteri: three cars involved, one overturns. The firefighters extract the driver.",
-   "image": "https://www.friulioggi.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-10.42.53.jpeg?v=1796204901",
-   "date_published": "2026-12-02T00:30:00+00:00",
-   "tags": [
-    "Italy",
-    "estratt",
-    "vigili del fuoco"
-   ],
-   "_source": "Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli"
-  },
-  {
-   "id": "596c2d53888f7d9e",
-   "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/incidente-a-gorizia-tre-auto-coinvolte-una-si-ribalta-887e8d2e-e0f6-4409-ab46-d3d5484c9745.html",
-   "title": "Accident in Gorizia, three cars involved: one overturns",
-   "content_text": "Collision at the intersection of via Manzoni and via Pitteri shortly after 8.30. Firefighters extract a motorist stuck in the passenger compartment...",
-   "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/02/1796224729584_inci_go.PNG",
-   "date_published": "2026-12-02T00:30:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "RaiNews"
   }
  ]
 }
