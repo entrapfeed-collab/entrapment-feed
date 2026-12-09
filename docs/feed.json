@@ -6,6 +6,35 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "af201603b79a4c26",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDdvQlhIejlGRzlHMmpMa1MtZE9MT2tCRlNSeC1GQkpoRWVEd19KOFRjTEp6TURoT2NKaEVrMnE0Z1pLRHVKQWRCN2tUWVRfd0xfMFNVNzF6UHRiZzhDZ29hQlJqdk5kWkI0WXVSV2FPUUxiODVGd2ZZNE9jQVZ0Mm44VVozZklKamdwUXcxakFlNU80WkpocU8zMi1nWWhKZm9UMEc2cHd6Ty1ITkxxcWFYdmxZYW9uaktMZnFfWQ?oc=5",
+   "title": "Road rescue: 13 firefighters trained in extrication interventions",
+   "content_text": "Road rescue: 13 firefighters trained in extrication interventions Vosges Info",
+   "image": null,
+   "date_published": "2026-12-09T09:03:07+00:00",
+   "tags": [
+    "France",
+    "désincarcér",
+    "pompiers"
+   ],
+   "_source": "Vosges Info"
+  },
+  {
+   "id": "1f0abb26ca1cc896",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazdvV3BKRzFmRG5mZ215SzQwY0RwVlE5eWlmWmZRVVdGaWhYMzZ5c1NzZG5HMmpqbXM2RHpmdmo3ZmNNd0NVTFZhcERRaW81d2NrZElmVkpEZkZxOU0xTmhYNC16N2JYYXlfUi1XRXgwZGlXUjd5Ujc4RG1nbDdYQW5ybGZ4LWVQS29EbE5DTE91R2VOd0RIUlZ1NFhYdw?oc=5",
+   "title": "OCCUPANT EXTRICATED FROM MOTOR VEHICLE COLLISION IN MCCULLY",
+   "content_text": "OCCUPANT EXTRICATED FROM MOTOR VEHICLE COLLISION IN MCCULLY Honolulu Fire Department (.gov)",
+   "image": null,
+   "date_published": "2026-12-09T06:42:20+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "extricated",
+    "fire department"
+   ],
+   "_source": "Honolulu Fire Department (.gov)"
+  },
+  {
    "id": "cd416ec03701445c",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc25BUUpiWXc2bGpGbXRONTNGdDdoNXZDT1ZlcTdTZmFidWZJdmtBNTRENFJBTFgyLWdkZnQ1TE43RXJGc2dlYi1uWDB0bnMzVGVwR0R4V1VUelJIX2JtV21udXZMUDMzOHdmUndRSlUxWGcwb2pGY051RXk5VVZhVzU4LXJ4SUdDX0RENm9lWmV1di1UYUNR?oc=5",
    "title": "SES Crews Free Driver Trapped in Two-Car Crash",
@@ -71,6 +100,50 @@
     "vigili del fuoco"
    ],
    "_source": "L'Eco di Bergamo"
+  },
+  {
+   "id": "c2a3c3547d2e0c49",
+   "url": "https://www.pnp.de/lokales/stadt-und-landkreis-rosenheim/auto-ueberschlaegt-sich-mehrfach-feuerwehr-befreit-eingeklemmten-fahrer-in-bad-endorf-22596038",
+   "title": "Car rolls over several times: Fire brigade frees trapped driver in Bad Endorf",
+   "content_text": "A 52-year-old driver caused a traffic accident near Bad Endorf (Rosenhein district) on Tuesday evening under the influence of alcohol.",
+   "image": "https://img.pnp.de/ezplatform/images/_aliases/detail_teaser_item_image_variation/9/2/8/8/459988829-1-ger-DE/ba379f902201-29-146324985.jpg",
+   "date_published": "2026-12-08T12:39:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Pnp.de"
+  },
+  {
+   "id": "42abe6e66f271f36",
+   "url": "https://www.dk-online.de/lokales/stuhr/artikel/unfall-auf-der-a1-bei-stuhr-beifahrerin-aus-auto-befreit-51870844",
+   "title": "Accident on the A1 near Stuhr: passenger freed from car",
+   "content_text": "An automatic emergency call alerted the fire department on the A1 near Stuhr. Getting out of the car became a problem for a passenger.",
+   "image": "https://images.noz-mhn.de/img/51870925/crop/cbase_16_9-w1200/1194691034/1379107084/2026-12-08-23633-1-ni-a1-bei-stuhr-unfall-autobahn-nwm-tv-10.jpg",
+   "date_published": "2026-12-08T12:33:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "Delmenhorster Kreisblatt"
+  },
+  {
+   "id": "7cb3719fe7ceb1e2",
+   "url": "https://www.bergamonews.it/2026/12/09/incidente-tra-due-auto-a-torre-de-roveri-uomo-incastrato-tra-le-lamiere-estratto-dai-vigili-del-fuoco-e-trasportato-in-ospedale/943361/",
+   "title": "Accident between two cars in Torre de' Roveri, man stuck between the sheets of metal: extracted by firefighters and taken to hospital",
+   "content_text": "Clash at dawn, at 5.23am, at the intersection between Torre de' Roveri and Albano Sant'Alessandro, in via Brugali. Two people involved...",
+   "image": null,
+   "date_published": "2026-12-08T12:05:00+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "BergamoNews"
   },
   {
    "id": "83b03bcd92fe70f0",
@@ -2665,72 +2738,6 @@
     "freed from"
    ],
    "_source": "Telegraph and Argus"
-  },
-  {
-   "id": "bfa98247f7be318a",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPck5mMF8xNEhQWVc5bVNsR1RnZklMdGF4UTBKU3pIa3RZRV85Y1ZVZDU3Vjh0WEZMQ001RTM4NFFkb1BjOTRWQk1BbUxLSjhqeG9lTVNIeloyWEdqNEJTZHdRZnQwSTJ4eHV5NlFMREJKR0FCalNXeGZVS291cl9UMldjNG4wMnYtU1E2SXF5cFh6RHlK?oc=5",
-   "title": "Naaldwijk: Serious accident with crushing; car stuck under truck",
-   "content_text": "Naaldwijk: Serious accident with crushing; car stuck under truck 112nieuws.net",
-   "image": null,
-   "date_published": "2026-12-01T09:23:32+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel"
-   ],
-   "_source": "112nieuws.net"
-  },
-  {
-   "id": "83f29c0a48751729",
-   "url": "https://www.axarquiaplus.es/un-herido-tras-quedar-atrapado-en-su-furgoneta-en-un-accidente-con-un-camion-en-la-a-357-en-cartama/",
-   "title": "An injured person after being trapped in his van in an accident with a truck on the A-357 in Cártama",
-   "content_text": "A man was injured this Tuesday morning in a traffic accident on the A-357 highway, as it passes through the municipality of – Today's news in AxarquíaPlus...",
-   "image": "https://static.axarquiaplus.es/2026/12/01172101/accidente-camion-cartama-01122026-1B.jpg",
-   "date_published": "2026-12-01T09:22:00+00:00",
-   "tags": [
-    "Spain",
-    "atrapad"
-   ],
-   "_source": "AxarquíaPlus"
-  },
-  {
-   "id": "ce2ede7fc421562d",
-   "url": "https://www.msn.com/en-us/news/other/skagit-county-woman-arrested-on-suspicion-of-dui-after-crash-kills-mount-vernon-driver/ar-AA2iDbOe",
-   "title": "Skagit County woman arrested on suspicion of DUI after crash kills Mount Vernon driver",
-   "content_text": "A 47-year-old Mount Vernon woman was trapped in her car and died at the scene. The other driver, also 47, was arrested on suspicion of DUI.",
-   "image": null,
-   "date_published": "2026-12-01T08:22:30+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "KING 5 on MSN"
-  },
-  {
-   "id": "6cd64e90ec3d490c",
-   "url": "https://www.ad.nl/112-nieuws-westland/vrachtwagen-komt-op-de-verkeerde-weghelft-en-botst-tegen-auto-in-naaldwijk-persoon-raakt-bekneld~a4d35d54/",
-   "title": "Truck drives onto the wrong side of the road and collides with a car in Naaldwijk, trapping a person",
-   "content_text": "A truck collided with a car on Burgemeester Elsenweg in Naaldwijk on Tuesday morning. The collision left the driver of the car trapped. The fire brigade freed the victim. He was then immediately transported to hospital.",
-   "image": "https://images.ad.nl/MGE4ZjI3MDRkNTQ0MWZjNTQ2MzcvZGlvLzI4MDg5ODg0OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/persoon-raakt-bekneld-door-botsing-met-vrachtwagen-in-naaldwijk",
-   "date_published": "2026-12-01T08:06:00+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "AD.nl"
-  },
-  {
-   "id": "9b5907efb401f19f",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVlZoXzZfZnprQm5HOVhTRlU4NjBFU0RCNllzMmIzbUpYOE5WWWNZQUEycFhTOUZJTDdCUks2U3NEZ0VVczA3VkRVb2drNkE3RjAyR1duN2ZUWWpVNmkyRnE2dTQ2QWxRbUg0bFhKQTUwMGJ0RGZUQkNNdlFVR3RmdmNHVjJJV3BpMnlzcVI4NmdtRWRKSkUxLXBkbm9XV1VULW8wVmZiWGRDSlByM1ZsWktpVG9NT3F4bnNKeVdGQV94cjNCeVZLRWlXSVJ1NnBFYnBnVDhfNTh4ZGlFSXc?oc=5",
-   "title": "Antelope, CA – At Least 2 Trapped in Major Injury Collision on Watt Ave and PFE RdAccording to the California Highway Patrol, the pileup was reported…",
-   "content_text": "Antelope, CA – At Least 2 Trapped in Major Injury Collision on Watt Ave and PFE RdAccording to the California Highway Patrol, the pileup was reported around 8:56 p.m. on November 30, on northbound Watt Avenue near PFE Road. Antelope, CA – At least tw Facebook",
-   "image": null,
-   "date_published": "2026-12-01T06:50:07+00:00",
-   "tags": [
-    "Australia",
-    "trapped"
-   ],
-   "_source": "Facebook"
   }
  ]
 }

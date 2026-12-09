@@ -1,5 +1,43 @@
 [
  {
+  "id": "af201603b79a4c26",
+  "title": "Road rescue: 13 firefighters trained in extrication interventions",
+  "summary": "Road rescue: 13 firefighters trained in extrication interventions Vosges Info",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDdvQlhIejlGRzlHMmpMa1MtZE9MT2tCRlNSeC1GQkpoRWVEd19KOFRjTEp6TURoT2NKaEVrMnE0Z1pLRHVKQWRCN2tUWVRfd0xfMFNVNzF6UHRiZzhDZ29hQlJqdk5kWkI0WXVSV2FPUUxiODVGd2ZZNE9jQVZ0Mm44VVozZklKamdwUXcxakFlNU80WkpocU8zMi1nWWhKZm9UMEc2cHd6Ty1ITkxxcWFYdmxZYW9uaktMZnFfWQ?oc=5",
+  "source": "Vosges Info",
+  "region": "France",
+  "published": "2026-12-09T09:03:07+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-09T09:59:59.809748+00:00",
+  "lang": "fr",
+  "original_title": "Secours routier : 13 sapeurs-pompiers formés aux interventions de désincarcération",
+  "original_summary": "Secours routier : 13 sapeurs-pompiers formés aux interventions de désincarcération Vosges Info",
+  "translated_from": "French"
+ },
+ {
+  "id": "1f0abb26ca1cc896",
+  "title": "OCCUPANT EXTRICATED FROM MOTOR VEHICLE COLLISION IN MCCULLY",
+  "summary": "OCCUPANT EXTRICATED FROM MOTOR VEHICLE COLLISION IN MCCULLY Honolulu Fire Department (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazdvV3BKRzFmRG5mZ215SzQwY0RwVlE5eWlmWmZRVVdGaWhYMzZ5c1NzZG5HMmpqbXM2RHpmdmo3ZmNNd0NVTFZhcERRaW81d2NrZElmVkpEZkZxOU0xTmhYNC16N2JYYXlfUi1XRXgwZGlXUjd5Ujc4RG1nbDdYQW5ybGZ4LWVQS29EbE5DTE91R2VOd0RIUlZ1NFhYdw?oc=5",
+  "source": "Honolulu Fire Department (.gov)",
+  "region": "USA",
+  "published": "2026-12-09T06:42:20+00:00",
+  "image": "",
+  "score": 12,
+  "tags": [
+   "extricate",
+   "extricated",
+   "fire department"
+  ],
+  "first_seen": "2026-12-09T09:59:45.067511+00:00",
+  "lang": "en"
+ },
+ {
   "id": "cd416ec03701445c",
   "title": "SES Crews Free Driver Trapped in Two-Car Crash",
   "summary": "SES Crews Free Driver Trapped in Two-Car Crash The Southern Wire",
@@ -85,6 +123,68 @@
   "lang": "it",
   "original_title": "Scontro frontale all’alba a Torre de’ Roveri: 55enne incastrato tra le lamiere",
   "original_summary": "L’incidente all’alba di mercoledì 9 dicembre in via Brugali. L’uomo, residente a Nembro, è stato liberato dai vigili del fuoco e trasportato in ospedale in codice giallo.",
+  "translated_from": "Italian"
+ },
+ {
+  "id": "c2a3c3547d2e0c49",
+  "title": "Car rolls over several times: Fire brigade frees trapped driver in Bad Endorf",
+  "summary": "A 52-year-old driver caused a traffic accident near Bad Endorf (Rosenhein district) on Tuesday evening under the influence of alcohol.",
+  "url": "https://www.pnp.de/lokales/stadt-und-landkreis-rosenheim/auto-ueberschlaegt-sich-mehrfach-feuerwehr-befreit-eingeklemmten-fahrer-in-bad-endorf-22596038",
+  "source": "Pnp.de",
+  "region": "Germany",
+  "published": "2026-12-08T12:39:00+00:00",
+  "image": "https://img.pnp.de/ezplatform/images/_aliases/detail_teaser_item_image_variation/9/2/8/8/459988829-1-ger-DE/ba379f902201-29-146324985.jpg",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-09T09:59:56.401274+00:00",
+  "lang": "de",
+  "original_title": "Auto überschlägt sich mehrfach: Feuerwehr befreit eingeklemmten Fahrer in Bad Endorf",
+  "original_summary": "Ein 52-jähriger Autofahrer hat am Dienstagabend bei Bad Endorf (Landkreis Rosenhein) unter Alkoholeinfluss einen Verkehrsunfall verur ...",
+  "translated_from": "German"
+ },
+ {
+  "id": "42abe6e66f271f36",
+  "title": "Accident on the A1 near Stuhr: passenger freed from car",
+  "summary": "An automatic emergency call alerted the fire department on the A1 near Stuhr. Getting out of the car became a problem for a passenger.",
+  "url": "https://www.dk-online.de/lokales/stuhr/artikel/unfall-auf-der-a1-bei-stuhr-beifahrerin-aus-auto-befreit-51870844",
+  "source": "Delmenhorster Kreisblatt",
+  "region": "Germany",
+  "published": "2026-12-08T12:33:00+00:00",
+  "image": "https://images.noz-mhn.de/img/51870925/crop/cbase_16_9-w1200/1194691034/1379107084/2026-12-08-23633-1-ni-a1-bei-stuhr-unfall-autobahn-nwm-tv-10.jpg",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-09T09:59:57.807575+00:00",
+  "lang": "de",
+  "original_title": "Unfall auf der A1 bei Stuhr: Beifahrerin aus Auto befreit",
+  "original_summary": "Ein automatischer Notruf alarmierte die Feuerwehr auf der A1 bei Stuhr. Für eine Beifahrerin wurde der Ausstieg aus dem Auto zum Problem.",
+  "translated_from": "German"
+ },
+ {
+  "id": "7cb3719fe7ceb1e2",
+  "title": "Accident between two cars in Torre de' Roveri, man stuck between the sheets of metal: extracted by firefighters and taken to hospital",
+  "summary": "Clash at dawn, at 5.23am, at the intersection between Torre de' Roveri and Albano Sant'Alessandro, in via Brugali. Two people involved...",
+  "url": "https://www.bergamonews.it/2026/12/09/incidente-tra-due-auto-a-torre-de-roveri-uomo-incastrato-tra-le-lamiere-estratto-dai-vigili-del-fuoco-e-trasportato-in-ospedale/943361/",
+  "source": "BergamoNews",
+  "region": "Italy",
+  "published": "2026-12-08T12:05:00+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "estratt",
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-09T10:00:04.371064+00:00",
+  "lang": "it",
+  "original_title": "Incidente tra due auto a Torre de’ Roveri, uomo incastrato tra le lamiere: estratto dai vigili del fuoco e trasportato in ospedale",
+  "original_summary": "Scontro all’alba, alle 5.23, all’incrocio tra Torre de’ Roveri e Albano Sant’Alessandro, in via Brugali. Coinvolte due persone ...",
   "translated_from": "Italian"
  },
  {
@@ -3618,96 +3718,6 @@
    "freed from"
   ],
   "first_seen": "2026-12-02T19:08:00.050510+00:00",
-  "lang": "en"
- },
- {
-  "id": "bfa98247f7be318a",
-  "title": "Naaldwijk: Serious accident with crushing; car stuck under truck",
-  "summary": "Naaldwijk: Serious accident with crushing; car stuck under truck 112nieuws.net",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPck5mMF8xNEhQWVc5bVNsR1RnZklMdGF4UTBKU3pIa3RZRV85Y1ZVZDU3Vjh0WEZMQ001RTM4NFFkb1BjOTRWQk1BbUxLSjhqeG9lTVNIeloyWEdqNEJTZHdRZnQwSTJ4eHV5NlFMREJKR0FCalNXeGZVS291cl9UMldjNG4wMnYtU1E2SXF5cFh6RHlK?oc=5",
-  "source": "112nieuws.net",
-  "region": "Netherlands",
-  "published": "2026-12-01T09:23:32+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "beknel"
-  ],
-  "first_seen": "2026-12-01T15:16:27.935955+00:00",
-  "lang": "nl",
-  "original_title": "Naaldwijk: Zwaar ongeval met beknelling; auto vast onder vrachtwagen",
-  "original_summary": "Naaldwijk: Zwaar ongeval met beknelling; auto vast onder vrachtwagen 112nieuws.net",
-  "translated_from": "Dutch"
- },
- {
-  "id": "83f29c0a48751729",
-  "title": "An injured person after being trapped in his van in an accident with a truck on the A-357 in Cártama",
-  "summary": "A man was injured this Tuesday morning in a traffic accident on the A-357 highway, as it passes through the municipality of – Today's news in AxarquíaPlus...",
-  "url": "https://www.axarquiaplus.es/un-herido-tras-quedar-atrapado-en-su-furgoneta-en-un-accidente-con-un-camion-en-la-a-357-en-cartama/",
-  "source": "AxarquíaPlus",
-  "region": "Spain",
-  "published": "2026-12-01T09:22:00+00:00",
-  "image": "https://static.axarquiaplus.es/2026/12/01172101/accidente-camion-cartama-01122026-1B.jpg",
-  "score": 7,
-  "tags": [
-   "atrapad"
-  ],
-  "first_seen": "2026-12-01T18:59:43.505188+00:00",
-  "lang": "es",
-  "original_title": "Un herido tras quedar atrapado en su furgoneta en un accidente con un camión en la A-357 en Cártama",
-  "original_summary": "Un hombre ha resultado herido este martes por la mañana en un accidente de tráfico registrado en la carretera A-357, a su paso por el término municipal de – Noticias de hoy en AxarquíaPlus ...",
-  "translated_from": "Spanish"
- },
- {
-  "id": "ce2ede7fc421562d",
-  "title": "Skagit County woman arrested on suspicion of DUI after crash kills Mount Vernon driver",
-  "summary": "A 47-year-old Mount Vernon woman was trapped in her car and died at the scene. The other driver, also 47, was arrested on suspicion of DUI.",
-  "url": "https://www.msn.com/en-us/news/other/skagit-county-woman-arrested-on-suspicion-of-dui-after-crash-kills-mount-vernon-driver/ar-AA2iDbOe",
-  "source": "KING 5 on MSN",
-  "region": "USA",
-  "published": "2026-12-01T08:22:30+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-01T16:59:41.653206+00:00",
-  "lang": "en"
- },
- {
-  "id": "6cd64e90ec3d490c",
-  "title": "Truck drives onto the wrong side of the road and collides with a car in Naaldwijk, trapping a person",
-  "summary": "A truck collided with a car on Burgemeester Elsenweg in Naaldwijk on Tuesday morning. The collision left the driver of the car trapped. The fire brigade freed the victim. He was then immediately transported to hospital.",
-  "url": "https://www.ad.nl/112-nieuws-westland/vrachtwagen-komt-op-de-verkeerde-weghelft-en-botst-tegen-auto-in-naaldwijk-persoon-raakt-bekneld~a4d35d54/",
-  "source": "AD.nl",
-  "region": "Netherlands",
-  "published": "2026-12-01T08:06:00+00:00",
-  "image": "https://images.ad.nl/MGE4ZjI3MDRkNTQ0MWZjNTQ2MzcvZGlvLzI4MDg5ODg0OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/persoon-raakt-bekneld-door-botsing-met-vrachtwagen-in-naaldwijk",
-  "score": 10,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-01T15:16:27.937462+00:00",
-  "lang": "nl",
-  "original_title": "Vrachtwagen komt op de verkeerde weghelft en botst tegen auto in Naaldwijk, persoon raakt bekneld",
-  "original_summary": "Een vrachtwagen is dinsdagochtend in botsing gekomen met een auto op de Burgemeester Elsenweg in Naaldwijk. Door de botsing raakte de bestuurder van de auto bekneld. De brandweer heeft het slachtoffer bevrijd. Deze is vervolgens meteen naar het ziekenhuis vervoerd.",
-  "translated_from": "Dutch"
- },
- {
-  "id": "9b5907efb401f19f",
-  "title": "Antelope, CA – At Least 2 Trapped in Major Injury Collision on Watt Ave and PFE RdAccording to the California Highway Patrol, the pileup was reported…",
-  "summary": "Antelope, CA – At Least 2 Trapped in Major Injury Collision on Watt Ave and PFE RdAccording to the California Highway Patrol, the pileup was reported around 8:56 p.m. on November 30, on northbound Watt Avenue near PFE Road. Antelope, CA – At least tw Facebook",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVlZoXzZfZnprQm5HOVhTRlU4NjBFU0RCNllzMmIzbUpYOE5WWWNZQUEycFhTOUZJTDdCUks2U3NEZ0VVczA3VkRVb2drNkE3RjAyR1duN2ZUWWpVNmkyRnE2dTQ2QWxRbUg0bFhKQTUwMGJ0RGZUQkNNdlFVR3RmdmNHVjJJV3BpMnlzcVI4NmdtRWRKSkUxLXBkbm9XV1VULW8wVmZiWGRDSlByM1ZsWktpVG9NT3F4bnNKeVdGQV94cjNCeVZLRWlXSVJ1NnBFYnBnVDhfNTh4ZGlFSXc?oc=5",
-  "source": "Facebook",
-  "region": "Australia",
-  "published": "2026-12-01T06:50:07+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-01T15:16:16.657565+00:00",
   "lang": "en"
  }
 ]
