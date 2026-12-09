@@ -6,6 +6,33 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "bf85a4a6d235d579",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTN0WUZYcElOQVdaX3ozMXotbW1Oa1doaEFQSV9kVzR5dVBXUXZZZ3hhWkF6SzBVUUVFN1Nta0loNWtFX0JraF82emhvR2RGRWZwbHNwNTAtSjd1RkRRR3FweE84b21Tcm9ha1kwZWZhbHpXZ2pxVG80bGVlOXNuTHZjMFRONldSVHd4OC16cTRaMnp0SkpyeE95VTR2czBRQmJxRGpsd2pRNm9XMjhYanFpOXNDVEJGOUpnMUQxNExqMUd0MjVSWXpfd2c2YzdMNkdnTmM5Y0RlMnVM?oc=5",
+   "title": "Truck loaded with gas cylinder crashes into heavy vehicle in Morro dos Cavalos and driver is trapped in the wreckage",
+   "content_text": "Truck loaded with gas cylinder crashes into heavy vehicle in Morro dos Cavalos and driver is trapped in the wreckage Click Xaxim",
+   "image": null,
+   "date_published": "2026-12-09T14:37:22+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Click Xaxim"
+  },
+  {
+   "id": "f34f9af36aa186d7",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSXlpRWpQT0VfeXVOc3gtcEZTSDIyLWhQODA2YU5FUHpjeVVTQTFMbXFsRjhhMG5TdDVaczVQYzFQM2hDZE1YWE5JcWZtS1VzWVZPR3M2a3UyaGtTQ2s3dHBUWk5SSFJra0RNQmtTQzNyREMtTlA2SHFKUkRPSDRUcUZYTTlZa1Etck9VQ3dLUDVfLWJiaVBheFVPQ2pYeVhMbkxFTGNQeV9RMlgtTUxvVHZ2N3RhZzUyVFFKd2VFTDJfZw?oc=5",
+   "title": "Driver trapped in car after collision with tree in Slootdorp",
+   "content_text": "Driver trapped in car after collision with tree in Slootdorp Noordhollands Dagblad",
+   "image": null,
+   "date_published": "2026-12-09T13:43:58+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "Noordhollands Dagblad"
+  },
+  {
    "id": "03d1fea74b6395c7",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2l2cVBIVG1VRFhUQzMxUFVEVEZGWU9UV0ZCN3RlZkVFeUhYeVVJaEpza0Q2aDBOUW1mdUFrN2RaZXp2YUtROEYxaksxTGxhaVFnUXBjaEhNMjBYb1Nadk1rVFBsaE1Jb2VNc2NQbUl5R3VpbzJVLWJmLU9hTUpuWXQxU0VwbGtSaGI4?oc=5",
    "title": "Two-car crash leaves one person trapped as emergency crews rush to junction",
@@ -117,6 +144,34 @@
     "fire department"
    ],
    "_source": "Honolulu Fire Department (.gov)"
+  },
+  {
+   "id": "5c629d2782bb0c4e",
+   "url": "https://www.pnp.de/lokales/landkreis-freyung-grafenau/derzeit-verkehrsbehinderungen-nach-vekehrsunfall-auf-der-b-85-22596992",
+   "title": "Three people injured in an accident on the B85 near Saldenburg",
+   "content_text": "According to PNP information, there were two traffic accidents on the B85 in Forstöd near Saldenburg (district of...",
+   "image": "https://img.pnp.de/ezplatform/images/_aliases/detail_teaser_item_image_variation/4/3/8/3/460013834-2-ger-DE/9e8c806ccfb9-29-146335899.jpg",
+   "date_published": "2026-12-09T04:53:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "Pnp.de"
+  },
+  {
+   "id": "d770dee5d1124c01",
+   "url": "https://www.sueddeutsche.de/panorama/ermittlungen-laufen-toedlicher-unfall-strassenbahn-erfasst-mann-in-kassel-dpa.urn-newsml-dpa-com-20090101-261209-930-120154",
+   "title": "Investigations are ongoing",
+   "content_text": "When firefighters lifted the tram, the trapped man was already dead. It is still unclear how the accident could have happened.",
+   "image": "https://www.sueddeutsche.de/2026/12/09/b75cf417-cafd-4903-8df9-056ffaa254ac.jpg?q=60&fm=webp&width=1200&rect=undefined%2Cundefined%2Cundefined%2Cundefined",
+   "date_published": "2026-12-09T03:02:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Süddeutsche.de"
   },
   {
    "id": "919d019786bde0c1",
@@ -2683,60 +2738,6 @@
     "trapped"
    ],
    "_source": "DailyVoice.com"
-  },
-  {
-   "id": "9029fcb62980f153",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPNWEtYnl5THFpbEF6cURHUkd0ck44bS1md0k4VVYyZXdESzZLRzlHOUZ5SzFIQjF1ajdCV1RJZ1lxTzQ1b1JNaHU3MHMtejNQS1E1ajNJS0NlZFZTVThUZlNWaDFodmFHLXo4TUtEMHdQb2lqczRib1pyTC1vM0NxNUxnV3FMOENsM0hvSE5tdy1fWFRVWU5ZRnBpOXRYemluSkZQQ3A1WnAyRGc4aThRRGpicHJzNHRBSWNSLWNOU0tRNjFIcVhZT2xFazZXMy01V3RFUHVjZTg5SlN2WDdMYUoySUFsc1lram93M0t0cXI1NFEydmdjVlZrTWZ6bEhtSlBpZHVXd1RxZGJWZUtEY1dVcWgxU3hlOWlHU2Mxdk5OcXZLekE?oc=5",
-   "title": "Woman Trapped In Vehicle Following Route 176 Crash: Police",
-   "content_text": "Woman Trapped In Vehicle Following Route 176 Crash: Police Patch",
-   "image": null,
-   "date_published": "2026-12-01T18:35:18+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "Patch"
-  },
-  {
-   "id": "4b137ea31a60a046",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbldzZUpVWHVfbW9GUHZEaHlUd3VRd3FwMmZzVENZMXRaX2pleXJjZmZ3VXlRMGR5MV9yYjgxa3NqSjNZU0FURkp6RFVZQ2lLVUhPVWtmZ2dEenNPQ0hhOTZvTUh3RUpSUTA5ZVhnSGJ3MTNGYTctcDJOSlgzMW91OWpnaWI3bUhTMFJ0ZFlwVkJKQ180Z1hzWUwyQlNxNHdMSTNteGFiaDJFWUJfdjV5UjJ5REkzd0xRWUx0bk94WQ?oc=5",
-   "title": "Driver Trapped In Suv After Collision Rescued In Bay Shore - News12",
-   "content_text": "Driver Trapped In Suv After Collision Rescued In Bay Shore News12 | Long Island",
-   "image": null,
-   "date_published": "2026-12-01T18:28:00+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "News12 | Long Island"
-  },
-  {
-   "id": "c1dc570972cae3a7",
-   "url": "https://hoodline.com/2026/12/rollover-crash-on-us-1-in-sw-miami-dade-traps-person-injures-two/",
-   "title": "Rollover Crash on US 1 in SW Miami-Dade Traps Person, Injures Two",
-   "content_text": "Rescue crews extricated a trapped driver after a rollover crash snarled US 1 in Southwest Miami-Dade Tuesday morning.",
-   "image": "https://img.hoodline.com/2026/12/rollover-crash-on-us-1-in-sw-miami-dade-traps-person-injures-two.webp",
-   "date_published": "2026-12-01T15:33:00+00:00",
-   "tags": [
-    "Canada",
-    "extricate",
-    "trapped"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "57fd62b95cb53980",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORWhEYmlQaTVKVFBON1d1VlZyODZKeFBqaTd1M3VpTlp3Z3AxQTV3aU9WeF9FcUJOQWlYTDFQSFg5S2Y1OTA1N2lSR1lkeTRUclJrRWEwR2lhdGp6bkpJT25odjNORUZFOUhEcEMwVWplLS1NcXRtbkF2NlJDd2ZtSGVsUk5obHJuV1BaU1czOHkyalJrYjRTTFFqd1BIdVpHc2xSS3Z5dElONU5rTGx2RXNUbU9lZm1mdHZ6MEFFcU9GY0NXLWpLZEl1S2x2aVRrUmVBekVjS3UybEkwTllHcERGLW5NV00?oc=5",
-   "title": "EXTRICATION INCIDENT - KAYLA CIRCLE At 9:10 a.m., Horry County Fire Rescue was dispatched to the area of Kayla Circle and West Highway 9 in the Longs…",
-   "content_text": "EXTRICATION INCIDENT - KAYLA CIRCLE At 9:10 a.m., Horry County Fire Rescue was dispatched to the area of Kayla Circle and West Highway 9 in the Longs community area for a reported extrication call involving heavy machinery. HCFR crews deployed Facebook",
-   "image": null,
-   "date_published": "2026-12-01T15:06:56+00:00",
-   "tags": [
-    "USA",
-    "extrication",
-    "fire rescue"
-   ],
-   "_source": "Facebook"
   }
  ]
 }
