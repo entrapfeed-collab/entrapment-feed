@@ -1,5 +1,41 @@
 [
  {
+  "id": "03d1fea74b6395c7",
+  "title": "Two-car crash leaves one person trapped as emergency crews rush to junction",
+  "summary": "Two-car crash leaves one person trapped as emergency crews rush to junction The Argus",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2l2cVBIVG1VRFhUQzMxUFVEVEZGWU9UV0ZCN3RlZkVFeUhYeVVJaEpza0Q2aDBOUW1mdUFrN2RaZXp2YUtROEYxaksxTGxhaVFnUXBjaEhNMjBYb1Nadk1rVFBsaE1Jb2VNc2NQbUl5R3VpbzJVLWJmLU9hTUpuWXQxU0VwbGtSaGI4?oc=5",
+  "source": "The Argus",
+  "region": "UK",
+  "published": "2026-12-09T12:57:09+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-09T13:46:51.324759+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "52e81e3239eabdf0",
+  "title": "Driver trapped in car after collision with tree in Slootdorp, trauma helicopter landed",
+  "summary": "Driver trapped in car after collision with tree in Slootdorp, trauma helicopter landed Noordhollands Dagblad",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbWpaWGx2eDZPLTFvUGhUR3c1OHVwUFlkSWZlNmVrS3hSVHlicW5wbDFxdldvYXBXSzFCZm11UTlRYjd6Q3VQamNUSnQwU01yOVFiWGZ4RHl2eFQ3MXM2ZUF2bUJ4LUgtbVF6YWJGMExCTUNLRHpycHNzVk5qQ2xjc1JhbWMzZFJ5V1NTeWxZM0sxU1RaeXY5N0t4N2ZPUEJQUXNyZG4wUEhXSE5KbmVaWEs5b3ZOTEVZMGtfVFhnUHNlUUhkcERvd1F4SE1ORTdsckRtbFVrbWtmTTdjVGJZcXE4VDBvRGZHMUx6ZGhkRmFjeEdQcWRJcjRQQlU?oc=5",
+  "source": "Noordhollands Dagblad",
+  "region": "Netherlands",
+  "published": "2026-12-09T12:47:16+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-09T13:47:11.168125+00:00",
+  "lang": "nl",
+  "original_title": "Bestuurder bekneld in auto na botsing tegen boom in Slootdorp, traumahelikopter geland",
+  "original_summary": "Bestuurder bekneld in auto na botsing tegen boom in Slootdorp, traumahelikopter geland Noordhollands Dagblad",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "13e2958f96bfd586",
   "title": "Two cars collide on Sommerfelder Straße – firefighters free the trapped driver",
   "summary": "Two cars collide on Sommerfelder Straße – the fire brigade frees the trapped driver Taucha compact",
@@ -1351,6 +1387,25 @@
   ],
   "first_seen": "2026-12-07T04:23:03.859024+00:00",
   "lang": "en"
+ },
+ {
+  "id": "5274e61ede06154d",
+  "title": "A woman is trapped in a car after a brutal crash in the middle of Alameda de Valencia",
+  "summary": "A woman is trapped in a car after a brutal crash in the heart of Alameda de Valencia elperiodic.com",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQXzNGVDd1Z0xzMXA4bG5YbnktTnVXRUFRNC1SYV9qdXdKZUJlRFdRVnY1Rm5mbC1nTHVwZVJSNkgzNjhrR3pRa1NrcWM3dkZlVUc0d0dvZDRNMHdLdlJQdDlHd1VtOXBCa0dLNjM4NXU5TDZNb05DYk5TdWRmbXVQN3RlbFQtZlp4R2Z6WHQyYjBGcXE0SUtDQi1lcWFMTk9IcEU2SzZtdW15ZVp3M0FLS3pn?oc=5",
+  "source": "elperiodic.com",
+  "region": "Spain",
+  "published": "2026-12-06T15:13:23+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "atrapad"
+  ],
+  "first_seen": "2026-12-09T13:47:12.495389+00:00",
+  "lang": "es",
+  "original_title": "Una mujer queda atrapada en un coche tras un brutal choque en plena Alameda de Valencia",
+  "original_summary": "Una mujer queda atrapada en un coche tras un brutal choque en plena Alameda de Valencia elperiodic.com",
+  "translated_from": "Spanish"
  },
  {
   "id": "0ac14bd5a08d2c4d",
@@ -3663,62 +3718,5 @@
   ],
   "first_seen": "2026-12-01T15:16:09.527139+00:00",
   "lang": "en"
- },
- {
-  "id": "46aea105de398d9b",
-  "title": "Serious car accident: wintry road, handlebars trapped after crash",
-  "summary": "Serious car accident: Wintry road, handlebar trapped after crash MeinBezirk.at",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzZPZGNOSGlYbXBwYlBfaDQ4QmhJX0Z3enNVS3BwcGw5TC1ZQWNORE5FanlLcjl6VnNLeFFSVjlVMVptNndIcnowdEluVHNrdE1qU291TEZHcm9xSWNqZUFKODNtSXpua3BhRlExS3NlcEdEYnhNMlZTYXU2WUd3V19MaUluQjhLWG1fSEZHN2xwMndRUUxTM2ZET3lmbmszQS1XR0RhdDczbWFqMW5KbnlGWHVXdw?oc=5",
-  "source": "MeinBezirk.at",
-  "region": "Austria",
-  "published": "2026-12-01T15:00:05+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-01T16:59:54.167804+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Autounfall: Winterliche Fahrbahn, Lenker nach Crash eingeklemmt",
-  "original_summary": "Schwerer Autounfall: Winterliche Fahrbahn, Lenker nach Crash eingeklemmt MeinBezirk.at",
-  "translated_from": "German"
- },
- {
-  "id": "098814d32c564622",
-  "title": "A concrete mixer truck overturns, cutting off a Valencia road and leaving the driver trapped",
-  "summary": "The driver of a concrete mixer truck had to be rescued this Tuesday, December 1, after suffering an accident on the CV-355, in Aras de los Olmos.",
-  "url": "https://www.elperiodic.com/pvalencia/camion-hormigonera-vuelca-corta-carretera-valencia-deja-atrapado-conductor_1105444",
-  "source": "El Periódico de Alicante",
-  "region": "Spain",
-  "published": "2026-12-01T14:33:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "atrapad"
-  ],
-  "first_seen": "2026-12-01T22:50:10.846511+00:00",
-  "lang": "es",
-  "original_title": "Un camión hormigonera vuelca, corta una carretera de Valencia y deja atrapado al conductor",
-  "original_summary": "El conductor de un camión hormigonera ha tenido que ser rescatado este martes 1 de diciembre tras sufrir un accidente en la CV-355, en Aras de los Olmos.",
-  "translated_from": "Spanish"
- },
- {
-  "id": "e2b1594b65744b55",
-  "title": "Violent collision between three cars in the city, one overturns and the driver remains stuck between the sheets of metal (PHOTO): rescue services in…",
-  "summary": "GORIZIA. Moments of fear this morning, December 2, in Gorizia, due to a serious accident involving three cars, one of which ended up upside down on its side with the driver ...",
-  "url": "https://www.ildolomiti.it/cronaca/2026/violento-scontro-fra-tre-auto-in-citta-una-si-ribalte-e-il-conducente-rimane-incastrato-tra-le-lamiere-foto-in-azione-i-vigili-del-fuoco-e-i-soccorsi",
-  "source": "il Dolomiti",
-  "region": "Italy",
-  "published": "2026-12-01T13:32:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-02T11:22:25.460681+00:00",
-  "lang": "it",
-  "original_title": "Violento scontro fra tre auto in città, una si ribalte e il conducente rimane incastrato tra le lamiere (FOTO): in azione i soccorsi",
-  "original_summary": "GORIZIA. Momenti di paura nella mattinata di oggi, 2 dicembre, a Gorizia, a causa di un grave incidente che ha coinvolto tre macchine, una delle quali è finita capovolta su un fianco con il conducente ...",
-  "translated_from": "Italian"
  }
 ]

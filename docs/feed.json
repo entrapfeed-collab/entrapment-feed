@@ -6,6 +6,33 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "03d1fea74b6395c7",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2l2cVBIVG1VRFhUQzMxUFVEVEZGWU9UV0ZCN3RlZkVFeUhYeVVJaEpza0Q2aDBOUW1mdUFrN2RaZXp2YUtROEYxaksxTGxhaVFnUXBjaEhNMjBYb1Nadk1rVFBsaE1Jb2VNc2NQbUl5R3VpbzJVLWJmLU9hTUpuWXQxU0VwbGtSaGI4?oc=5",
+   "title": "Two-car crash leaves one person trapped as emergency crews rush to junction",
+   "content_text": "Two-car crash leaves one person trapped as emergency crews rush to junction The Argus",
+   "image": null,
+   "date_published": "2026-12-09T12:57:09+00:00",
+   "tags": [
+    "UK",
+    "trapped"
+   ],
+   "_source": "The Argus"
+  },
+  {
+   "id": "52e81e3239eabdf0",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbWpaWGx2eDZPLTFvUGhUR3c1OHVwUFlkSWZlNmVrS3hSVHlicW5wbDFxdldvYXBXSzFCZm11UTlRYjd6Q3VQamNUSnQwU01yOVFiWGZ4RHl2eFQ3MXM2ZUF2bUJ4LUgtbVF6YWJGMExCTUNLRHpycHNzVk5qQ2xjc1JhbWMzZFJ5V1NTeWxZM0sxU1RaeXY5N0t4N2ZPUEJQUXNyZG4wUEhXSE5KbmVaWEs5b3ZOTEVZMGtfVFhnUHNlUUhkcERvd1F4SE1ORTdsckRtbFVrbWtmTTdjVGJZcXE4VDBvRGZHMUx6ZGhkRmFjeEdQcWRJcjRQQlU?oc=5",
+   "title": "Driver trapped in car after collision with tree in Slootdorp, trauma helicopter landed",
+   "content_text": "Driver trapped in car after collision with tree in Slootdorp, trauma helicopter landed Noordhollands Dagblad",
+   "image": null,
+   "date_published": "2026-12-09T12:47:16+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "Noordhollands Dagblad"
+  },
+  {
    "id": "13e2958f96bfd586",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQalhJc0MzSWloQnpZNm5BemExWXVuOHJXY0RWNU45RlNSZnRlX2ZaRlgtRkdMUTlpVzY0dUVUOUNNMkdsenN1d0ItTmdrRXowZ2dIOXdkdGJ3OUdrNk11MHg1bXplWFlrRDdJZXNOaEJSUk1oekRnNzU5bEc5LWFnWmdlaWs0ckJYd1lzLTNPcFZkR1BYeUhhWkRJLUhkZGNxNS0wMTBTcUYtOEJHd0UybkdNcVo2eEh3cUpjS084dVFRSG5tMkJid3llczZMbXoxNTE4R3AtN0ZwTUdrVFFXOXBDSUFiQjVub0dBS0FnS3VCdkh6WjJB?oc=5",
    "title": "Two cars collide on Sommerfelder Straße – firefighters free the trapped driver",
@@ -1006,6 +1033,19 @@
     "freed from"
    ],
    "_source": "Daily Voice on MSN"
+  },
+  {
+   "id": "5274e61ede06154d",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQXzNGVDd1Z0xzMXA4bG5YbnktTnVXRUFRNC1SYV9qdXdKZUJlRFdRVnY1Rm5mbC1nTHVwZVJSNkgzNjhrR3pRa1NrcWM3dkZlVUc0d0dvZDRNMHdLdlJQdDlHd1VtOXBCa0dLNjM4NXU5TDZNb05DYk5TdWRmbXVQN3RlbFQtZlp4R2Z6WHQyYjBGcXE0SUtDQi1lcWFMTk9IcEU2SzZtdW15ZVp3M0FLS3pn?oc=5",
+   "title": "A woman is trapped in a car after a brutal crash in the middle of Alameda de Valencia",
+   "content_text": "A woman is trapped in a car after a brutal crash in the heart of Alameda de Valencia elperiodic.com",
+   "image": null,
+   "date_published": "2026-12-06T15:13:23+00:00",
+   "tags": [
+    "Spain",
+    "atrapad"
+   ],
+   "_source": "elperiodic.com"
   },
   {
    "id": "0ac14bd5a08d2c4d",
@@ -2697,45 +2737,6 @@
     "fire rescue"
    ],
    "_source": "Facebook"
-  },
-  {
-   "id": "46aea105de398d9b",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzZPZGNOSGlYbXBwYlBfaDQ4QmhJX0Z3enNVS3BwcGw5TC1ZQWNORE5FanlLcjl6VnNLeFFSVjlVMVptNndIcnowdEluVHNrdE1qU291TEZHcm9xSWNqZUFKODNtSXpua3BhRlExS3NlcEdEYnhNMlZTYXU2WUd3V19MaUluQjhLWG1fSEZHN2xwMndRUUxTM2ZET3lmbmszQS1XR0RhdDczbWFqMW5KbnlGWHVXdw?oc=5",
-   "title": "Serious car accident: wintry road, handlebars trapped after crash",
-   "content_text": "Serious car accident: Wintry road, handlebar trapped after crash MeinBezirk.at",
-   "image": null,
-   "date_published": "2026-12-01T15:00:05+00:00",
-   "tags": [
-    "Austria",
-    "eingeklemmt"
-   ],
-   "_source": "MeinBezirk.at"
-  },
-  {
-   "id": "098814d32c564622",
-   "url": "https://www.elperiodic.com/pvalencia/camion-hormigonera-vuelca-corta-carretera-valencia-deja-atrapado-conductor_1105444",
-   "title": "A concrete mixer truck overturns, cutting off a Valencia road and leaving the driver trapped",
-   "content_text": "The driver of a concrete mixer truck had to be rescued this Tuesday, December 1, after suffering an accident on the CV-355, in Aras de los Olmos.",
-   "image": null,
-   "date_published": "2026-12-01T14:33:00+00:00",
-   "tags": [
-    "Spain",
-    "atrapad"
-   ],
-   "_source": "El Periódico de Alicante"
-  },
-  {
-   "id": "e2b1594b65744b55",
-   "url": "https://www.ildolomiti.it/cronaca/2026/violento-scontro-fra-tre-auto-in-citta-una-si-ribalte-e-il-conducente-rimane-incastrato-tra-le-lamiere-foto-in-azione-i-vigili-del-fuoco-e-i-soccorsi",
-   "title": "Violent collision between three cars in the city, one overturns and the driver remains stuck between the sheets of metal (PHOTO): rescue services in…",
-   "content_text": "GORIZIA. Moments of fear this morning, December 2, in Gorizia, due to a serious accident involving three cars, one of which ended up upside down on its side with the driver ...",
-   "image": null,
-   "date_published": "2026-12-01T13:32:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "il Dolomiti"
   }
  ]
 }
