@@ -263,6 +263,22 @@
   "translated_from": "German"
  },
  {
+  "id": "9188cd413143e30a",
+  "title": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash",
+  "summary": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash The Sun Malaysia",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YUmNVWXMtNzlYQ0VUMEcyc21tQWN6M0k2QjdXWWF0ODdNYXJsSzdxTHFMZmV3elY4dkc0T2dtclFud2hqdXl1V3hSekNRZU9WN1Rwci1VNTB1S2lGb3VYU1lhQ1lmQ3k4OTVQYzFkdlM1cEpzek5CNnZKNWdBUQ?oc=5",
+  "source": "The Sun Malaysia",
+  "region": "USA",
+  "published": "2026-12-08T03:25:03+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-09T03:22:51.725054+00:00",
+  "lang": "en"
+ },
+ {
   "id": "00bfb7068a82789b",
   "title": "Person trapped after a traffic accident",
   "summary": "The volunteer fire departments from Gronau and Banteln were alerted today, Tuesday, December 8th, at 9:09 a.m., together with the police and emergency services, to a traffic accident with a person trapped at the intersection of DÃ¶tzumer Strasse/Rhedener Landstrasse in Gronau.",
@@ -3690,24 +3706,5 @@
   "original_title": "Zwaar ongeval met beknelling; auto vast onder vrachtwagen",
   "original_summary": "De hulpdiensten zijn massaal uitgerukt voor een ernstig verkeersongeval aan de Burgemeester Elsenweg in Naaldwijk. Het ongeval gebeurde rond 09:05 uur.",
   "translated_from": "Dutch"
- },
- {
-  "id": "7085e922406f3e97",
-  "title": "Accident between a van and a truck in Cártama: one injured and three kilometers of traffic jams",
-  "summary": "The driver of the first vehicle has been trapped; In addition, a broken down bus complicates traffic on the A7...",
-  "url": "https://www.malagahoy.es/malaga/accidente-furgoneta-camion-cartama-retenciones-malaga_0_2008627865.html",
-  "source": "Málaga Hoy",
-  "region": "Spain",
-  "published": "2026-12-01T00:01:00+00:00",
-  "image": "https://static.grupojoly.com/clip/efe1852e-5d30-4c1f-8328-a914f840b845_facebook-aspect-ratio_default_0.jpg",
-  "score": 7,
-  "tags": [
-   "atrapad"
-  ],
-  "first_seen": "2026-12-01T18:59:43.505425+00:00",
-  "lang": "es",
-  "original_title": "Accidente entre una furgoneta y un camión en Cártama: un herido y tres kilómetros de retenciones",
-  "original_summary": "El conductor del primer vehículo ha quedado atrapado; además, un autobús averiado complica la circulación en la A7 ...",
-  "translated_from": "Spanish"
  }
 ]
