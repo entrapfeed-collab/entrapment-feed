@@ -6,6 +6,63 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "13e2958f96bfd586",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQalhJc0MzSWloQnpZNm5BemExWXVuOHJXY0RWNU45RlNSZnRlX2ZaRlgtRkdMUTlpVzY0dUVUOUNNMkdsenN1d0ItTmdrRXowZ2dIOXdkdGJ3OUdrNk11MHg1bXplWFlrRDdJZXNOaEJSUk1oekRnNzU5bEc5LWFnWmdlaWs0ckJYd1lzLTNPcFZkR1BYeUhhWkRJLUhkZGNxNS0wMTBTcUYtOEJHd0UybkdNcVo2eEh3cUpjS084dVFRSG5tMkJid3llczZMbXoxNTE4R3AtN0ZwTUdrVFFXOXBDSUFiQjVub0dBS0FnS3VCdkh6WjJB?oc=5",
+   "title": "Two cars collide on Sommerfelder Straße – firefighters free the trapped driver",
+   "content_text": "Two cars collide on Sommerfelder Straße – the fire brigade frees the trapped driver Taucha compact",
+   "image": null,
+   "date_published": "2026-12-09T10:40:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Taucha kompakt"
+  },
+  {
+   "id": "13581ffc21e4cd27",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUDY4VjlwVkJzR3NuSUlJODhRQ3RzT2R1VUxPUkhpakN1cmFDNkFRMk5UcE56NHFpOC1iSG03c0t3ZWdXcTBNZk92T19KRmxIVFhnYllkY0JMRzk1SDd0NTc1dHc3N2RTYkZObjFVdkhEMTBYRG9xVWVkRjY5VHFUWW9wMmxkS2lGUURsMXBfMDJvZnFyZGxnSmNLOWRrUGQtWWVTbUV5WlFjNXJaMXBoSjdDVWp3SDJSdUZCejBMOXphS0hacUIwX0UzQkY?oc=5",
+   "title": "Fedex Driver Killed After Being Pinned Under Truck In Jamesport Crash - News12",
+   "content_text": "Fedex Driver Killed After Being Pinned Under Truck In Jamesport Crash News12 | Long Island",
+   "image": null,
+   "date_published": "2026-12-09T10:10:52+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "News12 | Long Island"
+  },
+  {
+   "id": "c702355d0cb036ba",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYjd3TkdNYlN2X2RiRWk0d1AxWEdHX3p2X191VU1QUkhEY2V0M2JwZ2t2aWVOdWpWbW1XTWRCSGRjdTRSbTgwWW9wVDR0dVhmOVZzR2NOWnRtWGlGVEZyX19IX3M0eE0tejk1ZE5FQ3J5YU94TVA5SEw4elY4SzF4bFRvZG9jLTcydWtWMTZ0MmdHZVprYWE0QmI4NlpsbEhJaWJwN19NU0ZnMjgzVUlEVXBUNzdnV3NLUnVUeDlNWFhTTXlxOFpSalR4N2s0T2VuY1lJ?oc=5",
+   "title": "Firefighters use Jaws of Life Following Crash in Caro",
+   "content_text": "Firefighters use Jaws of Life Following Crash in Caro tuscolatoday.com",
+   "image": null,
+   "date_published": "2026-12-09T10:00:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "jaws of life"
+   ],
+   "_source": "tuscolatoday.com"
+  },
+  {
+   "id": "b2ff18f58e31a64b",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmFCUmVienJBckYyUWtQeTlvWGx1bWZHVWxkNGZIZmotS1YxVjBJSnJQNVk0OGZLZVhDTTl1dVRVQUNoQUs1OW1wNmhpdzMyNzZVWURhSjNLNUpKd0JoSjhtZk1ZdTN0emtaekdnNkx4WFZzSGdLaWVBTzFGQm5yYmxwX2RFc240TFhjNWt5bHlCZDJHbV9xNWZuOVhVTmlvcHpCOW41YXhYRlhSM3c3bkE1Smc0Q09WUk1NT1NnczJWT2FEVl90MDE1eFdsWlBVLUh3bEU3TVpNZGM?oc=5",
+   "title": "Head-on collision between two cars in Torre de' Roveri, man stuck between the sheets of metal | extracted by the firefighters",
+   "content_text": "Head-on collision between two cars in Torre de' Roveri, man stuck between the sheets of metal | excerpted from fire brigade Zazoom Social News",
+   "image": null,
+   "date_published": "2026-12-09T09:59:49+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Zazoom Social News"
+  },
+  {
    "id": "af201603b79a4c26",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDdvQlhIejlGRzlHMmpMa1MtZE9MT2tCRlNSeC1GQkpoRWVEd19KOFRjTEp6TURoT2NKaEVrMnE0Z1pLRHVKQWRCN2tUWVRfd0xfMFNVNzF6UHRiZzhDZ29hQlJqdk5kWkI0WXVSV2FPUUxiODVGd2ZZNE9jQVZ0Mm44VVozZklKamdwUXcxakFlNU80WkpocU8zMi1nWWhKZm9UMEc2cHd6Ty1ITkxxcWFYdmxZYW9uaktMZnFfWQ?oc=5",
    "title": "Road rescue: 13 firefighters trained in extrication interventions",
@@ -33,6 +90,34 @@
     "fire department"
    ],
    "_source": "Honolulu Fire Department (.gov)"
+  },
+  {
+   "id": "919d019786bde0c1",
+   "url": "https://www.welt.de/regionales/hessen/article6b1927ba01f97a0f173cc9db/toedlicher-unfall-strassenbahn-erfasst-mann-in-kassel.html",
+   "title": "Fatal accident: tram hits man in Kassel",
+   "content_text": "When firefighters lifted the tram, the trapped man was already dead. It is still unclear how the accident could have happened.",
+   "image": "https://images.welt.de/6b1927ba01f97a0f173cc9db/5136ac7f3a9a6882e47b8a77fde6d4aa-master/ci16x9-w1200/toedlicher-strassenbahnunfall",
+   "date_published": "2026-12-09T02:04:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "DIE WELT"
+  },
+  {
+   "id": "daff307f16306bcb",
+   "url": "https://www.hessenschau.de/panorama/toedlicher-unfall-in-kassel-fussgaenger-wird-von-strassenbahn-ueberfahren-v1,tram-unfall-104.html",
+   "title": "Fatal accident in Kassel: Pedestrian is run over by a tram",
+   "content_text": "In Kassel, a pedestrian fell under a tram and died. He was trapped and the fire department could only rescue the man dead.",
+   "image": "https://www.hessenschau.de/panorama/kassel-unfall-108~_t-1796812008411_v-16to9.jpg",
+   "date_published": "2026-12-09T01:12:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "hessenschau.de"
   },
   {
    "id": "cd416ec03701445c",
@@ -1163,6 +1248,19 @@
     "eingeklemmt"
    ],
    "_source": "Kronen Zeitung"
+  },
+  {
+   "id": "674f818e1e92f619",
+   "url": "https://www.rdnews.com.br/cidades/motorista-fica-preso-as-ferragens-apos-colisao-entre-caminhao-e-carreta-na-br-070/253102",
+   "title": "Driver is trapped in wreckage after collision between truck and trailer on BR-070",
+   "content_text": "Driver is trapped in wreckage after collision between truck and trailer on BR-070 Rdnews",
+   "image": null,
+   "date_published": "2026-12-05T19:51:00+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Rdnews"
   },
   {
    "id": "934f23a11f2715ed",
@@ -2638,106 +2736,6 @@
     "incastrat"
    ],
    "_source": "il Dolomiti"
-  },
-  {
-   "id": "8ee71b6576023b0b",
-   "url": "https://lokalklick.eu/2026/12/01/schermbeck-person-bei-verkehrsunfall-eingeklemmt-drei-feuerwehreinsaetze/",
-   "title": "Person trapped in a traffic accident",
-   "content_text": "The Schermbeck fire department frees a trapped person after a traffic accident. A basement fire and water damage also require emergency services.",
-   "image": "https://lokalklick.eu/wp-content/uploads/2026/12/5caaadaf-c642-49a3-889c-a3fbfbe0a9ce.jpeg",
-   "date_published": "2026-12-01T13:12:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "LokalKlick.eu"
-  },
-  {
-   "id": "a7315fe50e8f0ea4",
-   "url": "https://www.msn.com/es-es/noticias/otras/herido-grave-un-conductor-tras-chocar-su-coche-contra-un-cami%C3%B3n-en-oza-cesuras-a-coru%C3%B1a/ar-AA2iEygZ",
-   "title": "A driver is seriously injured after crashing his car into a truck in Oza-Cesuras (A Coruña)",
-   "content_text": "The firefighters had to free the occupant of the car, who was trapped inside the vehicle after the accident on the AC-840 highway. You may be interested in: Two accidents in A Coruña: a...",
-   "image": null,
-   "date_published": "2026-12-01T12:53:25+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "El Español on MSN"
-  },
-  {
-   "id": "e474c7f23d3cf8d4",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?id=90804&pagina=1",
-   "title": "Firefighters rescue a driver trapped after a collision in Los Dolores",
-   "content_text": "Firefighters from the Cartagena City Council and local police officers intervened in the incident to free the woman and remove the vehicles from the road.",
-   "image": "https://www.cartagena.es/gestion/images/0/311224.jpg",
-   "date_published": "2026-12-01T12:47:36+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos"
-   ],
-   "_source": "Ayuntamiento de Cartagena"
-  },
-  {
-   "id": "29e609d03c1558dc",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeEw1bndWQV83cWhDeURkMm5YR1Jnc2hwcU4xSFdVRm85LThUNkg2T3B5TnpmLThWOGJnRkNfUjhuUk1tYVlNbXV1UklCaF9ucEVJd0FtYW5WZE5IQ0tQSFRDdFJPa0k5RXBTTkROS2ZzX00wa2h1bzY1ckF3djkwbmt4bkV0dllySFp4VnQ5VWprY3VvZDRoZGUxd3BieWdqc2pCV0JEQU9ScmduSndBNVQwQmQ1UUJUTkNTdDYwMHVkNERoYVdJdG5tc0Y1eGUyQV9kWmdQWUNScDlKSkI4?oc=5",
-   "title": "Tigard, OR- 1 Injured in Rollover Accident on SW Atlanta Street and SW 68th Parkway Preliminary reports indicate that two vehicles collided near the…",
-   "content_text": "Tigard, OR- 1 Injured in Rollover Accident on SW Atlanta Street and SW 68th Parkway Preliminary reports indicate that two vehicles collided near the intersection and one of them rolled down an embankment. Tigard, OR – One person was injured in a rollover collision that took place in Tigard on Monday morning, according to the authorities. The accident was reported at around 7:30 a.m. November 30, near SW Atlanta Street and SW 68th Parkway. Preliminary reports indicate that two vehicles collided near the intersection and one of them rolled down an embankment. The rollover vehicle came to a rest ",
-   "image": null,
-   "date_published": "2026-12-01T11:46:10+00:00",
-   "tags": [
-    "USA",
-    "fire & rescue",
-    "pinned",
-    "trapped"
-   ],
-   "_source": "Facebook"
-  },
-  {
-   "id": "3205de89e08ca9d4",
-   "url": "https://www.msn.com/en-us/news/other/sunrise-highway-crash-leads-to-jaws-of-life-rescue-fd/ar-AA2iEseY",
-   "title": "Sunrise Highway crash leads to jaws of life rescue: FD",
-   "content_text": "First responders used the Jaws of Life to extract a Long Island driver who was pinned in their car after an accident Monday, Nov. 30, authorities said. A two-car crash occurred on Sunrise Highway ...",
-   "image": null,
-   "date_published": "2026-12-01T11:25:28+00:00",
-   "tags": [
-    "USA",
-    "jaws of life",
-    "pinned"
-   ],
-   "_source": "Daily Voice on MSN"
-  },
-  {
-   "id": "9c39d75ea42d9918",
-   "url": "https://www.wochenblatt-reporter.de/c-blaulicht/drei-feuerwehreinsaetze-kellerbrand-und-eingeklemmte-person_a959095",
-   "title": "Three fire brigade operations: basement fire and trapped person",
-   "content_text": "Schermbeck. The Schermbeck fire department went out on two missions on Saturday, November 28th. On Monday, November 30th, there was a traffic accident with a person trapped, as the Schermbeck fire department reports.",
-   "image": "https://media04.wochenblatt-reporter.de/article/2026/12/01/0/1979080_XXL.webp",
-   "date_published": "2026-12-01T10:32:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Wochenblatt Reporter"
-  },
-  {
-   "id": "550d22046e16828f",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZThXWVFOMjJMaUZKU0FDdHdPT2lBZUhfN0VRUGVMZU1sNzQtWDFyd3prN1phaGhIVHVob3pIZjNvUThNWXE1TUp5Tks3Q0JMdXIwVjRMSFZVQThodTd1VWFELTZ6QmFZZmJad1VEal9vZG95a0tvdTdmQTFtMndMV0JMNFBiUlEyUklaZFd4NzhTM0YtMGZHTDBkNU93NjZBZ0E4akNDMm5DUWRjSGc?oc=5",
-   "title": "One person freed from vehicle after crash sparks emergency response",
-   "content_text": "One person freed from vehicle after crash sparks emergency response Telegraph and Argus",
-   "image": null,
-   "date_published": "2026-12-01T09:45:00+00:00",
-   "tags": [
-    "UK",
-    "freed from"
-   ],
-   "_source": "Telegraph and Argus"
   }
  ]
 }
