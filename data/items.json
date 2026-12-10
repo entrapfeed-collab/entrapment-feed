@@ -54,6 +54,22 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "b8a3377a909d0e43",
+  "title": "Rockfall on Highway 80 results in crashes, extrication, and hospitalization",
+  "summary": "A rockfall on the roadway late Tuesday night at the junction of KY-80 and KY-476 led to a chaotic scene and sent one man to the hospital.",
+  "url": "https://www.wymt.com/2026/12/10/rockfall-highway-80-results-crashes-extrication-hospitalization/",
+  "source": "https://www.wymt.com",
+  "region": "USA",
+  "published": "2026-12-09T16:00:00+00:00",
+  "image": "https://gray-wymt-prod.gtv-cdn.com/resizer/v2/OWECN5XTSBCO5GTNEPUGZBCARY.png?auth=a393750abb4383d2e26dbda11610db29ae0ca3845d1aa8b46bb6350db28607b9&width=1200&height=600&smart=true",
+  "score": 6,
+  "tags": [
+   "extrication"
+  ],
+  "first_seen": "2026-12-10T01:59:14.087812+00:00",
+  "lang": "en"
+ },
+ {
   "id": "77bf4a35e537d377",
   "title": "Child pinned beneath vehicle in Maryland crash, medevac called to scene (developing)",
   "summary": "A child was pinned beneath a vehicle in Maryland Wednesday afternoon, prompting a rescue operation and a medevac response. The juvenile pedestrian was struck at around 4:20 p.m. on Dec. 9 near Shady ...",
@@ -143,6 +159,23 @@
   "original_title": "Bestuurder bekneld in auto na botsing tegen boom in Slootdorp, traumahelikopter geland",
   "original_summary": "Bestuurder bekneld in auto na botsing tegen boom in Slootdorp, traumahelikopter geland Noordhollands Dagblad",
   "translated_from": "Dutch"
+ },
+ {
+  "id": "6c29ad53293c01fa",
+  "title": "11-year-old flown to hospital after being pinned by car in Montgomery Co.",
+  "summary": "An 11-year-old boy was flown to the hospital in critical condition after being struck by a car while riding a mini dirt bike in Montgomery County, Maryland, according to the county’s fire and rescue ...",
+  "url": "https://wtop.com/maryland/2026/12/11-year-old-flown-to-hospital-after-being-pinned-by-car-in-montgomery-co/",
+  "source": "WTOP News",
+  "region": "USA",
+  "published": "2026-12-09T12:23:00+00:00",
+  "image": "https://wtop.com/wp-content/uploads/2024/04/IMG_6719-scaled-e1743449217968.jpeg",
+  "score": 8,
+  "tags": [
+   "fire and rescue",
+   "pinned"
+  ],
+  "first_seen": "2026-12-10T01:59:15.477932+00:00",
+  "lang": "en"
  },
  {
   "id": "13e2958f96bfd586",
@@ -3689,45 +3722,5 @@
   "original_title": "Polizei-News Bergisch Gladbach, 02.12.26: Verkehrsunfall auf der A4",
   "original_summary": "Die Feuer- und Rettungsleitstelle des Rheinisch-Bergischen Kreises wurde am heutigen Mittwochmorgen gegen 5:50 Uhr durch die Polizei über einen Verkehrsunfall auf der Bundesautobahn 4 in Fahrtrichtung ...",
   "translated_from": "German"
- },
- {
-  "id": "af0ce705eeae39d9",
-  "title": "Collision between three cars, one ends up on its side: firefighters open an opening to free the stuck driver",
-  "summary": "GORIZIA - Road accident shortly after 8.30 am on 2 December at the intersection between via Manzoni and via Pitteri in Gorizia. Three cars were involved, one of which crashed...",
-  "url": "https://www.ilgazzettino.it/nordest/trieste/scontro_auto_ribaltata_ferito_gorizia-9926689.html",
-  "source": "Il Gazzettino",
-  "region": "Italy",
-  "published": "2026-12-02T02:53:00+00:00",
-  "image": "https://statics.cedscdn.it/photos/MED_HIGH/2026/12/02/9926689_02105257_incidente_gorizia_auto_ribaltata.jpg",
-  "score": 9,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-02T11:22:25.460401+00:00",
-  "lang": "it",
-  "original_title": "Scontro tra tre auto, una finisce su un fianco: i vigili del fuoco aprono un varco per liberare l’autista rimasto incastrato",
-  "original_summary": "GORIZIA - Incidente stradale poco dopo le 8.30 del 2 dicembre all’incrocio tra via Manzoni e via Pitteri a Gorizia. Sono rimaste coinvolte tre autovetture, una delle quali si è...",
-  "translated_from": "Italian"
- },
- {
-  "id": "29bb6d57432e2ce0",
-  "title": "An accident between a car and a truck results in one seriously injured",
-  "summary": "The Betanzos firefighters had to use extrication material to free the occupant of the car before being transferred to Chuac...",
-  "url": "https://www.laopinioncoruna.es/gran-coruna/2026/12/02/accidente-turismo-camion-salda-herido-137088520.html",
-  "source": "La Opinión A Coruña",
-  "region": "Spain",
-  "published": "2026-12-02T02:27:00+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "bomberos",
-   "excarcel"
-  ],
-  "first_seen": "2026-12-02T11:22:24.060706+00:00",
-  "lang": "es",
-  "original_title": "Un accidente entre un turismo y un camión se salda con un herido grave",
-  "original_summary": "Los bomberos de Betanzos tuvieron que emplear material de excarcelación para liberar al ocupante del turismo antes de ser trasladado al Chuac ...",
-  "translated_from": "Spanish"
  }
 ]

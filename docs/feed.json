@@ -45,6 +45,19 @@
    "_source": "A8 Sergipe"
   },
   {
+   "id": "b8a3377a909d0e43",
+   "url": "https://www.wymt.com/2026/12/10/rockfall-highway-80-results-crashes-extrication-hospitalization/",
+   "title": "Rockfall on Highway 80 results in crashes, extrication, and hospitalization",
+   "content_text": "A rockfall on the roadway late Tuesday night at the junction of KY-80 and KY-476 led to a chaotic scene and sent one man to the hospital.",
+   "image": "https://gray-wymt-prod.gtv-cdn.com/resizer/v2/OWECN5XTSBCO5GTNEPUGZBCARY.png?auth=a393750abb4383d2e26dbda11610db29ae0ca3845d1aa8b46bb6350db28607b9&width=1200&height=600&smart=true",
+   "date_published": "2026-12-09T16:00:00+00:00",
+   "tags": [
+    "USA",
+    "extrication"
+   ],
+   "_source": "https://www.wymt.com"
+  },
+  {
    "id": "77bf4a35e537d377",
    "url": "https://www.msn.com/en-us/news/news/child-pinned-beneath-vehicle-in-maryland-crash-medevac-called-to-scene-developing/ar-AA2jdtUe",
    "title": "Child pinned beneath vehicle in Maryland crash, medevac called to scene (developing)",
@@ -110,6 +123,20 @@
     "bekneld"
    ],
    "_source": "Noordhollands Dagblad"
+  },
+  {
+   "id": "6c29ad53293c01fa",
+   "url": "https://wtop.com/maryland/2026/12/11-year-old-flown-to-hospital-after-being-pinned-by-car-in-montgomery-co/",
+   "title": "11-year-old flown to hospital after being pinned by car in Montgomery Co.",
+   "content_text": "An 11-year-old boy was flown to the hospital in critical condition after being struck by a car while riding a mini dirt bike in Montgomery County, Maryland, according to the county’s fire and rescue ...",
+   "image": "https://wtop.com/wp-content/uploads/2024/04/IMG_6719-scaled-e1743449217968.jpeg",
+   "date_published": "2026-12-09T12:23:00+00:00",
+   "tags": [
+    "USA",
+    "fire and rescue",
+    "pinned"
+   ],
+   "_source": "WTOP News"
   },
   {
    "id": "13e2958f96bfd586",
@@ -2708,34 +2735,6 @@
     "feuerwehr"
    ],
    "_source": "news.de on MSN"
-  },
-  {
-   "id": "af0ce705eeae39d9",
-   "url": "https://www.ilgazzettino.it/nordest/trieste/scontro_auto_ribaltata_ferito_gorizia-9926689.html",
-   "title": "Collision between three cars, one ends up on its side: firefighters open an opening to free the stuck driver",
-   "content_text": "GORIZIA - Road accident shortly after 8.30 am on 2 December at the intersection between via Manzoni and via Pitteri in Gorizia. Three cars were involved, one of which crashed...",
-   "image": "https://statics.cedscdn.it/photos/MED_HIGH/2026/12/02/9926689_02105257_incidente_gorizia_auto_ribaltata.jpg",
-   "date_published": "2026-12-02T02:53:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Il Gazzettino"
-  },
-  {
-   "id": "29bb6d57432e2ce0",
-   "url": "https://www.laopinioncoruna.es/gran-coruna/2026/12/02/accidente-turismo-camion-salda-herido-137088520.html",
-   "title": "An accident between a car and a truck results in one seriously injured",
-   "content_text": "The Betanzos firefighters had to use extrication material to free the occupant of the car before being transferred to Chuac...",
-   "image": null,
-   "date_published": "2026-12-02T02:27:00+00:00",
-   "tags": [
-    "Spain",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "La Opinión A Coruña"
   }
  ]
 }
