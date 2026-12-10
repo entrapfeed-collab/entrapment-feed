@@ -1,5 +1,23 @@
 [
  {
+  "id": "c202a098f7d66912",
+  "title": "Jurupa Valley, CA – Three Injured in 2-car Crash at Camino Real and Jurupa BoulevardThe crash was reported at approximately 12:20 p.m. on December 11…",
+  "summary": "Jurupa Valley, CA – Three Injured in 2-car Crash at Camino Real and Jurupa BoulevardThe crash was reported at approximately 12:20 p.m. on December 11 at Camino Real and Jurupa Boulevard, according to the Cal Fire/Riverside County Fire Department. Jurupa Valley, CA – Three people were injured Wednesday after two vehicles collided near an intersection in Jurupa Valley, causing the SUV to overturn and land on nearby railroad tracks. The crash was reported at approximately 12:20 p.m. on December 11 at Camino Real and Jurupa Boulevard, according to the Cal Fire/Riverside County Fire Department. (ht",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORk5ZQVE1WnBpV0huYUhWXzkyWHBZSHVpUEhWRWRPWHFoSDVBYjVQamt0T095dFNWaGZNcXB4VU9hMHM4ekt0cDRIRWdHZ2Z4UDdTYW5kVzBqUVVSZlludndORFZQc1NVaThHcGRGR2haZUwtaERad3M4eDNCczhJaGw0QmJtTjNHTXFRZWRhZDhucTNrOEhWMjZJeGhQT0FxTjg4WG91bzZiYlpJRW42RTVBSUwyWkpMTm9vZllzeDNZLXF6RVVpajRoYXdaZEpCSnZsWU5Jb0FXRjJNUlhB?oc=5",
+  "source": "Facebook",
+  "region": "USA",
+  "published": "2026-12-10T19:02:18+00:00",
+  "image": "",
+  "score": 15,
+  "tags": [
+   "extrication",
+   "fire department",
+   "trapped"
+  ],
+  "first_seen": "2026-12-10T19:34:41.302472+00:00",
+  "lang": "en"
+ },
+ {
   "id": "71f279c26b2ca75d",
   "title": "Car against truck, crash in Carisio: driver stuck in the passenger compartment - PHOTO",
   "summary": "Car against truck, crash in Carisio: driver stuck in the passenger compartment - PHOTO The Province of Biella",
@@ -106,6 +124,26 @@
   "lang": "it",
   "original_title": "Incidente sulla Firenze-Mare, grave 39enne incastrato con l’auto sotto al Tir. Altra giornata nera sulla A11",
   "original_summary": "Incidente sulla Firenze-Mare, grave 39enne incastrato con l’auto sotto al Tir. Altra giornata nera sulla A11 La Nazione",
+  "translated_from": "Italian"
+ },
+ {
+  "id": "0f6f677678070820",
+  "title": "Collision between car and truck in Carisio: driver stuck in the passenger compartment",
+  "summary": "Accident during the night on the A4 in Carisio, towards Turin: collision between car and truck. Driver freed by firefighters...",
+  "url": "https://laprovinciadibiella.it/cronaca/scontro-tra-auto-e-camion-a-carisio-conducente-incastrato-nellabitacolo/",
+  "source": "La Provincia di Biella",
+  "region": "Italy",
+  "published": "2026-12-10T09:24:00+00:00",
+  "image": "https://laprovinciadibiella.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-16.02.08-1-e1796923210207.jpeg",
+  "score": 9,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-10T19:35:05.182850+00:00",
+  "lang": "it",
+  "original_title": "Scontro tra auto e camion a Carisio: conducente incastrato nell’abitacolo",
+  "original_summary": "Incidente nella notte sulla A4 a Carisio, in direzione Torino: scontro tra auto e camion. Conducente liberato dai vigili del fuoco ...",
   "translated_from": "Italian"
  },
  {
@@ -1609,6 +1647,23 @@
    "trapped"
   ],
   "first_seen": "2026-12-07T21:04:57.126109+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "ff07bdfbcd0bf640",
+  "title": "Driver pulled to safety through sunroof following rollover crash in Tennessee",
+  "summary": "SPRING HILL, Tenn. (WSMV) - A driver had to be extricated from a vehicle after ending up on its side during a crash in Williamson County on Sunday. According to a report from Williamson County Fire & ...",
+  "url": "https://www.wsmv.com/2026/12/07/driver-pulled-safety-through-sunroof-following-rollover-crash-tennessee/",
+  "source": "https://www.wsmv.com",
+  "region": "Canada",
+  "published": "2026-12-07T10:17:00+00:00",
+  "image": "https://gray-wsmv-prod.gtv-cdn.com/resizer/v2/YMOXPONUGJHJBIDPYLCQPL6ZNE.jpg?auth=1bdab0ee442e193a1f263ff4d25c87b894790f5ae93d28a4f68cdc232d243f60&width=1200&height=600&smart=true",
+  "score": 11,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-10T19:34:52.147359+00:00",
   "lang": "en"
  },
  {
@@ -3657,58 +3712,5 @@
   "original_title": "Kreis Kronach: Unfallopfer in Auto eingeklemmt",
   "original_summary": "Bei einem Unfall in Oberfranken wird eine Person im Auto eingeklemmt. Die Feuerwehr befreit das Unfallopfer mit schwerem Gerät.",
   "translated_from": "German"
- },
- {
-  "id": "b247bb8b443a720e",
-  "title": "Grand-Fort-Philippe: a 54-year-old woman injured in an accident",
-  "summary": "Info Delta FM - An accident between two cars occurred this morning around 9:20 a.m., route de Gravelines, in Grand-Fort-Philippe. A 54-year-old woman is incarcerated, conscious.",
-  "url": "https://www.deltafm.fr/grand-fort-philippe-une-conductrice-incarceree-apres-un-accident",
-  "source": "Delta FM",
-  "region": "France",
-  "published": "2026-12-03T01:02:00+00:00",
-  "image": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/filters:format(jpeg)/medias/ZXlfPmROz9/image/bocid-t-435ecfac8370-format16by9.jpg",
-  "score": 7,
-  "tags": [
-   "incarcéré"
-  ],
-  "first_seen": "2026-12-04T02:24:55.691105+00:00",
-  "lang": "fr",
-  "original_title": "Grand-Fort-Philippe : une femme de 54 ans blessée dans un accident",
-  "original_summary": "Info Delta FM - Un accident entre deux voitures s'est produit ce matin vers 9h20, route de Gravelines, à Grand-Fort-Philippe. Une femme de 54 ans est incarcérée, consciente.",
-  "translated_from": "French"
- },
- {
-  "id": "48fbd2d50883b123",
-  "title": "Pontiac man extricated from vehicle in rollover crash",
-  "summary": "Pontiac man extricated from vehicle in rollover crash Houghton Lake Resorter",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFRzdllaR0dudGVHS1l6U0xYNHRlb2tWbnBGQS16R2JTZ0FFZ3dSMFl1LWhKODZrQ2xrbFloYzV3aG5XV29kcTlPalA3UWR2QmppdV9ZSzZ1WkdDRjg5TDRsd25LQ1RuWjM5YXlDVEdHLXBZYnk2Q0lqaDJFaW9fVkJITXpHR000cmotSnRtNDk3Q2dqUEJzdGRaM0M2aFo2MkE?oc=5",
-  "source": "Houghton Lake Resorter",
-  "region": "USA",
-  "published": "2026-12-03T00:22:03+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "extricate",
-   "extricated"
-  ],
-  "first_seen": "2026-12-03T03:42:53.379903+00:00",
-  "lang": "en"
- },
- {
-  "id": "8e220a7f04f5b064",
-  "title": "Red Bank firefighters rescue 2 trapped in Highway 27 crash",
-  "summary": "Red Bank firefighters rescue 2 trapped in Highway 27 crash WTVC",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVHBWd1lvSlY0RzRmZWdLcUlPaTdQeDFfcW9yTnlGcjZpZWxCakpucnZlbmhuMGt6NEdGV05PMmx6dElhV2JNTklkS3JiNVFBWGkxZGd5dEVYRTlrVzB2eGZaejFadXptc2VVS1hsNkU5SDNqa1JkclI3RlBsdUN0Rzl4WDRRZWFKUXZ4MzdKT3FBRkg5VU51RTl3?oc=5",
-  "source": "WTVC",
-  "region": "USA",
-  "published": "2026-12-02T20:10:37+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-02T21:12:48.265749+00:00",
-  "lang": "en"
  }
 ]
