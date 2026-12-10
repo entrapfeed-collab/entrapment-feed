@@ -6,6 +6,33 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "f47720b16495fb98",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaFVPZ1A4UGJVNGdERkJaLVZBMGh4T2dCT0d0eFEwTHEwSjc2QXFiNDQ5WjlkMElwb2lZdGxEV1JZaG16TVZYeGQ4cGxuZGVmclJnQUo4WG5CeGFaWEduOVloMlIwVDVGTE5kbjN6aFJsU0VDWmdLRS1hV0huWGZVRFlzeHFhdHhXMVdJM2RPRHJ6RVRNNDF4Ym1IT0wxV1VNeEIwSEp0UDhTa3FYXzBheHNickllcnRDZ0FIcWljcnZIR0h5Wm5kamxQLUtfTEdIdU5DOFVR?oc=5",
+   "title": "Cowlitz County, WA, Firefighters Extricate Folks from Car Crushed by Logs",
+   "content_text": "Cowlitz County, WA, Firefighters Extricate Folks from Car Crushed by Logs Firehouse.com",
+   "image": null,
+   "date_published": "2026-12-10T14:30:21+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "firefighters"
+   ],
+   "_source": "Firehouse.com"
+  },
+  {
+   "id": "5693447c7221f50d",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZXlIRzVHQjVxRmltQWZ4VkxaRkxCUmc3R0xaYVMwZGQ3ZEhmVWVLd2xGdnl5aVRXVXVfWi1saTcwT05QZXY5OW9YQTVPM3BLNUM2NUh3UThqd3Rvb1FHOU9Ucm5SSmVvTlFhM01ULUxJbUhhXzJXZDBUOE1GZUFONi1OYw?oc=5",
+   "title": "Crash on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11",
+   "content_text": "Crash on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11 La Nazione",
+   "image": null,
+   "date_published": "2026-12-10T13:50:55+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "La Nazione"
+  },
+  {
    "id": "61771395efab6431",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2YyZm4tMENpMDVHVGN3NURETnFIVWc5NE1WRGNoNVFtXzlKai00TmZ0ajJjRlJwVHVvdURkcUZHeC1JZ1F6RmJGMTA2bGF3QzNXWVNPZHdMQnh6Z3lwWGNwajRqSEFiRUJyQ2NuNExqSWl6ZVJ6N2dhYXY2ZkVQLWl3VkFMTzFnWUdjZzJCLU94UjVH?oc=5",
    "title": "Pregnant woman trapped in four-car crash",
@@ -58,6 +85,19 @@
     "eingeklemmt"
    ],
    "_source": "WP | Westfalenpost"
+  },
+  {
+   "id": "2ccbe0a1353115fd",
+   "url": "https://www.msn.com/en-us/news/other/6-month-old-baby-rescued-from-burning-car-crushed-between-2-semi-trucks-in-7-vehicle-highway-collision/ar-AA2jgEKJ",
+   "title": "6-Month-Old Baby Rescued from Burning Car Crushed Between 2 Semi-Trucks in 7-Vehicle Highway Collision",
+   "content_text": "The child, who was strapped into a car seat at the time of the collision on Illinois’ Interstate 294, was taken to a nearby hospital for a precautionary checkup ...",
+   "image": null,
+   "date_published": "2026-12-10T04:20:31+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "People on MSN"
   },
   {
    "id": "0bf0b957e8811d6c",
@@ -348,6 +388,20 @@
     "fire department"
    ],
    "_source": "Honolulu Fire Department (.gov)"
+  },
+  {
+   "id": "b6410933366a6748",
+   "url": "https://turnto10.com/news/local/dartmouth-fire-department-responds-to-2-rollover-crashes",
+   "title": "Dartmouth Fire Department responds to 2 rollover crashes",
+   "content_text": "The Dartmouth Fire Department responded to two rollover crashes on Dec. 5, 2026. (Dartmouth FD) The fire department said in one crash involved a trapped person. The department says all parties were ...",
+   "image": "https://turnto10.com/resources/media2/16x9/2048/1320/0x108/90/274c12ba-c9db-422d-aee9-42e9720d6b03-Dm2.jpg",
+   "date_published": "2026-12-09T06:41:00+00:00",
+   "tags": [
+    "USA",
+    "fire department",
+    "trapped"
+   ],
+   "_source": "WJAR"
   },
   {
    "id": "903675f5e85e6d74",
@@ -2680,60 +2734,6 @@
     "eingeklemmt"
    ],
    "_source": "BZ Berlin"
-  },
-  {
-   "id": "deddc22fc8bfe8d3",
-   "url": "https://www.ad-hoc-news.de/polizeimeldungen/fw-gl-verkehrsunfall-auf-der-a4-feuerwehr-befreit-zwei-personen-aus-verunfalltem-pkw/70579334",
-   "title": "FW-GL: Traffic accident on the A4 - Fire brigade frees two people from the accident car",
-   "content_text": "FW-GL: Traffic accident on the A4 - Fire brigade frees two people from the accident car Press portal",
-   "image": "https://mdb.ad-hoc-news.de/bild/bild-2865569_1200_675.webp",
-   "date_published": "2026-12-02T11:31:25+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "FW-GL: Verkehrsunfall auf der A4 - Feuerwehr befreit zwei Personen aus verunfalltem Pkw"
-  },
-  {
-   "id": "5cbf221b8ff276b0",
-   "url": "https://www.msn.com/en-us/news/other/puyallup-officer-pulls-trapped-driver-from-burning-car-after-head-on-crash/ar-AA2iIVh3",
-   "title": "Puyallup officer pulls trapped driver from burning car after head-on crash",
-   "content_text": "Puyallup police officer pulls driver to safety from vehicle engulfed in flames after Tuesday night crash.",
-   "image": null,
-   "date_published": "2026-12-02T10:30:36+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "KIRO 7 News Seattle on MSN"
-  },
-  {
-   "id": "39c7ca9ddf3c2785",
-   "url": "https://www.fireworld.at/2026/12/02/d-eingeklemmte-und-eingeschlossene-person-nach-pkw-unfall-in-bergisch-gladbach/",
-   "title": "D: Person trapped and trapped after a car accident in Bergisch Gladbach",
-   "content_text": "BERGISCH GLADBACH (GERMANY): The fire and rescue control center of the Rheinisch-Bergischer Kreis was closed on Wednesday morning, December 2, 2026, at around 5:50 a.m. ...",
-   "image": "https://www.fireworld.at/wp-content/uploads/2026/12/GladbachVu.jpg",
-   "date_published": "2026-12-02T10:04:00+00:00",
-   "tags": [
-    "Austria",
-    "eingeklemmt"
-   ],
-   "_source": "Fireworld.at"
-  },
-  {
-   "id": "8b7b8353c8ecd9f2",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUM1Rk5kTzdyWG9OOVJJMFoyZGdtdW1tVURTbnFURHdwcDBHVVd4N1lULTlZQllDd1RpamdPNWlrYWFydy1KODhJTUx6bU1SeFR6UURKYldEeG1EVVdUS2pPN1FXT05ZSm55RUFiLXFMZ1p5dUNEVWVRb1JZcjZsZFVJd0xTSTF6YlBNek5iaHFyXzhiRTYwdDJfeFRLc1RxalJRdlo1OUlTSmhrMEtGZER4U1FWemJTdV9yVlRuTERHZ3NCdFUwZm8wendyaXc0eXc?oc=5",
-   "title": "Three-way collision in Gorizia: firefighters extract driver stuck in the passenger compartment",
-   "content_text": "Three-way collision in Gorizia: firefighters extract motorist stuck in passenger compartment Trieste Cafe",
-   "image": null,
-   "date_published": "2026-12-02T09:50:42+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Trieste Cafe"
   }
  ]
 }
