@@ -6,6 +6,45 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "71f279c26b2ca75d",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVdNQUlEUnRnLXNkQW8ydlpVeU9vTmc2NDRFOXJaRzJiZFAxVXV3RWpQaThVZUNRc3ZRTmVBaUVCekJvR2hsLUF1QndhTzE3Wm1GZUdxTVpEbDNtOGVPZlpqeDZhUl90WmJuNFJWbW9xV1IydVNTVGVocFZidlNsOEtHRTByRGRBWkFuaUpQck45R01Nc0c3cUZzcGhyN1Iwc3RBa3ZYaEFzM0dOSHNsWA?oc=5",
+   "title": "Car against truck, crash in Carisio: driver stuck in the passenger compartment - PHOTO",
+   "content_text": "Car against truck, crash in Carisio: driver stuck in the passenger compartment - PHOTO The Province of Biella",
+   "image": null,
+   "date_published": "2026-12-10T17:28:09+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "La Provincia di Biella"
+  },
+  {
+   "id": "cd9357b2e8008841",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXFJUng5Z0NRSzVsRkM3MzJ0ZW9hU0VIbVB5ZmtNb1VXSkVLb0I0NUFCZXhvbW1pUWFVa3oxNWNqUkNDQ25kRHIwTmpaZlVkY3gyWHBHaEFVWFRGTW5ydEowc2FfM19sMnJTay1BcWZRNWRFT1hxNE5rQUZqc2pkblVGUmZpUGpnY21ZZFJDbkZSLVcxRVFJRm1icncydHVK?oc=5",
+   "title": "Child Struck, Pinned Under Vehicle on Shady Grove Road, Derwood",
+   "content_text": "Child Struck, Pinned Under Vehicle on Shady Grove Road, Derwood Hoodline",
+   "image": null,
+   "date_published": "2026-12-10T16:38:36+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Hoodline"
+  },
+  {
+   "id": "034c2fb057166fb8",
+   "url": "https://www.toscanamedianews.it/prato-schianto-in-a11-auto-incastrata-sotto-un-tir.htm",
+   "title": "Crash on the A11, car stuck under a lorry",
+   "content_text": "PRATO: The motorist, rescued by firefighters and 118, was taken to hospital under code red. Blocked traffic and long queues",
+   "image": "https://cdn.quinews.net/slir/w1200-h630/images/6/2/62-whatsapp-image-2026-12-10-at-16-17-15.jpeg",
+   "date_published": "2026-12-10T15:07:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "www.toscanamedianews.it"
+  },
+  {
    "id": "f47720b16495fb98",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaFVPZ1A4UGJVNGdERkJaLVZBMGh4T2dCT0d0eFEwTHEwSjc2QXFiNDQ5WjlkMElwb2lZdGxEV1JZaG16TVZYeGQ4cGxuZGVmclJnQUo4WG5CeGFaWEduOVloMlIwVDVGTE5kbjN6aFJsU0VDWmdLRS1hV0huWGZVRFlzeHFhdHhXMVdJM2RPRHJ6RVRNNDF4Ym1IT0wxV1VNeEIwSEp0UDhTa3FYXzBheHNickllcnRDZ0FIcWljcnZIR0h5Wm5kamxQLUtfTEdIdU5DOFVR?oc=5",
    "title": "Cowlitz County, WA, Firefighters Extricate Folks from Car Crushed by Logs",
@@ -24,6 +63,19 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZXlIRzVHQjVxRmltQWZ4VkxaRkxCUmc3R0xaYVMwZGQ3ZEhmVWVLd2xGdnl5aVRXVXVfWi1saTcwT05QZXY5OW9YQTVPM3BLNUM2NUh3UThqd3Rvb1FHOU9Ucm5SSmVvTlFhM01ULUxJbUhhXzJXZDBUOE1GZUFONi1OYw?oc=5",
    "title": "Crash on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11",
    "content_text": "Crash on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11 La Nazione",
+   "image": null,
+   "date_published": "2026-12-10T13:50:55+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "La Nazione"
+  },
+  {
+   "id": "090d723f214a19a9",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZXlIRzVHQjVxRmltQWZ4VkxaRkxCUmc3R0xaYVMwZGQ3ZEhmVWVLd2xGdnl5aVRXVXVfWi1saTcwT05QZXY5OW9YQTVPM3BLNUM2NUh3UThqd3Rvb1FHOU9Ucm5SSmVvTlFhM01ULUxJbUhhXzJXZDBUOE1GZUFONi1OYw?oc=5",
+   "title": "Accident on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11",
+   "content_text": "Accident on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11 La Nazione",
    "image": null,
    "date_published": "2026-12-10T13:50:55+00:00",
    "tags": [
@@ -59,6 +111,21 @@
     "bekneld"
    ],
    "_source": "GelreNieuws"
+  },
+  {
+   "id": "6214d4f2593a02f7",
+   "url": "https://news.meaww.com/firefighters-daring-rescue-saves-6-month-old-from-burning-car-pinned-between-two-semis",
+   "title": "Firefighters’ daring rescue saves 6-month-old from burning car pinned between two semis",
+   "content_text": "CHICAGO, ILLINOIS: A horrific multi-vehicle collision on a busy Illinois highway turned into a desperate rescue mission on Wednesday, December 9, after a car became trapped in the middle of two ...",
+   "image": "https://media.pubninja.com/articles/brand-6/covers/1796920771070_aa0abd90b79f.jpg_1200_630",
+   "date_published": "2026-12-10T09:13:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "pinned",
+    "trapped"
+   ],
+   "_source": "MEAWW News"
   },
   {
    "id": "e8623827501b27e8",
@@ -138,6 +205,20 @@
     "eingeklemmt"
    ],
    "_source": "MeinBezirk.at"
+  },
+  {
+   "id": "3d3c5e53e91af8f0",
+   "url": "https://www.5min.at/niederoesterreich/5202612101827/lkw-stuerzt-in-bach-feuerwehr-befreit-verletzten-lenker-aus-fuehrerhaus/",
+   "title": "Truck falls into stream: Fire brigade frees injured driver from driver's cab",
+   "content_text": "A truck accident caused a major emergency in Göstling an der Ybbs on Thursday. A tractor-trailer came off the B25 and ended up in a stream. The driver was taken to hospital with injuries.",
+   "image": "https://www.5min.at/wp-content/uploads/ogimages/761871.jpg?v=bf46e96cb6a50c1e21da31b066b22858",
+   "date_published": "2026-12-09T20:27:00+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "5 Minuten"
   },
   {
    "id": "2c451179dfbb468c",
@@ -2229,6 +2310,19 @@
    "_source": "WDR"
   },
   {
+   "id": "5cbf221b8ff276b0",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUDhBcm5QcG5OX29pSWo0ZUR6NnpvM0pSaFdGUmQ0eERzQ0dkTTVXMWVURUg5cG15aU55cXNCbjhWN2RFMllOUFRJVk1Mbktkc2hXQnRmakdUM0xzOTNISElHVWVvandPcjQtM1dMT1VMQmhxMmc?oc=5",
+   "title": "Puyallup officer pulls trapped driver from burning car after head-on crash",
+   "content_text": "Puyallup officer pulls trapped driver from burning car after head-on crash MyNorthwest.com",
+   "image": null,
+   "date_published": "2026-12-03T20:27:32+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "MyNorthwest.com"
+  },
+  {
    "id": "4fe45ccf3bcd04f8",
    "url": "https://www.diesachsen.de/bautzen-news/schwerer-unfall-auf-der-b-156-bei-sdier-zwei-fahrer-eingeklemmt-und-schwer-verle-3209029",
    "title": "Serious accident on the B 156 near Sdier: Two drivers trapped and seriously injured",
@@ -2638,102 +2732,6 @@
     "trapped"
    ],
    "_source": "WTVC"
-  },
-  {
-   "id": "b90e659f7d74cc23",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcXpFOE5IWk1uSUVrVW0xbDduaFB1Y05zb2EyM1FENGxURDFtVjVveW5hUVlGWjBRMDd1MnUwN3QtRmVmZHJfZzdvTU4wUHFnX1ZuVUo1SzUwRVYzdnM3R3BNTWZjV1Z2dVVLSEFQdEFabzJYRWxfMTVSRWtWMUx6R2RPc1dLbmg3SGZoSHV3YzNoQlpqOWJ5WEh2YXN5VDd2bmJmYXVCbjJscG54eWx4Y2N6dTdxQy13SnlvQU00U1ZtbjBGVTdCakhpZ3NCODQ1M3BGU2N6bmJSRmtjYVEyM1BB?oc=5",
-   "title": "Head-on collision between truck and Honda City leaves six injured; driver gets stuck in the wreckage on MG-462, in Patrocínio",
-   "content_text": "Head-on collision between truck and Honda City leaves six injured; driver gets stuck in the wreckage on MG-462, in Patrocínio Clube Notícia",
-   "image": null,
-   "date_published": "2026-12-02T18:00:52+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "Clube Notícia"
-  },
-  {
-   "id": "1c601d7253e584e1",
-   "url": "https://www.gelderlander.nl/112-nieuws-overbetuwe/twee-gewonden-bij-kettingbotsing-met-drie-autos-op-a15-een-slachtoffer-bekneld~a814ec67/",
-   "title": "Two injured in pile-up involving three cars on A15, one victim trapped",
-   "content_text": "Two people were injured on Wednesday afternoon in a pile-up involving three cars on the A15 near Elst. One of the victims was trapped in one of the vehicles and had to be freed by the fire brigade. Both injured people were taken to hospital by ambulance.",
-   "image": "https://images.gelderlander.nl/NGIxY2M1YjQxMDY1Y2NlYjRmZGYvZGlvLzI4MDk0NzY5Ni9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-auto-raakte-bij-het-ongeluk-fors-beschadigd",
-   "date_published": "2026-12-02T15:55:16+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "gelderlander.nl"
-  },
-  {
-   "id": "f896da7ea014f775",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbi1qek5qMTZ2ZnJQQTc4b1VIajhkQTRNSlZiQnR1RmpwNGVRS3Q4OGFnSmVDdVV6ZExlbEQ4SHdzNnh3N1pzbklLWEc0bzVwVDBNVGZaNS1VSnVRbDVFR01RTkNZRkc1VUlhUVUyTHF3SDdvR05tZUJnUWRCX3JUZXZ0Mjc4T3ZpakdadFljeE1NdnpoQ0pnMlo0OWpqdy1odGl0aVYyd2lwdloyM3dnYkFpVWlJUXZwTzd6bU5zV2cyMnJvV2lUQ1dRLVZaQlBSYkg4?oc=5",
-   "title": "Fire brigade frees injured driver from overturned truck: rescue operation in Wellinghofen",
-   "content_text": "Fire brigade frees injured driver from overturned truck: rescue operation in Wellinghofen Ruhr Nachrichten",
-   "image": null,
-   "date_published": "2026-12-02T14:56:40+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "Ruhr Nachrichten"
-  },
-  {
-   "id": "3c27026ce1531455",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEgwTzViN05kdEd0dGZCS1VVdzJsWHZBVTVaaExQd2wyZnZ3R2ZIYXNjNXZVVnd2N3lYMU9MbXlvaktkVVRuRXgwdlFoa3l3MFB4TlR2VnFNTXpBVmNkYV9PTXZkU05QUC1rV0VtdUItZVNtQjBYaEktTEJQVWtLb1E4bWROMG90ZmpsNkl3NUhGRUc5TnR1LWJRNlV4YkUtMDJQb3BGa1k0TlpfRW82cg?oc=5",
-   "title": "Miami Fire Rescue Frees Trapped Driver From Rollover Crash",
-   "content_text": "Miami Fire Rescue Frees Trapped Driver From Rollover Crash Hoodline",
-   "image": null,
-   "date_published": "2026-12-02T13:07:48+00:00",
-   "tags": [
-    "USA",
-    "fire rescue",
-    "trapped"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "09e92a8e669d619c",
-   "url": "https://www.lakemchenryscanner.com/2026/12/02/woman-trapped-hospitalized-after-driver-allegedly-blows-stop-sign-and-crashes-into-her-car-in-rural-mchenry-county/",
-   "title": "Woman trapped, hospitalized after driver allegedly blows stop sign and crashes into her car in rural McHenry County",
-   "content_text": "A woman had to be freed by firefighters and was taken to the hospital after a driver ran a stop sign and crashed into her car, sending both sedans into a field near Union Tuesday morning, authorities said.",
-   "image": "https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/Marengo-176-Union-Crash-12-1-26-0002-0f4c6e13.jpg",
-   "date_published": "2026-12-02T12:52:00+00:00",
-   "tags": [
-    "USA",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "Lake and McHenry County Scanner"
-  },
-  {
-   "id": "8934b7e60f3ba0ca",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOGJsTVU3ajhwRWg5a3dDWHc1UFVHS0J6Q3NzTUhJWFlfQ1ZuRlpwZFdjTXByU0k3ajF3WTNJZktIOXRhbXZUcnFiN0xZVWhrUnJBTEVYSDBBUDZLcWJsaUpkZVptWVNndXVXcWs2TGM2V3B4emZ1N19EME1ybFdhUEdMQ3QtSndLVmVzU1BXQl9pMS1VYUF6a2lJSmpnN0c0WXhVYlV4TQ?oc=5",
-   "title": "Serious accident near Neuenschwand – firefighters free woman from wrecked car",
-   "content_text": "Serious accident near Neuenschwand – fire brigade frees woman from car wreck Oberpfalzecho",
-   "image": null,
-   "date_published": "2026-12-02T12:39:28+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "Oberpfalzecho"
-  },
-  {
-   "id": "05a0bfb5f259f403",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWTZVNy1nRk81UzJ5dzRZSGxiOEU2OWV0VGlSUXZlUWNxWkxORF9peHpqbG81Q29qY3hELUsySEUwcVpCaDk0bWI0VFBlYTUtcTd1VHNLSkhIX2VBMFdnS0ZJbV9tamhKM2pER3hkMG9STFZ6cHNHRmtaQTVQdWtwTk0zeHE1dnlXX0sxNkxINDRBNzhmV3dQajFUQjZCSDFxY2JHdnhWM2Nrc2JQeDNTZm5DbmFDOUswUjJlU0lhbHdqdTQ?oc=5",
-   "title": "Wilmersdorf: Driver crashes into house wall - trapped for 60 minutes",
-   "content_text": "Wilmersdorf: Driver crashes into house wall - trapped for 60 minutes BZ Berlin",
-   "image": null,
-   "date_published": "2026-12-02T12:04:19+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "BZ Berlin"
   }
  ]
 }
