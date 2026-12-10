@@ -105,6 +105,25 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "9bd2b7be699b0b29",
+  "title": "An accident between a car and a motorcycle on the A-23 forces the release of a young motorcyclist in Albalat dels Tarongers",
+  "summary": "An accident between a car and a motorcycle on the A-23 forces the release of a young motorcyclist in Albalat dels Tarongers Citizen News",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ReU1sSnlxRHNCUkdwaUpIRDZDNkpUY1VpdkJ4dVphZ2VFcUtPS0JfTGk0TXZmYU9LNmMzMW81SmZaMWRuOTd1Wkozc2NaQklQTjFlUlhzVklRdTVFbk5Ra19yNGNQLTFHSzJLWFNvYzFFelRJbmlvTzN3?oc=5",
+  "source": "Noticias Ciudadanas",
+  "region": "Spain",
+  "published": "2026-12-09T14:35:19+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "excarcel"
+  ],
+  "first_seen": "2026-12-10T03:49:41.380498+00:00",
+  "lang": "es",
+  "original_title": "Un accidente entre un coche y una moto en la A-23 obliga a excarcelar a un joven motorista en Albalat dels Tarongers",
+  "original_summary": "Un accidente entre un coche y una moto en la A-23 obliga a excarcelar a un joven motorista en Albalat dels Tarongers Noticias Ciudadanas",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "f34f9af36aa186d7",
   "title": "Driver trapped in car after collision with tree in Slootdorp",
   "summary": "Driver trapped in car after collision with tree in Slootdorp Noordhollands Dagblad",
@@ -3702,25 +3721,5 @@
   ],
   "first_seen": "2026-12-06T02:57:44.932919+00:00",
   "lang": "en"
- },
- {
-  "id": "9078174bc0dc3877",
-  "title": "Police news Bergisch Gladbach, December 2nd, 2026: Traffic accident on the A4",
-  "summary": "The fire and rescue control center of the Rheinisch-Bergisches Kreis was informed by the police this Wednesday morning around 5:50 a.m. of a traffic accident on the federal highway 4 in the direction of ...",
-  "url": "https://www.msn.com/de-de/nachrichten/other/polizei-news-bergisch-gladbach-021226-verkehrsunfall-auf-der-a4-feuerwehr-befreit-zwei-personen-aus-verunfalltem-pkw/ar-AA2iHRnr",
-  "source": "news.de on MSN",
-  "region": "Germany",
-  "published": "2026-12-02T04:03:02+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-02T14:18:59.534892+00:00",
-  "lang": "de",
-  "original_title": "Polizei-News Bergisch Gladbach, 02.12.26: Verkehrsunfall auf der A4",
-  "original_summary": "Die Feuer- und Rettungsleitstelle des Rheinisch-Bergischen Kreises wurde am heutigen Mittwochmorgen gegen 5:50 Uhr durch die Polizei über einen Verkehrsunfall auf der Bundesautobahn 4 in Fahrtrichtung ...",
-  "translated_from": "German"
  }
 ]
