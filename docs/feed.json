@@ -6,6 +6,33 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "a1ea790217ecd128",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORjdiZUh2ekRCS1c0LTdENVFUTVJkaHFzYWNYblJNMEpuMHJocWZ6cDVaejA5QnREV2JTeWNUQVZIUEJhZThoT0YweG9sWXFXUzlFYi1fYl9ZU2tocWtfZ3pGSzJpY1FnMWIxUHdfd241VG9tMGM3akVoOUV0ZXlqMnMzSHY1RnZ3ZnptUERwSVI0Ym9zMjNEcWpkaWVCM2YydjVwUzY5bVhNaGpuaVNFcDgyREdndjBveDNGZEtWRHh6Nnlm?oc=5",
+   "title": "Firefighters rescue baby trapped in car crushed between two semis on I-294",
+   "content_text": "Firefighters rescue baby trapped in car crushed between two semis on I-294 Southwest Regional Publishing",
+   "image": null,
+   "date_published": "2026-12-10T19:44:03+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Southwest Regional Publishing"
+  },
+  {
+   "id": "6f80762266c5e58f",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDVGRlNHVENYbnNkbmRqaDBMOTRrZXRyVDJHRm0tLThCQXBpSjhhVTlNVUsxYW9NdmtlbTlhaV93QjMwcHpUMUluUHZLOXBiRDlzWkw2S3JJZFBzSXNfQ2pwdVdhNmFoOW1BQm5wbmk3ckNlcWJsZ1Q3RDFZUTUzNGpaNzV6MTdZRm42N3g1UFdHQXZ3eE1faWdn?oc=5",
+   "title": "Kempen: Driver trapped in vehicle in traffic accident at intersection",
+   "content_text": "Kempen: Driver trapped in vehicle in traffic accident at intersection Welle Niederrhein",
+   "image": null,
+   "date_published": "2026-12-10T19:18:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Welle Niederrhein"
+  },
+  {
    "id": "c202a098f7d66912",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORk5ZQVE1WnBpV0huYUhWXzkyWHBZSHVpUEhWRWRPWHFoSDVBYjVQamt0T095dFNWaGZNcXB4VU9hMHM4ekt0cDRIRWdHZ2Z4UDdTYW5kVzBqUVVSZlludndORFZQc1NVaThHcGRGR2haZUwtaERad3M4eDNCczhJaGw0QmJtTjNHTXFRZWRhZDhucTNrOEhWMjZJeGhQT0FxTjg4WG91bzZiYlpJRW42RTVBSUwyWkpMTm9vZllzeDNZLXF6RVVpajRoYXdaZEpCSnZsWU5Jb0FXRjJNUlhB?oc=5",
    "title": "Jurupa Valley, CA – Three Injured in 2-car Crash at Camino Real and Jurupa BoulevardThe crash was reported at approximately 12:20 p.m. on December 11…",
@@ -155,6 +182,19 @@
     "trapped"
    ],
    "_source": "MEAWW News"
+  },
+  {
+   "id": "6a91a69a41fd0d46",
+   "url": "https://hoodline.com/2026/12/child-pinned-under-vehicle-on-shady-grove-road-flown-to-trauma-center/",
+   "title": "Child Pinned Under Vehicle on Shady Grove Road, Flown to Trauma Center",
+   "content_text": "A child pedestrian was struck and pinned beneath a vehicle Wednesday afternoon near Shady Grove Road and Epsilon in Derwood, triggering a major emergency response and road closures as crews worked to ...",
+   "image": "https://img.hoodline.com/2026/12/child-pinned-under-vehicle-on-shady-grove-road-flown-to-trauma-center.webp",
+   "date_published": "2026-12-10T08:33:00+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Hoodline"
   },
   {
    "id": "e8623827501b27e8",
@@ -2691,49 +2731,6 @@
     "feuerwehr"
    ],
    "_source": "nachrichten-heute"
-  },
-  {
-   "id": "4287286de933aed5",
-   "url": "https://www.msn.com/de-at/nachrichten/other/crash-mit-lkw-lenker-in-autowrack-eingeklemmt/ar-AA2iMhOg",
-   "title": "Crash with truck",
-   "content_text": "Serious accident in Aspach: A 91-year-old driver was trapped in the wreckage of a car after a crash with a truck and was freed by the fire department. Dramatic scenes on Thursday in the Braunau district: A 9...",
-   "image": null,
-   "date_published": "2026-12-03T04:20:44+00:00",
-   "tags": [
-    "Austria",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Heute on MSN"
-  },
-  {
-   "id": "4556d07a194ba43b",
-   "url": "https://www.timescolonist.com/local-news/driver-arrested-after-vehicle-crashes-into-craigflower-creek-woman-critically-injured-13089794",
-   "title": "Driver arrested after vehicle crashes into Craigflower Creek; woman critically injured",
-   "content_text": "The jaws of life had to be used to remove two people from the vehicle, which was partly submerged in the creek.",
-   "image": null,
-   "date_published": "2026-12-03T02:03:00+00:00",
-   "tags": [
-    "USA",
-    "jaws of life"
-   ],
-   "_source": "Times Colonist"
-  },
-  {
-   "id": "fd6021a315723428",
-   "url": "https://www.infranken.de/lk/kronach/blaulicht/kreis-kronach-unfallopfer-in-auto-eingeklemmt-feuerwehr-schildert-rettung-art-6415829",
-   "title": "Kronach district: accident victim trapped in car",
-   "content_text": "In an accident in Upper Franconia, a person is trapped in the car. The fire department frees the accident victim with heavy equipment.",
-   "image": "https://www.infranken.de/storage/image/7/2/5/2/4622527_splitimage-1796291476_ogimage_1H4jL7_CE4AO6.jpg",
-   "date_published": "2026-12-03T01:54:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "inFranken.de"
   }
  ]
 }
