@@ -1,8 +1,28 @@
 [
  {
+  "id": "61771395efab6431",
+  "title": "Pregnant woman trapped in four-car crash",
+  "summary": "Pregnant woman trapped in four-car accident 112Meldkamer.nl",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2YyZm4tMENpMDVHVGN3NURETnFIVWc5NE1WRGNoNVFtXzlKai00TmZ0ajJjRlJwVHVvdURkcUZHeC1JZ1F6RmJGMTA2bGF3QzNXWVNPZHdMQnh6Z3lwWGNwajRqSEFiRUJyQ2NuNExqSWl6ZVJ6N2dhYXY2ZkVQLWl3VkFMTzFnWUdjZzJCLU94UjVH?oc=5",
+  "source": "112Meldkamer.nl",
+  "region": "Netherlands",
+  "published": "2026-12-10T09:20:10+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-10T11:53:51.940120+00:00",
+  "lang": "nl",
+  "original_title": "Zwangere vrouw bekneld bij ongeval met vier auto’s",
+  "original_summary": "Zwangere vrouw bekneld bij ongeval met vier auto’s 112Meldkamer.nl",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "0b83c42b4fb77e84",
-  "title": "Zwangere vrouw bekneld na ongeval met vier auto’s",
-  "summary": "SPANKEREN - Op de Zutphensestraatweg in Spankeren heeft donderdagochtend een ernstig ongeval plaatsgevonden waarbij vier personenauto's betrokken waren. Een…",
+  "title": "Pregnant woman trapped after four-car accident",
+  "summary": "SPANKEREN - A serious accident involving four passenger cars occurred on the Zutphensestraatweg in Spankeren on Thursday morning. An…",
   "url": "https://www.gelrenieuws.nl/2026/12/video/zwangere-vrouw-bekneld-na-ongeval-met-vier-autos.html",
   "source": "GelreNieuws",
   "region": "Netherlands",
@@ -13,7 +33,11 @@
    "beknel",
    "bekneld"
   ],
-  "first_seen": "2026-12-10T10:12:36.600991+00:00"
+  "first_seen": "2026-12-10T10:12:36.600991+00:00",
+  "lang": "nl",
+  "original_title": "Zwangere vrouw bekneld na ongeval met vier auto’s",
+  "original_summary": "SPANKEREN - Op de Zutphensestraatweg in Spankeren heeft donderdagochtend een ernstig ongeval plaatsgevonden waarbij vier personenauto's betrokken waren. Een…",
+  "translated_from": "Dutch"
  },
  {
   "id": "e8623827501b27e8",
@@ -28,12 +52,13 @@
   "tags": [
    "trapped"
   ],
-  "first_seen": "2026-12-10T10:12:25.987090+00:00"
+  "first_seen": "2026-12-10T10:12:25.987090+00:00",
+  "lang": "en"
  },
  {
   "id": "af312574d69f6f4f",
-  "title": "Siegen: Nach Zusammenstoß in Autos eingeklemmt – BMW schleudert in den Wald - WP",
-  "summary": "Siegen: Nach Zusammenstoß in Autos eingeklemmt – BMW schleudert in den Wald WP | Westfalenpost",
+  "title": "Siegen: Trapped in cars after collision – BMW hurls into forest - WP",
+  "summary": "Siegen: Trapped in cars after collision – BMW crashes into forest WP | Westfalenpost",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSEdpb3RkandzMkNfYkk1a1Vsampxa1hPU3FwZ1dCVHRhMFRrOFpNTUtkNFNqaXdvYzZqVWtkRGpkMm05bFhQcUhkNFlGdHpjUHc0dkdIYlFaMGV0ZUpLb0xIemRVeEJtQWhLbWFydURoREY3cFc0UmZnQmhtN0YtYTVjZGRJM0Jpd3UyTFI4VGdMOEVxTzVuanVrTmVSX09ZZWR2SmlramNFdV9Ib0VFYkU3NlV4MnowUXRPLU5JM3ZKeGxCODkxbHlJVnc?oc=5",
   "source": "WP | Westfalenpost",
   "region": "Germany",
@@ -43,7 +68,11 @@
   "tags": [
    "eingeklemmt"
   ],
-  "first_seen": "2026-12-10T10:12:32.695013+00:00"
+  "first_seen": "2026-12-10T10:12:32.695013+00:00",
+  "lang": "de",
+  "original_title": "Siegen: Nach Zusammenstoß in Autos eingeklemmt – BMW schleudert in den Wald - WP",
+  "original_summary": "Siegen: Nach Zusammenstoß in Autos eingeklemmt – BMW schleudert in den Wald WP | Westfalenpost",
+  "translated_from": "German"
  },
  {
   "id": "c99d3c2e5cabaefa",
@@ -319,8 +348,8 @@
  },
  {
   "id": "d42e9c2136183ed7",
-  "title": "Unfall bei Ludwigsfelde mit Baby in Auto: Vier Verletzte bei Kollision auf L795",
-  "summary": "Ein Auto und ein Transporter sind auf der L795 bei Ludwigsfelde zusammengestoßen. Dabei wurden vier Menschen verletzt. Zwei davon schwer. Die Feuerwehr befreite eine eingeklemmte Fahrerin und ihr Baby ...",
+  "title": "Accident near Ludwigsfelde with baby in car: Four injured in collision on L795",
+  "summary": "A car and a van collided on the L795 near Ludwigsfelde. Four people were injured. Two of them are heavy. The fire department freed a trapped driver and her baby...",
   "url": "https://www.msn.com/de-de/nachrichten/other/unfall-bei-ludwigsfelde-mit-baby-in-auto-vier-verletzte-bei-kollision-auf-l795/ar-AA2jgm50",
   "source": "Märkische Allgemeine Zeitung on MSN",
   "region": "Germany",
@@ -332,7 +361,11 @@
    "eingeklemmt",
    "feuerwehr"
   ],
-  "first_seen": "2026-12-10T10:12:31.971247+00:00"
+  "first_seen": "2026-12-10T10:12:31.971247+00:00",
+  "lang": "de",
+  "original_title": "Unfall bei Ludwigsfelde mit Baby in Auto: Vier Verletzte bei Kollision auf L795",
+  "original_summary": "Ein Auto und ein Transporter sind auf der L795 bei Ludwigsfelde zusammengestoßen. Dabei wurden vier Menschen verletzt. Zwei davon schwer. Die Feuerwehr befreite eine eingeklemmte Fahrerin und ihr Baby ...",
+  "translated_from": "German"
  },
  {
   "id": "da4376d81efe788f",
@@ -3691,24 +3724,5 @@
   "original_title": "Sécurisation, prise en charge, transport des victimes : quatorze sapeurs pompiers évalués pour une spécialisation aux secours routiers dans cette…",
   "original_summary": "Ils sont candidats à la spécialisation de « secours routier », une formation exigeante et longue. Plusieurs soldats du feu ont été soumis à un exercice, à Rians dans le haut Var, en conditions réelles et sous surveillance.",
   "translated_from": "French"
- },
- {
-  "id": "8517e4ac68ec1eb4",
-  "title": "Truck crashes into a traffic jam on the A28 near Ganderkesee, almost without braking: the driver is trapped and dies",
-  "summary": "On Wednesday, a truck driver died in an accident on the A28 near Ganderkesee. He crashed his truck into the end of a traffic jam. | DAY24 ...",
-  "url": "https://www.tag24.de/nachrichten/unfall/unfall-a28/lkw-kracht-fast-ungebremst-in-stauende-fahrer-wird-eingeklemmt-und-stirbt-3554306",
-  "source": "TAG24",
-  "region": "Germany",
-  "published": "2026-12-02T07:28:00+00:00",
-  "image": "https://media.tag24.de/1200x800/s/f/sffcknslcotfq7317szmwf2blb0bal03.jpg",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-02T17:08:43.807286+00:00",
-  "lang": "de",
-  "original_title": "Lkw kracht auf der A28 bei Ganderkesee fast ungebremst in Stauende: Fahrer wird eingeklemmt und stirbt",
-  "original_summary": "Am Mittwoch ist ein Lkw-Fahrer bei einem Unfall auf der A28 bei Ganderkesee ums Leben gekommen. Er krachte mit seinem Lastwagen in ein Stauende. | TAG24 ...",
-  "translated_from": "German"
  }
 ]
