@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "c99d3c2e5cabaefa",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQnR1LU5TNXBVVEp4VWVHNThhemdmNkhPTXZ1SkYwOU1leGRZWVlVNG5iX2NjZG43WjZlc3hqRFRwLXN3OUQ2bzc4aGJlNERGQnUtX3lZazdqaGpZTWxoOGMwRGxydWZkNERKRk1kcUYydXMxamJ4MzgtOVpHM21ZUW1BSEU1ZWNVTWZnc05aOWJsQXQtb1g4Tl95b3FhUzQ0b2VEZmhCVnpXZDBIb3EzWFk3VQ?oc=5",
+   "title": "Child Pinned Beneath Vehicle In Derwood Crash, Medevac Called To Scene (DEVELOPING)",
+   "content_text": "Child Pinned Beneath Vehicle In Derwood Crash, Medevac Called To Scene (DEVELOPING) DailyVoice.com",
+   "image": null,
+   "date_published": "2026-12-09T23:26:41+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "DailyVoice.com"
+  },
+  {
    "id": "8c6eedb253fc7bff",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3F5emRpMW1ZQUU0ck85V1NuSllNb1k5S3YtMnNVYi1XWHFsTUFmU254R2pOdlZGbkJsNnNTbUVhaDVjejgwc1lhdjgweGVQVnhPU0VHUkRRczJOMDBfV1E5SDk1YlZvQldvNnYxYWwtLVJQVkNXUU5oanBwLWVCYlozdTU2TDE3cTZWX2NFOXRad0Vod2JUci03T01oSlotRC1OQkk3cTM?oc=5",
    "title": "No people trapped: A vehicle was lying on its roof on the southern motorway",
@@ -30,6 +43,19 @@
     "preso às ferragens"
    ],
    "_source": "A8 Sergipe"
+  },
+  {
+   "id": "77bf4a35e537d377",
+   "url": "https://www.msn.com/en-us/news/news/child-pinned-beneath-vehicle-in-maryland-crash-medevac-called-to-scene-developing/ar-AA2jdtUe",
+   "title": "Child pinned beneath vehicle in Maryland crash, medevac called to scene (developing)",
+   "content_text": "A child was pinned beneath a vehicle in Maryland Wednesday afternoon, prompting a rescue operation and a medevac response. The juvenile pedestrian was struck at around 4:20 p.m. on Dec. 9 near Shady ...",
+   "image": null,
+   "date_published": "2026-12-09T15:26:41+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Daily Voice on MSN"
   },
   {
    "id": "bf85a4a6d235d579",
@@ -2710,33 +2736,6 @@
     "excarcel"
    ],
    "_source": "La Opinión A Coruña"
-  },
-  {
-   "id": "fc936b50107ab008",
-   "url": "https://www.msn.com/es-es/noticias/other/un-accidente-entre-un-turismo-y-un-cami%C3%B3n-en-oza-cesuras-se-salda-con-un-herido-grave/ar-AA2iHq2O",
-   "title": "An accident between a car and a truck in Oza-Cesuras results in a serious injury",
-   "content_text": "The Betanzos firefighters had to use extrication material to free the occupant of the car before being transferred to Chuac...",
-   "image": null,
-   "date_published": "2026-12-02T02:23:08+00:00",
-   "tags": [
-    "Spain",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "La Opinión A Coruña on MSN"
-  },
-  {
-   "id": "3bf44fe080d837d0",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc0hGN2ZOSlhDQ3c1YXFqODN3VE1wTnBsam5nZGJELUNIVEhpZGx6RXBaYjluZExpZU12a190RElJN05OcldlektXb29uQnpfNl9hbTBOaU15M3liUWZWcEpyRUlnSk5IVWhiZXRTMm5XQ252eWdxelZtY2NEYVp1U1BReXB4cUVwLTRwU0Y3Uk40WlAyS05NWlBWeHg2V3BWMGl0R2R5WWVYd2p2WmlMRzVB?oc=5",
-   "title": "Fort Pierce worker pinned under mobile carnival ride after trailer suspension fails",
-   "content_text": "Fort Pierce worker pinned under mobile carnival ride after trailer suspension fails WPEC",
-   "image": null,
-   "date_published": "2026-12-02T00:50:40+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "WPEC"
   }
  ]
 }
