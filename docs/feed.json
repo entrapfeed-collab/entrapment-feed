@@ -6,6 +6,32 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "6a47341c327323b5",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlZuNmk4aW5VcmZFVDZlcXhUM3ZDSkd5M1ZTdzlwbG5NRF9WakJyYk5VaXVjMjlGMzVUeldjZDNRZ0U1bFhrdFNnbldiNW5UY3lveVFXYkxMU2xRQ19hVDRaaEFZR2U0QlRZMGkzSnhKZDd4QVI3TGxibFY3eXlpdktCUFM5N2ZFdk9BTk4tbzFxUDV5OUHSAaoBQVVfeXFMTmRTckhTSGVOQnNacjdfU1YwVXZPOE56MFlUNVNUbE9EdkV5WDJyRU90MXB6NS1YczhIck5jVkFjRTQ2d0E2UzVZQkNYZTUzeWtGb3loZW1WOUFOc01GVklaT2dSVkNsYzNzRDhLbE1BWEZiQjJfcU4zZGtsalptMzQxTTVNa0U0azgyVVBwY0pRaWdHOTFxTkx2UE5tdXBjdlk2ekZhQlRPZ2c?oc=5",
+   "title": "Wilmington crews rescue person trapped in vehicle after crash",
+   "content_text": "Wilmington crews rescue person trapped in vehicle after crash WECT",
+   "image": null,
+   "date_published": "2026-12-11T22:16:00+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "WECT"
+  },
+  {
+   "id": "fce872e9d9ffc956",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFBSSnRGMVBKLVlEeTFueGIwekNQSU9LaTZVeEprVG14U1c0TEJGbUZiaVdETGpGb0c1aTQ5Mi1PanlnM001YVotamRKUW9NNzFNdWZYeEdITEI2UHpJU1h2bzUzdXFudjh4NWpYZ0RZSEd0cWJ1U2ZnODUxd0ZIZ1pWY2U4OVF5SjFv?oc=5",
+   "title": "Aston PA Crash: Woman Freed From Wreck After Collision Involving School Van",
+   "content_text": "Aston PA Crash: Woman Freed From Wreck After Collision Involving School Van Hoodline",
+   "image": null,
+   "date_published": "2026-12-11T21:15:14+00:00",
+   "tags": [
+    "UK",
+    "freed from"
+   ],
+   "_source": "Hoodline"
+  },
+  {
    "id": "88392a1ead49d883",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOG5OakxhN1FDdTluSHFSU2daQjVyRWFwaUx3SEdUTGtMTlRacmZmV0RBd2pvVm9TRmJqUl96Vlhic3JVNHJJbzJyM3U0a2dXbGt6a1djN0RnalpibGNTTjFNSFVPQTliZkVTQjBvWjYyZ0thOG1wQTJJbG1NS0pRamlpeGpLc1dnYzBFcnRlX24yZEZuRC0xTnRLZDdla0NrWVhkUGNMWUY2TmZUUElHZWRTaVpSWWk0RlVqZGZIUGRQb0Q3bUhYUG1wOUl3amZCYzBJNg?oc=5",
    "title": "Jacksonville officers rush to help truck driver pinned after semi overturns near I-95, I-10",
@@ -203,6 +229,20 @@
     "preso às ferragens"
    ],
    "_source": "TopElegance"
+  },
+  {
+   "id": "69ce0eb2fd51b535",
+   "url": "https://hoodline.com/2026/12/chambersburg-driver-freed-in-two-minutes-after-car-slams-into-tree-on-scotland-avenue/",
+   "title": "Chambersburg Driver Freed in Two Minutes After Car Slams Into Tree on Scotland Avenue",
+   "content_text": "A driver became trapped inside a car after it struck a tree in the 900 block of Scotland Avenue in Chambersburg on Wednesday, and firefighters had the person freed within two minutes. The car ...",
+   "image": "https://img.hoodline.com/2026/12/chambersburg-driver-freed-in-two-minutes-after-car-slams-into-tree-on-scotland-avenue.webp",
+   "date_published": "2026-12-11T10:05:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Hoodline"
   },
   {
    "id": "397f903ef23e2277",
@@ -910,6 +950,19 @@
     "bekneld"
    ],
    "_source": "Noordhollands Dagblad"
+  },
+  {
+   "id": "a72f39ed00b8f4ee",
+   "url": "https://www.thechronicle.com.au/news/south-australia/three-people-trapped-in-serious-car-crash-on-leigh-st-in-adelaides-cbd/news-story/1721794893912f0b94c26fa5f20922c3",
+   "title": "Three people trapped in serious car crash on Leigh St in Adelaide’s CBD",
+   "content_text": "A car has narrowly missed hitting a police officer and pedestrian before ploughing into a metal bollard and flipping onto its side right outside a popular Adelaide restaurant strip and police station.",
+   "image": null,
+   "date_published": "2026-12-09T12:45:00+00:00",
+   "tags": [
+    "Australia",
+    "trapped"
+   ],
+   "_source": "The Chronicle"
   },
   {
    "id": "6c29ad53293c01fa",
@@ -2678,59 +2731,6 @@
     "trapped"
    ],
    "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "a0526d67279e5e59",
-   "url": "https://www.sudinfo.be/id1235734/article/2026-12-05/accident-sur-la27-hauteur-de-dison-les-pompiers-procedent-la-desincarceration",
-   "title": "Accident on the A27 near Dison: firefighters extricate a victim",
-   "content_text": "Firefighters from the Vesdre-Hoëgne & Plateau emergency zone are responding this Saturday morning on the A27 motorway, towards Saint-Vith, following a traffic accident.",
-   "image": null,
-   "date_published": "2026-12-04T12:20:00+00:00",
-   "tags": [
-    "Belgium",
-    "désincarcér",
-    "pompiers"
-   ],
-   "_source": "Sudinfo.be"
-  },
-  {
-   "id": "2888506638971303",
-   "url": "https://nordnews.de/schwerer-unfall-in-doerpen-fahrer-nach-kollision-mit-lkw-im-vw-caddy-eingeklemmt/",
-   "title": "Serious accident in Dörpen: Driver trapped in VW Caddy after collision with truck!",
-   "content_text": "Serious accident in Dörpen: Driver trapped in VW Caddy after collision with truck! Serious accident in Dörpen: driver after collision with L ...",
-   "image": "https://nordnews.de/wp-content/uploads/2026/12/904e8e48-5f6e-4c52-9c29-701a881e58cf.jpeg",
-   "date_published": "2026-12-04T11:45:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "NordNews.de"
-  },
-  {
-   "id": "72bbb6454e9d7ead",
-   "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-fordert-mehrere-verletzte-lebensgefahr-nicht-ausgeschlossen/ar-AA2iSOMc",
-   "title": "Serious accident leaves several injured",
-   "content_text": "Four people were injured in a collision between a car and a truck. The driver was trapped in his vehicle.",
-   "image": null,
-   "date_published": "2026-12-04T11:23:41+00:00",
-   "tags": [
-    "Switzerland",
-    "eingeklemmt"
-   ],
-   "_source": "wa.de on MSN"
-  },
-  {
-   "id": "d9461fb2a4ea40ba",
-   "url": "https://www.msn.com/de-de/nachrichten/other/t%C3%B6dlicher-unfall-auf-der-b2-30-j%C3%A4hrige-wird-in-autowrack-eingeklemmt-und-stirbt-im-krankenhaus/ar-AA2iRPBf",
-   "title": "Fatal accident on the B2: 30-year-old is trapped in the wrecked car and dies in hospital",
-   "content_text": "On Friday, a woman was trapped in her vehicle in an accident in the Weißenburg-Gunzenhausen district. She was taken to a hospital, where she died a few hours later.",
-   "image": null,
-   "date_published": "2026-12-04T08:50:19+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Nordbayern on MSN"
   }
  ]
 }

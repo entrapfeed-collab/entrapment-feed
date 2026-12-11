@@ -1,5 +1,37 @@
 [
  {
+  "id": "6a47341c327323b5",
+  "title": "Wilmington crews rescue person trapped in vehicle after crash",
+  "summary": "Wilmington crews rescue person trapped in vehicle after crash WECT",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlZuNmk4aW5VcmZFVDZlcXhUM3ZDSkd5M1ZTdzlwbG5NRF9WakJyYk5VaXVjMjlGMzVUeldjZDNRZ0U1bFhrdFNnbldiNW5UY3lveVFXYkxMU2xRQ19hVDRaaEFZR2U0QlRZMGkzSnhKZDd4QVI3TGxibFY3eXlpdktCUFM5N2ZFdk9BTk4tbzFxUDV5OUHSAaoBQVVfeXFMTmRTckhTSGVOQnNacjdfU1YwVXZPOE56MFlUNVNUbE9EdkV5WDJyRU90MXB6NS1YczhIck5jVkFjRTQ2d0E2UzVZQkNYZTUzeWtGb3loZW1WOUFOc01GVklaT2dSVkNsYzNzRDhLbE1BWEZiQjJfcU4zZGtsalptMzQxTTVNa0U0azgyVVBwY0pRaWdHOTFxTkx2UE5tdXBjdlk2ekZhQlRPZ2c?oc=5",
+  "source": "WECT",
+  "region": "USA",
+  "published": "2026-12-11T22:16:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-11T23:17:53.427415+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "fce872e9d9ffc956",
+  "title": "Aston PA Crash: Woman Freed From Wreck After Collision Involving School Van",
+  "summary": "Aston PA Crash: Woman Freed From Wreck After Collision Involving School Van Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFBSSnRGMVBKLVlEeTFueGIwekNQSU9LaTZVeEprVG14U1c0TEJGbUZiaVdETGpGb0c1aTQ5Mi1PanlnM001YVotamRKUW9NNzFNdWZYeEdITEI2UHpJU1h2bzUzdXFudjh4NWpYZ0RZSEd0cWJ1U2ZnODUxd0ZIZ1pWY2U4OVF5SjFv?oc=5",
+  "source": "Hoodline",
+  "region": "UK",
+  "published": "2026-12-11T21:15:14+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "freed from"
+  ],
+  "first_seen": "2026-12-11T23:17:59.353174+00:00",
+  "lang": "en"
+ },
+ {
   "id": "88392a1ead49d883",
   "title": "Jacksonville officers rush to help truck driver pinned after semi overturns near I-95, I-10",
   "summary": "Jacksonville officers rush to help truck driver pinned after semi overturns near I-95, I-10 News4JAX",
@@ -278,6 +310,23 @@
   "original_title": "Engavetamento com quatro carros deixa motorista preso às ferragens na BR-280, em Mafra",
   "original_summary": "Engavetamento com quatro carros deixa motorista preso às ferragens na BR-280, em Mafra TopElegance",
   "translated_from": "Portuguese"
+ },
+ {
+  "id": "69ce0eb2fd51b535",
+  "title": "Chambersburg Driver Freed in Two Minutes After Car Slams Into Tree on Scotland Avenue",
+  "summary": "A driver became trapped inside a car after it struck a tree in the 900 block of Scotland Avenue in Chambersburg on Wednesday, and firefighters had the person freed within two minutes. The car ...",
+  "url": "https://hoodline.com/2026/12/chambersburg-driver-freed-in-two-minutes-after-car-slams-into-tree-on-scotland-avenue/",
+  "source": "Hoodline",
+  "region": "USA",
+  "published": "2026-12-11T10:05:00+00:00",
+  "image": "https://img.hoodline.com/2026/12/chambersburg-driver-freed-in-two-minutes-after-car-slams-into-tree-on-scotland-avenue.webp",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-11T23:17:54.217244+00:00",
+  "lang": "en"
  },
  {
   "id": "397f903ef23e2277",
@@ -1249,6 +1298,22 @@
   "original_title": "Bestuurder bekneld in auto na botsing tegen boom in Slootdorp, traumahelikopter geland",
   "original_summary": "Bestuurder bekneld in auto na botsing tegen boom in Slootdorp, traumahelikopter geland Noordhollands Dagblad",
   "translated_from": "Dutch"
+ },
+ {
+  "id": "a72f39ed00b8f4ee",
+  "title": "Three people trapped in serious car crash on Leigh St in Adelaide’s CBD",
+  "summary": "A car has narrowly missed hitting a police officer and pedestrian before ploughing into a metal bollard and flipping onto its side right outside a popular Adelaide restaurant strip and police station.",
+  "url": "https://www.thechronicle.com.au/news/south-australia/three-people-trapped-in-serious-car-crash-on-leigh-st-in-adelaides-cbd/news-story/1721794893912f0b94c26fa5f20922c3",
+  "source": "The Chronicle",
+  "region": "Australia",
+  "published": "2026-12-09T12:45:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-11T23:17:54.217026+00:00",
+  "lang": "en"
  },
  {
   "id": "6c29ad53293c01fa",
@@ -3641,82 +3706,5 @@
   ],
   "first_seen": "2026-12-05T23:51:06.099676+00:00",
   "lang": "en"
- },
- {
-  "id": "a0526d67279e5e59",
-  "title": "Accident on the A27 near Dison: firefighters extricate a victim",
-  "summary": "Firefighters from the Vesdre-Hoëgne & Plateau emergency zone are responding this Saturday morning on the A27 motorway, towards Saint-Vith, following a traffic accident.",
-  "url": "https://www.sudinfo.be/id1235734/article/2026-12-05/accident-sur-la27-hauteur-de-dison-les-pompiers-procedent-la-desincarceration",
-  "source": "Sudinfo.be",
-  "region": "Belgium",
-  "published": "2026-12-04T12:20:00+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "désincarcér",
-   "pompiers"
-  ],
-  "first_seen": "2026-12-05T10:00:53.992181+00:00",
-  "lang": "fr",
-  "original_title": "Accident sur l’A27 à hauteur de Dison : les pompiers procèdent à la désincarcération d’une victime",
-  "original_summary": "Les pompiers de la zone de secours Vesdre-Hoëgne & Plateau sont en intervention ce samedi matin sur l’autoroute A27, en direction de Saint-Vith, à la suite d’un accident de la circulation.",
-  "translated_from": "French"
- },
- {
-  "id": "2888506638971303",
-  "title": "Serious accident in Dörpen: Driver trapped in VW Caddy after collision with truck!",
-  "summary": "Serious accident in Dörpen: Driver trapped in VW Caddy after collision with truck! Serious accident in Dörpen: driver after collision with L ...",
-  "url": "https://nordnews.de/schwerer-unfall-in-doerpen-fahrer-nach-kollision-mit-lkw-im-vw-caddy-eingeklemmt/",
-  "source": "NordNews.de",
-  "region": "Germany",
-  "published": "2026-12-04T11:45:00+00:00",
-  "image": "https://nordnews.de/wp-content/uploads/2026/12/904e8e48-5f6e-4c52-9c29-701a881e58cf.jpeg",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-05T15:54:54.111050+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall in Dörpen: Fahrer nach Kollision mit Lkw im VW Caddy eingeklemmt!",
-  "original_summary": "Schwerer Unfall in Dörpen: Fahrer nach Kollision mit Lkw im VW Caddy eingeklemmt! Schwerer Unfall in Dörpen: Fahrer nach Kollision mit L ...",
-  "translated_from": "German"
- },
- {
-  "id": "72bbb6454e9d7ead",
-  "title": "Serious accident leaves several injured",
-  "summary": "Four people were injured in a collision between a car and a truck. The driver was trapped in his vehicle.",
-  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-fordert-mehrere-verletzte-lebensgefahr-nicht-ausgeschlossen/ar-AA2iSOMc",
-  "source": "wa.de on MSN",
-  "region": "Switzerland",
-  "published": "2026-12-04T11:23:41+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-04T20:17:53.213106+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall fordert mehrere Verletzte",
-  "original_summary": "Bei einem Zusammenstoß zwischen einem Pkw und einem Lkw haben sich vier Menschen verletzt. Der Fahrer war in seinem Fahrzeug eingeklemmt.",
-  "translated_from": "German"
- },
- {
-  "id": "d9461fb2a4ea40ba",
-  "title": "Fatal accident on the B2: 30-year-old is trapped in the wrecked car and dies in hospital",
-  "summary": "On Friday, a woman was trapped in her vehicle in an accident in the Weißenburg-Gunzenhausen district. She was taken to a hospital, where she died a few hours later.",
-  "url": "https://www.msn.com/de-de/nachrichten/other/t%C3%B6dlicher-unfall-auf-der-b2-30-j%C3%A4hrige-wird-in-autowrack-eingeklemmt-und-stirbt-im-krankenhaus/ar-AA2iRPBf",
-  "source": "Nordbayern on MSN",
-  "region": "Germany",
-  "published": "2026-12-04T08:50:19+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-04T18:08:20.084346+00:00",
-  "lang": "de",
-  "original_title": "Tödlicher Unfall auf der B2: 30-Jährige wird in Autowrack eingeklemmt und stirbt im Krankenhaus",
-  "original_summary": "Am Freitag ist eine Frau bei einem Unfall im Landkreis Weißenburg-Gunzenhausen in ihrem Fahrzeug eingeklemmt worden. Sie wurde in ein Krankenhaus gebracht, wo sie wenige Stunden später verstarb.",
-  "translated_from": "German"
  }
 ]
