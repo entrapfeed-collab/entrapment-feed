@@ -6,6 +6,45 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "12f0f4481d25f0a8",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd19aUjVGM1Q4T1l1c09TampqT1ZaMml3SlEyaHQyWm90V0dCVlJBUTFtUWJuaXhTWHdROWQ2Z1ZRWXk1UXRNSUgyS25Hb1dIaThFVkQ5c3BxWE0xWS1ncXlwU1JBNElqSnE0d2Zjbi1SNThCN21YRGVzQ242VnF2bk1mbWI3aFdoOEZwenhHM0Ztb2Y0SzhKQTVURXA5c082Z0lsT3FiMmMtWEVaVVRJ?oc=5",
+   "title": "Car ends up off the road and gets stuck under the bridge: the shocking accident on the provincial road",
+   "content_text": "Car ends up off the road and gets stuck under the bridge: the shocking accident on the ForlìToday provincial road",
+   "image": null,
+   "date_published": "2026-12-11T13:29:28+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "ForlìToday"
+  },
+  {
+   "id": "99a27a416acc30a8",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTNYclFrUUZWTGpDWndRVUNUTFNsakVqXzZ1LWhmdzRpQWMzdE9qU0RoUWFHQm5fMnJkVVZrVnJaanA5Zjc5Yk1LLV9Rb0prVmdNUmhpQWpsblVVV1gyckNaazc1RjFaSDVBVG5PZWJaRVhqSnBIQ0tMRVoxRHBTalU2LUh6UFdPcHpzNnZoYWdzQmFuR0xIdzFJenFZLWpQUWJua1ByWGdyZHFpQzZV?oc=5",
+   "title": "Viersen district: Driver trapped in car after accident",
+   "content_text": "Viersen district: Driver trapped in car after accident RP Online",
+   "image": null,
+   "date_published": "2026-12-11T13:15:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "RP Online"
+  },
+  {
+   "id": "d06e11e4f49cf8c0",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcG16VnhJdXplOWZBSGxFZHZlYkdieHRyV1JmZ2ktWXV6VldDLUJKX0l4LWVDVUZfTmVYb0RQVkFtQ0M2QTF5SVVzUjJHNDdNc2RkNWVOQWVta1RMU2ctWVpjZFJhcmxKN1Z4c0ZUYzB2dURWajFna3dSOFJBTFREUzBfZVMwRWVZLS03cXFiM29VSkpSeTRHUzlGNFMyREM2SVc0aGtOcHJ1ZElBc0hVVThwbE9qY3RodVFZTQ?oc=5",
+   "title": "Serious accident in Kempen: driver trapped - extra tip on Sunday",
+   "content_text": "Serious accident in Kempen: driver trapped Extra tip on Sunday",
+   "image": null,
+   "date_published": "2026-12-11T12:47:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Extra-Tipp am Sonntag"
+  },
+  {
    "id": "4a0d217f9bb5b869",
    "url": "https://www.topelegance.com.br/transito/engavetamento-com-quatro-carros-deixa-motorista-preso-as-ferragens-na-br-280-em-mafra",
    "title": "Four-car pileup leaves driver trapped in wreckage on BR-280, in Mafra",
@@ -45,6 +84,20 @@
     "incastrat"
    ],
    "_source": "La Voce del Territorio Umbro"
+  },
+  {
+   "id": "8a685694c9ecdff6",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHdkaTVXQmdHeWVXbldnTUlfNHVaNk44Unh6bjVDUjlNVzZZckM1dnlLVWYxZnBPSjRncVZuZHA4bmdPU2xtWHRPMVFuaUtyT3Ftd0xVLXNIS29vVzBtbEo3OS1TYTFjQ1FuR09aMmJxVDF3bDNad3pRLUpYYm4tY2QzdWVDbld5WDJCc3Z3TThEOWpENkdaT2dyYWlPb1NBMmo0?oc=5",
+   "title": "Speichersdorf: Car slips into pond – fire brigade frees driver from water - Bavaria - SZ.de",
+   "content_text": "Speichersdorf: Car slips into pond – fire brigade frees driver from water - Bavaria - SZ.de SZ.de",
+   "image": null,
+   "date_published": "2026-12-11T08:21:55+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "SZ.de"
   },
   {
    "id": "6299e7944d8387f8",
@@ -196,6 +249,20 @@
     "vigili del fuoco"
    ],
    "_source": "Notizie dall’Italia"
+  },
+  {
+   "id": "36a92d125bf7d190",
+   "url": "https://www.extra-tipp-am-sonntag.de/kempen-toenisvorst/schwerer-unfall-in-kempen-autofahrerin-eingeklemmt_aid-159889775",
+   "title": "Serious accident in Kempen: driver trapped",
+   "content_text": "A 61-year-old driver was seriously injured in an accident on the Kempen outer ring on Thursday, December 10th. The fire department had to free her from her car.",
+   "image": "http://www.extra-tipp-am-sonntag.de/imgs/64/2/9/1/5/6/3/6/0/5/tok_6ec96f7a675647d79710b52afb080309/w1200_h630_x1123_y842_48154a8d-29ef-4d93-956f-47755dd2b6b6-860b2a4e8a66fcbe.jpeg",
+   "date_published": "2026-12-10T15:47:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Meine Woche"
   },
   {
    "id": "034c2fb057166fb8",
@@ -2666,75 +2733,6 @@
     "vigili del fuoco"
    ],
    "_source": "La Provincia di Biella"
-  },
-  {
-   "id": "c716dd13963a7620",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYU4tOFNRUC1abk43dHQ2eGVNbWV5OTBiNjhZbHlLTlhLLVRmMngyY2ZPTkRrbV9hMGtfNTJJT1gtblMyc1JLVExUQzNzNHZNcXFWS1kzbGRaZFBtQkx6UGF2QkJ4cllYeWZwQVZxS0l1cm5DOGRjeHd5aWRuQzFIenJ6WnAxeVhRakFibGxGRGQzM2N4R2tnTHJ5UVZ3MHFCeFB3Q1AyVWdLVUVFTjkxbks4MV9Zd2FfeW1LRW1SRUJaSEN4bzhfeGtvWjdrSE9VNlNuRDN3a2RXOUNhVHh6X1l1SWpaLW92N1g4?oc=5",
-   "title": "Off-duty Connecticut Firefighters Returning from Extrication Class Rescue Two from Burning SUV",
-   "content_text": "Off-duty Connecticut Firefighters Returning from Extrication Class Rescue Two from Burning SUV Firehouse.com",
-   "image": null,
-   "date_published": "2026-12-03T15:47:07+00:00",
-   "tags": [
-    "USA",
-    "extrication",
-    "firefighters"
-   ],
-   "_source": "Firehouse.com"
-  },
-  {
-   "id": "951696e65570a786",
-   "url": "https://www.kezi.com/news/local/eugene-driver-accused-of-duii-after-car-flips-onto-its-roof/article_3c7a2f13-3ad2-4f8f-83ab-0fd1799e8972.html",
-   "title": "Eugene driver accused of DUII after car flips onto its roof",
-   "content_text": "A driver faces multiple charges after firefighters rescued him from a single-vehicle rollover crash that left him trapped inside his car, according to the Eugene Police Department.",
-   "image": "https://bloximages.newyork1.vip.townnews.com/kezi.com/content/tncms/assets/v3/editorial/7/f5/7f559a82-d9eb-11ec-9815-cbed6b24569f/628a639532a80.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
-   "date_published": "2026-12-03T14:42:00+00:00",
-   "tags": [
-    "USA",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "KEZI 9 News"
-  },
-  {
-   "id": "7380af0b597c281e",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZGtyMzE0VXZsSVMxSFJoZEI3bVg3bU5RY1lFRzdVS2Z5eDBOU3NaTlpUNG1qSzVicWFsdFliNmtmS0s4V1MtZ2xDcU5vV0prOUI4UEJHbmNmTUFOYU1ZUVRxd0ZJMW1lX25JNlpQcTdkZlVDa1ZIaVExSWFncHRqbmRVV2N2d0l5UzlDRDVQUVJGODlzM1cyN2ZPWWUzdlJQazNDVExQZWtLS21uTnBZYXBKYkVkYXdTcHc?oc=5",
-   "title": "Driver seriously hurt, cut out of vehicle in West Babylon crash",
-   "content_text": "Driver seriously hurt, cut out of vehicle in West Babylon crash NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-03T14:14:15+00:00",
-   "tags": [
-    "Ireland",
-    "cut out of"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "f2c66e23fa2c7ee0",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX1duYVBVaHFLTE9jLWRaM3pOYTVka0tHeFV1bUVmckcwVkZ4dWZmVGhnRTQ0WTBEeHhpUnluVjJvQV9INTRwX3Nia2pXcVU0SDZrSkRqcnJMT0NrOVJ5VmJSTzllTkNjendBVzVRM0YwcWpROU1JeENMWXUxUXFSRWVHa2NEbGxYcW9BMm50NW5VSExoREozYWkwSWdfbGJZQVlYUkVPSnlQaGVXTjJzRQ?oc=5",
-   "title": "Accident between Bretzenheim and Winzenheim: Fire brigade frees trapped person",
-   "content_text": "Accident between Bretzenheim and Winzenheim: Fire brigade frees trapped person at Antenne Bad Kreuznach",
-   "image": null,
-   "date_published": "2026-12-03T13:30:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Antenne Bad Kreuznach"
-  },
-  {
-   "id": "2d4b8e41fdf2b9df",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPamgxYkI2NUhzX0xLRXFTa05obEd3TWtRcTJvbjl4bTJOaUZvRDNRQUlOUlRWbWdqNzNlODRxZUtwNmdjMW90RlY5S0R6aXRqVWh2VERRYl96cGhXSkxybjEwV2lPdno2V2h2S1hqZUd5LUZHQmtWNlZsbHdYRi1YVFllcXFfR1hsbHN6OWU1QktQVk5sdEJxd3ozYncxZjZtYXFtVEU3Z2NoczhQMFBmaE5TdVVSX1lZcERtOGhMVHZNVjdPVEwyNjdXYw?oc=5",
-   "title": "Serious accident in Aspach: Car driver (91) trapped after collision with truck",
-   "content_text": "Serious accident in Aspach: Car driver (91) trapped after collision with truck Tips.at",
-   "image": null,
-   "date_published": "2026-12-03T12:11:47+00:00",
-   "tags": [
-    "Austria",
-    "eingeklemmt"
-   ],
-   "_source": "Tips.at"
   }
  ]
 }
