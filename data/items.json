@@ -230,6 +230,23 @@
   "translated_from": "German"
  },
  {
+  "id": "85b9eeaf755b4a0a",
+  "title": "Two people rescued, hospitalized after West Ridge Road crash",
+  "summary": "ROCHESTER, N.Y. (WROC) — Two people were rescued from a two-vehicle collision Friday morning on West Ridge Road. Spencerport firefighters had to use the jaws of life to rescue both individuals from ...",
+  "url": "https://www.msn.com/en-us/news/other/two-people-rescued-hospitalized-after-west-ridge-road-crash/ar-AA2jmQzL",
+  "source": "RochesterFirst on MSN",
+  "region": "USA",
+  "published": "2026-12-11T07:36:25+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "firefighters",
+   "jaws of life"
+  ],
+  "first_seen": "2026-12-11T17:41:16.790552+00:00",
+  "lang": "en"
+ },
+ {
   "id": "1d1556d09664b71b",
   "title": "A3 near Oberhausen: Motorhome trapped between two trucks",
   "summary": "Serious accident on the A3 near Oberhausen: Two people in the motorhome were trapped between trucks and suffered minor injuries.",
@@ -3703,25 +3720,6 @@
   "lang": "de",
   "original_title": "Unfall auf A5 Malsch: Person war eingeklemmt und musste befreit werden",
   "original_summary": "Unfall auf A5 Malsch: Person war eingeklemmt und musste befreit werden SWR",
-  "translated_from": "German"
- },
- {
-  "id": "4ae8fe9076ec9350",
-  "title": "Three cars involved and several injured in accident on the A31",
-  "summary": "There was a traffic accident on the A31 between Dorsten and Bottrop in the evening. One person was trapped.",
-  "url": "https://www1.wdr.de/nrw/ruhrgebiet/bottrop/unfall-autobahn-verletzte-bottrop-100.html",
-  "source": "WDR",
-  "region": "Germany",
-  "published": "2026-12-03T22:35:00+00:00",
-  "image": "https://www1.wdr.de/nrw/ruhrgebiet/bottrop/unfall-autobahn-verletzte-bottrop-102~_v-gseagaleriexl.png",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-04T20:17:50.405503+00:00",
-  "lang": "de",
-  "original_title": "Drei beteiligte Autos und mehrere Verletzte bei Unfall auf der A31",
-  "original_summary": "Auf der A31 ist es am Abend zwischen Dorsten und Bottrop zu einem Verkehrsunfall gekommen. Dabei wurde eine Person eingeklemmt.",
   "translated_from": "German"
  }
 ]

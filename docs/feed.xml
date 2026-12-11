@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 15:45:56 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 17:41:41 +0000</lastBuildDate>
 <item>
 <title>Scio Township Firefighters Free Driver Trapped in Vehicle</title>
 <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxPQTVKb05DYjdmcThIRGgxTzN2NTVYcXZPemx1Y1lkRmNvUjR4WC1yMlFldUhjT0RvWkd6T3l2ZVc4a1hzeWp5WmUyVzZ3OEhOdVM0QjJUdG1zeVRwbFdHdnRhTHN2S3g0Q0FpbUt6QTZqNEY1X3JYUFh0R3JzVWdHT2J5MlBIX1pReWZCT1UzZw?oc=5</link>
@@ -104,6 +104,14 @@
 <pubDate>Fri, 11 Dec 2026 08:21:55 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Speichersdorf: Car slips into pond – fire brigade frees driver from water - Bavaria - SZ.de SZ.de (Source: SZ.de)</description>
+</item>
+<item>
+<title>Two people rescued, hospitalized after West Ridge Road crash</title>
+<link>https://www.msn.com/en-us/news/other/two-people-rescued-hospitalized-after-west-ridge-road-crash/ar-AA2jmQzL</link>
+<guid isPermaLink="false">85b9eeaf755b4a0a</guid>
+<pubDate>Fri, 11 Dec 2026 07:36:25 +0000</pubDate>
+<category>USA</category>
+<description>[USA] ROCHESTER, N.Y. (WROC) — Two people were rescued from a two-vehicle collision Friday morning on West Ridge Road. Spencerport firefighters had to use the jaws of life to rescue both individuals from ... (Source: RochesterFirst on MSN)</description>
 </item>
 <item>
 <title>A3 near Oberhausen: Motorhome trapped between two trucks</title>
@@ -1730,15 +1738,5 @@
 <pubDate>Thu, 03 Dec 2026 23:00:00 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Accident on A5 Malsch: person was trapped and had to be freed SWR (Source: SWR)</description>
-</item>
-<item>
-<title>Three cars involved and several injured in accident on the A31</title>
-<link>https://www1.wdr.de/nrw/ruhrgebiet/bottrop/unfall-autobahn-verletzte-bottrop-100.html</link>
-<guid isPermaLink="false">4ae8fe9076ec9350</guid>
-<pubDate>Thu, 03 Dec 2026 22:35:00 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] There was a traffic accident on the A31 between Dorsten and Bottrop in the evening. One person was trapped. (Source: WDR)</description>
-<media:content url="https://www1.wdr.de/nrw/ruhrgebiet/bottrop/unfall-autobahn-verletzte-bottrop-102~_v-gseagaleriexl.png" medium="image"/>
-<enclosure url="https://www1.wdr.de/nrw/ruhrgebiet/bottrop/unfall-autobahn-verletzte-bottrop-102~_v-gseagaleriexl.png" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>

@@ -167,6 +167,20 @@
    "_source": "SZ.de"
   },
   {
+   "id": "85b9eeaf755b4a0a",
+   "url": "https://www.msn.com/en-us/news/other/two-people-rescued-hospitalized-after-west-ridge-road-crash/ar-AA2jmQzL",
+   "title": "Two people rescued, hospitalized after West Ridge Road crash",
+   "content_text": "ROCHESTER, N.Y. (WROC) — Two people were rescued from a two-vehicle collision Friday morning on West Ridge Road. Spencerport firefighters had to use the jaws of life to rescue both individuals from ...",
+   "image": null,
+   "date_published": "2026-12-11T07:36:25+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "jaws of life"
+   ],
+   "_source": "RochesterFirst on MSN"
+  },
+  {
    "id": "1d1556d09664b71b",
    "url": "https://www1.wdr.de/nrw/ruhrgebiet/oberhausen/oberhausen-a3-unfall-wohnmobil-100.html",
    "title": "A3 near Oberhausen: Motorhome trapped between two trucks",
@@ -2717,19 +2731,6 @@
     "eingeklemmt"
    ],
    "_source": "SWR"
-  },
-  {
-   "id": "4ae8fe9076ec9350",
-   "url": "https://www1.wdr.de/nrw/ruhrgebiet/bottrop/unfall-autobahn-verletzte-bottrop-100.html",
-   "title": "Three cars involved and several injured in accident on the A31",
-   "content_text": "There was a traffic accident on the A31 between Dorsten and Bottrop in the evening. One person was trapped.",
-   "image": "https://www1.wdr.de/nrw/ruhrgebiet/bottrop/unfall-autobahn-verletzte-bottrop-102~_v-gseagaleriexl.png",
-   "date_published": "2026-12-03T22:35:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "WDR"
   }
  ]
 }
