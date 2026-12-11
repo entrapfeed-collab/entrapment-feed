@@ -6,6 +6,34 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "4a0d217f9bb5b869",
+   "url": "https://www.topelegance.com.br/transito/engavetamento-com-quatro-carros-deixa-motorista-preso-as-ferragens-na-br-280-em-mafra",
+   "title": "Four-car pileup leaves driver trapped in wreckage on BR-280, in Mafra",
+   "content_text": "Four-car pileup leaves driver trapped in wreckage on BR-280, in Mafra TopElegance",
+   "image": null,
+   "date_published": "2026-12-11T10:59:22+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "TopElegance"
+  },
+  {
+   "id": "397f903ef23e2277",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00YjczZWNkMUpLeC12cHVmNXNKcUlfYlc0RTU2ak5sOU1QbVBXWk05M3FFdjhNUjZDU3FCSDZiS2R3NmVJcUhWZXhBQS13elVUZE84Z0NuQ2c1UGZvN1RBQzhYNm1oZ0laN2JlaVZ1MWN6YlVn?oc=5",
+   "title": "Trapped after collision in Pernis Rotterdam: fire brigade cuts driver from car",
+   "content_text": "Trapped after collision in Pernis Rotterdam: fire brigade cuts driver from car 112 in picture",
+   "image": null,
+   "date_published": "2026-12-11T09:47:31+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld",
+    "brandweer"
+   ],
+   "_source": "112 in Beeld"
+  },
+  {
    "id": "2404e92e756b7dfe",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGNqUkJvS2xvVGRiNWw3Y2dJSlp5cEt0SjRXc0ZBaE9TcGhJVmFqSUNxTXBFcW14b3NubkRiU3ZaNkZJUHoyYkE2NGZkYlpEZ24ydFA3M3FHRlpDbHczRHppSDlWdXAwSGZETkVGY2drU2dJM1F4dEFBSk9oYUhGRTJmZUhJM2lXNEhxcWxHZ3BzTlBNT2dLcmtTTDgxTjJRX3Y3eGpZNFpGX3k4VUhrV0hySElCZw?oc=5",
    "title": "Petrignano, car hits a votive shrine: young man gets stuck in the passenger compartment",
@@ -17,6 +45,20 @@
     "incastrat"
    ],
    "_source": "La Voce del Territorio Umbro"
+  },
+  {
+   "id": "6299e7944d8387f8",
+   "url": "https://www.msn.com/de-de/nachrichten/other/wieder-ein-schwerer-unfall-in-der-region-feuerwehr-befreit-fahrer-aus-transporter/ar-AA2jcqrm",
+   "title": "Another serious accident in the region: Fire brigade frees driver from van",
+   "content_text": "Another serious accident occurred in the Zollernalb district on Wednesday: a van crashed on the district road between Schörzingen and Weilen u.d.R. against a tree.",
+   "image": null,
+   "date_published": "2026-12-11T02:59:43+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "Schwäbische Zeitung on MSN"
   },
   {
    "id": "4ef0b878c9e96091",
@@ -167,6 +209,21 @@
     "incastrat"
    ],
    "_source": "www.toscanamedianews.it"
+  },
+  {
+   "id": "969d1a3a2b7d2a76",
+   "url": "https://home.nzcity.co.nz/news/article.aspx?id=459716",
+   "title": "A person's had to be cut free by firefighters - after crashing into an Auckland Council office building last night",
+   "content_text": "Fire and Emergency says it was called to the scene at Osterley Way in Manukau City Centre after 10:30pm. They found one person trapped, who was taken to Middlemore Hospital in a serious condition.",
+   "image": null,
+   "date_published": "2026-12-10T14:31:00+00:00",
+   "tags": [
+    "New Zealand",
+    "cut free",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "NZCity Personal Start Page"
   },
   {
    "id": "f47720b16495fb98",
@@ -2678,60 +2735,6 @@
     "eingeklemmt"
    ],
    "_source": "Tips.at"
-  },
-  {
-   "id": "413275ec984da69f",
-   "url": "https://www.sueddeutsche.de/panorama/verkehr-bvg-bus-kollidiert-mit-auto-vier-schwerverletzte-dpa.urn-newsml-dpa-com-20090101-261203-930-93118",
-   "title": "Traffic",
-   "content_text": "Berlin (dpa/bb) - Four people were injured in an accident between a bus and a car in Berlin, one of them critically. He was freed from the car in the afternoon because he...",
-   "image": "https://www.sueddeutsche.de/2026/12/03/15d582e2-61c4-43c4-9b43-93a30a24a637.jpg?q=60&fm=webp&width=1200&rect=undefined%2Cundefined%2Cundefined%2Cundefined",
-   "date_published": "2026-12-03T11:47:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit"
-   ],
-   "_source": "Süddeutsche.de"
-  },
-  {
-   "id": "87566a0d27eb2b97",
-   "url": "https://www.potenzanews.net/auto-in-fiamme-e-ferito-incastrato-test-notturno-per-i-vigili-del-fuoco-di-potenza-a-vietri-le-foto/",
-   "title": "Car on fire and injured man trapped: night test for the Potenza Fire Brigade in Vietri. The photos",
-   "content_text": "On 02/12/2026 a joint exercise was held along the RA05 Potenza-Sicignano motorway racc in the municipality of Vietri, where ...",
-   "image": "https://www.potenzanews.net/wp-content/uploads/2026/12/esercitazione-4-1.jpeg",
-   "date_published": "2026-12-03T11:04:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Potenza News"
-  },
-  {
-   "id": "8c2f78ce7a06d31a",
-   "url": "https://www.tag24.de/rheinland-pfalz/unfall-rheinland-pfalz/39-jaehrige-fiat-fahrerin-nach-frontalcrash-mit-unimog-schwerst-verletzt-in-auto-eingeklemmt-3554687",
-   "title": "Accident in Bad Kreuznach: 39-year-old Fiat driver trapped in car with serious injuries after head-on crash with Unimog",
-   "content_text": "While turning left, a Unimog collided head-on with a Fiat near Bad Kreuznach. The 39-year-old driver suffered serious injuries. | DAY24 ...",
-   "image": "https://media.tag24.de/1200x800/5/q/5qboxehg7qk4v4wvf5jptnsdo5f93pm4.jpg",
-   "date_published": "2026-12-03T11:01:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "TAG24"
-  },
-  {
-   "id": "4204f9e9491e33fa",
-   "url": "https://www.welt.de/regionales/berlin/article6b11ba015dd56e60f2c8c297/mensch-nach-unfall-mit-bus-lebensgefaehrlich-verletzt.html",
-   "title": "Person critically injured after bus accident",
-   "content_text": "Four people were injured, one of them critically, in an accident between a bus and a car in Berlin. He was freed from the car in the afternoon because he was trapped, like...",
-   "image": "https://images.welt.de/6b11ba015dd56e60f2c8c297/27444bf0089f8a55e60bc62c60d5fbe5-master/ci16x9-w1200/symbolbild-polizei-sichert-unfallstelle",
-   "date_published": "2026-12-03T10:50:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt"
-   ],
-   "_source": "DIE WELT"
   }
  ]
 }

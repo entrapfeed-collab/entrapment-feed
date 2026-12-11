@@ -1,5 +1,45 @@
 [
  {
+  "id": "4a0d217f9bb5b869",
+  "title": "Four-car pileup leaves driver trapped in wreckage on BR-280, in Mafra",
+  "summary": "Four-car pileup leaves driver trapped in wreckage on BR-280, in Mafra TopElegance",
+  "url": "https://www.topelegance.com.br/transito/engavetamento-com-quatro-carros-deixa-motorista-preso-as-ferragens-na-br-280-em-mafra",
+  "source": "TopElegance",
+  "region": "Brazil",
+  "published": "2026-12-11T10:59:22+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-11T11:42:55.595740+00:00",
+  "lang": "pt",
+  "original_title": "Engavetamento com quatro carros deixa motorista preso às ferragens na BR-280, em Mafra",
+  "original_summary": "Engavetamento com quatro carros deixa motorista preso às ferragens na BR-280, em Mafra TopElegance",
+  "translated_from": "Portuguese"
+ },
+ {
+  "id": "397f903ef23e2277",
+  "title": "Trapped after collision in Pernis Rotterdam: fire brigade cuts driver from car",
+  "summary": "Trapped after collision in Pernis Rotterdam: fire brigade cuts driver from car 112 in picture",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00YjczZWNkMUpLeC12cHVmNXNKcUlfYlc0RTU2ak5sOU1QbVBXWk05M3FFdjhNUjZDU3FCSDZiS2R3NmVJcUhWZXhBQS13elVUZE84Z0NuQ2c1UGZvN1RBQzhYNm1oZ0laN2JlaVZ1MWN6YlVn?oc=5",
+  "source": "112 in Beeld",
+  "region": "Netherlands",
+  "published": "2026-12-11T09:47:31+00:00",
+  "image": "",
+  "score": 12,
+  "tags": [
+   "beknel",
+   "bekneld",
+   "brandweer"
+  ],
+  "first_seen": "2026-12-11T11:42:51.656651+00:00",
+  "lang": "nl",
+  "original_title": "Bekneld na botsing in Pernis Rotterdam: brandweer knipt bestuurder uit auto",
+  "original_summary": "Bekneld na botsing in Pernis Rotterdam: brandweer knipt bestuurder uit auto 112 in Beeld",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "2404e92e756b7dfe",
   "title": "Petrignano, car hits a votive shrine: young man gets stuck in the passenger compartment",
   "summary": "Petrignano, car hits a votive shrine: young man gets stuck in the passenger compartment La Voce del Territorio Umbria",
@@ -17,6 +57,26 @@
   "original_title": "Petrignano, auto contro un’edicola votiva: giovane rimane incastrato nell’abitacolo",
   "original_summary": "Petrignano, auto contro un’edicola votiva: giovane rimane incastrato nell’abitacolo La Voce del Territorio Umbro",
   "translated_from": "Italian"
+ },
+ {
+  "id": "6299e7944d8387f8",
+  "title": "Another serious accident in the region: Fire brigade frees driver from van",
+  "summary": "Another serious accident occurred in the Zollernalb district on Wednesday: a van crashed on the district road between Schörzingen and Weilen u.d.R. against a tree.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/wieder-ein-schwerer-unfall-in-der-region-feuerwehr-befreit-fahrer-aus-transporter/ar-AA2jcqrm",
+  "source": "Schwäbische Zeitung on MSN",
+  "region": "Germany",
+  "published": "2026-12-11T02:59:43+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-11T11:42:47.107395+00:00",
+  "lang": "de",
+  "original_title": "Wieder ein schwerer Unfall in der Region: Feuerwehr befreit Fahrer aus Transporter",
+  "original_summary": "Erneut ist es am Mittwoch zu einem schweren Unfall im Zollernalbkreis gekommen: Ein Transporter krachte auf der Kreisstraße zwischen Schörzingen und Weilen u.d.R. gegen einen Baum.",
+  "translated_from": "German"
  },
  {
   "id": "4ef0b878c9e96091",
@@ -224,6 +284,24 @@
   "original_title": "Schianto in A11, auto incastrata sotto un tir",
   "original_summary": "PRATO: L'automobilista, soccorso da vigili del fuoco e 118, è stato portato in ospedale in codice rosso. Traffico bloccato e lunghe code",
   "translated_from": "Italian"
+ },
+ {
+  "id": "969d1a3a2b7d2a76",
+  "title": "A person's had to be cut free by firefighters - after crashing into an Auckland Council office building last night",
+  "summary": "Fire and Emergency says it was called to the scene at Osterley Way in Manukau City Centre after 10:30pm. They found one person trapped, who was taken to Middlemore Hospital in a serious condition.",
+  "url": "https://home.nzcity.co.nz/news/article.aspx?id=459716",
+  "source": "NZCity Personal Start Page",
+  "region": "New Zealand",
+  "published": "2026-12-10T14:31:00+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "cut free",
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-11T11:42:45.765695+00:00",
+  "lang": "en"
  },
  {
   "id": "f47720b16495fb98",
@@ -3634,84 +3712,6 @@
   "lang": "de",
   "original_title": "Schwerer Unfall in Aspach: Pkw-Lenker (91) nach Kollision mit Lkw eingeklemmt",
   "original_summary": "Schwerer Unfall in Aspach: Pkw-Lenker (91) nach Kollision mit Lkw eingeklemmt Tips.at",
-  "translated_from": "German"
- },
- {
-  "id": "413275ec984da69f",
-  "title": "Traffic",
-  "summary": "Berlin (dpa/bb) - Four people were injured in an accident between a bus and a car in Berlin, one of them critically. He was freed from the car in the afternoon because he...",
-  "url": "https://www.sueddeutsche.de/panorama/verkehr-bvg-bus-kollidiert-mit-auto-vier-schwerverletzte-dpa.urn-newsml-dpa-com-20090101-261203-930-93118",
-  "source": "Süddeutsche.de",
-  "region": "Germany",
-  "published": "2026-12-03T11:47:00+00:00",
-  "image": "https://www.sueddeutsche.de/2026/12/03/15d582e2-61c4-43c4-9b43-93a30a24a637.jpg?q=60&fm=webp&width=1200&rect=undefined%2Cundefined%2Cundefined%2Cundefined",
-  "score": 7,
-  "tags": [
-   "befreit"
-  ],
-  "first_seen": "2026-12-04T09:20:15.662440+00:00",
-  "lang": "de",
-  "original_title": "Verkehr",
-  "original_summary": "Berlin (dpa/bb) - Bei einem Unfall zwischen einem Bus und einem Auto in Berlin sind vier Menschen verletzt worden, einer davon lebensgefährlich. Er wurde am Nachmittag aus dem Auto befreit, weil er ...",
-  "translated_from": "German"
- },
- {
-  "id": "87566a0d27eb2b97",
-  "title": "Car on fire and injured man trapped: night test for the Potenza Fire Brigade in Vietri. The photos",
-  "summary": "On 02/12/2026 a joint exercise was held along the RA05 Potenza-Sicignano motorway racc in the municipality of Vietri, where ...",
-  "url": "https://www.potenzanews.net/auto-in-fiamme-e-ferito-incastrato-test-notturno-per-i-vigili-del-fuoco-di-potenza-a-vietri-le-foto/",
-  "source": "Potenza News",
-  "region": "Italy",
-  "published": "2026-12-03T11:04:00+00:00",
-  "image": "https://www.potenzanews.net/wp-content/uploads/2026/12/esercitazione-4-1.jpeg",
-  "score": 8,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-03T20:02:55.840627+00:00",
-  "lang": "it",
-  "original_title": "Auto in fiamme e ferito incastrato: test notturno per i Vigili del Fuoco di Potenza a Vietri. Le foto",
-  "original_summary": "In data 02/12/2026 si è tenuta una esercitazione congiunta lungo il racc Autostradale RA05 Potenza-Sicignano nel comune di Vietri, dove è stato simulato ...",
-  "translated_from": "Italian"
- },
- {
-  "id": "8c2f78ce7a06d31a",
-  "title": "Accident in Bad Kreuznach: 39-year-old Fiat driver trapped in car with serious injuries after head-on crash with Unimog",
-  "summary": "While turning left, a Unimog collided head-on with a Fiat near Bad Kreuznach. The 39-year-old driver suffered serious injuries. | DAY24 ...",
-  "url": "https://www.tag24.de/rheinland-pfalz/unfall-rheinland-pfalz/39-jaehrige-fiat-fahrerin-nach-frontalcrash-mit-unimog-schwerst-verletzt-in-auto-eingeklemmt-3554687",
-  "source": "TAG24",
-  "region": "Germany",
-  "published": "2026-12-03T11:01:00+00:00",
-  "image": "https://media.tag24.de/1200x800/5/q/5qboxehg7qk4v4wvf5jptnsdo5f93pm4.jpg",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-03T20:02:48.277810+00:00",
-  "lang": "de",
-  "original_title": "Unfall in Bad Kreuznach: 39-jährige Fiat-Fahrerin nach Frontalcrash mit Unimog schwerst verletzt in Auto eingeklemmt",
-  "original_summary": "Beim Linksabbiegen ist ein Unimog bei Bad Kreuznach frontal mit einem Fiat zusammengestoßen. Die 39-jährige Fahrerin erlitt dabei schwerste Verletzungen. | TAG24 ...",
-  "translated_from": "German"
- },
- {
-  "id": "4204f9e9491e33fa",
-  "title": "Person critically injured after bus accident",
-  "summary": "Four people were injured, one of them critically, in an accident between a bus and a car in Berlin. He was freed from the car in the afternoon because he was trapped, like...",
-  "url": "https://www.welt.de/regionales/berlin/article6b11ba015dd56e60f2c8c297/mensch-nach-unfall-mit-bus-lebensgefaehrlich-verletzt.html",
-  "source": "DIE WELT",
-  "region": "Germany",
-  "published": "2026-12-03T10:50:00+00:00",
-  "image": "https://images.welt.de/6b11ba015dd56e60f2c8c297/27444bf0089f8a55e60bc62c60d5fbe5-master/ci16x9-w1200/symbolbild-polizei-sichert-unfallstelle",
-  "score": 11,
-  "tags": [
-   "befreit",
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-03T20:02:49.556352+00:00",
-  "lang": "de",
-  "original_title": "Mensch nach Unfall mit Bus lebensgefährlich verletzt",
-  "original_summary": "Bei einem Unfall zwischen einem Bus und einem Auto in Berlin sind vier Menschen verletzt worden, einer davon lebensgefährlich. Er wurde am Nachmittag aus dem Auto befreit, weil er eingeklemmt war, wie ...",
   "translated_from": "German"
  }
 ]
