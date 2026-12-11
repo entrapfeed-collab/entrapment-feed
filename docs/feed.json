@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "2404e92e756b7dfe",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGNqUkJvS2xvVGRiNWw3Y2dJSlp5cEt0SjRXc0ZBaE9TcGhJVmFqSUNxTXBFcW14b3NubkRiU3ZaNkZJUHoyYkE2NGZkYlpEZ24ydFA3M3FHRlpDbHczRHppSDlWdXAwSGZETkVGY2drU2dJM1F4dEFBSk9oYUhGRTJmZUhJM2lXNEhxcWxHZ3BzTlBNT2dLcmtTTDgxTjJRX3Y3eGpZNFpGX3k4VUhrV0hySElCZw?oc=5",
+   "title": "Petrignano, car hits a votive shrine: young man gets stuck in the passenger compartment",
+   "content_text": "Petrignano, car hits a votive shrine: young man gets stuck in the passenger compartment La Voce del Territorio Umbria",
+   "image": null,
+   "date_published": "2026-12-11T08:27:03+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "La Voce del Territorio Umbro"
+  },
+  {
    "id": "4ef0b878c9e96091",
    "url": "https://www.nicematin.com/faits-divers/un-accident-de-la-circulation-fait-trois-blesses-dont-un-grave-cette-nuit-pres-de-draguignan-10774419",
    "title": "A traffic accident leaves three injured, including one seriously, last night near Draguignan",
@@ -129,6 +142,20 @@
    "_source": "UmbriaON"
   },
   {
+   "id": "3b9a86ad91d39a30",
+   "url": "https://www.ilpuntoamezzogiorno.it/2026/12/scontro-nella-notte-lungo-la-casilina-a-cervaro-automobilista-estratto-dalle-lamiere-dai-vigili-del-fuoco/",
+   "title": "Collision in the night along the Casilina in Cervaro, driver pulled from the wreckage by the Fire Brigade",
+   "content_text": "Fear in the night along the Casilina where a violent road accident required the immediate intervention of the emergency services and the forces…",
+   "image": "https://www.ilpuntoamezzogiorno.it/wp-content/uploads/2026/12/IMG-20261211-WA0004-scaled.jpg",
+   "date_published": "2026-12-10T16:00:00+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "vigili del fuoco"
+   ],
+   "_source": "Notizie dall’Italia"
+  },
+  {
    "id": "034c2fb057166fb8",
    "url": "https://www.toscanamedianews.it/prato-schianto-in-a11-auto-incastrata-sotto-un-tir.htm",
    "title": "Crash on the A11, car stuck under a lorry",
@@ -193,6 +220,20 @@
     "jaws of life"
    ],
    "_source": "WGME"
+  },
+  {
+   "id": "4e68c8b14ea14e85",
+   "url": "https://www.quotidianodellumbria.it/cronaca/assisi-auto-contro-unedicola-votiva-a-petrignano-giovane-soccorso-dai-vigili-del-fuoco/",
+   "title": "Assisi, car hits a votive shrine in Petrignano: young man rescued by firefighters",
+   "content_text": "The accident occurred around 4am at the crossroads for San Gregorio. The driver was trapped in the passenger compartment. The air ambulance was also on site. Road accident in the early hours of Friday 11 December in Petrignano di Assisi, near the crossroads for San Gregorio. Around 4 a.m. a young man lost control of his car just before a curve, going to",
+   "image": "https://www.quotidianodellumbria.it/wp-content/uploads/2026/12/Petrignano_incidente-contro-edicola-votiva_02-768x1024.jpg",
+   "date_published": "2026-12-10T12:00:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Quotidiano Dell'Umbria"
   },
   {
    "id": "c909636df78cd840",
@@ -2691,48 +2732,6 @@
     "eingeklemmt"
    ],
    "_source": "DIE WELT"
-  },
-  {
-   "id": "f912501bfcbba479",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdHZSd1c4NjJqWHVlSGpySTM4T1k1cVhVSTBMV2ZmS0xNdFhTVW03a0pWazcwbC04YXhucmJiVnVxRzJQOFd0ZFRSS3FPckl2Nm54S3FPVDVJSHBJRWtEWmltNVc4VDJoa3lxY3ZnVUF3el9HblZBR2VWbnRaODdsSGZwemVjQU5pRm5Oelg0R3VJclZTbFZBNUUzUGFfa1B1M1lQTGc5dncxNHVrZ3FNUklYY2pWYWZ2UkN4eHJidXNzelRG?oc=5",
-   "title": "Driver Seriously Hurt Cut Out Of Vehicle In West Babylon Crash - News12",
-   "content_text": "Driver Seriously Hurt Cut Out Of Vehicle In West Babylon Crash News12 | Long Island",
-   "image": null,
-   "date_published": "2026-12-03T10:24:14+00:00",
-   "tags": [
-    "Ireland",
-    "cut out of"
-   ],
-   "_source": "News12 | Long Island"
-  },
-  {
-   "id": "f3ca168633c1c7ff",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeW42YlNKWEVlYnd6eEFqTnZ6N3BCWEY2amJON1RjSGJjaHptSGtSQzBLQUc1eEcxQjRZZlIzR0hnaG5nM2gtOGFqR1c1OU9sRzVjdGk4eVE5RW1sR1J3OEs2RGNhRnl2Z2M0aTlkQVdjbk1LbWxWck9TbVFGSlpNVnZhUWtwaFlhSEhTTW5qTUdUZWhNU2pNOXVXQ21SVEJzQWtMcFo0OTBmLUJtNUhnSkx4cEgzTmZzQzNIbjFXdUtDb1Z5QXFrY2VlWQ?oc=5",
-   "title": "Accident victim trapped in car wreck: Upper Franconian fire department describes rescue operation",
-   "content_text": "Accident victim trapped in car wreck: Upper Franconian fire department describes rescue operation inFranken.de",
-   "image": null,
-   "date_published": "2026-12-03T09:54:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "inFranken.de"
-  },
-  {
-   "id": "de356aaceb409358",
-   "url": "https://www.tendanceouest.com/actualite-444738-sud-manche-un-homme-desincarcere-de-sa-voiture-et-evacue-apres-un-accident",
-   "title": "South Channel. A man extricated from his car and evacuated after an accident",
-   "content_text": "Firefighters from the south of La Manche intervened on Thursday, December 3, in Romagny-Fontenay following an accident between two vehicles. An injured man was trapped in his car.",
-   "image": "https://medias.tendanceouest.com/photos/1200/444738-un-violent-accident-s-est-produit-jeudi-3-decembre-dans-le-sud-de-la-manche?v=1796311858",
-   "date_published": "2026-12-03T07:29:00+00:00",
-   "tags": [
-    "France",
-    "désincarcér",
-    "incarcéré",
-    "pompiers"
-   ],
-   "_source": "tendanceouest.com"
   }
  ]
 }
