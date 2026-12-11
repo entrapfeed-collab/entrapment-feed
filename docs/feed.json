@@ -6,6 +6,60 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "d583c24ba0fbcc6c",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQTVKb05DYjdmcThIRGgxTzN2NTVYcXZPemx1Y1lkRmNvUjR4WC1yMlFldUhjT0RvWkd6T3l2ZVc4a1hzeWp5WmUyVzZ3OEhOdVM0QjJUdG1zeVRwbFdHdnRhTHN2S3g0Q0FpbUt6QTZqNEY1X3JYUFh0R3JzVWdHT2J5MlBIX1pReWZCT1UzZw?oc=5",
+   "title": "Scio Township Firefighters Free Driver Trapped in Vehicle",
+   "content_text": "Scio Township Firefighters Free Driver Trapped in Vehicle The Sun Times News",
+   "image": null,
+   "date_published": "2026-12-11T15:16:58+00:00",
+   "tags": [
+    "Australia",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "The Sun Times News"
+  },
+  {
+   "id": "e7627046836b7d64",
+   "url": "https://www.waz.de/lokales/oberhausen/article413923734/unfall-auf-der-a3-wohnmobil-zwischen-lkw-eingeklemmt-zwei-verletzte.html",
+   "title": "Accident on the A3: motorhome trapped between trucks – two injured",
+   "content_text": "Two occupants of a mobile home were injured on the A3 in Oberhausen. The vehicle was trapped between two trucks.",
+   "image": "https://img.sparknews.funkemedien.de/413923890/413923890_1797003515_v16_9_1600.jpeg",
+   "date_published": "2026-12-11T14:52:49+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "WAZ"
+  },
+  {
+   "id": "7785ca54ec98fa17",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaW5zTE95dDlVb2JNMkZRQkpXbmQ5MVdwYThNVzRveU1Ga2I4dnpJSXNjWTd4N2dsa0RQdjFLMml5bm1EZi1xRlMtTU5rTXZZano2cTFZTkt2S0F2aGlORm9mQl9tVTVTeFhiZkdHM2lKLU9aSmNJbktSTDBjcEJEbW1OWkp3c0RjeTY4c213?oc=5",
+   "title": "Serious accident on the A3 near Oberhausen: Two people in a motorhome trapped between trucks",
+   "content_text": "Serious accident on the A3 near Oberhausen: Two people in a motorhome trapped between trucks WDR",
+   "image": null,
+   "date_published": "2026-12-11T14:18:56+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "WDR"
+  },
+  {
+   "id": "cd8c36a5448c9030",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYzRVbkRab3FJWjNNZmVkREUxTXpFTTFCZUNjamNLUkxwSGViRGJ2Y2haMjZvZElPelhmMEF3clNVeWhzYjJ3QW04RWpwaExzREpCX09ZX0tZNnB4bklhd2lXRHh5VWtHdG5QeEtqQWRtdDU4WV94ZlRpbjdib1lpdEJjMUhGbW4tOW92TkxpM2FiS1BGaVpJ?oc=5",
+   "title": "Accident in Ratingen-Lintorf: Fire brigade frees trapped person - blue light report",
+   "content_text": "Accident in Ratingen-Lintorf: Fire brigade frees trapped person Blue light report",
+   "image": null,
+   "date_published": "2026-12-11T14:10:30+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "Blaulicht-Report"
+  },
+  {
    "id": "12f0f4481d25f0a8",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd19aUjVGM1Q4T1l1c09TampqT1ZaMml3SlEyaHQyWm90V0dCVlJBUTFtUWJuaXhTWHdROWQ2Z1ZRWXk1UXRNSUgyS25Hb1dIaThFVkQ5c3BxWE0xWS1ncXlwU1JBNElqSnE0d2Zjbi1SNThCN21YRGVzQ242VnF2bk1mbWI3aFdoOEZwenhHM0Ztb2Y0SzhKQTVURXA5c082Z0lsT3FiMmMtWEVaVVRJ?oc=5",
    "title": "Car ends up off the road and gets stuck under the bridge: the shocking accident on the provincial road",
@@ -43,6 +97,19 @@
     "eingeklemmt"
    ],
    "_source": "Extra-Tipp am Sonntag"
+  },
+  {
+   "id": "ae44f35c987d5d81",
+   "url": "https://radioclubedecanoinhas.com.br/motorista-fica-preso-as-ferragens-em-acidente-envolvendo-quatro-veiculos-na-br-280-em-mafra",
+   "title": "Driver is trapped in wreckage in accident involving four vehicles on BR-280, in Mafra",
+   "content_text": "Driver is trapped in wreckage in accident involving four vehicles on BR-280, in Mafra Rádio Clube de Canoinhas",
+   "image": "https://radioclubedecanoinhas.com.br/admin/uploads/media_1796988181_0e19752d.jpg",
+   "date_published": "2026-12-11T11:23:09+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Rádio Clube de Canoinhas"
   },
   {
    "id": "4a0d217f9bb5b869",
@@ -98,6 +165,45 @@
     "feuerwehr"
    ],
    "_source": "SZ.de"
+  },
+  {
+   "id": "1d1556d09664b71b",
+   "url": "https://www1.wdr.de/nrw/ruhrgebiet/oberhausen/oberhausen-a3-unfall-wohnmobil-100.html",
+   "title": "A3 near Oberhausen: Motorhome trapped between two trucks",
+   "content_text": "Serious accident on the A3 near Oberhausen: Two people in the motorhome were trapped between trucks and suffered minor injuries.",
+   "image": null,
+   "date_published": "2026-12-11T07:18:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "WDR"
+  },
+  {
+   "id": "61e594ea73654e1e",
+   "url": "https://nachrichten.jetzt/2026/12/pkw-lenkerin-nach-frontalcrash-auf-lb2-in-der-wild-befreit/",
+   "title": "Car driver freed after frontal crash on LB2 in the wild",
+   "content_text": "A van with a trailer and a car collided head-on on LB2 in Wild. The driver of the car was freed and taken to hospital.",
+   "image": "https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/156583-770b9aa7c1f210e1.jpg",
+   "date_published": "2026-12-11T07:15:00+00:00",
+   "tags": [
+    "Austria",
+    "befreit"
+   ],
+   "_source": "Nachrichten.jetzt"
+  },
+  {
+   "id": "342bcebf3e208257",
+   "url": "https://www.msn.com/de-de/auto/allgemein/schwerer-unfall-bei-frankfurt-24-j%C3%A4hriger-schleudert-durch-b%C3%A4ume/ar-AA2jmljV",
+   "title": "Serious accident near Frankfurt: 24-year-old falls through trees",
+   "content_text": "A 24-year-old driver lost control of his car on the A648 near Frankfurt and was trapped. The man is taken to the hospital seriously injured.",
+   "image": null,
+   "date_published": "2026-12-11T05:42:39+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Frankfurter Rundschau on MSN"
   },
   {
    "id": "6299e7944d8387f8",
@@ -168,6 +274,19 @@
     "trapped"
    ],
    "_source": "Facebook"
+  },
+  {
+   "id": "a61475c5067ba7dc",
+   "url": "https://www.waz.de/lokales/oberhausen/article413923734/unfall-auf-der-a3-wohnmobil-zwischen-lkw-eingeklemmt-zwei-verletzte.html",
+   "title": "Accident on the A3: motorhome trapped between trucks",
+   "content_text": "Two occupants of a mobile home were injured on the A3 in Oberhausen. The vehicle was trapped between two trucks.",
+   "image": "https://img.sparknews.funkemedien.de/413923890/413923890_1797003515_v16_9_1600.jpeg",
+   "date_published": "2026-12-10T17:53:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Westdeutsche Allgemeine Zeitung"
   },
   {
    "id": "71f279c26b2ca75d",
@@ -2611,128 +2730,6 @@
     "eingeklemmt"
    ],
    "_source": "WDR"
-  },
-  {
-   "id": "5a6f570021b1ac8d",
-   "url": "https://www.msn.com/de-de/nachrichten/other/auto-und-bvg-bus-sto%C3%9Fen-in-berlin-hermsdorf-zusammen-mensch-eingeklemmt/ar-AA2iQfqf",
-   "title": "Car and BVG bus collide in Berlin-Hermsdorf",
-   "content_text": "Late on Thursday afternoon there was a serious accident on the corner of Burgfrauenstrasse and Silvesterweg. Four people were injured, one critically.",
-   "image": null,
-   "date_published": "2026-12-03T22:00:01+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Berliner Morgenpost on MSN"
-  },
-  {
-   "id": "6e47f51de37233a3",
-   "url": "https://www1.wdr.de/nrw/ruhrgebiet/hagen/unfall-hagen-lkw-pkw-verletzte-100.html",
-   "title": "The 58-year-old driver was trapped in his car. The fire department had to free him.",
-   "content_text": "The 58-year-old driver was trapped in his car. The fire department had to free him. Shortly before 5 p.m. there was a serious accident: For unknown reasons, a car drove into a...",
-   "image": "https://www1.wdr.de/nrw/dortmund/unfall-hagen-pkw-lkw-100~_v-HDready.jpg",
-   "date_published": "2026-12-03T21:59:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "WDR"
-  },
-  {
-   "id": "5cbf221b8ff276b0",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUDhBcm5QcG5OX29pSWo0ZUR6NnpvM0pSaFdGUmQ0eERzQ0dkTTVXMWVURUg5cG15aU55cXNCbjhWN2RFMllOUFRJVk1Mbktkc2hXQnRmakdUM0xzOTNISElHVWVvandPcjQtM1dMT1VMQmhxMmc?oc=5",
-   "title": "Puyallup officer pulls trapped driver from burning car after head-on crash",
-   "content_text": "Puyallup officer pulls trapped driver from burning car after head-on crash MyNorthwest.com",
-   "image": null,
-   "date_published": "2026-12-03T20:27:32+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "MyNorthwest.com"
-  },
-  {
-   "id": "4fe45ccf3bcd04f8",
-   "url": "https://www.diesachsen.de/bautzen-news/schwerer-unfall-auf-der-b-156-bei-sdier-zwei-fahrer-eingeklemmt-und-schwer-verle-3209029",
-   "title": "Serious accident on the B 156 near Sdier: Two drivers trapped and seriously injured",
-   "content_text": "Two vehicles collided near Sdier. Both drivers were seriously injured and had to be freed by the fire department. The police are looking for witnesses.",
-   "image": "https://cdn.pblzr.de/e08acf9f-4dbb-4687-ab91-95afdc6aa0ce/2026/12/henning-w-dlrg-4114112-1_W.jpg",
-   "date_published": "2026-12-03T20:15:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Die Sachsen News"
-  },
-  {
-   "id": "6deaf7c1f3ee8c68",
-   "url": "https://www.nordbayern.de/franken/weissenburg-gunzenhausen/polizeibericht/todlicher-unfall-auf-der-b2-30-jahrige-wird-in-autowrack-eingeklemmt-und-stirbt-im-krankenhaus-1.15382362",
-   "title": "Fatal accident on the B2 in Franconia: 30-year-old is trapped in a wrecked car and dies in hospital",
-   "content_text": "Ellingen - On Friday, a woman was trapped in her vehicle in an accident in the Weißenburg-Gunzenhausen district. She was taken to a hospital, where she died a few hours later.",
-   "image": "https://images.nordbayern.de/image/contentid/policy:1.15382363:1796403048/ARCHIV__08022024_Berlin_Ein_Rettungswagen_der.jpg?f=2%3A1&h=630&m=FIT&w=1260&%24p%24f%24h%24m%24w=7e2391b",
-   "date_published": "2026-12-03T19:50:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "nordbayern.de"
-  },
-  {
-   "id": "5d5aaccd00708af6",
-   "url": "https://www.nordest24.it/nervesa-della-battaglia-incidente-via-granze-due-auto-feriti",
-   "title": "Violent collision between two cars, one person remains stuck in the passenger compartment: two injured",
-   "content_text": "Accident between two cars in Nervesa della Battaglia, two injured. A person was removed from the cockpit by firefighters.",
-   "image": "https://cdn9.webmaster360.it/2026/12/covers/nce4W4Ij7266wjqqe09jmppFUuy74UelJeh6LDLg.png",
-   "date_published": "2026-12-03T17:55:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "Nordest24"
-  },
-  {
-   "id": "9139fac22f2e8215",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM1pjcWc0M3lnMVZqVHJEckNSdEpWYl83YWdWcDhnY1hFb1p5RGN5UlNXaHRmZlBQQk81LWlwWHotTXNxVXhfRTQ4Rk5DZEJnbEp2NjVETFp3N184SEFfLVJ0akpLWDMyV1BBSmxzVWFTNm9PeFRUTUFwSjZMWi12R1JkQm1BVkJOOHNucF9WYVhFeGVJSEIwRWZPM1AxOXhwMzJ0LVBlNXNtbWFTVkZVZGZaaVRmc2EtZzY3bnVEZzF1RjJsOU9MX1o2ZWNwZFR0d2xnSXM2YzVCN0RkTUlUTXJ2V3l5QQ?oc=5",
-   "title": "Man pinned by car in horror bus stop crash in Oakleigh South",
-   "content_text": "Man pinned by car in horror bus stop crash in Oakleigh South Herald Sun",
-   "image": null,
-   "date_published": "2026-12-03T17:39:18+00:00",
-   "tags": [
-    "Australia",
-    "pinned"
-   ],
-   "_source": "Herald Sun"
-  },
-  {
-   "id": "33cb4347851af2dc",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmR2LTZLaHBoNk80SVV2Tnp4VWNwM0ttOWZpazBkeVJNc2JoOTBlb2pPYjBLdXduTlZJU2ZkeFJYVmc2UE1oRGVoVU9ueHNtaXJqVk4xQVdsRE5xWEgySXNtS3BmdXBDWGt6MUFvaUg3LWxmblM2QWpwUi1ycl9tYkloV1FMVUZRNGZhVm80Y0JtdnBCWjFNR3hB?oc=5",
-   "title": "Red Bank Firefighters Free Two Trapped in Highway 27 Crash",
-   "content_text": "Red Bank Firefighters Free Two Trapped in Highway 27 Crash Hoodline",
-   "image": null,
-   "date_published": "2026-12-03T16:34:18+00:00",
-   "tags": [
-    "USA",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "68fcdfaef4945a38",
-   "url": "https://laprovinciadibiella.it/basso-biellese/schianto-tra-cavaglia-e-santhia-automobilista-incastrato/",
-   "title": "Crash between Cavaglià and Santhià: motorist trapped",
-   "content_text": "Road accident. The firefighters responded to the scene. Crash between Cavaglià and Santhià: motorist stuck ...",
-   "image": "https://laprovinciadibiella.it/wp-content/uploads/2026/12/ac41662a-daab-4d29-9a40-f12712db6b3c.jpg",
-   "date_published": "2026-12-03T16:00:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "La Provincia di Biella"
   }
  ]
 }
