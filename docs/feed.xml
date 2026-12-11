@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 10 Dec 2026 23:31:34 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 01:47:25 +0000</lastBuildDate>
 <item>
 <title>Firefighters rescue baby trapped in car crushed between two semis on I-294</title>
 <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxORjdiZUh2ekRCS1c0LTdENVFUTVJkaHFzYWNYblJNMEpuMHJocWZ6cDVaejA5QnREV2JTeWNUQVZIUEJhZThoT0YweG9sWXFXUzlFYi1fYl9ZU2tocWtfZ3pGSzJpY1FnMWIxUHdfd241VG9tMGM3akVoOUV0ZXlqMnMzSHY1RnZ3ZnptUERwSVI0Ym9zMjNEcWpkaWVCM2YydjVwUzY5bVhNaGpuaVNFcDgyREdndjBveDNGZEtWRHh6Nnlm?oc=5</link>
@@ -78,6 +78,16 @@
 <pubDate>Thu, 10 Dec 2026 13:50:55 +0000</pubDate>
 <category>Italy</category>
 <description>[Italy] Accident on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11 La Nazione (Source: La Nazione)</description>
+</item>
+<item>
+<title>Cumberland crash Monday results in heavy damage and two drivers hospitalized</title>
+<link>https://wgme.com/news/local/cumberland-crash-monday-results-in-heavy-damage-and-two-drivers-hospitalized</link>
+<guid isPermaLink="false">0d0093d1561c8264</guid>
+<pubDate>Thu, 10 Dec 2026 12:12:00 +0000</pubDate>
+<category>USA</category>
+<description>[USA] Tuttle Road in Cumberland closed Monday night after a two-car crash heavily damaged both vehicles. One driver was freed with jaws of life after a 45-minute rescue. Two were hospitalized; investigation ongoing. (Source: WGME)</description>
+<media:content url="https://wgme.com/resources/media2/16x9/443/1320/0x78/90/824d47a6-3ca5-416f-b925-6b9315f6c77d-927440546_1761317719373737_975265455298691201_n.jpg" medium="image"/>
+<enclosure url="https://wgme.com/resources/media2/16x9/443/1320/0x78/90/824d47a6-3ca5-416f-b925-6b9315f6c77d-927440546_1761317719373737_975265455298691201_n.jpg" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Collision between car and truck in Carisio: driver stuck in the passenger compartment</title>
@@ -1736,13 +1746,5 @@
 <description>[Austria] A 91-year-old driver was seriously injured in a serious traffic accident in Aspach on December 3rd. After colliding with a truck, the man was trapped in his vehicle and had to be freed by the fire department. (Source: MeinBezirk.at)</description>
 <media:content url="https://media04.meinbezirk.at/article/2026/12/03/7/53757647_XXL.webp" medium="image"/>
 <enclosure url="https://media04.meinbezirk.at/article/2026/12/03/7/53757647_XXL.webp" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>FW-GL: Traffic accident on the A4</title>
-<link>https://www.nachrichten-heute.net/1798697-fw-gl-verkehrsunfall-auf-der-a4-feuerwehr-befreit-zwei-personen-aus-verunfalltem-pkw.html</link>
-<guid isPermaLink="false">744803bbc9886af0</guid>
-<pubDate>Thu, 03 Dec 2026 04:30:00 +0000</pubDate>
-<category>Austria</category>
-<description>[Austria] The fire and rescue control center of the Rheinisch-Bergisches Kreis was informed by the police this Wednesday morning around 5:50 a.m. of a traffic accident on the federal highway 4 in the direction of ... (Source: nachrichten-heute)</description>
 </item>
 </channel></rss>

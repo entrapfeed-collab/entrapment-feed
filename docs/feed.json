@@ -127,6 +127,19 @@
    "_source": "La Nazione"
   },
   {
+   "id": "0d0093d1561c8264",
+   "url": "https://wgme.com/news/local/cumberland-crash-monday-results-in-heavy-damage-and-two-drivers-hospitalized",
+   "title": "Cumberland crash Monday results in heavy damage and two drivers hospitalized",
+   "content_text": "Tuttle Road in Cumberland closed Monday night after a two-car crash heavily damaged both vehicles. One driver was freed with jaws of life after a 45-minute rescue. Two were hospitalized; investigation ongoing.",
+   "image": "https://wgme.com/resources/media2/16x9/443/1320/0x78/90/824d47a6-3ca5-416f-b925-6b9315f6c77d-927440546_1761317719373737_975265455298691201_n.jpg",
+   "date_published": "2026-12-10T12:12:00+00:00",
+   "tags": [
+    "USA",
+    "jaws of life"
+   ],
+   "_source": "WGME"
+  },
+  {
    "id": "0f6f677678070820",
    "url": "https://laprovinciadibiella.it/cronaca/scontro-tra-auto-e-camion-a-carisio-conducente-incastrato-nellabitacolo/",
    "title": "Collision between car and truck in Carisio: driver stuck in the passenger compartment",
@@ -2717,20 +2730,6 @@
     "eingeklemmt"
    ],
    "_source": "MeinBezirk.at"
-  },
-  {
-   "id": "744803bbc9886af0",
-   "url": "https://www.nachrichten-heute.net/1798697-fw-gl-verkehrsunfall-auf-der-a4-feuerwehr-befreit-zwei-personen-aus-verunfalltem-pkw.html",
-   "title": "FW-GL: Traffic accident on the A4",
-   "content_text": "The fire and rescue control center of the Rheinisch-Bergisches Kreis was informed by the police this Wednesday morning around 5:50 a.m. of a traffic accident on the federal highway 4 in the direction of ...",
-   "image": null,
-   "date_published": "2026-12-03T04:30:00+00:00",
-   "tags": [
-    "Austria",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "nachrichten-heute"
   }
  ]
 }
