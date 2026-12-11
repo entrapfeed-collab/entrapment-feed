@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "4ef0b878c9e96091",
+   "url": "https://www.nicematin.com/faits-divers/un-accident-de-la-circulation-fait-trois-blesses-dont-un-grave-cette-nuit-pres-de-draguignan-10774419",
+   "title": "A traffic accident leaves three injured, including one seriously, last night near Draguignan",
+   "content_text": "The editorial team Created on December 11, 2026 • 07:45 Updated on December 11, 2026 • 07:45 Emergency services had deployed three ambulances, an extrication machine as well as 14 firefighters on site. Photo S...",
+   "image": "https://assets.nicematin.com/articles/10/77/44/19/OG-10774419-1200-800-a689d3a_upload-from-url-1-eeozdiva2uns-nicxxq610-sb-sapeurs-17572879-e1539326391720.jpg?width=1200&crop=3:2,smart&format=auto&quality=75&optimize=medium&upscale=false",
+   "date_published": "2026-12-10T23:45:00+00:00",
+   "tags": [
+    "France",
+    "désincarcér",
+    "pompiers"
+   ],
+   "_source": "Nice-Matin"
+  },
+  {
    "id": "a1ea790217ecd128",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORjdiZUh2ekRCS1c0LTdENVFUTVJkaHFzYWNYblJNMEpuMHJocWZ6cDVaejA5QnREV2JTeWNUQVZIUEJhZThoT0YweG9sWXFXUzlFYi1fYl9ZU2tocWtfZ3pGSzJpY1FnMWIxUHdfd241VG9tMGM3akVoOUV0ZXlqMnMzSHY1RnZ3ZnptUERwSVI0Ym9zMjNEcWpkaWVCM2YydjVwUzY5bVhNaGpuaVNFcDgyREdndjBveDNGZEtWRHh6Nnlm?oc=5",
    "title": "Firefighters rescue baby trapped in car crushed between two semis on I-294",
@@ -74,6 +88,47 @@
    "_source": "Hoodline"
   },
   {
+   "id": "17d35d9d0523ceef",
+   "url": "https://news-umbria.tuttoggi.info/articolo/1939/paura-nella-notte-a-petrignano-auto-contro-una-madonnina-giovane-incastrato-nell-abitacolo",
+   "title": "Fear in the night in Petrignano: car against a Madonnina, young man stuck in the passenger compartment",
+   "content_text": "Moments of apprehension in the early hours of Friday 11 December morning in Petrignano di Assisi, where around 4am a road accident occurred at the crossroads for San Gregorio. For reasons still ...",
+   "image": "https://news-umbria.tuttoggi.info/media/container/images/portal/general/1796971903972-whatsapp-image-2026-12-11-at-07.42.30.webp",
+   "date_published": "2026-12-10T16:00:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Notizie Umbria: idee, dati, storie | TuttOggi"
+  },
+  {
+   "id": "7aa1135d5a0ea93a",
+   "url": "https://www.laprimapagina.it/2026/12/11/incidente-stradale-a-petrignano-di-assisi-giovane-incastrato-nellauto-dopo-lurto-contro-una-madonnina/",
+   "title": "Road accident in Petrignano di Assisi: young man stuck in the car after colliding with a Madonnina",
+   "content_text": "Intervention of the Fire Brigade of the Assisi detachment around 4 am this morning for a road accident in Petrignano, ...",
+   "image": "https://www.laprimapagina.it/wp-content/uploads/2026/12/incidente-Assisi-immagini-vigili-del-fuoco.jpeg",
+   "date_published": "2026-12-10T16:00:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "La Prima Pagina"
+  },
+  {
+   "id": "4893e8f11ad612cb",
+   "url": "https://www.umbriaon.it/assisi-si-schianta-contro-edicola-sacra-giovane-incastrato-e-ferito-soccorso-allalba/",
+   "title": "Assisi: crashes into sacred shrine. Young man trapped and injured: rescue at dawn",
+   "content_text": "The road accident occurred around 4 am in Petrignano. Firefighters, 118 and law enforcement were on site...",
+   "image": "https://www.umbriaon.it/2015/wp-content/uploads/2026/12/Incidente-Petrignano-dAssisi-11-dicembre-2026-1.jpg",
+   "date_published": "2026-12-10T16:00:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "UmbriaON"
+  },
+  {
    "id": "034c2fb057166fb8",
    "url": "https://www.toscanamedianews.it/prato-schianto-in-a11-auto-incastrata-sotto-un-tir.htm",
    "title": "Crash on the A11, car stuck under a lorry",
@@ -138,6 +193,20 @@
     "jaws of life"
    ],
    "_source": "WGME"
+  },
+  {
+   "id": "c909636df78cd840",
+   "url": "https://www.assisinews.it/cronaca/incidente-a-petrignano-con-lauto-centra-una-edicola-votiva-e-rimane-incastrato/",
+   "title": "Accident in Petrignano, the car 'hits' a votive shrine and gets stuck",
+   "content_text": "Intervention of the Fire Brigade of the Assisi detachment around 4 am for a road accident that occurred in Petrignano, at the crossroads for ...",
+   "image": "https://assisinews.fra1.digitaloceanspaces.com/wp-content/uploads/2026/12/11075324/whatsapp-image-2026-12-11-at-07-42-30-1.png",
+   "date_published": "2026-12-10T09:56:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Assisi News"
   },
   {
    "id": "0f6f677678070820",
@@ -2664,72 +2733,6 @@
     "pompiers"
    ],
    "_source": "tendanceouest.com"
-  },
-  {
-   "id": "c380b480e164ec83",
-   "url": "https://www.lowellsun.com/2026/12/03/man-trapped-in-rollover-crash-rescued-at-lowell-intersection/",
-   "title": "Man trapped in rollover crash rescued at Lowell intersection",
-   "content_text": "LOWELL — A man was hospitalized on Thursday after becoming trapped inside an SUV that rolled onto its side following a two-vehicle crash at the intersection of Broadway and Fletcher streets.",
-   "image": "https://www.lowellsun.com/wp-content/uploads/2026/12/LOW-L-ROLLOVER-120326-1.jpg?w=5345&h=3785",
-   "date_published": "2026-12-03T06:17:00+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "Lowell Sun"
-  },
-  {
-   "id": "38d5a209b9838398",
-   "url": "https://www.shropshirestar.com/news/two-cut-free-after-two-cars-and-lgv-collide-near-bridgnorth-9435318",
-   "title": "Two cut free after cars and LGV collide near Bridgnorth",
-   "content_text": "Two people had to be cut free from a car following a road traffic collision near Bridgnorth on Thursday afternoon. Get the latest headlines delivered straight to your inbox with the Shropshire Star’s ...",
-   "image": "https://www.shropshirestar.com/webimg/b25lY21zOjNkMGVkYTIzLWM0MDYtNDBjYS04M2FjLWU5YjZkZDE5ZjM4ODo0NWY5YjQwMC1mNGY5LTRhZTQtYmRlMS1kZWQ5OTFmOTY4MWQ=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
-   "date_published": "2026-12-03T06:00:00+00:00",
-   "tags": [
-    "UK",
-    "cut free"
-   ],
-   "_source": "Shropshire Star"
-  },
-  {
-   "id": "7164afaf5a3242f0",
-   "url": "https://www.nachrichten.at/oberoesterreich/innviertel/unfall-in-aspach-91-jaehriger-in-auto-eingeklemmt;art70,4239403",
-   "title": "Accident in Aspach: 91-year-old trapped in car",
-   "content_text": "ASPACH. A 91-year-old was injured in a collision between a car and a truck on Thursday. The fire department had to free the man from the wreckage.",
-   "image": "https://www4.nachrichten.at/images/og_image/?ogimg=https://www.nachrichten.at/storage/image/3/4/9/8/3668943_facebook_1H2pcz_QxiO1I.jpg",
-   "date_published": "2026-12-03T05:33:00+00:00",
-   "tags": [
-    "Austria",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "nachrichten.at"
-  },
-  {
-   "id": "3d106e4349d9f465",
-   "url": "https://www.radiograz.at/schwerer-verkehrsunfall-in-aspach-91-jaehriger-eingeklemmt-26566/",
-   "title": "Serious traffic accident in Aspach – 91-year-old trapped",
-   "content_text": "On December 3, 2026, a traffic accident occurred in the Braunau district. A 91-year-old from the Ried district was driving a car on the L507 in Aspach and intended to go to the intersection with the B141...",
-   "image": null,
-   "date_published": "2026-12-03T05:24:00+00:00",
-   "tags": [
-    "Austria",
-    "eingeklemmt"
-   ],
-   "_source": "radiograz.at"
-  },
-  {
-   "id": "c0d68189942d9373",
-   "url": "https://www.meinbezirk.at/braunau/c-lokales/91-jaehriger-bei-kollision-in-aspach-schwer-verletzt_a9051893",
-   "title": "91-year-old seriously injured in collision in Aspach",
-   "content_text": "A 91-year-old driver was seriously injured in a serious traffic accident in Aspach on December 3rd. After colliding with a truck, the man was trapped in his vehicle and had to be freed by the fire department.",
-   "image": "https://media04.meinbezirk.at/article/2026/12/03/7/53757647_XXL.webp",
-   "date_published": "2026-12-03T05:18:00+00:00",
-   "tags": [
-    "Austria",
-    "eingeklemmt"
-   ],
-   "_source": "MeinBezirk.at"
   }
  ]
 }
