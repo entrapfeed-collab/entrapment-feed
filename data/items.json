@@ -1,5 +1,22 @@
 [
  {
+  "id": "6074669954c60b20",
+  "title": "1 Killed in Pacoima Pedestrian Accident on Branford StreetParamedics pronounced the unidentified pedestrian dead at the scene Pacoima, CA. – A…",
+  "summary": "1 Killed in Pacoima Pedestrian Accident on Branford StreetParamedics pronounced the unidentified pedestrian dead at the scene Pacoima, CA. – A pedestrian died after being struck by a vehicle in Pacoima on Friday morning. According to the Los Angeles Fire Department, the accident happened around 7 a.m. at 12455 W. Branford Street. A pedestrian was struck by a vehicle in unclear circumstances. The victim was pinned beneath the vehicle. Paramedics pronounced the unidentified pedestrian dead at the scene. More information on the accident was not available The Los Angeles Police Department is inves",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbTIwcjBBWElob3RSdzZ0T1ZiVEJIMlRSTFJ3Q21FNkZ5dXBoZlZqQVd4REhaQ09LYUtPWDRhWlRPV0RmdExuZHFPMkVkM3hHYnhpeEFadWpVS25sRVVOMU5UWUZJZHhFbDI1Q2JjQWRYdGlZTzFadjV5ZTRKMWR1ZE9Za3BrTU5DbVl5elN5SWZXZE5razRSNDVsdzRxenFTaGRwb2pMZGdEc0FYNDJ5NDhCNDd6ZHlJYjJJZXVKRlRiZjF0TE9iUXdsaUdYWnVFaUZzUGtzNFB3VzNLU3hV?oc=5",
+  "source": "Facebook",
+  "region": "USA",
+  "published": "2026-12-11T18:35:18+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "fire department",
+   "pinned"
+  ],
+  "first_seen": "2026-12-11T19:31:06.910084+00:00",
+  "lang": "en"
+ },
+ {
   "id": "d583c24ba0fbcc6c",
   "title": "Scio Township Firefighters Free Driver Trapped in Vehicle",
   "summary": "Scio Township Firefighters Free Driver Trapped in Vehicle The Sun Times News",
@@ -191,6 +208,22 @@
   "translated_from": "Dutch"
  },
  {
+  "id": "168b2e8e3408b68e",
+  "title": "Rockville Crews Free Passenger Trapped in Trunk After I-270 Crash Near Montrose Road",
+  "summary": "A passenger was found trapped in a trunk after a multi-vehicle crash on I-270 near Montrose Road. Crews cut the lid away to free them.",
+  "url": "https://hoodline.com/2026/12/rockville-crews-free-passenger-trapped-in-trunk-after-i-270-crash-near-montrose-road/",
+  "source": "Hoodline",
+  "region": "USA",
+  "published": "2026-12-11T09:37:00+00:00",
+  "image": "https://img.hoodline.com/2026/12/rockville-crews-free-passenger-trapped-in-trunk-after-i-270-crash-near-montrose-road.webp",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-11T19:31:06.001308+00:00",
+  "lang": "en"
+ },
+ {
   "id": "2404e92e756b7dfe",
   "title": "Petrignano, car hits a votive shrine: young man gets stuck in the passenger compartment",
   "summary": "Petrignano, car hits a votive shrine: young man gets stuck in the passenger compartment La Voce del Territorio Umbria",
@@ -304,6 +337,26 @@
   "translated_from": "German"
  },
  {
+  "id": "cf2fad7413bfb5a3",
+  "title": "Motorhome pushed between two trucks: Fire brigade frees both occupants",
+  "summary": "(Oberhausen, North Rhine-Westphalia). At around 1:15 p.m. this Friday, the Oberhausen fire department's control center received several emergency calls about a serious traffic accident on the BAB 3, in the direction of ...",
+  "url": "https://polizei.news/2026/12/11/wohnmobil-zwischen-zwei-lkw-geschoben-feuerwehr-befreit-beide-insassen/",
+  "source": "polizei",
+  "region": "Austria",
+  "published": "2026-12-11T05:15:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-11T19:31:20.011555+00:00",
+  "lang": "de",
+  "original_title": "Wohnmobil zwischen zwei Lkw geschoben: Feuerwehr befreit beide Insassen",
+  "original_summary": "(Oberhausen, Nordrhein-Westfalen). Gegen 13:15 Uhr am heutigen Freitag gingen bei der Leitstelle der Feuerwehr Oberhausen mehrere Notrufe zu einem schweren Verkehrsunfall auf der BAB 3, Fahrtrichtung ...",
+  "translated_from": "German"
+ },
+ {
   "id": "6299e7944d8387f8",
   "title": "Another serious accident in the region: Fire brigade frees driver from van",
   "summary": "Another serious accident occurred in the Zollernalb district on Wednesday: a van crashed on the district road between Schörzingen and Weilen u.d.R. against a tree.",
@@ -322,6 +375,26 @@
   "original_title": "Wieder ein schwerer Unfall in der Region: Feuerwehr befreit Fahrer aus Transporter",
   "original_summary": "Erneut ist es am Mittwoch zu einem schweren Unfall im Zollernalbkreis gekommen: Ein Transporter krachte auf der Kreisstraße zwischen Schörzingen und Weilen u.d.R. gegen einen Baum.",
   "translated_from": "German"
+ },
+ {
+  "id": "554e94b9490e45f9",
+  "title": "Petrignano, car off the road against a Madonnina: young man stuck in the passenger compartment, saved by the Fire Brigade",
+  "summary": "The accident occurred around 4 in the morning at the intersection for San Gregorio. The driver, conscious but in pain, was extricated and entrusted to care…",
+  "url": "https://umbrianotizieweb.it/cronaca/55598-petrignano-auto-fuori-strada-contro-una-madonnina-giovane-incastrato-nell-abitacolo-salvato-dai-vigili-del-fuoco",
+  "source": "Umbria Notizie Web",
+  "region": "Italy",
+  "published": "2026-12-11T00:43:00+00:00",
+  "image": "https://umbrianotizieweb.it/images/upload_utenti/01072026/WhatsApp_Image_2026-12-11_at_07.42.30.jpeg",
+  "score": 9,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-11T19:31:26.778559+00:00",
+  "lang": "it",
+  "original_title": "Petrignano, auto fuori strada contro una Madonnina: giovane incastrato nell’abitacolo, salvato dai Vigili del Fuoco",
+  "original_summary": "L’incidente è avvenuto intorno alle 4 del mattino all’incrocio per San Gregorio. Il conducente, cosciente ma dolorante, è stato estricato e affidato alle cure…",
+  "translated_from": "Italian"
  },
  {
   "id": "4ef0b878c9e96091",
@@ -3645,81 +3718,6 @@
   "lang": "de",
   "original_title": "Schwerer Unfall auf der K49 bei Winzenheim",
   "original_summary": "Bei einem Unfall auf der K49 zwischen Winzenheim und Bretzenheim wurde eine 39-jährige Autofahrerin schwer verletzt. Die Feuerwehr befreite sie aus ihrem Fiat.",
-  "translated_from": "German"
- },
- {
-  "id": "8f2004065f0fa394",
-  "title": "The car hit a tree. The driver was trapped in the vehicle and was taken to hospital",
-  "summary": "The passenger car hit a tree and landed in a roadside ditch. The driver, who was trapped in the car as a result of the accident, was taken to hospital.",
-  "url": "https://www.msn.com/pl-pl/wiadomosci/other/auto-uderzy%C5%82o-w-drzewo-kierowca-by%C5%82-zakleszczony-w-pojedzie-i-trafi%C5%82-do-szpitala/ar-AA2iQeJu",
-  "source": "Dziennik Bałtycki on MSN",
-  "region": "Poland",
-  "published": "2026-12-04T00:44:49+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "zakleszcz"
-  ],
-  "first_seen": "2026-12-04T09:20:27.087342+00:00",
-  "lang": "pl",
-  "original_title": "Auto uderzyło w drzewo. Kierowca był zakleszczony w pojedzie i trafił do szpitala",
-  "original_summary": "Samochód osobowy uderzył w drzewo i wylądował w przydrożnym rowie. Kierowca, który wskutek wypadku był zakleszczony w aucie trafił do szpitala.",
-  "translated_from": "Polish"
- },
- {
-  "id": "6692489ff0e2a06c",
-  "title": "Man Still Talking As He's Cut From Mangled Car In Montgomery County Trash Truck Crash (PHOTOS)",
-  "summary": "Man Still Talking As He's Cut From Mangled Car In Montgomery County Trash Truck Crash (PHOTOS) DailyVoice.com",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOclJRaXMwNG82Um52ZE5aQWl5WXd0TVdtXzRFREhxTWFGMnBjWlVTQkhRNDUwREFueFFHc2JkVHItbDB1RDc2c3VuU2doWmNadzZ2UVdMOHdQNEo1b3lJMlgya2tKWHRVeXA1OU51bFBkdVAyR3dFalRNTWFfdVA2V0p1MUsya2llN0U5LXRUNjRGTW8?oc=5",
-  "source": "DailyVoice.com",
-  "region": "UK",
-  "published": "2026-12-04T00:21:42+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "cut from"
-  ],
-  "first_seen": "2026-12-04T02:24:42.494103+00:00",
-  "lang": "en"
- },
- {
-  "id": "1c81c5f143a6ae1b",
-  "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
-  "summary": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
-  "source": "SWR",
-  "region": "Germany",
-  "published": "2026-12-03T23:00:00+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "befreit",
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-05T10:00:49.237010+00:00",
-  "lang": "de",
-  "original_title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
-  "original_summary": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR",
-  "translated_from": "German"
- },
- {
-  "id": "2fee4dd4a920c7c7",
-  "title": "Accident on A5 Malsch: person was trapped and had to be freed",
-  "summary": "Accident on A5 Malsch: person was trapped and had to be freed SWR",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjc2MGJkdnZ4cnRkZlVhYXVOb3NlVGhna3JVTWRCYXJ3eTNLN0psdm15T2VKUkszcDBDNk5OV2IzaHJ5Nm9yVnZUd2NfMkZrR2xhQmZMTnlfOUJtbkxiLUp0c3hDYl9LelJ6ZGJpMmU2NVhXcnNWSEVHOUE2aXZCLUxaR29yNWw3WVlmNDFSOHNFaEhfcXlDMVJuajJOanBm?oc=5",
-  "source": "SWR",
-  "region": "Germany",
-  "published": "2026-12-03T23:00:00+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "befreit",
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-05T14:16:09.924841+00:00",
-  "lang": "de",
-  "original_title": "Unfall auf A5 Malsch: Person war eingeklemmt und musste befreit werden",
-  "original_summary": "Unfall auf A5 Malsch: Person war eingeklemmt und musste befreit werden SWR",
   "translated_from": "German"
  }
 ]
