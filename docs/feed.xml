@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 12 Dec 2026 14:33:23 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 16:17:24 +0000</lastBuildDate>
 <item>
 <title>Driver trapped after single-vehicle accident in a bend</title>
 <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4yU2tuUXRGdENTc0NhaUg2alJYTUFVcVZDOEhhVW1iaVB2QmoybV95REtxQ0lXVlU5ampYLU1xQ281SkVGU1R4dE02WTBMazl0UFppZ184VEIxQnFVMlNTZ3hzNHZaTEFZQk1DWG90alZzY0w2bEY1QkZZUUpGelkxQTlDMUljOVM1eW9sa0E0Y0VwUHlFdzB3?oc=5</link>
@@ -44,6 +44,16 @@
 <pubDate>Sat, 12 Dec 2026 05:41:00 +0000</pubDate>
 <category>Brazil</category>
 <description>[Brazil] An overturn involving a pickup truck mobilized the Fire Department on the afternoon of Friday, December 11, on BR-470, in Gaspar. The incident was recorded at around 4:28 pm, at the time of... (Source: Jornal de Pomerode)</description>
+</item>
+<item>
+<title>Accident at the Villach motorway junction with no people trapped</title>
+<link>https://nachrichten.jetzt/2026/12/unfall-am-autobahnknoten-villach-ohne-eingeklemmte-personen/</link>
+<guid isPermaLink="false">01c2c97eba615d21</guid>
+<pubDate>Sat, 12 Dec 2026 05:09:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Two vehicles were parked at the Villach motorway junction after a traffic accident. There were no people trapped. (Source: Nachrichten.jetzt)</description>
+<media:content url="https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/156973-bbfd72b738a88a2c.jpg" medium="image"/>
+<enclosure url="https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/156973-bbfd72b738a88a2c.jpg" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>One trapped, two injured in highway lorry crash</title>
@@ -1724,13 +1734,5 @@
 <pubDate>Sat, 05 Dec 2026 09:20:56 +0000</pubDate>
 <category>Belgium</category>
 <description>[Belgium] Accident on the A27 near Dison: firefighters extricate a victim Sudinfo (Source: Sudinfo)</description>
-</item>
-<item>
-<title>Cyclist trapped under van in collision on Zuidkil in Papendrecht</title>
-<link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFQ3V09OdGVfa2xOcThhQTF6cVRPOVNhQ2VOeEhKX2hyc0RiV2xhV2Q0Z2dwOWg4elVrX1RFcXZQMm5mTkxaeHdqRDg2ZmJfSWJqbGdjTmMtSVJTSnllVzZndTFiUUpoVlNsWllHZ05JNVY2eDVKeC1fWTBDWHRQeG5UWlRZTGpkX0p2VUlBZENfMHVRSHNkZk9ITlZWdmdVWWExaC1IdXVVQQ?oc=5</link>
-<guid isPermaLink="false">5f28284e82844876</guid>
-<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
-<category>Netherlands</category>
-<description>[Netherlands] Cyclist trapped under van in collision on the Zuidkil in Papendrecht DrechtstedenVandaag (Source: DrechtstedenVandaag)</description>
 </item>
 </channel></rss>

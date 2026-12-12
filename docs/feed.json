@@ -74,6 +74,19 @@
    "_source": "Jornal de Pomerode"
   },
   {
+   "id": "01c2c97eba615d21",
+   "url": "https://nachrichten.jetzt/2026/12/unfall-am-autobahnknoten-villach-ohne-eingeklemmte-personen/",
+   "title": "Accident at the Villach motorway junction with no people trapped",
+   "content_text": "Two vehicles were parked at the Villach motorway junction after a traffic accident. There were no people trapped.",
+   "image": "https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/156973-bbfd72b738a88a2c.jpg",
+   "date_published": "2026-12-12T05:09:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Nachrichten.jetzt"
+  },
+  {
    "id": "9bbe03dec3011981",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVVNVEtBYmlmN24zN3dWcVlraGt2MU5VWkpvdy1NdmdnYkNRbC03VVB1RFBoOWI4NEttRTRfRkVPa0k5WU5nYW45ZUpHeUd2dzFZdjRfZTMtbXZxbTVBOWdGWGNkR2ZlZ1FSdmxDcmI0Mjl3cTZodTRlMUFYN1dGTjFEV3dPT2hEOTVvRmtwVUtYbm1vR3pCeWlkbDZ6d1Nxd3fSAaIBQVVfeXFMT3VVTVRLQWJpZjduMzd3VnFZa2hrdjFOVVpKb3ctTXZnZ2JDUWwtN1VQdURQaDliODRLbUU0X0ZFT2tJOVlOZ2FuOWVKR3lHdncxWXY0X2UzLW12cW01QTlnRlhjZEdmZWdRUnZsQ3JiNDI5d3E2aHU0ZTFBWDdXRk4xRFd3T09oRDk1b0ZrcFVLWG5tb0d6QnlpZGw2endTcXd3?oc=5",
    "title": "One trapped, two injured in highway lorry crash",
@@ -2714,20 +2727,6 @@
     "pompiers"
    ],
    "_source": "Sudinfo"
-  },
-  {
-   "id": "5f28284e82844876",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFQ3V09OdGVfa2xOcThhQTF6cVRPOVNhQ2VOeEhKX2hyc0RiV2xhV2Q0Z2dwOWg4elVrX1RFcXZQMm5mTkxaeHdqRDg2ZmJfSWJqbGdjTmMtSVJTSnllVzZndTFiUUpoVlNsWllHZ05JNVY2eDVKeC1fWTBDWHRQeG5UWlRZTGpkX0p2VUlBZENfMHVRSHNkZk9ITlZWdmdVWWExaC1IdXVVQQ?oc=5",
-   "title": "Cyclist trapped under van in collision on Zuidkil in Papendrecht",
-   "content_text": "Cyclist trapped under van in collision on the Zuidkil in Papendrecht DrechtstedenVandaag",
-   "image": null,
-   "date_published": "2026-12-05T08:00:00+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "DrechtstedenVandaag"
   }
  ]
 }

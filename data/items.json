@@ -95,6 +95,25 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "01c2c97eba615d21",
+  "title": "Accident at the Villach motorway junction with no people trapped",
+  "summary": "Two vehicles were parked at the Villach motorway junction after a traffic accident. There were no people trapped.",
+  "url": "https://nachrichten.jetzt/2026/12/unfall-am-autobahnknoten-villach-ohne-eingeklemmte-personen/",
+  "source": "Nachrichten.jetzt",
+  "region": "Germany",
+  "published": "2026-12-12T05:09:00+00:00",
+  "image": "https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/156973-bbfd72b738a88a2c.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-12T16:17:09.539434+00:00",
+  "lang": "de",
+  "original_title": "Unfall am Autobahnknoten Villach ohne eingeklemmte Personen",
+  "original_summary": "Am Autobahnknoten Villach standen nach einem Verkehrsunfall zwei verunfallte Fahrzeuge. Eingeklemmte Personen gab es nicht.",
+  "translated_from": "German"
+ },
+ {
   "id": "9bbe03dec3011981",
   "title": "One trapped, two injured in highway lorry crash",
   "summary": "One trapped, two injured in highway lorry crash NST Online",
@@ -3701,25 +3720,5 @@
   "original_title": "Accident sur l’A27 à hauteur de Dison : les pompiers procèdent à la désincarcération d’une victime",
   "original_summary": "Accident sur l’A27 à hauteur de Dison : les pompiers procèdent à la désincarcération d’une victime Sudinfo",
   "translated_from": "French"
- },
- {
-  "id": "5f28284e82844876",
-  "title": "Cyclist trapped under van in collision on Zuidkil in Papendrecht",
-  "summary": "Cyclist trapped under van in collision on the Zuidkil in Papendrecht DrechtstedenVandaag",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFQ3V09OdGVfa2xOcThhQTF6cVRPOVNhQ2VOeEhKX2hyc0RiV2xhV2Q0Z2dwOWg4elVrX1RFcXZQMm5mTkxaeHdqRDg2ZmJfSWJqbGdjTmMtSVJTSnllVzZndTFiUUpoVlNsWllHZ05JNVY2eDVKeC1fWTBDWHRQeG5UWlRZTGpkX0p2VUlBZENfMHVRSHNkZk9ITlZWdmdVWWExaC1IdXVVQQ?oc=5",
-  "source": "DrechtstedenVandaag",
-  "region": "Netherlands",
-  "published": "2026-12-05T08:00:00+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-07T18:10:37.139895+00:00",
-  "lang": "nl",
-  "original_title": "Fietser bekneld onder bestelbus bij aanrijding op de Zuidkil in Papendrecht",
-  "original_summary": "Fietser bekneld onder bestelbus bij aanrijding op de Zuidkil in Papendrecht DrechtstedenVandaag",
-  "translated_from": "Dutch"
  }
 ]
