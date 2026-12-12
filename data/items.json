@@ -1,5 +1,45 @@
 [
  {
+  "id": "ac2376548c37d594",
+  "title": "Driver trapped after single-vehicle accident in a bend",
+  "summary": "Driver trapped after single-vehicle accident in Mooischijndel.nl bend",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4yU2tuUXRGdENTc0NhaUg2alJYTUFVcVZDOEhhVW1iaVB2QmoybV95REtxQ0lXVlU5ampYLU1xQ281SkVGU1R4dE02WTBMazl0UFppZ184VEIxQnFVMlNTZ3hzNHZaTEFZQk1DWG90alZzY0w2bEY1QkZZUUpGelkxQTlDMUljOVM1eW9sa0E0Y0VwUHlFdzB3?oc=5",
+  "source": "Mooischijndel.nl",
+  "region": "Netherlands",
+  "published": "2026-12-12T14:29:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-12T14:33:05.227852+00:00",
+  "lang": "nl",
+  "original_title": "Bestuurder bekneld na eenzijdig ongeval in bocht",
+  "original_summary": "Bestuurder bekneld na eenzijdig ongeval in bocht Mooischijndel.nl",
+  "translated_from": "Dutch"
+ },
+ {
+  "id": "25e99b61c8e272b8",
+  "title": "Driver trapped after one-sided accident in a bend, Houterdsedijk in Schijndel",
+  "summary": "Driver trapped after one-sided accident in a bend, Houterdsedijk in Schijndel Hardnieuws",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNFY5dmZ1VFprWFZQV2hzbVBmd2s3WHFXOVhfekJHa21pU0wyQTBCTjhXaC1vdktjdXM3cjBBV2JlQV9xcWVYblB5U25hVDlyempGY2x1RTlXbXQySERXWE5UYzh1UERNc09nSGpNQmVqblJpd1JqWkhlTUlWMWZYQUxEVmU0djMxSjNyN29reTRQMEZrYzZWRFg1c3VsQ0xwRThkenVhZnNwZE1aYUZxeVVlYlpuRUZ5NWJOVjYzbmUzOExFclJJZGtrTFpLdw?oc=5",
+  "source": "Hardnieuws",
+  "region": "Netherlands",
+  "published": "2026-12-12T13:59:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-12T14:33:05.232084+00:00",
+  "lang": "nl",
+  "original_title": "Bestuurder bekneld na eenzijdig ongeval in bocht, Houterdsedijk in Schijndel",
+  "original_summary": "Bestuurder bekneld na eenzijdig ongeval in bocht, Houterdsedijk in Schijndel Hardnieuws",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "086b34a9ca042ed1",
   "title": "Accident involves four vehicles on BR-280, in Mafra, and leaves driver trapped in wreckage",
   "summary": "Accident involves four vehicles on BR-280, in Mafra, and leaves driver trapped in Riomafra Mix hardware",
@@ -8,7 +48,7 @@
   "region": "Brazil",
   "published": "2026-12-12T12:10:55+00:00",
   "image": "",
-  "score": 6,
+  "score": 7,
   "tags": [
    "preso às ferragens"
   ],
@@ -16,6 +56,42 @@
   "lang": "pt",
   "original_title": "Acidente envolve quatro veículos na BR-280, em Mafra, e deixa motorista preso às ferragens",
   "original_summary": "Acidente envolve quatro veículos na BR-280, em Mafra, e deixa motorista preso às ferragens Riomafra Mix",
+  "translated_from": "Portuguese"
+ },
+ {
+  "id": "3e08eec60b7f926b",
+  "title": "Person trapped in vehicle after A259 collision in West Sussex",
+  "summary": "Person trapped in vehicle after A259 collision in West Sussex SussexWorld",
+  "url": "https://www.msn.com/en-gb/news/other/person-trapped-in-vehicle-after-a259-collision-in-west-sussex/ar-AA2joT2F",
+  "source": "SussexWorld",
+  "region": "UK",
+  "published": "2026-12-12T11:22:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-12T14:32:46.365795+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "ab499dfb777dfa57",
+  "title": "Driver is arrested after truck rolls over on BR-470",
+  "summary": "An overturn involving a pickup truck mobilized the Fire Department on the afternoon of Friday, December 11, on BR-470, in Gaspar. The incident was recorded at around 4:28 pm, at the time of...",
+  "url": "https://www.jornaldepomerode.com.br/motorista-fica-encarcerado-apos-capotamento-de-caminhonete-na-br-470/",
+  "source": "Jornal de Pomerode",
+  "region": "Brazil",
+  "published": "2026-12-12T05:41:00+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "bombeiros",
+   "encarcerad"
+  ],
+  "first_seen": "2026-12-12T14:33:09.995461+00:00",
+  "lang": "pt",
+  "original_title": "Motorista fica encarcerado após capotamento de caminhonete na BR-470",
+  "original_summary": "Um capotamento envolvendo uma caminhonete mobilizou o Corpo de Bombeiros na tarde de sexta-feira, 11 de dezembro, na BR-470, em Gaspar. A ocorrência foi registrada por volta das 16h28min, na altura do ...",
   "translated_from": "Portuguese"
  },
  {
@@ -3645,81 +3721,5 @@
   "original_title": "Fietser bekneld onder bestelbus bij aanrijding op de Zuidkil in Papendrecht",
   "original_summary": "Fietser bekneld onder bestelbus bij aanrijding op de Zuidkil in Papendrecht DrechtstedenVandaag",
   "translated_from": "Dutch"
- },
- {
-  "id": "292d8130b5db8c00",
-  "title": "Man in Papendrecht trapped under company bus while changing wheels",
-  "summary": "Man in Papendrecht trapped under company bus during wheel change DrechtstedenVandaag",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
-  "source": "DrechtstedenVandaag",
-  "region": "Netherlands",
-  "published": "2026-12-05T08:00:00+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-07T21:05:16.271208+00:00",
-  "lang": "nl",
-  "original_title": "Man in Papendrecht bekneld onder bedrijfsbus tijdens wisselen van wiel",
-  "original_summary": "Man in Papendrecht bekneld onder bedrijfsbus tijdens wisselen van wiel DrechtstedenVandaag",
-  "translated_from": "Dutch"
- },
- {
-  "id": "2dd2bbe332f82394",
-  "title": "Driver trapped in wreck near Walmart",
-  "summary": "A driver was trapped in a two-vehicle wreck near Walmart on Saturday morning during the holiday shopping season. Firefighters used hydraulic tools to remove the trapped driver from a car with heavy ...",
-  "url": "https://sandhillssentinel.com/driver-trapped-in-wreck-near-walmart/",
-  "source": "Sandhills Sentinel",
-  "region": "USA",
-  "published": "2026-12-05T07:06:00+00:00",
-  "image": "https://sandhillssentinel.com/wp-content/uploads/2026/12/Accident-Southern-Pines-near-Walmart-11-SHS.jpg",
-  "score": 9,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-05T15:54:41.075870+00:00",
-  "lang": "en"
- },
- {
-  "id": "1ccfbf710f983828",
-  "title": "Driver is arrested after collision between two cars; See video",
-  "summary": "A serious accident involving two vehicles mobilized teams from the Federal District Military Fire Department (CBMDF) this Saturday morning (5), on BR-040, close to the Solarius monument, with ...",
-  "url": "https://perrenguematogrosso.com/noticia/77202/motorista-fica-encarcerado-apos-colisao-entre-dois-carros-veja-video",
-  "source": "Perrengue MT",
-  "region": "Brazil",
-  "published": "2026-12-05T02:54:00+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "bombeiros",
-   "encarcerad"
-  ],
-  "first_seen": "2026-12-05T15:55:03.218493+00:00",
-  "lang": "pt",
-  "original_title": "Motorista fica encarcerado após colisão entre dois carros; Veja vídeo",
-  "original_summary": "Um grave acidente envolvendo dois veículos mobilizou equipes do Corpo de Bombeiros Militar do Distrito Federal (CBMDF) na manhã deste sábado (5), na BR-040, nas proximidades do monumento Solarius, con ...",
-  "translated_from": "Portuguese"
- },
- {
-  "id": "2a09769b0747463b",
-  "title": "Accident on Neudörpener Straße in Dörpen: Caddy driver trapped after collision with truck",
-  "summary": "In an accident on Neudörpener Straße in Dörpen on Friday evening, December 4th, 2026, a driver was trapped in his car. His VW Caddy was at Pelleweg […] ...",
-  "url": "https://regionalupdate.de/2026/12/05/unfall-neudoerpener-strasse-doerpen-caddy-lkw-eingeklemmt/",
-  "source": "Regionalupdate.de",
-  "region": "Germany",
-  "published": "2026-12-05T02:50:00+00:00",
-  "image": "https://regionalupdate.de/wp-content/uploads/2026/12/904e8e48-5f6e-4c52-9c29-701a881e58cf-1600x900-1.jpg",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-05T14:57:25.869663+00:00",
-  "lang": "de",
-  "original_title": "Unfall Neudörpener Straße in Dörpen: Caddy-Fahrer nach Zusammenstoß mit Lkw eingeklemmt",
-  "original_summary": "Bei einem Unfall auf der Neudörpener Straße in Dörpen ist am Freitagabend, 4. Dezember 2026, ein Autofahrer in seinem Wagen eingeklemmt worden. Sein VW Caddy war in Höhe des Pellewegs […] ...",
-  "translated_from": "German"
  }
 ]
