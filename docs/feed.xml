@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 12 Dec 2026 07:42:53 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:33:42 +0000</lastBuildDate>
 <item>
 <title>One trapped, two injured in highway lorry crash</title>
 <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVVNVEtBYmlmN24zN3dWcVlraGt2MU5VWkpvdy1NdmdnYkNRbC03VVB1RFBoOWI4NEttRTRfRkVPa0k5WU5nYW45ZUpHeUd2dzFZdjRfZTMtbXZxbTVBOWdGWGNkR2ZlZ1FSdmxDcmI0Mjl3cTZodTRlMUFYN1dGTjFEV3dPT2hEOTVvRmtwVUtYbm1vR3pCeWlkbDZ6d1Nxd3fSAaIBQVVfeXFMT3VVTVRLQWJpZjduMzd3VnFZa2hrdjFOVVpKb3ctTXZnZ2JDUWwtN1VQdURQaDliODRLbUU0X0ZFT2tJOVlOZ2FuOWVKR3lHdncxWXY0X2UzLW12cW01QTlnRlhjZEdmZWdRUnZsQ3JiNDI5d3E2aHU0ZTFBWDdXRk4xRFd3T09oRDk1b0ZrcFVLWG5tb0d6QnlpZGw2endTcXd3?oc=5</link>
@@ -162,6 +162,14 @@
 <description>[Germany] Serious accident in Kempen: driver trapped Extra tip on Sunday (Source: Extra-Tipp am Sonntag)</description>
 </item>
 <item>
+<title>Audi and patrol car collide: Fire brigade frees trapped driver</title>
+<link>https://polizei.news/2026/12/12/audi-und-streifenwagen-kollidieren-feuerwehr-befreit-eingeklemmten-fahrer/</link>
+<guid isPermaLink="false">b68d60aa8556c74e</guid>
+<pubDate>Fri, 11 Dec 2026 12:40:00 +0000</pubDate>
+<category>Austria</category>
+<description>[Austria] (Thiedenwiese/Vardegötzen, Lower Saxony). A collision between a car (Audi) and a police vehicle occurred on December 11th, 2026 at around 8:40 p.m. on federal highway 3 near the junction to Vard... (Source: polizei)</description>
+</item>
+<item>
 <title>Driver is trapped in wreckage in accident involving four vehicles on BR-280, in Mafra</title>
 <link>https://radioclubedecanoinhas.com.br/motorista-fica-preso-as-ferragens-em-acidente-envolvendo-quatro-veiculos-na-br-280-em-mafra</link>
 <guid isPermaLink="false">ae44f35c987d5d81</guid>
@@ -248,6 +256,14 @@
 <pubDate>Fri, 11 Dec 2026 07:18:00 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Serious accident on the A3 near Oberhausen: Two people in the motorhome were trapped between trucks and suffered minor injuries. (Source: WDR)</description>
+</item>
+<item>
+<title>A3 near Oberhausen: Motorhome was trapped between two trucks</title>
+<link>https://www1.wdr.de/nrw/ruhrgebiet/oberhausen/oberhausen-a3-unfall-wohnmobil-100.html</link>
+<guid isPermaLink="false">04315eda4af3eaca</guid>
+<pubDate>Fri, 11 Dec 2026 07:18:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Serious accident on the A3 near Oberhausen: Two people in the motorhome were trapped between trucks and slightly injured. (Source: WDR)</description>
 </item>
 <item>
 <title>Car driver freed after frontal crash on LB2 in the wild</title>
@@ -1722,21 +1738,5 @@
 <pubDate>Sat, 05 Dec 2026 00:26:57 +0000</pubDate>
 <category>USA</category>
 <description>[USA] TRAFFIC ADVISORY - NORTH HIGHWAY 57 Please avoid the area of North Highway 57 and Stonesedge Boulevard in Little River, as all lanes of North Highway 57 traffic are currently blocked due to response to a reported two-vehicle crash incident with reported entrapment in both vehicles. Horry County Fire Rescue crews deployed extrication operations to remove the entrapped. The roadway is expected to be blocked for an extended duration. Critical injuries are reported. Three people are being transported to the hospital with injuries at this time. HCFR was dispatched at 6:50 p.m. South Carolina Highwa (Source: Facebook)</description>
-</item>
-<item>
-<title>Car and bus collide</title>
-<link>https://polizei.news/2026/12/05/auto-und-linienbus-kollidieren-fuenfjaehriges-kind-und-zwei-erwachsene-eingeklemmt/</link>
-<guid isPermaLink="false">eb5af2a463575eed</guid>
-<pubDate>Fri, 04 Dec 2026 21:13:00 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] (Berlin-Hermsdorf, Berlin). Yesterday afternoon a traffic accident occurred in Hermsdorf in which four people were injured. Police.news | Germany | Berlin The most important things at a glance... (Source: polizei)</description>
-</item>
-<item>
-<title>Tremendous crash between three trucks on the motorway, one vehicle catches fire (PHOTO): driver stuck between the sheets of metal saved by…</title>
-<link>https://news.google.com/rss/articles/CBMinAJBVV95cUxPdGw3U0p6RnRIemRlOHRKU3hDWnZfXzZ4R2FLOTRvMktwbm95N1lTX0kzUHAxVzBIMWZsNGNPOXhDTUo4ekJkY2I0bjdreGExR1AwaGJCY3hNVG96NU0xcFNmdnRPRXgxTmhmSzdEY3BGZ2FibDVVbWdRTkRLSjRUUlNrcEdkbWVqQlhzaVNtWUk0V2Nmdjc2WElWRlpQSmlDNFlsSFJFTS1kb2xmNGNFN3NMUlpmOW5EaW51ZkFOTWRtZ2JDcmRoaW5fOXhhRDNocGt5aGdhZzQ3MG42TjgzRGhEdkNyMlZMSy1XX2RnUV9QdThYM0RSRjVOeEYwc2l1MUdPb1hXa2YxNEFDT1cxLTdMRmhnbWVoa2tsQg?oc=5</link>
-<guid isPermaLink="false">5f007b97d5d6c871</guid>
-<pubDate>Fri, 04 Dec 2026 20:00:57 +0000</pubDate>
-<category>Italy</category>
-<description>[Italy] Tremendous crash between three trucks on the motorway, one vehicle catches fire (PHOTO): driver stuck between the sheets of metal saved by firefighters and traffic blocked in the Dolomites (Source: il Dolomiti)</description>
 </item>
 </channel></rss>

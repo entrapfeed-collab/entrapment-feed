@@ -258,6 +258,21 @@
    "_source": "Extra-Tipp am Sonntag"
   },
   {
+   "id": "b68d60aa8556c74e",
+   "url": "https://polizei.news/2026/12/12/audi-und-streifenwagen-kollidieren-feuerwehr-befreit-eingeklemmten-fahrer/",
+   "title": "Audi and patrol car collide: Fire brigade frees trapped driver",
+   "content_text": "(Thiedenwiese/Vardegötzen, Lower Saxony). A collision between a car (Audi) and a police vehicle occurred on December 11th, 2026 at around 8:40 p.m. on federal highway 3 near the junction to Vard...",
+   "image": null,
+   "date_published": "2026-12-11T12:40:00+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "polizei"
+  },
+  {
    "id": "ae44f35c987d5d81",
    "url": "https://radioclubedecanoinhas.com.br/motorista-fica-preso-as-ferragens-em-acidente-envolvendo-quatro-veiculos-na-br-280-em-mafra",
    "title": "Driver is trapped in wreckage in accident involving four vehicles on BR-280, in Mafra",
@@ -386,6 +401,19 @@
    "url": "https://www1.wdr.de/nrw/ruhrgebiet/oberhausen/oberhausen-a3-unfall-wohnmobil-100.html",
    "title": "A3 near Oberhausen: Motorhome trapped between two trucks",
    "content_text": "Serious accident on the A3 near Oberhausen: Two people in the motorhome were trapped between trucks and suffered minor injuries.",
+   "image": null,
+   "date_published": "2026-12-11T07:18:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "WDR"
+  },
+  {
+   "id": "04315eda4af3eaca",
+   "url": "https://www1.wdr.de/nrw/ruhrgebiet/oberhausen/oberhausen-a3-unfall-wohnmobil-100.html",
+   "title": "A3 near Oberhausen: Motorhome was trapped between two trucks",
+   "content_text": "Serious accident on the A3 near Oberhausen: Two people in the motorhome were trapped between trucks and slightly injured.",
    "image": null,
    "date_published": "2026-12-11T07:18:00+00:00",
    "tags": [
@@ -2701,33 +2729,6 @@
     "trapped"
    ],
    "_source": "Facebook"
-  },
-  {
-   "id": "eb5af2a463575eed",
-   "url": "https://polizei.news/2026/12/05/auto-und-linienbus-kollidieren-fuenfjaehriges-kind-und-zwei-erwachsene-eingeklemmt/",
-   "title": "Car and bus collide",
-   "content_text": "(Berlin-Hermsdorf, Berlin). Yesterday afternoon a traffic accident occurred in Hermsdorf in which four people were injured. Police.news | Germany | Berlin The most important things at a glance...",
-   "image": null,
-   "date_published": "2026-12-04T21:13:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "polizei"
-  },
-  {
-   "id": "5f007b97d5d6c871",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdGw3U0p6RnRIemRlOHRKU3hDWnZfXzZ4R2FLOTRvMktwbm95N1lTX0kzUHAxVzBIMWZsNGNPOXhDTUo4ekJkY2I0bjdreGExR1AwaGJCY3hNVG96NU0xcFNmdnRPRXgxTmhmSzdEY3BGZ2FibDVVbWdRTkRLSjRUUlNrcEdkbWVqQlhzaVNtWUk0V2Nmdjc2WElWRlpQSmlDNFlsSFJFTS1kb2xmNGNFN3NMUlpmOW5EaW51ZkFOTWRtZ2JDcmRoaW5fOXhhRDNocGt5aGdhZzQ3MG42TjgzRGhEdkNyMlZMSy1XX2RnUV9QdThYM0RSRjVOeEYwc2l1MUdPb1hXa2YxNEFDT1cxLTdMRmhnbWVoa2tsQg?oc=5",
-   "title": "Tremendous crash between three trucks on the motorway, one vehicle catches fire (PHOTO): driver stuck between the sheets of metal saved by…",
-   "content_text": "Tremendous crash between three trucks on the motorway, one vehicle catches fire (PHOTO): driver stuck between the sheets of metal saved by firefighters and traffic blocked in the Dolomites",
-   "image": null,
-   "date_published": "2026-12-04T20:00:57+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "il Dolomiti"
   }
  ]
 }
