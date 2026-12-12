@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "086b34a9ca042ed1",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbDU2YnZialZOU2pCUlNlWVhxTm5mWE5QQ1V6ekNUSE1uUTM5aEc2Y2FyN29HN3NUR1k1Z3F3NmRJNW94QUxHc0c0bnN5U2hnaVRIcDVNSm9kaGNXX1ZkZXE1VkpnckUxZW1nRTNNeUlVTFVhZU9DZnF2WHo5M1BfOHhZcnV1cW92eWFPNUxSWFNFNzR6c2xHYmRPYnVZWHhlM2xrbjJtZzN2M2ladU9DdnhoX21NQ1RsdUY5YnBzcDFvREJCX3lyWmwwcTV4Z0U?oc=5",
+   "title": "Accident involves four vehicles on BR-280, in Mafra, and leaves driver trapped in wreckage",
+   "content_text": "Accident involves four vehicles on BR-280, in Mafra, and leaves driver trapped in Riomafra Mix hardware",
+   "image": null,
+   "date_published": "2026-12-12T12:10:55+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Riomafra Mix"
+  },
+  {
    "id": "9bbe03dec3011981",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVVNVEtBYmlmN24zN3dWcVlraGt2MU5VWkpvdy1NdmdnYkNRbC03VVB1RFBoOWI4NEttRTRfRkVPa0k5WU5nYW45ZUpHeUd2dzFZdjRfZTMtbXZxbTVBOWdGWGNkR2ZlZ1FSdmxDcmI0Mjl3cTZodTRlMUFYN1dGTjFEV3dPT2hEOTVvRmtwVUtYbm1vR3pCeWlkbDZ6d1Nxd3fSAaIBQVVfeXFMT3VVTVRLQWJpZjduMzd3VnFZa2hrdjFOVVpKb3ctTXZnZ2JDUWwtN1VQdURQaDliODRLbUU0X0ZFT2tJOVlOZ2FuOWVKR3lHdncxWXY0X2UzLW12cW01QTlnRlhjZEdmZWdRUnZsQ3JiNDI5d3E2aHU0ZTFBWDdXRk4xRFd3T09oRDk1b0ZrcFVLWG5tb0d6QnlpZGw2endTcXd3?oc=5",
    "title": "One trapped, two injured in highway lorry crash",
@@ -57,6 +70,20 @@
     "preso às ferragens"
    ],
    "_source": "Visor Notícias"
+  },
+  {
+   "id": "6c30b3fb2b464336",
+   "url": "https://www.elperiodico.digital/ceuta/bomberos-liberan-a-un-inmigrante-bajo-un-trailer-con-una-pinza-547601.html",
+   "title": "Firefighters free an immigrant under a trailer with clamps",
+   "content_text": "Ceuta firefighters have freed an immigrant who had been trapped at the bottom of a trailer. To get him out, the troops had to...",
+   "image": "https://media.elperiodico.digital/uploads/2026/12/elperiodico-digital-547601.jpg.webp",
+   "date_published": "2026-12-11T23:57:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad",
+    "bomberos"
+   ],
+   "_source": "ElPeriodico.digital"
   },
   {
    "id": "6a47341c327323b5",
@@ -150,6 +177,19 @@
     "feuerwehr"
    ],
    "_source": "Instagram"
+  },
+  {
+   "id": "64fe2c1f18555933",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaEtmcW5wRDBiZE0zNVJQNG5oU0xNb054T2dZVkNYLXZydGxnSElPckFYdDFZSmhLaGtmWG5GNk14UHNJckJsY1g1bFJuQ1lPRTRGamhmNklaR21VaUtfU1Q2SFFUWjJrRS1wNVM5d1V5ei1kTHNyMnNxRWVFbGN4c295WHRYT0ZxSFQzbE5ORG0yQjBCd0IyYlRGS3ZxMFFnNl8ybERBWVVVcUVIZ0pqdGt2WERZS0VwVXMxVw?oc=5",
+   "title": "A blessing in disguise: Serious car accident on ice - driver trapped in the wreckage after a crash",
+   "content_text": "A blessing in disguise: Serious car accident on ice - driver trapped in wreckage after crash MeinBezirk.at",
+   "image": null,
+   "date_published": "2026-12-11T15:38:02+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt"
+   ],
+   "_source": "MeinBezirk.at"
   },
   {
    "id": "d583c24ba0fbcc6c",
@@ -2688,46 +2728,6 @@
     "eingeklemmt"
    ],
    "_source": "Regionalupdate.de"
-  },
-  {
-   "id": "b2625b12bcd450b3",
-   "url": "https://hoodline.com/2026/12/lowell-driver-freed-from-rolled-suv-after-broadway-and-fletcher-crash/",
-   "title": "Lowell Driver Freed From Rolled SUV After Broadway and Fletcher Crash",
-   "content_text": "A man was hospitalized Thursday morning after the SUV he was driving rolled onto its side following a two-vehicle crash at the intersection of Broadway and Fletcher streets in Lowell, trapping him ...",
-   "image": "https://img.hoodline.com/2026/12/lowell-driver-freed-from-rolled-suv-after-broadway-and-fletcher-crash-1.webp",
-   "date_published": "2026-12-05T02:35:00+00:00",
-   "tags": [
-    "Ireland",
-    "freed from"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "fad3e8b74e58c167",
-   "url": "https://www.shropshirestar.com/news/telford/broseley/person-cut-free-as-emergency-services-rush-to-crash-near-broseley-9487689",
-   "title": "Person cut free as emergency services rush to crash near Broseley",
-   "content_text": "A casualty was cut free from a vehicle after a crash in the Broseley area last night. Paramedics, police and firefighters rushed to Shirlett after an emergency call was made at around 9.05pm yesterday ...",
-   "image": "https://www.shropshirestar.com/jpim-static/image/2026/11/19/11/03/West-Midlands-Ambulance.jpg?width=1200&auto=webp&quality=75&trim=0,1,0,0&crop=",
-   "date_published": "2026-12-05T01:20:00+00:00",
-   "tags": [
-    "UK",
-    "cut free",
-    "firefighters"
-   ],
-   "_source": "Shropshire Star"
-  },
-  {
-   "id": "f1a19165d219891a",
-   "url": "https://www.morgenpost.de/berlin/article413814734/berlin-brandenburg-polizei-blaulicht-news-aktuell-unfall-friedrichshagen-person-auto.html",
-   "title": "Accident in Berlin-Friedrichshagen: person trapped under vehicle",
-   "content_text": "There was a serious accident in east Berlin on Friday evening. One person was trapped under a car. The blue light news in the blog.",
-   "image": "https://img.sparknews.funkemedien.de/413864476/413864476_1796457362_v16_9_1600.jpeg",
-   "date_published": "2026-12-05T00:56:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Berliner Morgenpost"
   }
  ]
 }
