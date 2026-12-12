@@ -36,6 +36,25 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "47ad29cf712e6c9b",
+  "title": "The car goes off the road and overturns, the driver is injured and stuck between the sheets of metal",
+  "summary": "A man was stuck between the sheets of his car which ended up upside down among the vegetation after he lost control of it. Scared tonight...",
+  "url": "https://www.ecovicentino.it/vicenza/arcugnano/auto-esce-di-strada-e-si-ribalta-ferito-il-conducente-incastrato-tra-le-lamiere/",
+  "source": "L'Eco Vicentino",
+  "region": "Italy",
+  "published": "2026-12-12T02:04:00+00:00",
+  "image": "https://www.ecovicentino.it/wp-content/uploads/2026/12/Incidente.jpeg",
+  "score": 6,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-12T11:14:45.322048+00:00",
+  "lang": "it",
+  "original_title": "Auto esce di strada e si ribalta, ferito il conducente incastrato tra le lamiere",
+  "original_summary": "Un uomo è rimasto incastrato tra le lamiere della sua auto finita capovolta tra la vegetazione dopo che ne aveva perso il controllo. Paura questa notte ...",
+  "translated_from": "Italian"
+ },
+ {
   "id": "9dc87aa9893fa933",
   "title": "Car is between two trucks and driver dies stuck in the wreckage on BR-101 in São José",
   "summary": "Car is between two trucks and driver dies trapped in the wreckage on BR-101 in São José Visor Notícias",
@@ -2367,6 +2386,24 @@
   "translated_from": "German"
  },
  {
+  "id": "f5593dc05b81d4bf",
+  "title": "31 injured in crash involving workers' bus, trailer lorry and van in Johor Bahru",
+  "summary": "Firefighters used specialised rescue equipment to extricate the lorry driver who was trapped.",
+  "url": "https://www.msn.com/en-my/news/national/31-injured-in-crash-involving-workers-bus-trailer-lorry-and-van-in-johor-bahru/ar-AA2j43V3",
+  "source": "Sinar Daily on MSN",
+  "region": "Ireland",
+  "published": "2026-12-07T17:10:00+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "extricate",
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-12T11:14:36.020039+00:00",
+  "lang": "en"
+ },
+ {
   "id": "516cfc470910f65b",
   "title": "FW Alpen: Traffic accident on the A57",
   "summary": "Alps - Operation keyword: H3 Report image: Person trapped Date: December 6th, 2026 Time: 1:31 p.m. Location: A57, ...",
@@ -3396,6 +3433,26 @@
   "translated_from": "German"
  },
  {
+  "id": "67ebd60eaa78c6c1",
+  "title": "Busy Saturday for firefighters: after Dison, a second extrication is underway in Lontzen",
+  "summary": "Busy Saturday for firefighters: after Dison, a second extrication is underway at Lontzen Sudinfo",
+  "url": "https://www.sudinfo.be/id1235836/article/2026-12-05/samedi-charge-pour-les-pompiers-apres-dison-une-deuxieme-desincarceration-est-en",
+  "source": "Sudinfo",
+  "region": "Belgium",
+  "published": "2026-12-05T14:35:38+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-12T11:14:40.771977+00:00",
+  "lang": "fr",
+  "original_title": "Samedi chargé pour les pompiers : après Dison, une deuxième désincarcération est en cours à Lontzen",
+  "original_summary": "Samedi chargé pour les pompiers : après Dison, une deuxième désincarcération est en cours à Lontzen Sudinfo",
+  "translated_from": "French"
+ },
+ {
   "id": "0ef2d4ce8fb3bf6a",
   "title": "Two Injured, One Extricated After Early-Morning T-Bone Crash In Waldorf",
   "summary": "Two Injured, One Extricated After Early-Morning T-Bone Crash In Waldorf The BayNet",
@@ -3658,60 +3715,5 @@
   "original_title": "Unfall in Berlin-Friedrichshagen: Person unter Fahrzeug eingeklemmt",
   "original_summary": "Am Freitagabend gab es im Osten Berlins einen schweren Unfall. Eine Person wurde unter einem Auto eingeklemmt. Die Blaulicht-News im Blog.",
   "translated_from": "German"
- },
- {
-  "id": "d972e59986c2c809",
-  "title": "Pile of rubble after the accident on the Via Nazionale: the dramatic extent of the disaster.",
-  "summary": "Tragic traffic accident in Tavagnacco: Firefighters free a trapped driver with scissors and spreaders.",
-  "url": "https://www.notizie.it/de/Berge-von-Blechteilen-nach-dem-Unfall-auf-der-Via-Nazionale:-dramatische-Folgen/",
-  "source": "Notizie.it",
-  "region": "Italy",
-  "published": "2026-12-05T00:33:00+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-05T10:00:49.890909+00:00",
-  "lang": "de",
-  "original_title": "Trümmerhaufen nach dem Unfall auf der Via Nazionale: das dramatische Ausmaß der Katastrophe.",
-  "original_summary": "Tragischer Verkehrsunfall in Tavagnacco: Feuerwehrleute befreien einen eingeklemmten Fahrer mit Scheren und Spreizern.",
-  "translated_from": "German"
- },
- {
-  "id": "e190874d9bedfb69",
-  "title": "Piles of wreckage after the crash on Via Nazionale: the dramatic toll.",
-  "summary": "Tragedy on the roads of Tavagnacco: firefighters intervene with shears and spreaders to free a trapped driver.",
-  "url": "https://www.notizie.it/en/Piles-of-sheet-metal-after-the-crash-on-Via-Nazionale:-dramatic-toll/",
-  "source": "Notizie.it",
-  "region": "Italy",
-  "published": "2026-12-05T00:33:00+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-05T13:11:40.916597+00:00",
-  "lang": "en"
- },
- {
-  "id": "b9c6334175305583",
-  "title": "TRAFFIC ADVISORY - NORTH HIGHWAY 57 Please avoid the area of North Highway 57 and Stonesedge Boulevard in Little River, as all lanes of North Highway…",
-  "summary": "TRAFFIC ADVISORY - NORTH HIGHWAY 57 Please avoid the area of North Highway 57 and Stonesedge Boulevard in Little River, as all lanes of North Highway 57 traffic are currently blocked due to response to a reported two-vehicle crash incident with reported entrapment in both vehicles. Horry County Fire Rescue crews deployed extrication operations to remove the entrapped. The roadway is expected to be blocked for an extended duration. Critical injuries are reported. Three people are being transported to the hospital with injuries at this time. HCFR was dispatched at 6:50 p.m. South Carolina Highwa",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnl6S0ZnYnk5aUd2c29IVFpwU2g4dXo0eGxhS2JOTUc3ak0zc25GaldOQjE2YWI1VWFXVTNSY05XTkxEVmRHdDRUNEFkWnlFQVVFRy1uLWtVQTA5MUVxXzJQSFZIdTdzSDA2b3NMWTJ3S2dRR0RHSzhvYVI4LVZsT0Y4ZWVtUDZ4ZDcwbWV6WTYxNnRZV1UzWDN2dzBScVVUMEVmNXZJc0U0N3ptTWlJZjkxMVl4WFZudVNOTnpWb1ZkTWgxUFp4S3B5OGZNZWRsQjk2ODI2N3MwekJpeEdaMFVGaXk4MnM?oc=5",
-  "source": "Facebook",
-  "region": "USA",
-  "published": "2026-12-05T00:26:57+00:00",
-  "image": "",
-  "score": 13,
-  "tags": [
-   "entrapped",
-   "fire rescue",
-   "trapped"
-  ],
-  "first_seen": "2026-12-05T03:07:27.967132+00:00",
-  "lang": "en"
  }
 ]
