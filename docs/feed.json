@@ -60,6 +60,19 @@
    "_source": "SussexWorld"
   },
   {
+   "id": "d6aa6b3e3f72deaa",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXlMVTdreHdWaFMtU2ZfWnJVWVJBdGdJa29PZUtPZlUwNF9XLVVkekVvRkpKMW01MmcwUE02QmY4eVdpSFJyMEppTGxybXRTQUtXNEstRjlWX0F6VGlkVGJhNTIzal9QVUxHOUo4N3JzeDlTRGcwMG4tX1doOVJqMTdXcWVxMnFJTUNNeg?oc=5",
+   "title": "After horror crash - trapped by car - woman (64) died at the scene of the accident",
+   "content_text": "After horror crash - trapped by car - woman (64) died at the scene of the accident today",
+   "image": null,
+   "date_published": "2026-12-12T10:56:00+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt"
+   ],
+   "_source": "Heute"
+  },
+  {
    "id": "ab499dfb777dfa57",
    "url": "https://www.jornaldepomerode.com.br/motorista-fica-encarcerado-apos-capotamento-de-caminhonete-na-br-470/",
    "title": "Driver is arrested after truck rolls over on BR-470",
@@ -178,6 +191,19 @@
     "freed from"
    ],
    "_source": "Hoodline"
+  },
+  {
+   "id": "59809e3f98d54ecd",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX3RjRHlvWnBNWldiYUp6NHJhUVJ1b2E5czJCeS1weWVBampkZE1hdHpBUlVaWDdjVVllV0M2cV9DTVpxNlUtSlVhcjBpeDZXOEYyUi1qaHhpTVBNeWFyNDBNWHdlVGZHaVNfemFmczlpR0F5RWY3NUxBVlJ1M3JzRFFuSVAwc2NVMVBfdEFaQTZnTHpYQk5kUndxYkxrTGFJTlUyOVhVWUZmd2gxenpkS0VIdVJDNkVXbFo1cGNESEhIbk80WUF2ZUYxSDRIY2x5?oc=5",
+   "title": "JSO officers rush to help truck driver pinned after semi overturns near I-95, I-10",
+   "content_text": "JSO officers rush to help truck driver pinned after semi overturns near I-95, I-10 News4JAX",
+   "image": null,
+   "date_published": "2026-12-11T20:11:22+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "News4JAX"
   },
   {
    "id": "88392a1ead49d883",
@@ -2698,35 +2724,6 @@
     "preso às ferragens"
    ],
    "_source": "G1"
-  },
-  {
-   "id": "b2970d93d774cc5c",
-   "url": "https://www.msn.com/de-de/nachrichten/other/person-eingeklemmt-schwerer-unfall-auf-der-ahrensburger-stra%C3%9Fe/ar-AA2iVTb5",
-   "title": "Person trapped: Serious accident on Ahrensburger Straße",
-   "content_text": "Three injured, two of them seriously: Two cars collided head-on on Ahrensburger Straße near Hammoor on Saturday. One person had to be rescued from a wreck by the fire department.",
-   "image": null,
-   "date_published": "2026-12-05T11:59:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "LN - Lübecker Nachrichten on MSN"
-  },
-  {
-   "id": "645df96361bac6eb",
-   "url": "https://www.sudinfo.be/id1236218/article/2026-12-06/desincarceration-feux-de-cheminee-feu-de-batiment-les-pompiers-de-la-zone-de",
-   "title": "Extrication, chimney fires, building fires... Firefighters from the emergency zone in the province of Luxembourg had several interventions",
-   "content_text": "Since Friday evening, firefighters from the emergency zone in the province of Luxembourg have had around ten missions under their belt.",
-   "image": null,
-   "date_published": "2026-12-05T11:08:00+00:00",
-   "tags": [
-    "Belgium",
-    "désincarcér",
-    "pompiers"
-   ],
-   "_source": "Sudinfo.be"
   }
  ]
 }
