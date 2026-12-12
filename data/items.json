@@ -1,5 +1,24 @@
 [
  {
+  "id": "9dc87aa9893fa933",
+  "title": "Car is between two trucks and driver dies stuck in the wreckage on BR-101 in São José",
+  "summary": "Car is between two trucks and driver dies trapped in the wreckage on BR-101 in São José Visor Notícias",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOejV4T19uQTgzLTM3aWR2T1FYM0dWNFkzaVRvYzJDOGtUUVZFbWc2Z0RBTjRGb0pOZG53TF9vSmJSdncxRk44aWVHejVTU3JuanJvaEVXTUU3eGxZLWJUNld1NlhIeHdUa2prTE9Pa05NY01GeThMV0tRWmNQeFV3SklGUQ?oc=5",
+  "source": "Visor Notícias",
+  "region": "Brazil",
+  "published": "2026-12-12T00:23:22+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-12T01:44:44.944794+00:00",
+  "lang": "pt",
+  "original_title": "Carro fica entre dois caminhões e motorista morre preso às ferragens na BR-101 em São José",
+  "original_summary": "Carro fica entre dois caminhões e motorista morre preso às ferragens na BR-101 em São José Visor Notícias",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "6a47341c327323b5",
   "title": "Wilmington crews rescue person trapped in vehicle after crash",
   "summary": "Wilmington crews rescue person trapped in vehicle after crash WECT",
@@ -3378,6 +3397,26 @@
   "translated_from": "French"
  },
  {
+  "id": "a0526d67279e5e59",
+  "title": "Accident on the A27 near Dison: firefighters extricate a victim",
+  "summary": "Accident on the A27 near Dison: firefighters extricate a victim Sudinfo",
+  "url": "https://www.sudinfo.be/id1235734/article/2026-12-05/accident-sur-la27-hauteur-de-dison-les-pompiers-procedent-la-desincarceration",
+  "source": "Sudinfo",
+  "region": "Belgium",
+  "published": "2026-12-05T09:20:56+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-12T01:44:39.149698+00:00",
+  "lang": "fr",
+  "original_title": "Accident sur l’A27 à hauteur de Dison : les pompiers procèdent à la désincarcération d’une victime",
+  "original_summary": "Accident sur l’A27 à hauteur de Dison : les pompiers procèdent à la désincarcération d’une victime Sudinfo",
+  "translated_from": "French"
+ },
+ {
   "id": "5f28284e82844876",
   "title": "Cyclist trapped under van in collision on Zuidkil in Papendrecht",
   "summary": "Cyclist trapped under van in collision on the Zuidkil in Papendrecht DrechtstedenVandaag",
@@ -3672,39 +3711,6 @@
    "extricated"
   ],
   "first_seen": "2026-12-04T18:08:15.404773+00:00",
-  "lang": "en"
- },
- {
-  "id": "688dffea2427797a",
-  "title": "Tractor-Trailer Driver Taken By Ambulance After Serious Crash",
-  "summary": "Firefighters freed a tractor-trailer driver who was trapped inside a mangled cab on the Delaware River Bridge Thursday. Rescue crews were dispatched around 7 p.m. to the southbound lanes of the ...",
-  "url": "https://levittownnow.com/2026/12/04/tractor-trailer-driver-taken-by-ambulance-after-serious-crash/",
-  "source": "LevittownNow.com",
-  "region": "Australia",
-  "published": "2026-12-04T14:07:00+00:00",
-  "image": "https://levittownnow.com/wp-content/uploads/2026/12/935564015_1131731809478251_7471370263732797464_n.jpg",
-  "score": 8,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-08T01:25:15.233132+00:00",
-  "lang": "en"
- },
- {
-  "id": "6802ae538806fbe8",
-  "title": "Man Trapped in Rollover Crash Rescued at Lowell (MA) Intersection",
-  "summary": "Man Trapped in Rollover Crash Rescued at Lowell (MA) Intersection NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUcxSEZBMFEzeUNveF82bENDUnNiZUVvVFpTVHNVOFZEQlc0Q091dGRMbEVnZlBpeGpCQTZFREl3UUhjWTVJWFZOVE1Bd293aHA2RjNPS3hKemlDT0hjRlNBVUl0MHp5NU5tZ0NOZ285eG9ydHFDWlNZdTlqZm9zNFYydUpDSWNpRUNaV0ZhUmFDeU1YaG4wV3ViZ0RDc1N4dVY3MGFMcnhBNTh0?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "USA",
-  "published": "2026-12-04T13:27:06+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-05T23:51:06.099676+00:00",
   "lang": "en"
  }
 ]
