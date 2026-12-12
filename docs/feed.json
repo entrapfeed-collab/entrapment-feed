@@ -193,6 +193,20 @@
    "_source": "News4JAX"
   },
   {
+   "id": "9eadb8ee27ee3648",
+   "url": "https://www.zoom24.it/news/240069283334/tragico-incidente-stradale-sulla-statale-un-morto-e-due-feriti",
+   "title": "Tragic road accident on the highway: one dead and two injured",
+   "content_text": "Firefighters intervened on site to extract the people stuck in the cars involved, who were then rescued by medical staff...",
+   "image": "https://slyvi-tstorage.fra1.cdn.digitaloceanspaces.com/l195239493832_tml3554808936193_93945353429_1797080656925940.webp",
+   "date_published": "2026-12-11T19:56:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Zoom 24"
+  },
+  {
    "id": "65ce108433fcaf70",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2hVVTVQbllxRmwyVk9Cd1ZYLUdEWXkxamppaXQwUzFrVlY4cDZhOW83NFNVZE40RUlZZV9Zb3dNbGN4eGhSVVNwVXR3WjFubjJINTJaMEdsOW1TelExWWNhMFBBelY4OUJQNVFab19HU1NwV2hfdlUwbUlYanlYb0dBWG5VTGtIbEw0LURfTElyRVNSVm12dmhTbkE?oc=5",
    "title": "He loses control of the car and overturns: he gets stuck in the passenger compartment",
@@ -2713,20 +2727,6 @@
     "pompiers"
    ],
    "_source": "Sudinfo.be"
-  },
-  {
-   "id": "a0526d67279e5e59",
-   "url": "https://www.sudinfo.be/id1235734/article/2026-12-05/accident-sur-la27-hauteur-de-dison-les-pompiers-procedent-la-desincarceration",
-   "title": "Accident on the A27 near Dison: firefighters extricate a victim",
-   "content_text": "Accident on the A27 near Dison: firefighters extricate a victim Sudinfo",
-   "image": null,
-   "date_published": "2026-12-05T09:20:56+00:00",
-   "tags": [
-    "Belgium",
-    "désincarcér",
-    "pompiers"
-   ],
-   "_source": "Sudinfo"
   }
  ]
 }

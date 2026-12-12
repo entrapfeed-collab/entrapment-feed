@@ -256,6 +256,26 @@
   "lang": "en"
  },
  {
+  "id": "9eadb8ee27ee3648",
+  "title": "Tragic road accident on the highway: one dead and two injured",
+  "summary": "Firefighters intervened on site to extract the people stuck in the cars involved, who were then rescued by medical staff...",
+  "url": "https://www.zoom24.it/news/240069283334/tragico-incidente-stradale-sulla-statale-un-morto-e-due-feriti",
+  "source": "Zoom 24",
+  "region": "Italy",
+  "published": "2026-12-11T19:56:00+00:00",
+  "image": "https://slyvi-tstorage.fra1.cdn.digitaloceanspaces.com/l195239493832_tml3554808936193_93945353429_1797080656925940.webp",
+  "score": 9,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-12T17:26:15.176185+00:00",
+  "lang": "it",
+  "original_title": "Tragico incidente stradale sulla statale: un morto e due feriti",
+  "original_summary": "Sul posto sono intervenuti i vigili del fuoco per estrarre le persone rimaste incastrate nelle auto coinvolte, poi soccorse dal personale medico sanitario ...",
+  "translated_from": "Italian"
+ },
+ {
   "id": "65ce108433fcaf70",
   "title": "He loses control of the car and overturns: he gets stuck in the passenger compartment",
   "summary": "He loses control of the car and overturns: he gets stuck in the Nordest24 passenger compartment",
@@ -3699,26 +3719,6 @@
   "lang": "fr",
   "original_title": "Désincarcération, feux de cheminée, feu de bâtiment... Les pompiers de la zone de secours de la province de Luxembourg ont eu plusieurs interventions",
   "original_summary": "Depuis vendredi soir, les pompiers de la zone de secours de la province de Luxembourg ont une dizaine de missions à leur actif.",
-  "translated_from": "French"
- },
- {
-  "id": "a0526d67279e5e59",
-  "title": "Accident on the A27 near Dison: firefighters extricate a victim",
-  "summary": "Accident on the A27 near Dison: firefighters extricate a victim Sudinfo",
-  "url": "https://www.sudinfo.be/id1235734/article/2026-12-05/accident-sur-la27-hauteur-de-dison-les-pompiers-procedent-la-desincarceration",
-  "source": "Sudinfo",
-  "region": "Belgium",
-  "published": "2026-12-05T09:20:56+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "désincarcér",
-   "pompiers"
-  ],
-  "first_seen": "2026-12-12T01:44:39.149698+00:00",
-  "lang": "fr",
-  "original_title": "Accident sur l’A27 à hauteur de Dison : les pompiers procèdent à la désincarcération d’une victime",
-  "original_summary": "Accident sur l’A27 à hauteur de Dison : les pompiers procèdent à la désincarcération d’une victime Sudinfo",
   "translated_from": "French"
  }
 ]
