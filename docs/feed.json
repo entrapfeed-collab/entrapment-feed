@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "a7bb6a1c7fbbc1bc",
+   "url": "https://www.112achterhoek-nieuws.nl/article/29483-zeer-ernstig-ongeval-in-de-heurne-twee-autos-frontaal-op-elkaar-meerdere-gewonden-en-beknellingen-",
+   "title": "Very serious accident in De Heurne: two cars collided head-on, several injured and trapped",
+   "content_text": "Very serious accident in De Heurne: two cars collided head-on, several injured and trapped 112 Achterhoek News",
+   "image": null,
+   "date_published": "2026-12-12T18:46:00+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel"
+   ],
+   "_source": "112 Achterhoek Nieuws"
+  },
+  {
    "id": "ac2376548c37d594",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4yU2tuUXRGdENTc0NhaUg2alJYTUFVcVZDOEhhVW1iaVB2QmoybV95REtxQ0lXVlU5ampYLU1xQ281SkVGU1R4dE02WTBMazl0UFppZ184VEIxQnFVMlNTZ3hzNHZaTEFZQk1DWG90alZzY0w2bEY1QkZZUUpGelkxQTlDMUljOVM1eW9sa0E0Y0VwUHlFdzB3?oc=5",
    "title": "Driver trapped after single-vehicle accident in a bend",
@@ -2620,6 +2633,20 @@
    "_source": "Canoinhas Online"
   },
   {
+   "id": "645df96361bac6eb",
+   "url": "https://www.sudinfo.be/id1236218/article/2026-12-06/desincarceration-feux-de-cheminee-feu-de-batiment-les-pompiers-de-la-zone-de",
+   "title": "Extrication, chimney fires, building fires... Firefighters from the emergency zone in the province of Luxembourg had several interventions",
+   "content_text": "Since Friday evening, firefighters from the emergency zone in the province of Luxembourg have had around ten missions under their belt.",
+   "image": null,
+   "date_published": "2026-12-06T01:07:00+00:00",
+   "tags": [
+    "Belgium",
+    "désincarcér",
+    "pompiers"
+   ],
+   "_source": "Sudinfo.be"
+  },
+  {
    "id": "813a7709b454f10d",
    "url": "https://tnsul.com/2026/12/05/atualizacao-com-video-criciuma-acidente-deixa-vitima-encarcerada/",
    "title": "(update with video) – Criciúma: accident leaves victim incarcerated",
@@ -2698,32 +2725,6 @@
     "extricated"
    ],
    "_source": "The BayNet"
-  },
-  {
-   "id": "8bdd3135d32f5778",
-   "url": "https://tnsul.com/2026/12/05/atualizacao-com-video-criciuma-acidente-deixa-vitima-encarcerada/",
-   "title": "(update with video)",
-   "content_text": "Driver of a Jeep Renegade is trapped inside the car, after falling in a forested area, on the banks of the Otávio Dassoler highway...",
-   "image": "https://tnsul.com/wp-content/uploads/2026/12/acidente-sao-simao-foto-bombeiros-militares-3.jpg",
-   "date_published": "2026-12-05T14:02:00+00:00",
-   "tags": [
-    "Brazil",
-    "encarcerad"
-   ],
-   "_source": "TN Sul"
-  },
-  {
-   "id": "88bddfd39edb604c",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVEkta2o1cDdhOWZkLXpUMExvcDNUQWtQblZYQXJCeU43LUliMGswUzRvdGRWYVdtQWZZelFXcF9TTHE4bVVDU21JNTVNRkhTVUtqV2pRQmNod0NGS1ZVN1I1ZllyT0VFZUtNUWZKMm5vbE44R2xsVUlJeTVnV015NGpNR3hUNkp0ZmR4QlQtV18zdDU4ZXJXbnhPZFJ1R1J0RmdlR2J4MHB1SzN3RHNZWHFKR2w2OTRyckR1aFdGbnJ3VkdjbHlBdE5YRjBWbG96cWt1LWJB0gHkAUFVX3lxTE1Za2d6MHBNZ1NKWVktd3lEY0VUNkxuU3NwVmJFZmc5N0ZEVndvcFlSQ3lOMkhKV25nNXZkeDdEQ1JzOUEzS0dJV2txNmdpN1FySlNaY3VWaHJ4ZmV1UE5FOXRDTDd4ZmV4eU5BZnF2Y2JIMnVBa1IzbzBBbHlaMGotR0NXVFlvUGxiX2VTa2Y5alhIN3hGbFhpcFZ0OU5NSmRrWVJsRWIzWXJMbU1sTHNGdEhxQWZwOTFTUVpZQzItR2M3TzkxS1l5QWZhRTVpaGZ6c0xGeS11YzZQaG5KS19rVVlhNw?oc=5",
-   "title": "Driver is unconscious and trapped in the wreckage after car rolls over in MG-050",
-   "content_text": "Driver is unconscious and trapped in the wreckage after car rolls over in MG-050 G1",
-   "image": null,
-   "date_published": "2026-12-05T13:22:11+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "G1"
   }
  ]
 }
