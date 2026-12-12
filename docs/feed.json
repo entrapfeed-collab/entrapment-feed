@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "fb065e872840fe64",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRUtKUU9iSFdWbC0tNlFPN1c5WW42Yl9HMnNOR0hIbHUweERvazlKVTg5MkhZbDNGcEZRSUVoN3lUN2FhYTdLWDd5TEozUzBTQUdPNHNZdkE0Rk8zSmhHVDNjLUgyOXBXZGpndlI1VTAteDlNb2E5Xzk3SjVRbU9Db0xKTGJrUEZDazh2V1FUc2E0RnhLNjVMVlp6NjMxWmNxUHc?oc=5",
+   "title": "Peoria Firefighters Rescue Trapped Driver From Two-Vehicle Crash Near Wayne and Adams Streets",
+   "content_text": "Peoria Firefighters Rescue Trapped Driver From Two-Vehicle Crash Near Wayne and Adams Streets Wisevoter",
+   "image": null,
+   "date_published": "2026-12-12T21:50:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Wisevoter"
+  },
+  {
    "id": "a7bb6a1c7fbbc1bc",
    "url": "https://www.112achterhoek-nieuws.nl/article/29483-zeer-ernstig-ongeval-in-de-heurne-twee-autos-frontaal-op-elkaar-meerdere-gewonden-en-beknellingen-",
    "title": "Very serious accident in De Heurne: two cars collided head-on, several injured and trapped",
@@ -45,6 +59,19 @@
     "bekneld"
    ],
    "_source": "Hardnieuws"
+  },
+  {
+   "id": "971f74de54936f8d",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLUlSRkpVeEtzRHVlamNCM0swT2J0NF95MkdacGh6bWJYd09GOVBfN3NJVjFJU0FTYUM4c1g5RW9ZQmJXT0tWRzFQdFphNXFGYlc2YlVReXdmUk1CaUJZeHktZ1l5Zlp6WkR6MnBIZjN1aHNSUTlGbF80V0FCbkVRemo3Y1BfdG5WNFFPazYyYmR3YTdkQTRLdDBBTDlkZlRERy1yRw?oc=5",
+   "title": "Car overturns in Treviso, driver stuck between the sheets of metal",
+   "content_text": "Car overturns in Treviso, driver stuck between the sheets of metal OggiTreviso",
+   "image": null,
+   "date_published": "2026-12-12T13:45:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "OggiTreviso"
   },
   {
    "id": "086b34a9ca042ed1",
@@ -2697,34 +2724,6 @@
     "eingeklemmt"
    ],
    "_source": "MeinBezirk.at"
-  },
-  {
-   "id": "67ebd60eaa78c6c1",
-   "url": "https://www.sudinfo.be/id1235836/article/2026-12-05/samedi-charge-pour-les-pompiers-apres-dison-une-deuxieme-desincarceration-est-en",
-   "title": "Busy Saturday for firefighters: after Dison, a second extrication is underway in Lontzen",
-   "content_text": "Busy Saturday for firefighters: after Dison, a second extrication is underway at Lontzen Sudinfo",
-   "image": null,
-   "date_published": "2026-12-05T14:35:38+00:00",
-   "tags": [
-    "Belgium",
-    "désincarcér",
-    "pompiers"
-   ],
-   "_source": "Sudinfo"
-  },
-  {
-   "id": "0ef2d4ce8fb3bf6a",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWFpIM2tLMkZacHB0TTBydjRNZXFmQ2x0MnprWDFEZ1o0SjNSRjJXamJEWm1lajFrVmU3YjdtWUtWMm4yYVVOWXJhbkRaWDF5NkFEeWRwcFVjOUcyV1k4a25ya28wRmJ3WEwwYWIyeEVmX2taem41MXl0UEt4eExTVHRMQndfb2N1RzRoREp0TmZ6cUpiRXByRA?oc=5",
-   "title": "Two Injured, One Extricated After Early-Morning T-Bone Crash In Waldorf",
-   "content_text": "Two Injured, One Extricated After Early-Morning T-Bone Crash In Waldorf The BayNet",
-   "image": null,
-   "date_published": "2026-12-05T14:02:14+00:00",
-   "tags": [
-    "USA",
-    "extricate",
-    "extricated"
-   ],
-   "_source": "The BayNet"
   }
  ]
 }
