@@ -1,5 +1,42 @@
 [
  {
+  "id": "a75918e312099f4a",
+  "title": "News, North Rhine-Westphalia, Regional: Fire brigade frees trapped driver after accident on A40 - tixio",
+  "summary": "News, North Rhine-Westphalia, Regional: Fire brigade frees trapped driver after accident on A40 tixio - News",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzR0VHBIQWNZa0RzYmFDMFlnWUNxajdHNkhIRWIwdlJ3NW14QmpwdFhSdGFxYTAyRWZlVW9PaUE3QnJnZDNtRk55UnJRNXBoMHFVQXpHd3FjdUxrU0J2b0R6UXp6czZRZHNhNjJpU3JfMnRJMEcyZ05HdG4xY0Q1NUxxSVpwYTZsbE85Y0RUSG1rNEFfQWxv?oc=5",
+  "source": "tixio - Nachrichten",
+  "region": "Germany",
+  "published": "2026-12-13T13:54:29+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-13T15:17:02.226681+00:00",
+  "lang": "de",
+  "original_title": "News, Nordrhein-Westfalen, Regional: Feuerwehr befreit eingeklemmten Fahrer nach Unfall auf A40 - tixio",
+  "original_summary": "News, Nordrhein-Westfalen, Regional: Feuerwehr befreit eingeklemmten Fahrer nach Unfall auf A40 tixio - Nachrichten",
+  "translated_from": "German"
+ },
+ {
+  "id": "726bc33c7d85a892",
+  "title": "Woman and 4 Children Trapped in Car Crushed by Logs That Slipped Off Truck in Washington",
+  "summary": "Woman and 4 Children Trapped in Car Crushed by Logs That Slipped Off Truck in Washington People.com",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWWJZQXhXZDVpY1hGYkRUUnRybkk3eW9WMVZQcU5pOHBHb0h1bThOMG1LNlJYdTY3d0lkbUJPQnQxZWM1ZkJqTEd2MHpCcWlRb3o3NTByMzA5bmI1WW1Nb2VteDd2SW1MaXdwZHZyRUpsMWhfbHR2ZEp4RW4xbG80d3cycGxIc0p0NGRCRHZvRlFDUjFRM3o0Ukt3YW1hT1NQT0k0aw?oc=5",
+  "source": "People.com",
+  "region": "USA",
+  "published": "2026-12-13T13:39:36+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-13T15:16:48.269150+00:00",
+  "lang": "en"
+ },
+ {
   "id": "88dce8a128079406",
   "title": "Video: Car ends up on its side, woman is trapped",
   "summary": "Video: Car ends up on its side, woman is trapped 112 Netherlands",
@@ -40,6 +77,26 @@
   "translated_from": "German"
  },
  {
+  "id": "d8c65a624deabcef",
+  "title": "Delbrück: Fire brigade frees driver from car wreck - Westfalen-Blatt",
+  "summary": "Delbrück: Fire brigade frees driver from car wreck Westfalen-Blatt",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkFuVmRta0xlaTIxeE9CcDJsb0Y5c2NvMFB4TDNFVS1EdGdpRmtZdVlLdEtRR21PTGtNSGhBSkxucEZSckZYQ3cta1lMTG5pVVFpUFNYQ3pZLWFrT2dpV2p2cTZOU204Unpid0I1enh5RUxtak04Vlc1cUtsb1ZINGg5alFNY3BheDF2THVDS2JkYmpOQkJfVGhaY0F3WG05VUdqYmttaDQyV2xIbEdFQXdhcw?oc=5",
+  "source": "Westfalen-Blatt",
+  "region": "Germany",
+  "published": "2026-12-13T10:10:00+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-13T15:17:02.222452+00:00",
+  "lang": "de",
+  "original_title": "Delbrück: Feuerwehr befreit Fahrerin aus Autowrack - Westfalen-Blatt",
+  "original_summary": "Delbrück: Feuerwehr befreit Fahrerin aus Autowrack Westfalen-Blatt",
+  "translated_from": "German"
+ },
+ {
   "id": "cd77c5c53a51aa9f",
   "title": "Firefighters free a person trapped inside an overturned car in Carral",
   "summary": "Firefighters free a person trapped inside an overturned car in Carral La Opinión A Coruña",
@@ -75,6 +132,86 @@
   ],
   "first_seen": "2026-12-13T09:53:18.036002+00:00",
   "lang": "en"
+ },
+ {
+  "id": "13fd252b13ebb478",
+  "title": "Spectacular accident this Sunday in Blegny: a car ends up on the roof, the driver extricated!",
+  "summary": "A particularly impressive road accident occurred this Sunday in Mortier, on the road to Blegny. A car ended up on its roof after hitting a power pole. THE ...",
+  "url": "https://www.sudinfo.be/id1240006/article/2026-12-13/spectaculaire-accident-ce-dimanche-blegny-une-voiture-se-retrouve-sur-le-toit-le",
+  "source": "Sudinfo.be",
+  "region": "Belgium",
+  "published": "2026-12-13T07:08:00+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "désincarcér",
+   "incarcéré"
+  ],
+  "first_seen": "2026-12-13T15:17:07.029469+00:00",
+  "lang": "fr",
+  "original_title": "Spectaculaire accident ce dimanche à Blegny : une voiture se retrouve sur le toit, le conducteur désincarcéré !",
+  "original_summary": "Un accident de la route particulièrement impressionnant s’est produit ce dimanche à Mortier, sur la route de Blegny. Une voiture s’est retrouvée sur le toit après avoir heurté un poteau électrique. Le ...",
+  "translated_from": "French"
+ },
+ {
+  "id": "ebaa4c975dc7b572",
+  "title": "Car crashes into company building",
+  "summary": "(Bochum-Wattenscheid, North Rhine-Westphalia). On Sunday morning, the Bochum fire department was alerted to a serious traffic accident on the federal highway 40 in the direction of Essen at 8:50 a.m. Between...",
+  "url": "https://polizei.news/2026/12/13/auto-prallt-gegen-betriebsgebaeude-fahrer-schwer-verletzt-eingeklemmt/",
+  "source": "polizei",
+  "region": "Germany",
+  "published": "2026-12-13T06:14:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-13T15:17:02.867862+00:00",
+  "lang": "de",
+  "original_title": "Auto prallt gegen Betriebsgebäude",
+  "original_summary": "(Bochum-Wattenscheid, Nordrhein-Westfalen). Am Sonntagmorgen wurde die Feuerwehr Bochum um 08:50 Uhr zu einem schweren Verkehrsunfall auf die Bundesautobahn 40 in Fahrtrichtung Essen alarmiert. Zwisch ...",
+  "translated_from": "German"
+ },
+ {
+  "id": "4f5776351e3c3b22",
+  "title": "Pregnant woman trapped: dead in Flixbus accident on A24",
+  "summary": "Two people died and several people were injured in a Flixbus accident on the A24. The bus was on the way from Vilnius to Paris. | DAY24 ...",
+  "url": "https://www.tag24.de/mecklenburg-vorpommern/mecklenburg-vorpommern-unfall/schwangere-frau-eingeklemmt-tote-bei-flixbus-unfall-auf-a24-3557025",
+  "source": "TAG24",
+  "region": "Germany",
+  "published": "2026-12-13T06:05:00+00:00",
+  "image": "https://media.tag24.de/1200x800/5/9/5925t6vspa7cvil3vyb55gxzhbc1r5q7.jpg",
+  "score": 6,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-13T15:17:05.685462+00:00",
+  "lang": "de",
+  "original_title": "Schwangere Frau eingeklemmt: Tote bei Flixbus-Unfall auf A24",
+  "original_summary": "Bei einem Flixbus-Unfall auf der A24 sind zwei Menschen gestorben, mehrere Personen wurden verletzt. Der Bus war auf dem Weg Vilnius nach Paris. | TAG24 ...",
+  "translated_from": "German"
+ },
+ {
+  "id": "bbbbfadf0b0fb704",
+  "title": "Fire brigade frees trapped driver after accident on A40",
+  "summary": "Traffic accident in Bochum Bochum () - In a serious traffic accident on the A40 in the direction of Essen on Sunday morning, a car left the road between the Bochum-Wattenscheid entrance and exit... | More at: https://www.tixio.de/?p=1391903",
+  "url": "https://www.tixio.de/1391903-feuerwehr-befreit-eingeklemmten-fahrer-nach-unfall-auf-a40.html",
+  "source": "tixio",
+  "region": "Germany",
+  "published": "2026-12-13T05:54:00+00:00",
+  "image": "https://www.tixio.de/wp-content/uploads/2026/12/Feuerwehr-befreit-eingeklemmten-Fahrer-nach-Unfall-auf-A40.jpg",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-13T15:17:02.867433+00:00",
+  "lang": "de",
+  "original_title": "Feuerwehr befreit eingeklemmten Fahrer nach Unfall auf A40",
+  "original_summary": "Verkehrsunfall in Bochum Bochum () - Bei einem schweren Verkehrsunfall auf der A40 in Fahrtrichtung Essen ist am Sonntagmorgen ein Pkw zwischen der Auf- und Abfahrt Bochum-Wattenscheid von der Fahrbahn … | Mehr unter: https://www.tixio.de/?p=1391903",
+  "translated_from": "German"
  },
  {
   "id": "a27bc7ea44edf87d",
@@ -296,6 +433,26 @@
   "translated_from": "Dutch"
  },
  {
+  "id": "ddbcde2d83631858",
+  "title": "Accident near Liège: a national road closed to traffic",
+  "summary": "A vehicle ended up on its side on Sunday, road from Blégny to Mortier. Firefighters from the Vesdre-Hoëgne & Plateau area are on site for extrication. The national road is closed to traffic...",
+  "url": "https://www.lesoir.be/788244/article/2026-12-13/accident-pres-de-liege-une-nationale-fermee-la-circulation",
+  "source": "Le Soir",
+  "region": "Belgium",
+  "published": "2026-12-12T17:20:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-13T15:17:07.028696+00:00",
+  "lang": "fr",
+  "original_title": "Accident près de Liège : une nationale fermée à la circulation",
+  "original_summary": "Un véhicule a fini sur le flanc, dimanche, route de Blégny à Mortier. Les pompiers de la zone Vesdre-Hoëgne & Plateau sont sur place pour une désincarcération. La nationale est fermée à la circulation ...",
+  "translated_from": "French"
+ },
+ {
   "id": "b3d721c5f5e6f646",
   "title": "70-year-old woman taken to hospital after rollover crash in west Toledo",
   "summary": "Toledo police are investigating a rollover crash at Westwood and Dorr that left a woman trapped inside an overturned vehicle.",
@@ -309,6 +466,23 @@
    "trapped"
   ],
   "first_seen": "2026-12-13T00:12:43.025727+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "45edc85669eab11b",
+  "title": "Firefighters free trapped driver after hit-and-run crash in North Valley",
+  "summary": "The crash was reported at 2 p.m. at Wayne and Northeast Adams streets. The fire department said crews freed the driver who was trapped in the vehicle. That person was taken to a local hospital with ...",
+  "url": "https://www.25newsnow.com/2026/12/12/firefighters-free-trapped-driver-after-hit-and-run-crash-north-valley/",
+  "source": "https://www.25newsnow.com",
+  "region": "Australia",
+  "published": "2026-12-12T15:22:00+00:00",
+  "image": "https://gray-week-prod.gtv-cdn.com/resizer/v2/CQIDQLMZDBC77E26H64SRXNZZQ.jpg?auth=0ee93758c1b30020eb024431c183558a49224960ae85e90a7d8d445ad2c7e052&width=1200&height=600&smart=true",
+  "score": 10,
+  "tags": [
+   "fire department",
+   "trapped"
+  ],
+  "first_seen": "2026-12-13T15:16:57.187611+00:00",
   "lang": "en"
  },
  {
@@ -3556,162 +3730,5 @@
   "original_title": "Man bekneld op achterbank auto in Spijkenisse bevrijd door brandweer",
   "original_summary": "Een man raakte zondagavond bekneld op de achterbank van een auto aan de Sperwerhoek in Spijkenisse. De politie probeerde hem tevergeefs te bevrijden, waarna de brandweer hem uit de auto haalde.",
   "translated_from": "Dutch"
- },
- {
-  "id": "f8a13f78ce62fbd3",
-  "title": "Oceanside, CA – 1 Severely Injured in Car Crash on College Boulevard and Marron DrivePreliminary reports indicate that a woman was driving a Nissan…",
-  "summary": "Oceanside, CA – 1 Severely Injured in Car Crash on College Boulevard and Marron DrivePreliminary reports indicate that a woman was driving a Nissan Rogue northbound on College Boulevard when she made a left turn into an apartment complex and was struck by a northbound Chevrolet pickup truck. Oceanside, CA – One person was hospitalized with major injuries after a crash that happened in Oceanside on Friday night, according to the Oceanside Police Department. The crash took place at around 10 p.m. December 4, in the area of College Boulevard and Marron Drive. Preliminary reports indicate that a w",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbGMxazdDcG1TRi14NE9pbkxxMWhnS0dzUmVnbU5RUHpZOG9HQ2w2OEN1Y2h4SERFcDlweExMY1dwRURGQ0NKZXVfdGdVQWRWM09LMlpBSHl0a1hCRGx4VHhadV9QdkJMZjQ4aXEtck1kUTdNN243TVlHb1lKZ0FYc2NtS2pycTNVRl9CWGltaDdNMDNJRk1RS090eTNZSUlfN2hBcFlmNE1HTXlmdFJLYk1XV1VSS1pVbndxLXFNMW5SVjh1cXRlcEpEQjJhLVh5STN3MnlnSTFTVnNGcHBZ?oc=5",
-  "source": "Facebook",
-  "region": "Canada",
-  "published": "2026-12-06T18:34:28+00:00",
-  "image": "",
-  "score": 13,
-  "tags": [
-   "extricate",
-   "extricated",
-   "fire department"
-  ],
-  "first_seen": "2026-12-06T21:55:51.768749+00:00",
-  "lang": "en"
- },
- {
-  "id": "f5abf7aec35e7973",
-  "title": "Car is junk - crashed head-on into trees: handlebar (49) trapped",
-  "summary": "Car is scrap - crashed head-on into trees: handlebar (49) trapped Kronen Zeitung",
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9HeXlnR3BBRHhmZ09hZ1NwVVdvek1TSXhaTWhQUThVLVYzMEItbWpPWEw1ZUx5SlZqbUpYdmlORUsydw?oc=5",
-  "source": "Kronen Zeitung",
-  "region": "Austria",
-  "published": "2026-12-06T18:17:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-07T18:10:31.373843+00:00",
-  "lang": "de",
-  "original_title": "Auto ist Schrott - Frontal in Bäume gekracht: Lenker (49) eingeklemmt",
-  "original_summary": "Auto ist Schrott - Frontal in Bäume gekracht: Lenker (49) eingeklemmt Kronen Zeitung",
-  "translated_from": "German"
- },
- {
-  "id": "13ec171b804af246",
-  "title": "One person cut from car following two-vehicle crash near Luton",
-  "summary": "The collision happened yesterday (Sunday) at 2.12pm in Luton Road. Firefighters from Dunstable used hydraulic cutting tools, small tools and a scoop stretcher to remove the casualty – another casualty ...",
-  "url": "https://www.lutontoday.co.uk/news/emergency-incident/one-person-cut-from-car-following-two-vehicle-crash-near-luton-9489856",
-  "source": "Luton Today",
-  "region": "UK",
-  "published": "2026-12-06T16:12:00+00:00",
-  "image": "https://www.lutontoday.co.uk/webimg/b25lY21zOjM0NWYzNjBhLWMzODEtNDIwOC04OWFhLWNjMDI1ODI2MDhiODplYWQwZDgzZS04ZDQ3LTQzNzEtYTNkOC02NzFhMTFiZTg2ODE=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
-  "score": 9,
-  "tags": [
-   "cut from",
-   "firefighters"
-  ],
-  "first_seen": "2026-12-07T12:08:33.543948+00:00",
-  "lang": "en"
- },
- {
-  "id": "f2879a9993b99c4b",
-  "title": "Car crash leaves 1 trapped, 3 injured in Gaithersburg",
-  "summary": "Three people were injured after two cars crashed at an intersection in Montgomery County.",
-  "url": "https://www.msn.com/en-us/news/other/car-crash-leaves-1-trapped-3-injured-in-gaithersburg/ar-AA2iZukL",
-  "source": "DC News Now on MSN",
-  "region": "USA",
-  "published": "2026-12-06T16:11:17+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-07T01:22:46.095302+00:00",
-  "lang": "en"
- },
- {
-  "id": "4285c5098d17772e",
-  "title": "1 injured in 2-vehicle crash with entrapment on Forestbrook Road",
-  "summary": "1 injured in 2-vehicle crash with entrapment on Forestbrook Road WPDE",
-  "url": "https://www.msn.com/en-us/news/other/1-injured-in-2-vehicle-crash-with-entrapment-on-forestbrook-road/ar-AA2iYQtz",
-  "source": "WPDE",
-  "region": "USA",
-  "published": "2026-12-06T15:36:08+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "entrapment"
-  ],
-  "first_seen": "2026-12-06T15:54:24.857285+00:00",
-  "lang": "en"
- },
- {
-  "id": "1fd9674f79d2bcee",
-  "title": "Three injured in Great Seneca Highway crash in Gaithersburg",
-  "summary": "A car was left barely recognizable, and one person had to be freed from the wreckage following a violent collision in Maryland on Sunday evening. Three people were injured in a two-car crash reported ...",
-  "url": "https://www.msn.com/en-us/news/other/three-injured-in-great-seneca-highway-crash-in-gaithersburg/ar-AA2iZa5l",
-  "source": "Daily Voice on MSN",
-  "region": "USA",
-  "published": "2026-12-06T15:25:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "freed from"
-  ],
-  "first_seen": "2026-12-07T04:23:03.859024+00:00",
-  "lang": "en"
- },
- {
-  "id": "5274e61ede06154d",
-  "title": "A woman is trapped in a car after a brutal crash in the middle of Alameda de Valencia",
-  "summary": "A woman is trapped in a car after a brutal crash in the heart of Alameda de Valencia elperiodic.com",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQXzNGVDd1Z0xzMXA4bG5YbnktTnVXRUFRNC1SYV9qdXdKZUJlRFdRVnY1Rm5mbC1nTHVwZVJSNkgzNjhrR3pRa1NrcWM3dkZlVUc0d0dvZDRNMHdLdlJQdDlHd1VtOXBCa0dLNjM4NXU5TDZNb05DYk5TdWRmbXVQN3RlbFQtZlp4R2Z6WHQyYjBGcXE0SUtDQi1lcWFMTk9IcEU2SzZtdW15ZVp3M0FLS3pn?oc=5",
-  "source": "elperiodic.com",
-  "region": "Spain",
-  "published": "2026-12-06T15:13:23+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "atrapad"
-  ],
-  "first_seen": "2026-12-09T13:47:12.495389+00:00",
-  "lang": "es",
-  "original_title": "Una mujer queda atrapada en un coche tras un brutal choque en plena Alameda de Valencia",
-  "original_summary": "Una mujer queda atrapada en un coche tras un brutal choque en plena Alameda de Valencia elperiodic.com",
-  "translated_from": "Spanish"
- },
- {
-  "id": "0ac14bd5a08d2c4d",
-  "title": "Bicyclist Pinned Under Truck in San Antonio Crash",
-  "summary": "Bicyclist Pinned Under Truck in San Antonio Crash Hoodline",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW5wVWVLY3VfTkZnNFdOcHRfaVAyRjJudG1JXzMtVHFLd25pQjZnMDFHaTBsSU12MlFWbmFhLVBsM28xM0t2aFh2VnlDRjg5M0tZUzc3djlISzd1VEo3TUdnOXhuTlJzU3JRc0U4MllIZEFveHM0NmM1d1JTVXhlaWx4Q0tCbmRKSXVZdjBtRlNpNFAzeVJOQWJJMDlONmFIdUhQNDAxWQ?oc=5",
-  "source": "Hoodline",
-  "region": "USA",
-  "published": "2026-12-06T15:07:59+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-06T15:54:26.306519+00:00",
-  "lang": "en"
- },
- {
-  "id": "706bab15199b7c02",
-  "title": "Firefighters rescue a woman trapped after a crash between two cars in Alameda de Valencia",
-  "summary": "Firefighters rescue a woman trapped after a crash between two cars in Alameda de Valencia Valencia News",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaU1BSlV5ZTB1Snl3V2czY1FIVVE2ZF9Ic3hUenc3TGhZTWhSM1RlT1dUdko3Nkt4MzJpOV9vS3VfV1NIMnV5cmlCYWxrMVUtZV9nSk01Q3o1RERBNXNqTVRtVC1COHFqWUgzYm9TY3VJQ0hWQ2hwcllMTlRCcTQ0Z0E1SnJtLS1EbkhBZmtheHdrSHBkZ3BlMFd4VkJvajZtNFBLZ2pwa29fSlQ1T2ZadUR1OFZKTWFhMDdZbEdoR2poWTRnb2hDNU5R?oc=5",
-  "source": "Valencia Noticias",
-  "region": "Spain",
-  "published": "2026-12-06T14:12:14+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "atrapad",
-   "bomberos"
-  ],
-  "first_seen": "2026-12-06T14:57:40.732805+00:00",
-  "lang": "es",
-  "original_title": "Los bomberos rescatan a una mujer atrapada tras un choque entre dos coches en la Alameda de Valencia",
-  "original_summary": "Los bomberos rescatan a una mujer atrapada tras un choque entre dos coches en la Alameda de Valencia Valencia Noticias",
-  "translated_from": "Spanish"
  }
 ]
