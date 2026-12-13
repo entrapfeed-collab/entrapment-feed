@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "ab49372897ba2223",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkFuVmRta0xlaTIxeE9CcDJsb0Y5c2NvMFB4TDNFVS1EdGdpRmtZdVlLdEtRR21PTGtNSGhBSkxucEZSckZYQ3cta1lMTG5pVVFpUFNYQ3pZLWFrT2dpV2p2cTZOU204Unpid0I1enh5RUxtak04Vlc1cUtsb1ZINGg5alFNY3BheDF2THVDS2JkYmpOQkJfVGhaY0F3WG05VUdqYmttaDQyV2xIbEdFQXdhcw?oc=5",
+   "title": "Delbrück: Fire brigade frees driver from car wreck in Boke - Westfalen-Blatt",
+   "content_text": "Delbrück: Fire brigade frees driver from Westfalen-Blatt car wreck in Boke",
+   "image": null,
+   "date_published": "2026-12-13T10:10:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "Westfalen-Blatt"
+  },
+  {
    "id": "cd77c5c53a51aa9f",
    "url": "https://www.laopinioncoruna.es/gran-coruna/2026/12/13/bomberos-excarcelan-persona-atrapada-interior-137436952.html",
    "title": "Firefighters free a person trapped inside an overturned car in Carral",
@@ -212,6 +226,21 @@
     "incastrat"
    ],
    "_source": "OggiTreviso"
+  },
+  {
+   "id": "8b8acb7b66a928ad",
+   "url": "https://www.shz.de/lokales/flensburg/artikel/mann-in-flensburg-zwischen-auto-und-tiefgaragenwand-eingeklemmt-51890588",
+   "title": "Man trapped between car and underground car park wall in Flensburg",
+   "content_text": "In Flensburg, a Fiat slipped on an icy underground car park exit. How firefighters freed the trapped helper.",
+   "image": "https://images.noz-mhn.de/img/51890595/crop/cbase_16_9-w1200/1564569346/1397653560/20261213-schnee-003.jpg",
+   "date_published": "2026-12-12T13:41:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "shz"
   },
   {
    "id": "086b34a9ca042ed1",
@@ -827,6 +856,20 @@
     "Germany",
     "befreit",
     "eingeklemmt"
+   ],
+   "_source": "SWR"
+  },
+  {
+   "id": "ee274684a13068c6",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFdPNF8yWm9ELWVLX092Y2FfMDE1ZC1kcjJST2c0cGRJaXlld0VtOWJSQzN1YkFCbk9USjhOZG9pSmNpNGNQcGI1bXlFb0lKcHlGOFlUQWVRNmxTaF9mV3FWYjcycUIwQjhuMFlPVEhBZklWZ3JVS3BPQ1kwVGlKdUp4YkxvcVZvVW42ZHNTQV8xRThKYlVjNzgzNlR1cXhXV3pUME1QRUx4QzNFRnhvOVBodEVHR1RHZ24xaEhremt1Qk0?oc=5",
+   "title": "Two drivers trapped after a frontal crash: Fire brigade on duty for three hours",
+   "content_text": "Two drivers trapped after a frontal crash: Fire brigade on duty for three hours SWR",
+   "image": null,
+   "date_published": "2026-12-11T05:00:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
    ],
    "_source": "SWR"
   },
@@ -2690,47 +2733,6 @@
     "bekneld"
    ],
    "_source": "112Meldkamer.nl"
-  },
-  {
-   "id": "86d87875dd691bf3",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVFBoWFlMZkJ3Z0syRzBaWnVUTnFwVFp4MU9YMWFudWRfVzc1NWd1elJhTjFUcXZSbzdVampXRlM5ZWQ1OFhQcXYtZWhpX2RUbE5mTkg5cnlpR3pRZGtTTjRWUDV4TkxLVV9BWEt5N1duUjluZ0JNU0RQS3BLbldrLTN2Q1pNdlNNd1lkRFFGVHc0TU1RX2YtX25OeWxocW9qbER6OUlvazVHSUVvdG9hRg?oc=5",
-   "title": "(Video) Car falls into an 8-meter cliff and man is trapped in the wreckage in Criciúma",
-   "content_text": "(Video) Car falls into an 8-meter cliff and man is trapped in the wreckage in Criciúma Içara News",
-   "image": null,
-   "date_published": "2026-12-06T12:03:12+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "Içara News"
-  },
-  {
-   "id": "751aab1073ea9f99",
-   "url": "https://www.kn-online.de/lokales/ploen/unfall-auf-der-b502-mann-in-wrack-eingeklemmt-feuerwehr-rettet-ihn-XOZ3Y6FF7NEHHG3ASQPMIFKUQQ.html",
-   "title": "Accident on the B502: Man trapped in wreckage, fire department rescues him",
-   "content_text": "Accident on the B502: Man trapped in wreckage, fire department saves him Kieler Nachrichten",
-   "image": null,
-   "date_published": "2026-12-06T11:30:09+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Kieler Nachrichten"
-  },
-  {
-   "id": "042d9c067af91d64",
-   "url": "https://ms-aktuell.de/welt/unfall-a25-hamburg-06-12-2026/",
-   "title": "Serious accident on the A25 in Hamburg causes life-threatening injuries",
-   "content_text": "A car crashes into a guardrail on the A25 in Hamburg. The fire department frees the driver who was critically injured. The highway is closed.",
-   "image": "https://ms-aktuell.de/wp-content/uploads/2023/07/technology-g04fd6cc6a_1280.jpg",
-   "date_published": "2026-12-06T10:09:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "Münster Aktuell"
   }
  ]
 }
