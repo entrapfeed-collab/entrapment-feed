@@ -1,5 +1,25 @@
 [
  {
+  "id": "88dce8a128079406",
+  "title": "Video: Car ends up on its side, woman is trapped",
+  "summary": "Video: Car ends up on its side, woman is trapped 112 Netherlands",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tV19PNWduMTd2MjJ4UzVmLWNHaF9YMmRoQm9KY18ySm00M3lCam1qNmZDdE1oNjFXNS03NFZDbnhjazZMVTJTVVF2d0hiSU5sVkpqWEZJYXJ3LVZSUjd1bmhVeG1BbENvdVBKUmRXYm9RLS1LbElYY3Rjb2NUZVk?oc=5",
+  "source": "112 Nederland",
+  "region": "Netherlands",
+  "published": "2026-12-13T11:27:02+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-13T13:31:59.161868+00:00",
+  "lang": "nl",
+  "original_title": "Video: Auto belandt op zijn kant, vrouw zit bekneld",
+  "original_summary": "Video: Auto belandt op zijn kant, vrouw zit bekneld 112 Nederland",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "ab49372897ba2223",
   "title": "Delbrück: Fire brigade frees driver from car wreck in Boke - Westfalen-Blatt",
   "summary": "Delbrück: Fire brigade frees driver from Westfalen-Blatt car wreck in Boke",
@@ -57,6 +77,46 @@
   "lang": "en"
  },
  {
+  "id": "a27bc7ea44edf87d",
+  "title": "Serious accident on the A40 near Bochum: car crashes into building",
+  "summary": "A car crashed into a company building in the morning and the driver was trapped. The fire department rescued him with hydraulic equipment.",
+  "url": "https://www.derwesten.de/staedte/bochum/a40-bochum-auto-unfall-fahrer-id302216577.html",
+  "source": "DerWesten.de",
+  "region": "Germany",
+  "published": "2026-12-13T05:04:00+00:00",
+  "image": "https://www.derwesten.de/wp-content/uploads/sites/8/2026/01/blaulicht-nrw11.jpg",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-13T13:31:54.032678+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf A40 bei Bochum: Auto kracht in Gebäude",
+  "original_summary": "Ein Auto prallte am Morgen gegen ein Betriebsgebäude, der Fahrer wurde eingeklemmt. Die Feuerwehr rettete ihn mit hydraulischem Gerät.",
+  "translated_from": "German"
+ },
+ {
+  "id": "b554b9e67b2cee51",
+  "title": "Bad Wünnenberg: Fire brigade frees seriously injured person from van",
+  "summary": "After an accident on Leiberger Straße in Bad Wünnenberg, the fire department had to rescue a seriously injured driver from a van. The intersection remained closed for hours...",
+  "url": "https://www.westfalen-blatt.de/owl/kreis-paderborn/bad-wuennenberg/unfall-feuerwehr-schwerverletzt-transporter-suedhang-3754906?pid=true&ueg=default",
+  "source": "Westfalen-Blatt",
+  "region": "Germany",
+  "published": "2026-12-13T03:26:00+00:00",
+  "image": "https://asc-images.forward-publishing.io/2026/12/13/b3890d60-10ee-4d62-926d-e7bc6f612375.jpg?rect=0%2C11%2C1500%2C1000&w=1024&auto=compress%2Cformat",
+  "score": 7,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-13T13:31:54.033217+00:00",
+  "lang": "de",
+  "original_title": "Bad Wünnenberg: Feuerwehr befreit Schwerverletzten aus Transporter",
+  "original_summary": "Nach einem Unfall an der Leiberger Straße in Bad Wünnenberg musste die Feuerwehr einen schwer verletzten Fahrer aus einem Transporter befreien. Die Kreuzung blieb stundenlang gesperrt ...",
+  "translated_from": "German"
+ },
+ {
   "id": "8cdd52d68cbd213c",
   "title": "Firefighters free man trapped in SUV after pickup truck pulls onto Route 31, T-bones it in Johnsburg",
   "summary": "Firefighters free man trapped in SUV after pickup truck pulls onto Route 31, T-bones it in Johnsburg Lake and McHenry County Scanner",
@@ -90,6 +150,26 @@
   "lang": "de",
   "original_title": "Mann stirbt bei Unfall: Mercedes kracht gegen Bäume",
   "original_summary": "Ein 44-Jähriger stirbt nach einem Crash gegen zwei Bäume bei Marienfeld. Sein Beifahrer wurde eingeklemmt und schwebt in Lebensgefahr.",
+  "translated_from": "German"
+ },
+ {
+  "id": "cbdf2cffb987286c",
+  "title": "FW-BO: Serious traffic accident on the A40: Car collides with electrical company building, one person trapped",
+  "summary": "Bochum - On Sunday morning, the Bochum fire department was alerted at 8:50 a.m. to a serious traffic accident on the federal highway 40 in the direction of Essen. Between the Bochum-Watt entrance and exit...",
+  "url": "https://www.ad-hoc-news.de/polizeimeldungen/fw-bo-schwerer-verkehrsunfall-auf-der-a40-pkw-kollidiert-mit-elektrischem-betriebsgebaeude-eine/70669160",
+  "source": "FW-BO: Schwerer Verkehrsunfall auf der A40: Pkw kollidiert mit elektrischem Betriebsgebäude, eine P",
+  "region": "Germany",
+  "published": "2026-12-13T00:50:00+00:00",
+  "image": "https://mdb.ad-hoc-news.de/bild/bild-2134737_1200_675.webp",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-13T13:31:54.032496+00:00",
+  "lang": "de",
+  "original_title": "FW-BO: Schwerer Verkehrsunfall auf der A40: Pkw kollidiert mit elektrischem Betriebsgebäude, eine Person eingeklemmt",
+  "original_summary": "Bochum - Am Sonntagmorgen wurde die Feuerwehr Bochum um 08:50 Uhr zu einem schweren Verkehrsunfall auf die Bundesautobahn 40 in Fahrtrichtung Essen alarmiert. Zwischen der Auf- und Abfahrt Bochum-Watt ...",
   "translated_from": "German"
  },
  {
@@ -3633,77 +3713,5 @@
   "original_title": "Los bomberos rescatan a una mujer atrapada tras un choque entre dos coches en la Alameda de Valencia",
   "original_summary": "Los bomberos rescatan a una mujer atrapada tras un choque entre dos coches en la Alameda de Valencia Valencia Noticias",
   "translated_from": "Spanish"
- },
- {
-  "id": "21afe0a39873e1a8",
-  "title": "Fire crews free bicyclist pinned under truck after Northwest Side crash",
-  "summary": "Fire crews free bicyclist pinned under truck after Northwest Side crash WOAI",
-  "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNdURMTFVRR0F2cl9CRmdYYWJlSU1yZUozeS1JUWVCU3J6RHkxQ0hCYzJ3TDhZOEgyeUZMUUgtdzlLUk9pWmhPQzhrcTVKVWNmOW5qNWZpRjhuVDI4cFJzZDFsWGhWMUxSckNFSDliWGZnbFQ1VUNORnRqTnRGTG9QNm1SVUVSeWVWcHVvYXdnOHIxc1NwSFRBNmFUWV9YOV8yNkIxV3NpVlh0VjVXWkxqaDRZNDdEM3hZRzlpS2ZEaGNDQnM3bGVrSnJHVEoyc0k2X0ZSMU1YSHotRTB3S0hwVXBjR2FoNEZMMUphdTVTRF9ndnlrajV1a001bTdiT05tMUZ3alBvQnQ5Q1Vnb0F4VnBwSU5ZYTFkQWY4aUtTSWpnWW1UeHZidEZR?oc=5",
-  "source": "WOAI",
-  "region": "USA",
-  "published": "2026-12-06T14:04:11+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "fire crews",
-   "pinned"
-  ],
-  "first_seen": "2026-12-06T14:11:07.678379+00:00",
-  "lang": "en"
- },
- {
-  "id": "6371292ae3ec695a",
-  "title": "Traffic accident in Rinn: Driver trapped and seriously injured after head-on crash into tree",
-  "summary": "Traffic accident in Rinn: Driver trapped and seriously injured after head-on crash into tree MeinBezirk.at",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGVpdGVyMkpkaFkyX1QycDE2YW4wT3lpaU5RMUQ4R2w3dVZZdVhERzlrclN2VFNYMEc3Z01DM2JMQVZuekR4aVpzNU1zS0t6ZFJCdTRYbzJ1SGZwMDlVU0tKMzZSbUdXNlpFOURHWVpkM3QxLXh2bTh1d05pOXRpT2pRRU1aLUprN04tRDJ2OVlSOE1fdFNFRjJRQ2U5VDhEcFQ0ZnNsczZZbWw0X09UTFBSLVAyMmJNZjRZ?oc=5",
-  "source": "MeinBezirk.at",
-  "region": "Austria",
-  "published": "2026-12-06T13:28:29+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-06T14:57:34.509089+00:00",
-  "lang": "de",
-  "original_title": "Verkehrsunfall in Rinn: Lenker nach Frontalcrash mit Baum eingeklemmt und schwer verletzt",
-  "original_summary": "Verkehrsunfall in Rinn: Lenker nach Frontalcrash mit Baum eingeklemmt und schwer verletzt MeinBezirk.at",
-  "translated_from": "German"
- },
- {
-  "id": "ca3ee1e2591981ae",
-  "title": "Bicyclist pinned under truck after crash on San Antonio's northwest side, SAPD says",
-  "summary": "Bicyclist pinned under truck after crash on San Antonio's northwest side, SAPD says kens5.com",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaUdMN3JVMldHeTNzaU1UdDBKRDBFY2padi1heEFkRmNzelEwUFUzTnprNUJPWTNmVHB0Wm4tcWRwR2RldG45TVhRM2ZMTkxFdGpwVmtwekU3Q2pxd0pkNHliWllFZ2ZTaF9mSVZwR3A5UXppRWFTTGM3VW1HRmJxZ0IyZWUybUFrbjIxVDZLeEFvZmY2ZzY4eFRDUXRUT2lkWlpLdmNtWmI4ejRUMjhpVWw2c1U1OXBnM0U0M3FVVnZMUGpoSFhNSE1aMHRUM0lORDBNSW53?oc=5",
-  "source": "kens5.com",
-  "region": "USA",
-  "published": "2026-12-06T12:40:08+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-06T13:05:56.045675+00:00",
-  "lang": "en"
- },
- {
-  "id": "33c4de52d0a300f7",
-  "title": "Motorist crashes into tree and becomes trapped in Haps",
-  "summary": "Motorist crashes into tree and becomes trapped in Haps 112Meldkamer.nl",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdTU2TVF6NFBKQmx4ZnE3QlNBMVZWNTVPNFgtWl84SG1qV3hScWVsU2U5N1JZSlNDU2tHY1RZeS13TUkyaVEybC1sZ0VLS3RvNUw0RWxJdThPN050clJBUU9RTUFaODR3cFFadVI4SGlHZ2RSSFNDYzdReGJvcTBnLVZTbi1jMlRFU1Z4VERCTGJaNjQ?oc=5",
-  "source": "112Meldkamer.nl",
-  "region": "Netherlands",
-  "published": "2026-12-06T12:26:04+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-06T22:55:12.749167+00:00",
-  "lang": "nl",
-  "original_title": "Automobiliste botst tegen boom en raakt bekneld in Haps",
-  "original_summary": "Automobiliste botst tegen boom en raakt bekneld in Haps 112Meldkamer.nl",
-  "translated_from": "Dutch"
  }
 ]
