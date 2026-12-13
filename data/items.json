@@ -54,6 +54,26 @@
   "lang": "en"
  },
  {
+  "id": "51fce602f6e5355c",
+  "title": "Serious accident on the A40: Car crashes into company building",
+  "summary": "Serious accident on the A40 in Bochum-Wattenscheid: A car crashes into a company building. The fire department frees the seriously injured driver.",
+  "url": "https://lokalklick.eu/2026/12/13/bochum-schwerer-unfall-auf-der-a40-fahrer-eingeklemmt/",
+  "source": "LokalKlick.eu",
+  "region": "Germany",
+  "published": "2026-12-13T12:51:00+00:00",
+  "image": "https://lokalklick.eu/wp-content/uploads/2026/12/5.jpg",
+  "score": 8,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-13T21:07:01.970197+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf der A40: Pkw prallt gegen Betriebsgebäude",
+  "original_summary": "Schwerer Unfall auf der A40 in Bochum-Wattenscheid: Ein Pkw prallt gegen ein BetriebsgebÃ¤ude. Die Feuerwehr befreit den schwer verletzten Fahrer.",
+  "translated_from": "German"
+ },
+ {
   "id": "88dce8a128079406",
   "title": "Video: Car ends up on its side, woman is trapped",
   "summary": "Video: Car ends up on its side, woman is trapped 112 Netherlands",
@@ -1520,6 +1540,25 @@
   "translated_from": "German"
  },
  {
+  "id": "13698c455a107328",
+  "title": "Car drives into construction vehicle: construction worker trapped and critically injured",
+  "summary": "Car drives into construction vehicle: construction worker trapped and critically injured SWR",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2FoemMzMjBaczFTd1hRRm93cGV3TTd5c25fOXFSZGxvR1BteFQ4NWVuYnZwYjZLR1ctNkF3OFJnSGZoc3JDZGs4RWhUZkJuV19VY1NZMzJlU2FDR29wWXo1MDZqVUdZTDNRMlYzNDVOUS1fOHZ4OVlmbGp3Y0NUdFllRk56N2gtcFF1TmNzSTdhOW5RWWxLRGpWX1hqam9zWjRJ?oc=5",
+  "source": "SWR",
+  "region": "Germany",
+  "published": "2026-12-11T05:00:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-13T21:07:01.360864+00:00",
+  "lang": "de",
+  "original_title": "Auto fährt in Baustellenfahrzeug: Bauarbeiter eingeklemmt und lebensgefährlich verletzt",
+  "original_summary": "Auto fährt in Baustellenfahrzeug: Bauarbeiter eingeklemmt und lebensgefährlich verletzt SWR",
+  "translated_from": "German"
+ },
+ {
   "id": "6299e7944d8387f8",
   "title": "Another serious accident in the region: Fire brigade frees driver from van",
   "summary": "Another serious accident occurred in the Zollernalb district on Wednesday: a van crashed on the district road between Schörzingen and Weilen u.d.R. against a tree.",
@@ -1804,6 +1843,26 @@
   "original_title": "Schianto in A11, auto incastrata sotto un tir",
   "original_summary": "PRATO: L'automobilista, soccorso da vigili del fuoco e 118, è stato portato in ospedale in codice rosso. Traffico bloccato e lunghe code",
   "translated_from": "Italian"
+ },
+ {
+  "id": "d933323263dbee9c",
+  "title": "Car crashes into tree on Johan van Zwedenlaan in Groningen, motorist trapped",
+  "summary": "A motorist became stuck in his car on Thursday afternoon after it collided with a tree on Johan van Zwedenlaan in Groningen.",
+  "url": "https://www.ad.nl/112-nieuws-groningen/auto-botst-tegen-boom-op-de-johan-van-zwedenlaan-in-groningen-automobilist-bekneld~af8aedd4/",
+  "source": "AD.nl",
+  "region": "Netherlands",
+  "published": "2026-12-10T14:39:12+00:00",
+  "image": "https://images.ad.nl/ZGJhODJlZTkxNjVjYThhMDg5YTgvZGlvLzI4MTIwMzYxNy9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-bestuurder-kon-uit-de-auto-worden-bevrijd",
+  "score": 11,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-13T21:07:07.288110+00:00",
+  "lang": "nl",
+  "original_title": "Auto botst tegen boom op de Johan van Zwedenlaan in Groningen, automobilist bekneld",
+  "original_summary": "Een automobilist is donderdagmiddag klem komen te zitten in zijn auto nadat die tegen een boom was gebotst op de Johan van Zwedenlaan in Groningen.",
+  "translated_from": "Dutch"
  },
  {
   "id": "969d1a3a2b7d2a76",
@@ -3672,56 +3731,5 @@
   "original_title": "Majano, scontro nella notte tra due auto: un ferito incastrato nell'abitacolo",
   "original_summary": "Necessario l'intervento dei Vigili del Fuoco di San Daniele e Spilimbergo per estrarre una persona dalle lamiere ...",
   "translated_from": "Italian"
- },
- {
-  "id": "929c5b93ebac2c7f",
-  "title": "Crews free trapped person after crash on Great Seneca Highway in Gaithersburg",
-  "summary": "Crews free trapped person after crash on Great Seneca Highway in Gaithersburg WJLA",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQejR2Ym5hZ1Bqdm9XSlkzSVpZRW4xQnN3dFhsZkphZTBSRkc1Wk1ULVgxTlZXUFZpQnJmdWRGNDBZZExiUGlSUlZQcEVVdHdPa1NHdV9zLXloeXJCemF6OGZVZ3c0NXhyWlFJRnJ3UWRnb3M2UWhJT0FxcW8zcTFYNkRDaGlseHdFWmZPU2laU25lSjFhRm1NeGVia3FBcm9ibzVZUzFTVGRrS2dNOG5panhtd0FONmVWb0ItXzJYNER2RHdYZjlIMXdoXzZQdXFNemtLU3J5TlJWSmIwVUMwczRYTGdPV0pTNHNmOFppb1ZhTDlla2QxRGlsc3MzUQ?oc=5",
-  "source": "WJLA",
-  "region": "Australia",
-  "published": "2026-12-07T01:22:43+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-07T03:07:28.784258+00:00",
-  "lang": "en"
- },
- {
-  "id": "4285ad7486201016",
-  "title": "Car Left Barely Recognizable After Gaithersburg Crash Leaves Three Hurt, One Trapped (PHOTOS)",
-  "summary": "Car Left Barely Recognizable After Gaithersburg Crash Leaves Three Hurt, One Trapped (PHOTOS) NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVElNRDdMNHZHZXRVdFVOM2hTVXR0Z2k4OXdub3JodXJrZnVJaEZBbXFFdVRxZ3dYVkhtZ3dYLWRCOHJoS2xfdS1YSnJSNjV1SDEtQjVwS3RYWjRNbzJJRXhMUVNsN0YyUDhPd1BSQkd1SUpNRktXUlZ4UGpxUXJaeEJiaXRKWnVYVVBULW5IbEhxMGZtMWdsOEM2d0Q4VHF6ZTAwSXcwWlRJZXQ4N0sxTFpidUZPUHpWeElBbmFwSExpQWdHUWM3U1JvS0lyNVdCOU0tYWhFVmlnTTBMak9jZU5pTQ?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "USA",
-  "published": "2026-12-07T00:44:58+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-13T18:10:19.344125+00:00",
-  "lang": "en"
- },
- {
-  "id": "65efc2a7393734fb",
-  "title": "Major accident on Route 138 in Baie-Saint-Paul: use of extrication pliers.",
-  "summary": "Major accident on Route 138 in Baie-Saint-Paul: use of extrication pliers. Media Photos Charlevoix",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUFSOFUtbE42YVlEYkhHOG9mWmtzSTdwNE5uZU1kZ01OZUpPRW1XdW0waFpNbjdYckpYeGVBWTBWRzFsM3N2R2FjZ3RhVm5pWUI4TWJNUDdGV2YzTGk2STI3d2tZNkhZYTVEZ21NdjVCUzY5UG9pck5VdVVCUWQ2ZWM1Wll0R1lERnQ2cEJYdkE5SWpmcWo1YXgyRGc5dGxnM1oyTHpMVmc3Uk1Z?oc=5",
-  "source": "Média Photos Charlevoix",
-  "region": "France",
-  "published": "2026-12-06T23:53:56+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "désincarcér"
-  ],
-  "first_seen": "2026-12-07T01:23:03.759626+00:00",
-  "lang": "fr",
-  "original_title": "Gros accident sur la route 138 à Baie-Saint-Paul : recours aux pinces de désincarcération.",
-  "original_summary": "Gros accident sur la route 138 à Baie-Saint-Paul : recours aux pinces de désincarcération. Média Photos Charlevoix",
-  "translated_from": "French"
  }
 ]
