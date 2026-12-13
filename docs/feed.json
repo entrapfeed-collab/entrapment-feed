@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "b2d7ec9e78e2f3aa",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUktSX0VlSXZoaU94SzZsbURFM3pRQ1JxVXdUSC1od3N3VmtBYnVoT1piN19OR2UyOUhsX0ttOEViVEg3MlNYUjR3cm1ITW1sSjdzWHZEWTA4VWllTDRIaDZVbUYtdkdyOWdPREUxS2Jwd18yUjItMWx1YzBEWTVGYlJuYzk3NXFGVFI0VWlyUExXbVFnV2xuN2F4cHF2RUtFQ2hRZFVNU19IZ9IBvgFBVV95cUxQQVljQ2ZVTFR5UFB0MHBjWnR2b0s1cXd6MndPRjB4bko5X1hJRmFGY192bzFWdlFIWEVPYlVqLXRub2EySV8zWURhbklZOUMzUFNiNDZFZGNGZ2piTnF6c0pTNzNFekx5WGtBRV9acG1hZTY2M0dfV3ZpV3VVUXlSVk1NTU9UOGZ5aW9VcDNZcFpJWnF3WTE1WFhJM2JpcU1FNTFwT09iQmlVS1VUVm5Xa19MX1JMcGNzN1RibkR3?oc=5",
+   "title": "Firefighters extricate occupants after head-on crash in Canton, officials say",
+   "content_text": "Firefighters extricate occupants after head-on crash in Canton, officials say WFSB",
+   "image": null,
+   "date_published": "2026-12-13T15:45:00+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "firefighters"
+   ],
+   "_source": "WFSB"
+  },
+  {
    "id": "a75918e312099f4a",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzR0VHBIQWNZa0RzYmFDMFlnWUNxajdHNkhIRWIwdlJ3NW14QmpwdFhSdGFxYTAyRWZlVW9PaUE3QnJnZDNtRk55UnJRNXBoMHFVQXpHd3FjdUxrU0J2b0R6UXp6czZRZHNhNjJpU3JfMnRJMEcyZ05HdG4xY0Q1NUxxSVpwYTZsbE85Y0RUSG1rNEFfQWxv?oc=5",
    "title": "News, North Rhine-Westphalia, Regional: Fire brigade frees trapped driver after accident on A40 - tixio",
@@ -46,6 +60,20 @@
     "bekneld"
    ],
    "_source": "112 Nederland"
+  },
+  {
+   "id": "b2f76c6218956e69",
+   "url": "https://noordernieuws.nl/2026/12/video/auto-belandt-op-zijn-kant-vrouw-zit-bekneld/",
+   "title": "Car ends up on its side, woman is trapped",
+   "content_text": "DRACHTEN - A traffic accident occurred on the Ureterpvallaat near Drachten on Sunday morning in which a car ended up on its side. A woman will…",
+   "image": "https://noordernieuws.nl/wp-content/uploads/2026/12/NOORDERNIEUWS_20261213_Auto_op_zijn_kant_bij_ongeval_op_N31_bij_Drachten_1.jpg?ver=1797160641",
+   "date_published": "2026-12-13T11:27:02+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "NoorderNieuws"
   },
   {
    "id": "ab49372897ba2223",
@@ -1052,6 +1080,20 @@
     "Germany",
     "eingeklemmt",
     "feuerwehr"
+   ],
+   "_source": "SWR"
+  },
+  {
+   "id": "2fee4dd4a920c7c7",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjc2MGJkdnZ4cnRkZlVhYXVOb3NlVGhna3JVTWRCYXJ3eTNLN0psdm15T2VKUkszcDBDNk5OV2IzaHJ5Nm9yVnZUd2NfMkZrR2xhQmZMTnlfOUJtbkxiLUp0c3hDYl9LelJ6ZGJpMmU2NVhXcnNWSEVHOUE2aXZCLUxaR29yNWw3WVlmNDFSOHNFaEhfcXlDMVJuajJOanBm?oc=5",
+   "title": "Accident on A5 Malsch: person was trapped and had to be freed",
+   "content_text": "Accident on A5 Malsch: person was trapped and had to be freed SWR",
+   "image": null,
+   "date_published": "2026-12-11T05:00:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt"
    ],
    "_source": "SWR"
   },
@@ -2468,6 +2510,20 @@
    "_source": "WRTV"
   },
   {
+   "id": "21afe0a39873e1a8",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPUzA3OTV0TkxkMWtxaXRGb2c4bFRKV2RNTzc3ZnlvV1k3TW9pTThoX1RjSU4wNlNDR3JIb3JOMzBYQnZUamRzWWtBdnhhR2JXLWV0RzJ3RHFtTmdjaTQ0blhjMl9tUGFEdlg4Tmc5QzFyZ1cya2ctOGRRVDhPWnhXZDg3WFhVZGFXVU1yR3B5VV9pVl9saWlmTVl0RkxfU2tWRVlMZEVudHRoZmxRTnFNaFdMcnJqa3hCR1VuTENQcTRPRXhyUkdLNUdSRk1IbV93RUpoT3JKVTZHZzBJaFRuS29nT25xaXlnY3BuREE3Z2IyY05idDE2SzlCNmhlaEJCdTd1Vnozb0NsOFFUUG9iT1dQUUdWbGdLSmpqbFl2c1dmVUwzbGFNZzZrS1pqTkd1blE?oc=5",
+   "title": "Fire crews free bicyclist pinned under truck after Northwest Side crash",
+   "content_text": "Fire crews free bicyclist pinned under truck after Northwest Side crash WOAI",
+   "image": null,
+   "date_published": "2026-12-07T11:48:27+00:00",
+   "tags": [
+    "USA",
+    "fire crews",
+    "pinned"
+   ],
+   "_source": "WOAI"
+  },
+  {
    "id": "01254f41b4c6aa24",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX3phMy1uT1d1MjdGM2drWENIUXY2czY5eHBJT1dzcV9uWU4yTFdBSFU4MlRQaE5pXzYyY2Y1WDdwQTZPRG0teDNvenNlRVBUZGFmWnJ4Z0JVV2tGNl9lcUxhekRtdE5ZbVBLT2h3U3habG5MY2lhS3lSSHp2c2ZYTExQTkEyUUNxWkItN09Od21rZUV4bkpvRzJLTGMwTkJaV3lLdE5MY1JpNjdkczhKdHpTUVrSAboBQVVfeXFMT2ZwU3BZSWlIcU9naTc3N0Nld2xEYlR3bzBCekhWb2VwQXo2Vk1IQ3dyblpmVWlvNm1jZkdLLWR2RS1vN0FmVVMwM1I5UF84a25BSk5mc2laNXYyeV9rWTRiaXl3ZkdlaGVaVkpxREdGQ0FZREk0VWJTZlViaEpYeERQenpOWXBBOEJXc1JKTHJFbWl2QUpXUjM4bkw5V2pjcDRfZ3N0QXpfN1czRjVNRW4tWTJ6cUt2NG5B?oc=5",
    "title": "Two occupants freed from vehicle in New Salem rollover crash",
@@ -2561,6 +2617,20 @@
     "vigili del fuoco"
    ],
    "_source": "Il Resto del Carlino"
+  },
+  {
+   "id": "13ec171b804af246",
+   "url": "https://www.lutontoday.co.uk/news/emergency-incident/one-person-cut-from-car-following-two-vehicle-crash-near-luton-9489856",
+   "title": "One person cut from car following two-vehicle crash near Luton",
+   "content_text": "The collision happened yesterday (Sunday) at 2.12pm in Luton Road. Firefighters from Dunstable used hydraulic cutting tools, small tools and a scoop stretcher to remove the casualty – another casualty ...",
+   "image": "https://www.lutontoday.co.uk/webimg/b25lY21zOjM0NWYzNjBhLWMzODEtNDIwOC04OWFhLWNjMDI1ODI2MDhiODplYWQwZDgzZS04ZDQ3LTQzNzEtYTNkOC02NzFhMTFiZTg2ODE=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
+   "date_published": "2026-12-07T06:12:00+00:00",
+   "tags": [
+    "UK",
+    "cut from",
+    "firefighters"
+   ],
+   "_source": "Luton Today"
   },
   {
    "id": "dcec9447d3b25dfe",
@@ -2668,78 +2738,6 @@
     "désincarcér"
    ],
    "_source": "Média Photos Charlevoix"
-  },
-  {
-   "id": "c3263342a30819cf",
-   "url": "https://www.haz.de/lokales/umland/laatzen/unfall-auf-b443-strasse-zwischen-pattensen-und-sehnde-voll-gesperrt-6FU5MZ2LJJAQJOK2RQGDU5DYMU.html",
-   "title": "﻿Serious accident on the B443: Fire brigade frees trapped driver",
-   "content_text": "Nothing works on the B443 between Pattensen and Sehnde on Monday morning: The road is closed in both directions between Koldingen and the junction to Gleidingen. The police are on site and...",
-   "image": null,
-   "date_published": "2026-12-06T23:51:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "HAZ – Hannoversche Allgemeine"
-  },
-  {
-   "id": "d256d6e25693dd71",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORzRsNTdlVTdJLVRSUnVkQXdRSjZLNEw1cnN6WnZ2akZReEJXSjZEbDhfWEg2dG9SdGVqOG40M1VnbDZuT2ozN3poem44TEx4eXJZQ0k0N1BndFdEMG9OSjNEd0c3MXhFMjlGR1VWNXVjUU83UC1qcDJ3Qk5Kak9qY09FQVhERm85bzZTaG9rdVBGVGF4T2d2b2xRcW1Pc25FanZ6TE5XR1c3OFlVR3FQdi1ncnB1LU1NMDFUdG4yYUVWaHRfYWNiclJub24?oc=5",
-   "title": "Firefighters free person trapped under bus in Wellington's Karori, using airbags",
-   "content_text": "Firefighters free person trapped under bus in Wellington's Karori, using airbags RNZ",
-   "image": null,
-   "date_published": "2026-12-06T23:47:13+00:00",
-   "tags": [
-    "New Zealand",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "RNZ"
-  },
-  {
-   "id": "4285ad7486201016",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXVSYXJiZEt5ME1vdFdIQTcwTERpNGp3VmJhSXN0N0dFT1dwQmFxeElrYjZWcTNJVm1ibFlhYkxPcndzZE5oXzByemg4RzQzZ0N6MFA2YVRQbm05RFEwQTRvSFZpZDZzYUdtM2p4TWY4ZDQ3YjRBSHlLeEh4R1JCS09kRDllODRmcFliOGdRY0NTa1h6WHc?oc=5",
-   "title": "Car Left Barely Recognizable After Gaithersburg Crash Leaves Three Hurt, One Trapped (PHOTOS)",
-   "content_text": "Car Left Barely Recognizable After Gaithersburg Crash Leaves Three Hurt, One Trapped (PHOTOS) DailyVoice.com",
-   "image": null,
-   "date_published": "2026-12-06T23:25:00+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "DailyVoice.com"
-  },
-  {
-   "id": "132a10f2083e58ef",
-   "url": "https://polizei.news/2026/12/07/schwerer-unfall-am-fruehen-morgen-feuerwehr-befreit-eingeklemmten-fahrer-aus-vw-golf/",
-   "title": "Serious accident early in the morning: Fire brigade frees trapped driver from VW Golf",
-   "content_text": "(Pattensen-Koldingen, Lower Saxony). After the collision between two cars, the local fire departments in Koldingen, Reden and Pattensen were alerted on December 7th, 2026 at around 5:30 a.m. The report that a car was on the spot...",
-   "image": null,
-   "date_published": "2026-12-06T23:12:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "polizei"
-  },
-  {
-   "id": "3fe575ebdddd41c4",
-   "url": "https://nl.headtopics.com/news/man-raakt-bekneld-op-achterbank-in-spijkenisse-90506134",
-   "title": "Man trapped in the backseat of a car in Spijkenisse, freed by fire brigade",
-   "content_text": "A man became trapped in the back seat of a car on Sperwerhoek in Spijkenisse on Sunday evening. The police tried to free him in vain, after which the fire brigade removed him from the car.",
-   "image": "https://i.headtopics.com/images/2026/12/6/rtvrijnmond/man-raakt-bekneld-op-achterbank-in-spijkenisse-man-raakt-bekneld-op-achterbank-in-spijkenisse-F176902A5B7AA00BBDBB96D4257111F1-16x9.webp",
-   "date_published": "2026-12-06T20:07:00+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld",
-    "brandweer"
-   ],
-   "_source": "Head Topics"
   }
  ]
 }
