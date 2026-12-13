@@ -8,7 +8,7 @@
   "region": "USA",
   "published": "2026-12-13T01:31:22+00:00",
   "image": "",
-  "score": 8,
+  "score": 12,
   "tags": [
    "firefighters",
    "trapped"
@@ -3591,6 +3591,26 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "751aab1073ea9f99",
+  "title": "Accident on the B502: Man trapped in wreckage, fire department rescues him",
+  "summary": "Accident on the B502: Man trapped in wreckage, fire department saves him Kieler Nachrichten",
+  "url": "https://www.kn-online.de/lokales/ploen/unfall-auf-der-b502-mann-in-wrack-eingeklemmt-feuerwehr-rettet-ihn-XOZ3Y6FF7NEHHG3ASQPMIFKUQQ.html",
+  "source": "Kieler Nachrichten",
+  "region": "Germany",
+  "published": "2026-12-06T11:30:09+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-13T03:52:10.013783+00:00",
+  "lang": "de",
+  "original_title": "Unfall auf der B502: Mann in Wrack eingeklemmt, Feuerwehr rettet ihn",
+  "original_summary": "Unfall auf der B502: Mann in Wrack eingeklemmt, Feuerwehr rettet ihn Kieler Nachrichten",
+  "translated_from": "German"
+ },
+ {
   "id": "042d9c067af91d64",
   "title": "Serious accident on the A25 in Hamburg causes life-threatening injuries",
   "summary": "A car crashes into a guardrail on the A25 in Hamburg. The fire department frees the driver who was critically injured. The highway is closed.",
@@ -3681,25 +3701,5 @@
   ],
   "first_seen": "2026-12-06T16:56:12.287677+00:00",
   "lang": "en"
- },
- {
-  "id": "645df96361bac6eb",
-  "title": "Extrication, chimney fires, building fires... Firefighters from the emergency zone in the province of Luxembourg had several interventions",
-  "summary": "Extrication, chimney fires, building fires... Firefighters from the emergency zone in the province of Luxembourg had several interventions Sudinfo",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNmlQSGZpY0JseDR5Y0ZQb1JVVHpiZkx1QTlPZ1J5bWFTQWEzcVJYY0lqbGlmdHRYdklQWlZkcTlkTjFaUmMtVkpIYy1RU21Xa0FMbk5lNmhiT0x1QlRJVzRFVTUxNWJRMGFfUi16Y2dFMlo5ckEwMXFFeGRyUGxiUHBBenRPMDgwNEFBVEg5c0o0THZ2VFQtSS1aMTJSNlpTM1BqaTItMTNiQnp3RFQ1bl93dkZyeDNxZ2p2U19tSS1CMFJhSkw0?oc=5",
-  "source": "Sudinfo",
-  "region": "Belgium",
-  "published": "2026-12-06T08:07:25+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "désincarcér",
-   "pompiers"
-  ],
-  "first_seen": "2026-12-13T01:52:08.595506+00:00",
-  "lang": "fr",
-  "original_title": "Désincarcération, feux de cheminée, feu de bâtiment... Les pompiers de la zone de secours de la province de Luxembourg ont eu plusieurs interventions",
-  "original_summary": "Désincarcération, feux de cheminée, feu de bâtiment... Les pompiers de la zone de secours de la province de Luxembourg ont eu plusieurs interventions Sudinfo",
-  "translated_from": "French"
  }
 ]
