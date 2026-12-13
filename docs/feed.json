@@ -20,6 +20,19 @@
    "_source": "WFSB"
   },
   {
+   "id": "11fbc69d4ef1b6ae",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdklUV29DdlZvXzl3dVJlNkpZd1ZSaWJ0VHFmVTdpZFpBSUZzTlRnMTc1SzZZRmJFeG5SdHg1NmpZWjZfWGstelEzazJISXZPR0hrcmdfS3B4Q2NULVJyVy01VXhEVjJhcXotWXRYTjd1U0JFUWhhY3d1dmFJa2d6U1QxMnY4aDhuYm5Ud3ZjMTFleER3VlRuQTA3QVFxeWo1OElzaw?oc=5",
+   "title": "Car crashes into company building - driver is seriously injured and trapped",
+   "content_text": "Car crashes into company building – driver is seriously injured and trapped polizei.news",
+   "image": null,
+   "date_published": "2026-12-13T15:16:35+00:00",
+   "tags": [
+    "Switzerland",
+    "eingeklemmt"
+   ],
+   "_source": "polizei.news"
+  },
+  {
    "id": "a75918e312099f4a",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzR0VHBIQWNZa0RzYmFDMFlnWUNxajdHNkhIRWIwdlJ3NW14QmpwdFhSdGFxYTAyRWZlVW9PaUE3QnJnZDNtRk55UnJRNXBoMHFVQXpHd3FjdUxrU0J2b0R6UXp6czZRZHNhNjJpU3JfMnRJMEcyZ05HdG4xY0Q1NUxxSVpwYTZsbE85Y0RUSG1rNEFfQWxv?oc=5",
    "title": "News, North Rhine-Westphalia, Regional: Fire brigade frees trapped driver after accident on A40 - tixio",
@@ -2727,20 +2740,6 @@
     "incastrat"
    ],
    "_source": "Corriere Adriatico on MSN"
-  },
-  {
-   "id": "607bb030fd3cc684",
-   "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/majano-scontro-nella-notte-tra-due-auto-un-ferito-incastrato-nellabitacolo-929cac28-9be3-46bf-9e2a-e7094423d5ac.html",
-   "title": "Majano, collision between two cars in the night: one injured person stuck in the passenger compartment",
-   "content_text": "The intervention of the San Daniele and Spilimbergo Fire Brigade was necessary to extract a person from the sheets of metal...",
-   "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/07/1796641485006_incid.PNG",
-   "date_published": "2026-12-07T03:06:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "RaiNews"
   }
  ]
 }
