@@ -6,6 +6,32 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "1084aaa18a7213f3",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYUtWSzVHRGlTY0E0NDRyaDViZ3ZjNjRselFHR1NTbHZDbHU2cHZSTmZ4UW45QTNvTThMTTJKc05QbG90cjNkSEUwZ1FlUjVJMkxzUlM2NEUwRkZhOGIzUjRYQmVsUGhFWF9haFlpTEVtWEc5ejhOREhyMzVaN2xBRFNmZWVNVDBWVEhUcE9Zak95dUdJc2hiNG5lMVowY1RXaGxZejVrZ0huRWhRVjRpRThoRGRCSU11emV2alBkQUJRdUtmRzJF?oc=5",
+   "title": "Victim rescued after being trapped in vehicle after crash on rural Mississippi highway",
+   "content_text": "Victim rescued after being trapped in vehicle after crash on rural Mississippi highway Magnolia State Live",
+   "image": null,
+   "date_published": "2026-12-14T12:10:14+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Magnolia State Live"
+  },
+  {
+   "id": "51228e3cf62a3dac",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcjR5RFBpNERoQWlOZmphbHBUajdPM1BwWXVDUXZuWW9XUTRvNlpSdHF1SWNSU1ZNN1g5UFJVRnB2VHJPNFAtbG56QTdXM25qNlptR3NTcHNicnA2S1FZUlFydU5qQlV2WmRzdXRvUGdXanZoTXdSUnctc1pURS1USU9nTDB2V21jV0NfZ0JpUC1YSHhtcW9sZnNVU1ROeGZuMjl5M0d3Q1VLYkl0SHJuLWxGcndpdkV4TnJ5LTU0cTBRWXNW?oc=5",
+   "title": "Driver is trapped in the wreckage in an accident involving three cars on the ERS-452, in Vale Real",
+   "content_text": "Driver is trapped in the wreckage in an accident involving three cars on the ERS-452, in Vale Real Fato Novo",
+   "image": null,
+   "date_published": "2026-12-14T11:49:42+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Fato Novo"
+  },
+  {
    "id": "cc2caf616b88b3a4",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRzE1X0EzUkFuMC1TUEFLU1hvQnBlWllsXzl2cW1URHNoVV9oT0FPZWhlOEwyNExvMEJhOUhael9aTHUtTVlOX25uREpBV3phNEMyLXlfTmxMc0R6LTBWUzNyaUNjVDZwVU1YamdYaElHLW5qbkh0Tlp3Z2hnWndPZEotVmxYT01MRDI1Zmk4UDl1UHZGZGtCX19RQ2V3UUVjZGNmT0RPSUJuYU5YWmVSLTBfYjVrZ3Z4WlJPRFJmLUFYNUhVM3V5WGhncmljdFNiYXJtNW1XSEtyQQ?oc=5",
    "title": "Man arrested for drug driving after three vehicle crash near A27 sees woman freed from vehicle",
@@ -30,6 +56,21 @@
     "eingeklemmt"
    ],
    "_source": "Petershäger Anzeiger"
+  },
+  {
+   "id": "5c475ea4e0cfdf1e",
+   "url": "https://www.fireworld.at/2026/12/14/usa-lkw-kracht-auf-autobahn-in-feuerwehrfahrzeug-%E2%86%92-eingeklemmten-lkw-lenker-nach-bergung-des-rettungsgeraetes-befreit/",
+   "title": "USA: Truck crashes into fire engine on highway → trapped truck driver freed after rescue device is recovered",
+   "content_text": "SEYMOUR (USA): A fire engine used to secure an accident scene was found late on Friday evening, December 11, 2026, on Interstate 65 in ...",
+   "image": "https://www.fireworld.at/wp-content/uploads/2026/12/Redding_Einsatzunfall1.jpg",
+   "date_published": "2026-12-14T00:04:00+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Fireworld.at"
   },
   {
    "id": "b2d7ec9e78e2f3aa",
@@ -2696,46 +2737,6 @@
     "désincarcér"
    ],
    "_source": "Le Journal de Saône-et-Loire"
-  },
-  {
-   "id": "08680c36e677b7bb",
-   "url": "https://www.msn.com/en-us/news/other/1-trapped-3-injured-in-gaithersburg-car-crash/ar-AA2j367c",
-   "title": "1 trapped, 3 injured in Gaithersburg car crash",
-   "content_text": "EMS transported three patients to local hospitals, one with serious injuries, the other two with non-life-threatening injuries.",
-   "image": null,
-   "date_published": "2026-12-07T10:32:06+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "WUSA-TV Washington, D.C. on MSN"
-  },
-  {
-   "id": "ff07bdfbcd0bf640",
-   "url": "https://www.wsmv.com/2026/12/07/driver-pulled-safety-through-sunroof-following-rollover-crash-tennessee/",
-   "title": "Driver pulled to safety through sunroof following rollover crash in Tennessee",
-   "content_text": "SPRING HILL, Tenn. (WSMV) - A driver had to be extricated from a vehicle after ending up on its side during a crash in Williamson County on Sunday. According to a report from Williamson County Fire & ...",
-   "image": "https://gray-wsmv-prod.gtv-cdn.com/resizer/v2/YMOXPONUGJHJBIDPYLCQPL6ZNE.jpg?auth=1bdab0ee442e193a1f263ff4d25c87b894790f5ae93d28a4f68cdc232d243f60&width=1200&height=600&smart=true",
-   "date_published": "2026-12-07T10:17:00+00:00",
-   "tags": [
-    "Canada",
-    "extricate",
-    "extricated"
-   ],
-   "_source": "https://www.wsmv.com"
-  },
-  {
-   "id": "e8f2c99cbf34f72a",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa3dCeS1GaHVLQUUyang4cjFZN21lbjNta3hsdmhNbFlMel9pQjI2dUR2R0JDa3NMaXlQYnlkUEwzYXpiWWZ6WDNwbW9GOTEyQkRYY1l4MzZTMnJ6NjQ4TGZhSlB1bVkzODVTdDRtYm15UVFPemw5bmllY21BcnJkQnJvUzNCSnBONTlLZGNwSG0tMnBWUEFXVEJxb2plWjNldTVhcw?oc=5",
-   "title": "COLLISION BETWEEN TWO TRUCKS - Collision between trucks on BR-364 takes the life of a driver who was trapped in the wreckage",
-   "content_text": "COLLISION BETWEEN TWO TRUCKS - Collision between trucks on BR-364 takes the life of a driver who was trapped in the wreckage Diário da Serra",
-   "image": null,
-   "date_published": "2026-12-07T09:00:00+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "Diário da Serra"
   }
  ]
 }
