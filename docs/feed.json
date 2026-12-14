@@ -131,6 +131,19 @@
    "_source": "Westfalen-Blatt"
   },
   {
+   "id": "cc3369b3edabd58f",
+   "url": "https://www.masslive.com/centralmass/2026/12/driver-dies-after-crash-in-roylston-leaves-him-trapped-under-car.html",
+   "title": "Driver dies after crash in Roylston leaves him trapped under car",
+   "content_text": "A man died Saturday after his car crashed into an embankment in Royalston early that morning, according to police.",
+   "image": null,
+   "date_published": "2026-12-13T09:39:00+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "MassLive"
+  },
+  {
    "id": "cd77c5c53a51aa9f",
    "url": "https://www.laopinioncoruna.es/gran-coruna/2026/12/13/bomberos-excarcelan-persona-atrapada-interior-137436952.html",
    "title": "Firefighters free a person trapped inside an overturned car in Carral",
@@ -2687,6 +2700,21 @@
    "_source": "Il Resto del Carlino"
   },
   {
+   "id": "c3263342a30819cf",
+   "url": "https://www.haz.de/lokales/umland/laatzen/unfall-auf-b443-strasse-zwischen-pattensen-und-sehnde-voll-gesperrt-6FU5MZ2LJJAQJOK2RQGDU5DYMU.html",
+   "title": "Serious accident on the B443: Fire brigade frees trapped driver",
+   "content_text": "Serious accident on the B443: Fire brigade frees trapped driver HAZ",
+   "image": null,
+   "date_published": "2026-12-07T06:42:36+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "HAZ"
+  },
+  {
    "id": "13ec171b804af246",
    "url": "https://www.lutontoday.co.uk/news/emergency-incident/one-person-cut-from-car-following-two-vehicle-crash-near-luton-9489856",
    "title": "One person cut from car following two-vehicle crash near Luton",
@@ -2713,33 +2741,6 @@
     "feuerwehr"
    ],
    "_source": "Hamburger Morgenpost"
-  },
-  {
-   "id": "193705a46e7d649b",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW5wVWVLY3VfTkZnNFdOcHRfaVAyRjJudG1JXzMtVHFLd25pQjZnMDFHaTBsSU12MlFWbmFhLVBsM28xM0t2aFh2VnlDRjg5M0tZUzc3djlISzd1VEo3TUdnOXhuTlJzU3JRc0U4MllIZEFveHM0NmM1d1JTVXhlaWx4Q0tCbmRKSXVZdjBtRlNpNFAzeVJOQWJJMDlONmFIdUhQNDAxWQ?oc=5",
-   "title": "Bicyclist Pinned Under Truck After Northwest Side Crash, Pulled Out by SAFD",
-   "content_text": "Bicyclist Pinned Under Truck After Northwest Side Crash, Pulled Out by SAFD Hoodline",
-   "image": null,
-   "date_published": "2026-12-07T05:20:10+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "5e0a503f66a68c83",
-   "url": "https://www.msn.com/it-it/notizie/other/staffolo-tamponamento-tra-camion-conducente-incastrato-nellabitacolo-ed-estratto-dai-vigili-eliambulanza-in-azione/ar-AA2j1LYv",
-   "title": "Staffolo, collision between trucks: driver stuck in the passenger compartment and removed by the police. Air ambulance in action",
-   "content_text": "STAFFOLO - Bad accident in Staffolo, the Coste area: where, for reasons still under investigation by the police, a rear-end collision occurred ...",
-   "image": null,
-   "date_published": "2026-12-07T03:28:39+00:00",
-   "tags": [
-    "Italy",
-    "estratt",
-    "incastrat"
-   ],
-   "_source": "Corriere Adriatico on MSN"
   }
  ]
 }

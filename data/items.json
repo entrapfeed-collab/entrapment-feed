@@ -173,6 +173,22 @@
   "translated_from": "German"
  },
  {
+  "id": "cc3369b3edabd58f",
+  "title": "Driver dies after crash in Roylston leaves him trapped under car",
+  "summary": "A man died Saturday after his car crashed into an embankment in Royalston early that morning, according to police.",
+  "url": "https://www.masslive.com/centralmass/2026/12/driver-dies-after-crash-in-roylston-leaves-him-trapped-under-car.html",
+  "source": "MassLive",
+  "region": "USA",
+  "published": "2026-12-13T09:39:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-14T00:06:56.011193+00:00",
+  "lang": "en"
+ },
+ {
   "id": "cd77c5c53a51aa9f",
   "title": "Firefighters free a person trapped inside an overturned car in Carral",
   "summary": "Firefighters free a person trapped inside an overturned car in Carral La Opinión A Coruña",
@@ -3659,6 +3675,27 @@
   "translated_from": "Italian"
  },
  {
+  "id": "c3263342a30819cf",
+  "title": "Serious accident on the B443: Fire brigade frees trapped driver",
+  "summary": "Serious accident on the B443: Fire brigade frees trapped driver HAZ",
+  "url": "https://www.haz.de/lokales/umland/laatzen/unfall-auf-b443-strasse-zwischen-pattensen-und-sehnde-voll-gesperrt-6FU5MZ2LJJAQJOK2RQGDU5DYMU.html",
+  "source": "HAZ",
+  "region": "Germany",
+  "published": "2026-12-07T06:42:36+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-14T00:07:09.453206+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf der B443: Feuerwehr befreit eingeklemmten Fahrer",
+  "original_summary": "Schwerer Unfall auf der B443: Feuerwehr befreit eingeklemmten Fahrer HAZ",
+  "translated_from": "German"
+ },
+ {
   "id": "13ec171b804af246",
   "title": "One person cut from car following two-vehicle crash near Luton",
   "summary": "The collision happened yesterday (Sunday) at 2.12pm in Luton Road. Firefighters from Dunstable used hydraulic cutting tools, small tools and a scoop stretcher to remove the casualty – another casualty ...",
@@ -3694,41 +3731,5 @@
   "original_title": "Schwerer Unfall auf A25: Fahrer in Lebensgefahr",
   "original_summary": "Ein Fahrer krachte im Hamburger Osten gegen die Leitplanke. Die Feuerwehr muss den eingeklemmten Mann befreien.",
   "translated_from": "German"
- },
- {
-  "id": "193705a46e7d649b",
-  "title": "Bicyclist Pinned Under Truck After Northwest Side Crash, Pulled Out by SAFD",
-  "summary": "Bicyclist Pinned Under Truck After Northwest Side Crash, Pulled Out by SAFD Hoodline",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW5wVWVLY3VfTkZnNFdOcHRfaVAyRjJudG1JXzMtVHFLd25pQjZnMDFHaTBsSU12MlFWbmFhLVBsM28xM0t2aFh2VnlDRjg5M0tZUzc3djlISzd1VEo3TUdnOXhuTlJzU3JRc0U4MllIZEFveHM0NmM1d1JTVXhlaWx4Q0tCbmRKSXVZdjBtRlNpNFAzeVJOQWJJMDlONmFIdUhQNDAxWQ?oc=5",
-  "source": "Hoodline",
-  "region": "USA",
-  "published": "2026-12-07T05:20:10+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-07T06:24:56.600104+00:00",
-  "lang": "en"
- },
- {
-  "id": "5e0a503f66a68c83",
-  "title": "Staffolo, collision between trucks: driver stuck in the passenger compartment and removed by the police. Air ambulance in action",
-  "summary": "STAFFOLO - Bad accident in Staffolo, the Coste area: where, for reasons still under investigation by the police, a rear-end collision occurred ...",
-  "url": "https://www.msn.com/it-it/notizie/other/staffolo-tamponamento-tra-camion-conducente-incastrato-nellabitacolo-ed-estratto-dai-vigili-eliambulanza-in-azione/ar-AA2j1LYv",
-  "source": "Corriere Adriatico on MSN",
-  "region": "Italy",
-  "published": "2026-12-07T03:28:39+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "estratt",
-   "incastrat"
-  ],
-  "first_seen": "2026-12-07T15:16:09.099842+00:00",
-  "lang": "it",
-  "original_title": "Staffolo, tamponamento tra camion: conducente incastrato nell'abitacolo ed estratto dai vigili. Eliambulanza in azione",
-  "original_summary": "STAFFOLO - Brutto incidente a Staffolo, il località Coste: dove, per cause ancora al vaglio dei carabieri, si è verificato un tamponamento ...",
-  "translated_from": "Italian"
  }
 ]
