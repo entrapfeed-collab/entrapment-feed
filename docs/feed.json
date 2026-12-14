@@ -6,6 +6,32 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "987e235b4bab742b",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWEUwTU84X2NjSVR4SmtMUzh1c0RPeVJISWluWjZ0WDI3N3o2WGJlaUZzbWVjQjRJMTVSU0s0S01fU0lBci12SXp6OTlJSTZJckRXbHdjUHFZSzFwRmhCRXNTSUI4a283VUQ0RkJBalR3YTRlZ1NQdDhnYW5xMzRIenR4RFhicmE0UlFoUXRGS0JCbnpwMm50NUZRVnIxTGhoemVyT1dtS01LZw?oc=5",
+   "title": "One hospitalized after two-vehicle crash requiring extrication in Peoria",
+   "content_text": "One hospitalized after two-vehicle crash requiring extrication in Peoria 1470 & 100.3 WMBD",
+   "image": null,
+   "date_published": "2026-12-14T16:36:11+00:00",
+   "tags": [
+    "USA",
+    "extrication"
+   ],
+   "_source": "1470 & 100.3 WMBD"
+  },
+  {
+   "id": "942160a401d91c5d",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXoyb2VVSXphZDF4aVVxNGZLcmxQYmVtcVN2dXFEZnB0ZDk5OHVSd0JVWXRoa3NPbkJuQmxuRWZmVGpZSVU1ZVVlVUg3QXA2UlZSRzBXZFV1VUlHQXBhNmF5M3JKbnc2SmR1MlpCZnZZTF8tejRBUExxNTlySGJYMw?oc=5",
+   "title": "Accident between car and bus: driver stuck in the passenger compartment",
+   "content_text": "Accident between car and bus: driver stuck in the passenger compartment OggiTreviso",
+   "image": null,
+   "date_published": "2026-12-14T15:32:03+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "OggiTreviso"
+  },
+  {
    "id": "ffb2c6f698cee098",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUjFraFV6d3N3eFlEUXlNQldnbGNlLTNkMjZGN01wcWozYVdzN1VLS0NMR3NYZ01yOWFpOWZkQ18zTXhjaVBTSjdfRUtvLTJrREVSVlBwSTdlV2tXNjRDYUtfbHFUTmNxRmE1Z1Zaald2ZUJWNkxRZDVTZWxNcWc5dHdRa2NreU9lZ0J2LWRZd0RSR1N6Nkg1RkY4RlJFa0xIMEo0VDBNOHZJeUkxaDJuTm1haUdPZGNqazhXYVVEdjY5R3M2cGFPUVdUSmM3U3lC?oc=5",
    "title": "45-year-old woman dies trapped in wreckage after car crashes into palm tree; driver showing signs of drunkenness is arrested",
@@ -82,6 +108,34 @@
     "eingeklemmt"
    ],
    "_source": "DIE HARKE"
+  },
+  {
+   "id": "da074df0779e59d6",
+   "url": "https://www.ostsee-zeitung.de/lokales/schwerin/toedlicher-unfall-mit-flixbus-bei-hagenow-feuerwehr-chef-schildert-rettung-von-schwangerer-29-5XZQ73727BBKRG2R7TWVLWEZCQ.html",
+   "title": "Fatal accident with Flixbus near Hagenow: fire chief describes rescue of pregnant woman (29)",
+   "content_text": "In the bus accident on Sunday on the A24, a 29-year-old pregnant woman was trapped under the overturned vehicle. Their rescue presented the volunteer firefighters with an enormous challenge...",
+   "image": null,
+   "date_published": "2026-12-14T08:30:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Ostsee Zeitung"
+  },
+  {
+   "id": "43ce8d53d11c5073",
+   "url": "https://actu.fr/normandie/orbec_14478/une-caserne-de-pompiers-cambriolee-dans-le-calvados-la-piste-du-grand-banditisme_65179015.html",
+   "title": "A fire station robbed in Calvados: the trail of organized crime?",
+   "content_text": "Extrication equipment was stolen this weekend from the Orbec rescue center, near Lisieux. The gendarmerie opened an investigation.",
+   "image": null,
+   "date_published": "2026-12-14T08:17:00+00:00",
+   "tags": [
+    "France",
+    "désincarcér",
+    "pompiers"
+   ],
+   "_source": "Actu.fr"
   },
   {
    "id": "7c1d753ea6bf4dba",
@@ -2681,61 +2735,6 @@
     "pinned"
    ],
    "_source": "WJLA"
-  },
-  {
-   "id": "4e88a91aeff0f12b",
-   "url": "https://www.theboltonnews.co.uk/news/26796936.woman-rescued-wreckage-serious-m6-crash/",
-   "title": "Woman rescued from wreckage after serious M6 crash",
-   "content_text": "A woman was cut free from a car by firefighters and taken to hospital following a crash on the M6 in Greater Manchester.",
-   "image": "https://www.theboltonnews.co.uk/resources/images/21812954.jpg?type=og-image",
-   "date_published": "2026-12-07T12:42:00+00:00",
-   "tags": [
-    "UK",
-    "cut free",
-    "firefighters"
-   ],
-   "_source": "The Bolton News"
-  },
-  {
-   "id": "99ae4ad8f9e4b059",
-   "url": "https://interbenavente.es/art/69204/los-bomberos-de-benavente-excarcelan-al-conductor-de-un-turismo-tras-una-salida-de-via-en-la-a-66-en-matilla-de-arzon",
-   "title": "Benavente firefighters release the driver of a car after leaving the road on the A-66 in Matilla de Arzón",
-   "content_text": "The two occupants of the vehicle were taken to a hospital with multiple injuries after the accident at kilometer 201 of the highway...",
-   "image": null,
-   "date_published": "2026-12-07T12:24:00+00:00",
-   "tags": [
-    "Spain",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "Interbenavente"
-  },
-  {
-   "id": "115cda2c8708b2a3",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRndiNDlVYmFTMGRqS0wzX3ZPQ0ZtRUQzeWpYRzB6OUdvMjdqUWxXRTNjeGtFc21jOExZZTNaMy1sd29fN1NsdTRKR2EwTFVrcEhoQnBQR3ZPdkttbWFRQUxyMFk5WVBOX2N0aHFOTlFGakVyZHFId2FwNEtPR043ZV9tWHZvUjBwakk4QUoxeVg2bkRZcy1IeEJEUjMzcTRGbDkzbHJKRlQ?oc=5",
-   "title": "Woman dies after car becomes pinned under semi-truck on I-65 in Lebanon",
-   "content_text": "Woman dies after car becomes pinned under semi-truck on I-65 in Lebanon WRTV",
-   "image": null,
-   "date_published": "2026-12-07T12:15:00+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "WRTV"
-  },
-  {
-   "id": "21afe0a39873e1a8",
-   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPUzA3OTV0TkxkMWtxaXRGb2c4bFRKV2RNTzc3ZnlvV1k3TW9pTThoX1RjSU4wNlNDR3JIb3JOMzBYQnZUamRzWWtBdnhhR2JXLWV0RzJ3RHFtTmdjaTQ0blhjMl9tUGFEdlg4Tmc5QzFyZ1cya2ctOGRRVDhPWnhXZDg3WFhVZGFXVU1yR3B5VV9pVl9saWlmTVl0RkxfU2tWRVlMZEVudHRoZmxRTnFNaFdMcnJqa3hCR1VuTENQcTRPRXhyUkdLNUdSRk1IbV93RUpoT3JKVTZHZzBJaFRuS29nT25xaXlnY3BuREE3Z2IyY05idDE2SzlCNmhlaEJCdTd1Vnozb0NsOFFUUG9iT1dQUUdWbGdLSmpqbFl2c1dmVUwzbGFNZzZrS1pqTkd1blE?oc=5",
-   "title": "Fire crews free bicyclist pinned under truck after Northwest Side crash",
-   "content_text": "Fire crews free bicyclist pinned under truck after Northwest Side crash WOAI",
-   "image": null,
-   "date_published": "2026-12-07T11:48:27+00:00",
-   "tags": [
-    "USA",
-    "fire crews",
-    "pinned"
-   ],
-   "_source": "WOAI"
   }
  ]
 }
