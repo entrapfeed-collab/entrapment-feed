@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "6ca314f22c7ad43b",
+   "url": "https://www.augsburger-allgemeine.de/guenzburg/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt-115890465",
+   "title": "Serious traffic accident between Burtenbach and Jettingen: One person trapped",
+   "content_text": "According to the police, there was a serious accident on the state road between Burtenbach and Jettingen. The rescue workers are now on site.",
+   "image": "https://images.mgpd.de/img/115886952/crop/c16_9-w1200/589042583/939708534/cp5nk63fjg-v6-ax-s2048.jpg",
+   "date_published": "2026-12-14T18:18:33+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "augsburger-allgemeine"
+  },
+  {
    "id": "987e235b4bab742b",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWEUwTU84X2NjSVR4SmtMUzh1c0RPeVJISWluWjZ0WDI3N3o2WGJlaUZzbWVjQjRJMTVSU0s0S01fU0lBci12SXp6OTlJSTZJckRXbHdjUHFZSzFwRmhCRXNTSUI4a283VUQ0RkJBalR3YTRlZ1NQdDhnYW5xMzRIenR4RFhicmE0UlFoUXRGS0JCbnpwMm50NUZRVnIxTGhoemVyT1dtS01LZw?oc=5",
    "title": "One hospitalized after two-vehicle crash requiring extrication in Peoria",
@@ -150,6 +163,20 @@
     "feuerwehr"
    ],
    "_source": "Hessische/Niedersächsische Allgemeine"
+  },
+  {
+   "id": "3780839e324bca05",
+   "url": "https://www.rainews.it/tgr/tagesschau/articoli/2026/12/lieferwagen-kippt-bei-mebo-ausfahrt-in-meran-um-3415d3eb-53df-4e46-a279-d84251fd75c2.html",
+   "title": "82-year-old dies after accident at Mebo exit",
+   "content_text": "In an accident on Monday morning, the driver was moderately injured and had to be freed by the fire department.",
+   "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/14/1797258045133_WhatsApp_Image__at_...jpeg",
+   "date_published": "2026-12-14T02:20:00+00:00",
+   "tags": [
+    "Italy",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "RaiNews"
   },
   {
    "id": "5c475ea4e0cfdf1e",
@@ -2494,6 +2521,20 @@
    "_source": "5 Minuten on MSN"
   },
   {
+   "id": "99ae4ad8f9e4b059",
+   "url": "https://eldiadezamora.es/art/73770/los-bomberos-de-benavente-excarcelan-al-conductor-de-un-turismo-tras-una-salida-de-via-en-la-a-66",
+   "title": "Benavente firefighters release the driver of a car after leaving the road on the A-66",
+   "content_text": "Benavente firefighters release the driver of a car after leaving the road on the A-66 El Día de Zamora",
+   "image": null,
+   "date_published": "2026-12-07T22:14:56+00:00",
+   "tags": [
+    "Spain",
+    "bomberos",
+    "excarcel"
+   ],
+   "_source": "El Día de Zamora"
+  },
+  {
    "id": "721b38784846bc47",
    "url": "https://www.msn.com/de-de/nachrichten/other/polizei-news-die-alpen-081226-verkehrsunfall-auf-der-a57/ar-AA2j5ora",
    "title": "Police News the Alps, December 8th, 2026: Traffic accident on the A57",
@@ -2694,47 +2735,6 @@
     "pinned"
    ],
    "_source": "Hoodline"
-  },
-  {
-   "id": "cf31787b052d8a0d",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04Smw0dU8yNmxmTVFHM21NOEkzZndIWndoWnYxeEJKNXlyQ3pFbHZfU2N2TmNDSTg1aUVZbDhHWm1oZ05rYk9wazdmX25lWVFJSGg0?oc=5",
-   "title": "Driver crashes into public bus: Fire brigade rescues trapped woman from wreckage",
-   "content_text": "Driver crashes into public bus: Fire brigade rescues trapped woman from wreck NEWS5.de",
-   "image": null,
-   "date_published": "2026-12-07T15:27:52+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "NEWS5.de"
-  },
-  {
-   "id": "0fb8aa50813818b8",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQclIwU0NWN25FY3RFRERBMkJ0UG9zVGJLS3VLZ0wyX0JMcE9WX1djX0JMRGdrQlktOHM2VjREYm5ITnM2NzBITWlERlA2S2paTVNIdElfbGVLNl9Qb0hHdk5DeVZaZHB0d3JWQWdMUzBVRU1uT3R4ZUxjb0xRcWpmUkNmdERWQkt1cURyQVJST2R2blhXSlhfdlQ0UXRBMzVPejVWVUJpY0RwTjhRR29mLWJNX3hwUQ?oc=5",
-   "title": "Exchange. A motorist extricated after leaving the road",
-   "content_text": "Exchange. A motorist extricated after leaving the road lecourrierdelamayenne.fr",
-   "image": null,
-   "date_published": "2026-12-07T15:11:00+00:00",
-   "tags": [
-    "France",
-    "désincarcér",
-    "incarcéré"
-   ],
-   "_source": "lecourrierdelamayenne.fr"
-  },
-  {
-   "id": "dcd60a797310a1ef",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ21pcVJFTzdjZkZMeW5XMEY5b1lmRG9rTGZfUjd4Wnlva2VqRnBKYUhKWE54UDRmRnRyYUpOcTVmelQwZ1NNZUd3OUVDS0dZS3JMOWY2T3RBOWVjSjEtVDk3TTZaRHhkWWYwcjh2eHE0enFBaWNaTWU2UTAtanRDSnpuM2RPMjZ1U3Vuak1DVDdyV0NraXllMHBJUEhYanh3eGpOdC16RFk2Tl9saldkdy04Q3EtWF9iNnluQkw3X3ZvX0szcEhQMG50YXg4dWlBdWZYU29YcDBCcTU1dVI3SGNSYlRmZGY4RjVUaTdWZTZTWEQwekxKZlVPYnVYNzJhbE14dzR1blRKQQ?oc=5",
-   "title": "Man pinned under SUV after driver crashes into gate in Northwest DC",
-   "content_text": "Man pinned under SUV after driver crashes into gate in Northwest DC WJLA",
-   "image": null,
-   "date_published": "2026-12-07T12:44:45+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "WJLA"
   }
  ]
 }
