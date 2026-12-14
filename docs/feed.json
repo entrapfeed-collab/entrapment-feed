@@ -6,6 +6,32 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "cc2caf616b88b3a4",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRzE1X0EzUkFuMC1TUEFLU1hvQnBlWllsXzl2cW1URHNoVV9oT0FPZWhlOEwyNExvMEJhOUhael9aTHUtTVlOX25uREpBV3phNEMyLXlfTmxMc0R6LTBWUzNyaUNjVDZwVU1YamdYaElHLW5qbkh0Tlp3Z2hnWndPZEotVmxYT01MRDI1Zmk4UDl1UHZGZGtCX19RQ2V3UUVjZGNmT0RPSUJuYU5YWmVSLTBfYjVrZ3Z4WlJPRFJmLUFYNUhVM3V5WGhncmljdFNiYXJtNW1XSEtyQQ?oc=5",
+   "title": "Man arrested for drug driving after three vehicle crash near A27 sees woman freed from vehicle",
+   "content_text": "Man arrested for drug driving after three vehicle crash near A27 sees woman freed from vehicle Portsmouth News",
+   "image": null,
+   "date_published": "2026-12-14T10:15:00+00:00",
+   "tags": [
+    "UK",
+    "freed from"
+   ],
+   "_source": "Portsmouth News"
+  },
+  {
+   "id": "5c131d3219af2fcf",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNajRxTVRTVWFaeFNMT0NQV0t5QjZscEhfTzhaeVVRV2hEc0tZbGRtb2VHTjV3NmxGS3J6eDBxYy1TTnFERlFZQXJVNXN3RU9Fb1NfQ3ZmZ25rNmhmdzJTS00zZnhUNXdaaEVRSjJwZzh6ZHo0TGxfeUlBWGJXMEIzbExfc19LT3I1Y3BjcGMtX3g2X1k1MlRZRDJwVkNSaFlpMUxqaldyVm5IMEhaNmNhOXo3T1J0OXRGSHdWUXM5bHpLU3R0UDBWdE5mMU14Mm50eW1SUUwyU1k?oc=5",
+   "title": "Serious accident on the B61 near Uchte: Two cars collided head-on - person trapped",
+   "content_text": "Serious accident on the B61 near Uchte: Two cars collided head-on - person trapped Petershäger Anzeiger",
+   "image": null,
+   "date_published": "2026-12-14T09:05:49+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Petershäger Anzeiger"
+  },
+  {
    "id": "b2d7ec9e78e2f3aa",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUktSX0VlSXZoaU94SzZsbURFM3pRQ1JxVXdUSC1od3N3VmtBYnVoT1piN19OR2UyOUhsX0ttOEViVEg3MlNYUjR3cm1ITW1sSjdzWHZEWTA4VWllTDRIaDZVbUYtdkdyOWdPREUxS2Jwd18yUjItMWx1YzBEWTVGYlJuYzk3NXFGVFI0VWlyUExXbVFnV2xuN2F4cHF2RUtFQ2hRZFVNU19IZ9IBvgFBVV95cUxQQVljQ2ZVTFR5UFB0MHBjWnR2b0s1cXd6MndPRjB4bko5X1hJRmFGY192bzFWdlFIWEVPYlVqLXRub2EySV8zWURhbklZOUMzUFNiNDZFZGNGZ2piTnF6c0pTNzNFekx5WGtBRV9acG1hZTY2M0dfV3ZpV3VVUXlSVk1NTU9UOGZ5aW9VcDNZcFpJWnF3WTE1WFhJM2JpcU1FNTFwT09iQmlVS1VUVm5Xa19MX1JMcGNzN1RibkR3?oc=5",
    "title": "Firefighters extricate occupants after head-on crash in Canton, officials say",
@@ -2710,35 +2736,6 @@
     "preso às ferragens"
    ],
    "_source": "Diário da Serra"
-  },
-  {
-   "id": "9ccd3c2689923a6c",
-   "url": "https://www.msn.com/it-it/lifestyle/other/il-cagnolino-ringo-incastrato-in-un-canale-di-scolo-salvato-dai-vigili-del-fuoco/ar-AA2j1rNY",
-   "title": "The little dog Ringo stuck in a drainage ditch, saved by the firefighters",
-   "content_text": "The little dog Ringo stuck in a drainage ditch, saved by the firefighters Il Resto del Carlino",
-   "image": null,
-   "date_published": "2026-12-07T08:47:31+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Il Resto del Carlino"
-  },
-  {
-   "id": "c3263342a30819cf",
-   "url": "https://www.haz.de/lokales/umland/laatzen/unfall-auf-b443-strasse-zwischen-pattensen-und-sehnde-voll-gesperrt-6FU5MZ2LJJAQJOK2RQGDU5DYMU.html",
-   "title": "Serious accident on the B443: Fire brigade frees trapped driver",
-   "content_text": "Serious accident on the B443: Fire brigade frees trapped driver HAZ",
-   "image": null,
-   "date_published": "2026-12-07T06:42:36+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "HAZ"
   }
  ]
 }
