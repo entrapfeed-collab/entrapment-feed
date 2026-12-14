@@ -33,6 +33,19 @@
    "_source": "polizei.news"
   },
   {
+   "id": "df04e1c76ef50c01",
+   "url": "https://www.msn.com/en-us/news/news/driver-dies-after-crash-in-central-mass-leaves-him-trapped-under-car/ar-AA2jtd0H",
+   "title": "Driver dies after crash in central Mass. leaves him trapped under car",
+   "content_text": "A man died Saturday after his car crashed into an embankment off Route 68 early that morning.",
+   "image": null,
+   "date_published": "2026-12-13T14:40:02+00:00",
+   "tags": [
+    "Australia",
+    "trapped"
+   ],
+   "_source": "MassLive on MSN"
+  },
+  {
    "id": "a75918e312099f4a",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzR0VHBIQWNZa0RzYmFDMFlnWUNxajdHNkhIRWIwdlJ3NW14QmpwdFhSdGFxYTAyRWZlVW9PaUE3QnJnZDNtRk55UnJRNXBoMHFVQXpHd3FjdUxrU0J2b0R6UXp6czZRZHNhNjJpU3JfMnRJMEcyZ05HdG4xY0Q1NUxxSVpwYTZsbE85Y0RUSG1rNEFfQWxv?oc=5",
    "title": "News, North Rhine-Westphalia, Regional: Fire brigade frees trapped driver after accident on A40 - tixio",
@@ -2618,6 +2631,19 @@
    "_source": "WWLP"
   },
   {
+   "id": "607bb030fd3cc684",
+   "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/majano-scontro-nella-notte-tra-due-auto-un-ferito-incastrato-nellabitacolo-929cac28-9be3-46bf-9e2a-e7094423d5ac.html",
+   "title": "Majano, collision between two cars in the night: one injured person stuck in the passenger compartment",
+   "content_text": "The intervention of the San Daniele and Spilimbergo Fire Brigade was necessary to extract a person from the sheets of metal",
+   "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/07/1796641485006_incid.PNG",
+   "date_published": "2026-12-07T11:01:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "RaiNews"
+  },
+  {
    "id": "ff183afca9b7afd2",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRTDdOWUFjREFOck1qRmJDWUZfZnplTXp2YlFPaENRMm8xOG9fUWFlR0t2enlqa0JibDRCRTJmT1YweVlHSGRNNmN6WWthOHEyS3BaVktnNXdPSkJCdk9fTUlwYjBCc1dKWFlsQ2hCWHI?oc=5",
    "title": "Fire brigade frees trapped driver after accident on B 443",
@@ -2713,34 +2739,6 @@
     "feuerwehr"
    ],
    "_source": "HAZ"
-  },
-  {
-   "id": "13ec171b804af246",
-   "url": "https://www.lutontoday.co.uk/news/emergency-incident/one-person-cut-from-car-following-two-vehicle-crash-near-luton-9489856",
-   "title": "One person cut from car following two-vehicle crash near Luton",
-   "content_text": "The collision happened yesterday (Sunday) at 2.12pm in Luton Road. Firefighters from Dunstable used hydraulic cutting tools, small tools and a scoop stretcher to remove the casualty – another casualty ...",
-   "image": "https://www.lutontoday.co.uk/webimg/b25lY21zOjM0NWYzNjBhLWMzODEtNDIwOC04OWFhLWNjMDI1ODI2MDhiODplYWQwZDgzZS04ZDQ3LTQzNzEtYTNkOC02NzFhMTFiZTg2ODE=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
-   "date_published": "2026-12-07T06:12:00+00:00",
-   "tags": [
-    "UK",
-    "cut from",
-    "firefighters"
-   ],
-   "_source": "Luton Today"
-  },
-  {
-   "id": "dcec9447d3b25dfe",
-   "url": "https://www.mopo.de/hamburg/polizei/schwerer-unfall-auf-a25-fahrer-in-lebensgefahr-autobahn-stundenlang-gesperrt/5123781",
-   "title": "Serious accident on A25: driver's life in danger",
-   "content_text": "A driver crashed into the guardrail in the east of Hamburg. The fire department has to free the trapped man.",
-   "image": "https://image.mopo.de/5123818.jpg?imageId=5123818&x=0&y=28.57&cropw=100&croph=63.55&panox=0&panoy=28.57&panow=100&panoh=63.55&width=1200&height=683",
-   "date_published": "2026-12-07T05:28:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Hamburger Morgenpost"
   }
  ]
 }
