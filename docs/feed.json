@@ -6,6 +6,34 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "3e6a82726f743a2f",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVVlGWnpsNHVSS3lkeFdZWnNFaW9GOG9WQTRvRkdjVFExbWprclFGdGU3b3BCYUpLZ3RFU2hRTEZZbFlrNDBuQVVMRE15N0pwRS1hYWNBbVIxTExOSWFNc3hCWHZaVkxPZmpDdkMxY3JaTlhTVVAwcnBMS2VndXNmNGpVb0VYdHdzT0NUb1pub3RXeWM1eGxXM0dveXpSb2JqcC1qanh5eVBRZktqREZ1QnJyZHNubzhOV28tdzdJa2k5bEV4dl8zN3ZQTmViZlU?oc=5",
+   "title": "Accident in Dresden: Fire brigade has to free trapped driver from wreckage - t-online",
+   "content_text": "Accident in Dresden: Fire brigade has to free trapped driver from wreckage t-online – Dresden",
+   "image": null,
+   "date_published": "2026-12-15T07:28:29+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "t-online – Dresden"
+  },
+  {
+   "id": "5405e9b9dc9ded42",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdllIWkdDTFc0ZG9PZTZCc0VzMlJycFZjSXNVd0M2UVNfQ1NXM3MxcHF3ek9CQzd6OW4xYkl6WEJJdVdyTnVEa2FPWXlwSEFvNFV4RldNcnd4SnJtSzhjYUF4OFZpSFdFV1NPOGUxM2tJOC1zbFlyX1EyWS0weGJieUNaRkhTYjRrOTNMN1dyTS0zXzk4VkdKSEZ1blVOWEhJQmwzaW5CS2txUnY0aEg4Z1psd01BZW5ZQVpCb2RCTQ?oc=5",
+   "title": "Stübelallee completely closed after accident: Fire brigade frees driver from wreck in Dresden",
+   "content_text": "Stübelallee completely closed after accident: Fire brigade frees driver from wreck in Dresden The Sachsen News",
+   "image": null,
+   "date_published": "2026-12-15T06:36:42+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "Die Sachsen News"
+  },
+  {
    "id": "b0ca9c594075f78b",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oQzBpX1pKRndSMWt0RTU5YVN6WXVVS1FTVW9NVkFBRi00SUFkWlZScVFqNkQyN2wzTEVOc1ZKeDNFZlIyU0oxUU9aUV9zcXJlbUQ4em5jb1ExbWhLdl9kZTY2U0UzUQ?oc=5",
    "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
@@ -21,6 +49,63 @@
    "_source": "Presseportal"
   },
   {
+   "id": "293b6279f0e26f60",
+   "url": "https://www.zeit.de/news/2026-12/15/feuerwehr-befreit-schwer-verletzten-mann-aus-seinem-auto",
+   "title": "After overtaking: Fire brigade frees seriously injured man from his car",
+   "content_text": "Here you will find information on the topic “After overtaking”. Now read “Fire brigade frees seriously injured man from his car”.",
+   "image": null,
+   "date_published": "2026-12-14T23:42:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "ZEIT ONLINE"
+  },
+  {
+   "id": "feed8b335f708116",
+   "url": "https://www.zeit.de/news/2026-12/15/feuerwehr-befreit-eingeklemmten-autofahrer",
+   "title": "Accidents: Fire brigade frees trapped driver",
+   "content_text": "Here you will find information on the topic of “accidents”. Now read “Fire brigade frees trapped driver”.",
+   "image": null,
+   "date_published": "2026-12-14T23:19:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "ZEIT ONLINE"
+  },
+  {
+   "id": "92f9bb4a53efce6f",
+   "url": "https://www.msn.com/de-de/auto/allgemein/unfall-auf-st%C3%BCbelallee-in-dresden-zwei-verletzte-fahrer-eingeklemmt/ar-AA2jxVFu",
+   "title": "Accident on Stübelallee in Dresden: Two injured, driver trapped",
+   "content_text": "Two cars collided in southeast Dresden on Monday evening. The fire department had to free a driver who was trapped. This was seriously injured.",
+   "image": null,
+   "date_published": "2026-12-14T22:51:32+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Sächsische.de on MSN"
+  },
+  {
+   "id": "b6ba507915df449c",
+   "url": "https://www.welt.de/regionales/bayern/article6b20e1daf68742fe093ef9da/feuerwehr-befreit-schwer-verletzten-mann-aus-seinem-auto.html",
+   "title": "Firefighters free a seriously injured man from his car",
+   "content_text": "Two drivers wanted to overtake a truck on the country road - one of them was no longer able to avoid oncoming traffic. How the collision happened.",
+   "image": "https://images.welt.de/6b20e1daf68742fe093ef9da/cd2d3d784e7b50f591f18b1726cf89d1-master/ci16x9-w1200/feuerwehr",
+   "date_published": "2026-12-14T22:44:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "DIE WELT"
+  },
+  {
    "id": "83006a9f8ec33f9f",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNempRTXQ0SWM3MlZFdVg5WGM2anllR3RVdk8zSi1rMF9CU1ZVNXdqck13UWRmZW1NbmhLbi10c1kxTGNObDg2WTItdDByWGhSOXN2X21UV0M1dm1LUUFfMDB2RUV3TDVxSENxUWpzNThJNWJFNGZ6b21mS0JNMTdvWHNreS04eGdZamhxaHQ2NHRoOU9NbDdyRmlRa3NJd1dqWEVQdHEzZ3dPdFZjaURpZ3VCT3FHTUg2RDhZeEgta2Rka3NmUFMyek5nc21uWWVOTlpnUUMtMVJxRTBVREtUQnphNkN0WTEzRk1tMlVnWW1KZDB6dFR0R25GY0lCUWN4WlB3?oc=5",
    "title": "Man, 34, cut from car and airlifted after serious Bruce Hwy crash",
@@ -32,6 +117,21 @@
     "cut from"
    ],
    "_source": "The Courier Mail"
+  },
+  {
+   "id": "ec99a22a769561b5",
+   "url": "https://www.welt.de/regionales/sachsen/article6b20dc3af68742fe093ef955/feuerwehr-befreit-eingeklemmten-autofahrer.html",
+   "title": "Fire brigade frees trapped driver",
+   "content_text": "Two cars collide and a man is seriously injured. What special equipment the fire department could use to help the man.",
+   "image": "https://images.welt.de/6b20dc3af68742fe093ef955/e4db795da4479cc1c430cf885bbfe3c7-master/ci16x9-w1200/feuerwehr-befreit-eingeklemmten-autofahrer",
+   "date_published": "2026-12-14T22:20:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "DIE WELT"
   },
   {
    "id": "6ca314f22c7ad43b",
@@ -72,6 +172,21 @@
     "extrication"
    ],
    "_source": "1470 & 100.3 WMBD"
+  },
+  {
+   "id": "5bed19a09ad9e6e8",
+   "url": "https://www.diesachsen.de/dresden-news/schwerer-unfall-in-dresden-feuerwehr-befreit-eingeklemmten-fahrer-aus-wrack-3212318",
+   "title": "Serious accident in Dresden: Fire brigade frees trapped driver from wreckage",
+   "content_text": "Due to a badly damaged street lamp, the city lighting had to be switched on after the accident in Dresden. All information about use.",
+   "image": "https://cdn.pblzr.de/e08acf9f-4dbb-4687-ab91-95afdc6aa0ce/2026/12/verkehrsunfall-stuebelallee-dresden-feuerwehr-rettung-skoda-mazda-seevorstadt-1_W.jpg",
+   "date_published": "2026-12-14T16:00:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Die Sachsen News"
   },
   {
    "id": "942160a401d91c5d",
@@ -266,6 +381,20 @@
    "id": "3780839e324bca05",
    "url": "https://www.rainews.it/tgr/tagesschau/articoli/2026/12/lieferwagen-kippt-bei-mebo-ausfahrt-in-meran-um-3415d3eb-53df-4e46-a279-d84251fd75c2.html",
    "title": "82-year-old dies after accident at Mebo exit",
+   "content_text": "In an accident on Monday morning, the driver was moderately injured and had to be freed by the fire department.",
+   "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/14/1797258045133_WhatsApp_Image__at_...jpeg",
+   "date_published": "2026-12-14T02:20:00+00:00",
+   "tags": [
+    "Italy",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "RaiNews"
+  },
+  {
+   "id": "ea0fd47b31a61818",
+   "url": "https://www.rainews.it/tgr/tagesschau/articoli/2026/12/lieferwagen-kippt-bei-mebo-ausfahrt-in-meran-um-3415d3eb-53df-4e46-a279-d84251fd75c2.html",
+   "title": "82-year-old dies after accident near Mebo driveway",
    "content_text": "In an accident on Monday morning, the driver was moderately injured and had to be freed by the fire department.",
    "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/14/1797258045133_WhatsApp_Image__at_...jpeg",
    "date_published": "2026-12-14T02:20:00+00:00",
@@ -2619,127 +2748,6 @@
     "trapped"
    ],
    "_source": "Autoblog on MSN"
-  },
-  {
-   "id": "89bc051a5b5c2e11",
-   "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-auf-a31-drei-lkw-krachen-am-stauende-ineinander-fahrer-eingeklemmt/ar-AA2j6k3i",
-   "title": "Serious accident on the A31: Three trucks crash into each other at the end of the traffic jam",
-   "content_text": "There was a serious accident on the A31 on Tuesday morning. Several trucks are involved. The motorway is closed in the direction of Meppen.",
-   "image": null,
-   "date_published": "2026-12-08T04:07:04+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "kreiszeitung.de on MSN"
-  },
-  {
-   "id": "9188cd413143e30a",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YUmNVWXMtNzlYQ0VUMEcyc21tQWN6M0k2QjdXWWF0ODdNYXJsSzdxTHFMZmV3elY4dkc0T2dtclFud2hqdXl1V3hSekNRZU9WN1Rwci1VNTB1S2lGb3VYU1lhQ1lmQ3k4OTVQYzFkdlM1cEpzek5CNnZKNWdBUQ?oc=5",
-   "title": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash",
-   "content_text": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash The Sun Malaysia",
-   "image": null,
-   "date_published": "2026-12-08T03:25:03+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "The Sun Malaysia"
-  },
-  {
-   "id": "00bfb7068a82789b",
-   "url": "https://www.leinetal24.de/lokales/gronau/feuerwehr-und-polizei-in-gronau-im-einsatz-eingeklemmte-person-nach-verkehrsunfall-94628534.html",
-   "title": "Person trapped after a traffic accident",
-   "content_text": "The volunteer fire departments from Gronau and Banteln were alerted today, Tuesday, December 8th, at 9:09 a.m., together with the police and emergency services, to a traffic accident with a person trapped at the intersection of DÃ¶tzumer Strasse/Rhedener Landstrasse in Gronau.",
-   "image": "https://www.leinetal24.de/asset/auf-der-kreuzung-doetzumer-strasse-rhedener-landstrasse-in-gronau-ist-am-dienstagmorgen-ein-auto-mit-einem-lastkraftwagen-kollidiert-ag1ehbe5hkepdnui1sw0obt.webp",
-   "date_published": "2026-12-08T03:04:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "leinetal24"
-  },
-  {
-   "id": "a8ef63c9f07473f1",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblBKdVE1eG5oWGlJTmRpX01ERjVLRnc5TXE4NHFwSzR5WmZydTlwQVVHT29SazdoQkt2c1diNEFPbThPY3dLX2Vta25mM1BmVmxoY09ETHpIZ2dfTU1rbzl5TjdnOTNEYjlkUkR5S0FoRjkzd0ExS3VsX2o1c0RtcUJWOG5kVGZrbjAwSmJndTF4QQ?oc=5",
-   "title": "Firefighters Cut Roof Off SUV To Rescue Trapped Occupant In Surprise",
-   "content_text": "Firefighters Cut Roof Off SUV To Rescue Trapped Occupant In Surprise onscene.tv",
-   "image": null,
-   "date_published": "2026-12-07T23:00:59+00:00",
-   "tags": [
-    "Ireland",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "onscene.tv"
-  },
-  {
-   "id": "a6c597c26167fce5",
-   "url": "https://www.msn.com/de-at/nachrichten/other/%C3%BCberholman%C3%B6ver-endet-mit-schwerem-unfall-im-%C3%B6tztal/ar-AA2j5DG2",
-   "title": "Overtaking maneuver ends in serious accident in Ötztal",
-   "content_text": "An overtaking maneuver on the B186 near Umhausen ended in a head-on collision on Monday evening. Two women were injured, one of whom had to be freed from the wreckage by the fire department.",
-   "image": null,
-   "date_published": "2026-12-07T22:30:00+00:00",
-   "tags": [
-    "Austria",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "5 Minuten on MSN"
-  },
-  {
-   "id": "99ae4ad8f9e4b059",
-   "url": "https://eldiadezamora.es/art/73770/los-bomberos-de-benavente-excarcelan-al-conductor-de-un-turismo-tras-una-salida-de-via-en-la-a-66",
-   "title": "Benavente firefighters release the driver of a car after leaving the road on the A-66",
-   "content_text": "Benavente firefighters release the driver of a car after leaving the road on the A-66 El Día de Zamora",
-   "image": null,
-   "date_published": "2026-12-07T22:14:56+00:00",
-   "tags": [
-    "Spain",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "El Día de Zamora"
-  },
-  {
-   "id": "721b38784846bc47",
-   "url": "https://www.msn.com/de-de/nachrichten/other/polizei-news-die-alpen-081226-verkehrsunfall-auf-der-a57/ar-AA2j5ora",
-   "title": "Police News the Alps, December 8th, 2026: Traffic accident on the A57",
-   "content_text": "As we understand it, the operational keyword is H3. According to the current status, one person is trapped. If I'm not mistaken, December 6th, 2026 is the correct date. If I'm not mistaken, it's...",
-   "image": null,
-   "date_published": "2026-12-07T21:46:02+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "news.de on MSN"
-  },
-  {
-   "id": "a8769cf6952f571f",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTXBTUDgwZjFjMUpmeG9Gd0NrUzBSTFp5WmVCUU9VMzRTZERvckxoX21MV3ZYN1Q0M25IUWRBTzNXOFBMWlQ5a3R5Ym5GYnl6aUpRc3laQXB0SUZVN0g1T2pXS1RtNGtINnlOY0FRSnNpYzFMWDI3ZGZOTnBVM0lCNDFZN1ZhTnBEdzBOQlhnRF9HY2IxWUY3Q2xzLXhVdG02dzdLRzBMdGFZZ0M0amtlUmt2QmwxOHJTRFE?oc=5",
-   "title": "Accident on the Alto Guamerim Line leaves woman incarcerated in São Miguel do Oeste",
-   "content_text": "Accident on the Alto Guamerim Line leaves woman incarcerated in São Miguel do Oeste Rede Peperi",
-   "image": null,
-   "date_published": "2026-12-07T21:33:16+00:00",
-   "tags": [
-    "Brazil",
-    "encarcerad"
-   ],
-   "_source": "Rede Peperi"
-  },
-  {
-   "id": "eb3e11cac1047159",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUVGdFJSV0FVYlBob2V0ZmxaMWl6V0didVJfcnVKYzI1NW50X2RtTHpEampNemlTVzdlMF81dTkxUVNLT2p1OHhiQWo0UDEtdXdaZU1QMURpUC1IMGMxNDh3d3p5b05SUDlzQ1VNRWhNRzVzcWRReGtvclR1VFZBVmlTbExOX004Tnc5aE1udDM?oc=5",
-   "title": "Woman cut free from car and taken to hospital after M6 crash",
-   "content_text": "Woman cut free from car and taken to hospital after M6 crash Oldham Times",
-   "image": null,
-   "date_published": "2026-12-07T20:43:17+00:00",
-   "tags": [
-    "UK",
-    "cut free"
-   ],
-   "_source": "Oldham Times"
   }
  ]
 }
