@@ -1,5 +1,45 @@
 [
  {
+  "id": "8c199d9ad03e8baf",
+  "title": "Driver trapped after crash in Bosschenhoofd, trauma helicopter lands nearby",
+  "summary": "A car crashed hard into a tree on the Bredasebaan in Bosschenhoofd, the parallel road along the A58 near Breda International Airport, on Tuesday evening.",
+  "url": "https://www.bndestem.nl/112-nieuws-halderberge/bestuurder-bekneld-na-crash-in-bosschenhoofd-traumahelikopter-landt-in-de-buurt~ad9f6c9f/",
+  "source": "bndestem.nl",
+  "region": "Netherlands",
+  "published": "2026-12-15T19:00:00+00:00",
+  "image": "https://images.bndestem.nl/YzUzNzY5NjUzYTJmODJmOGIyZGEvZGlvLzI4MTM4MTk0OC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/auto-botst-tegen-boom-slachtoffer-zwaargewond",
+  "score": 9,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-15T19:32:51.134361+00:00",
+  "lang": "nl",
+  "original_title": "Bestuurder bekneld na crash in Bosschenhoofd, traumahelikopter landt in de buurt",
+  "original_summary": "Op de Bredasebaan in Bosschenhoofd, de parallelweg langs de A58 bij Breda International Airport, is dinsdagavond een auto hard tegen een boom gereden.",
+  "translated_from": "Dutch"
+ },
+ {
+  "id": "5e13fc122c701fab",
+  "title": "Firefighters rescue a person trapped in a car on the CV-401 between Alfafar and El Saler",
+  "summary": "Firefighters rescue a person trapped in a car on the CV-401 between Alfafar and El Saler Valencia News",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdlp4Y01LUXRORmZpajlBbHd0R2V0N0d1NU1QNjl5U09FSjZ1ekNJVi1XMXdETUZUdjZheTU0UmNHNVk3YmhqYWthYk9Jb3phTndTTWJUNE9oM0ZtZHcyVDdodFNjb0JUbjhlSFo3ZVZhQy1XMXh1aV9MWmhPQzBUSzFONGI5UWNydlRlRWtLVDB2czBNaTFMcFhQbEJyUHE2ZmczdmhaOEJXU0E2WGRDMzJxcXdyTlJhenZlenVsOW1Ydw?oc=5",
+  "source": "Valencia Noticias",
+  "region": "Spain",
+  "published": "2026-12-15T18:35:54+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "first_seen": "2026-12-15T19:32:52.356109+00:00",
+  "lang": "es",
+  "original_title": "Los bomberos rescatan a una persona atrapada en un coche en la CV-401 entre Alfafar y El Saler",
+  "original_summary": "Los bomberos rescatan a una persona atrapada en un coche en la CV-401 entre Alfafar y El Saler Valencia Noticias",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "c530abdee6676fa4",
   "title": "A person trapped in a car is released after an accident on the CV-401 in Valencia",
   "summary": "A person trapped in a car is released after an accident on the CV-401 in Valencia Official Press",
@@ -647,6 +687,22 @@
   "original_title": "Simmern: Fahrer (†64) nach Unfall tot aus Wrack geborgen, Verursacher (36) unter Alkohol und ohne Führerschein",
   "original_summary": "Bei Simmern wurde am Sonntagnachmittag ein Fahrer bei einem Unfall in seinem Auto eingeklemmt und so schwer verletzt, dass er noch an der Unfallstelle verstarb. | TAG24 ...",
   "translated_from": "German"
+ },
+ {
+  "id": "b532148bb10c409a",
+  "title": "Head-on crash on Highway 135 in Gregg County leaves 1 person trapped in rollover",
+  "summary": "Head-on crash on Highway 135 in Gregg County leaves 1 person trapped in rollover KLTV.com",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHRMa2Ztc1VqVzZmZGlKU1l3c0tnVDNqRHpIUUJfaVJTb2dxSFJ3ZV9kYjNHOFYtdXJ3V1BkY0VKaXB2RFg4aGdJWk1nbHMya2hEQVUyT1F2eVlJX25hVVRMbjV0NmJqaXl0RHZkeU9iV0NieEkwY2NhWEk2ZnhRTlZXa2IwUm9aUjhBaGE3bXBDWW9SZ002M1FOZVFPc1h6dWtIaFQ4ONIBuwFBVV95cUxOaER3a1lfcTJIbTlvb1ZGQ2tjX2tlQjlwQU9OZXZmcnBjNUF1OEdCbkJGV0dJUVlFV3dnNkQwR3k2VzZGZnNlcVBvM2JHV1dJcUg3dWRVNzEtYVo0WTl6OGxENWtyTWR4RFFJVnY0ZC1RYzFHYWtKZkFLZUQ1WWZMUksyb04wcUN5VmFGMVhGZzhEMjZodGt6ZHM0LVl1OUFoa3RCLVNxOEtSS3NTak5Nck55VlRiRHpvQ25V?oc=5",
+  "source": "KLTV.com",
+  "region": "USA",
+  "published": "2026-12-14T03:42:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-15T19:32:31.731399+00:00",
+  "lang": "en"
  },
  {
   "id": "3780839e324bca05",
@@ -3700,66 +3756,5 @@
   "original_title": "Incidente tra due auto a Torre de’ Roveri, uomo incastrato tra le lamiere: estratto dai vigili del fuoco e trasportato in ospedale",
   "original_summary": "Scontro all’alba, alle 5.23, all’incrocio tra Torre de’ Roveri e Albano Sant’Alessandro, in via Brugali. Coinvolte due persone ...",
   "translated_from": "Italian"
- },
- {
-  "id": "83b03bcd92fe70f0",
-  "title": "Fire brigade frees trapped cyclist under car in Maassluis",
-  "summary": "Fire brigade frees trapped cyclist under car in Maassluis www.rodi.nl",
-  "url": "https://www.rodi.nl/maassluis/112-nieuws/124543/brandweer-bevrijdt-beknelde-fietser-onder-auto-in-maassluis",
-  "source": "www.rodi.nl",
-  "region": "Netherlands",
-  "published": "2026-12-08T11:50:31+00:00",
-  "image": "",
-  "score": 12,
-  "tags": [
-   "beknel",
-   "bekneld",
-   "brandweer"
-  ],
-  "first_seen": "2026-12-08T12:12:36.654049+00:00",
-  "lang": "nl",
-  "original_title": "Brandweer bevrijdt beknelde fietser onder auto in Maassluis",
-  "original_summary": "Brandweer bevrijdt beknelde fietser onder auto in Maassluis www.rodi.nl",
-  "translated_from": "Dutch"
- },
- {
-  "id": "e3b5609089da0901",
-  "title": "Hand trapped in pasta machine: Fire brigade frees 41-year-old",
-  "summary": "An accident at work in a hotel in Sölden resulted in a fire department call-out on Tuesday. A 41-year-old woman got her hand caught in a pasta machine while cleaning.",
-  "url": "https://www.msn.com/de-at/nachrichten/news/hand-in-nudelmaschine-eingeklemmt-feuerwehr-befreit-41-j%C3%A4hrige/ar-AA2j85sP",
-  "source": "5 Minuten on MSN",
-  "region": "Austria",
-  "published": "2026-12-08T10:56:43+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-08T20:14:24.539067+00:00",
-  "lang": "de",
-  "original_title": "Hand in Nudelmaschine eingeklemmt: Feuerwehr befreit 41-Jährige",
-  "original_summary": "Ein Arbeitsunfall in einem Hotel in Sölden sorgte am Dienstag für einen Feuerwehreinsatz. Eine 41-jährige Frau geriet bei Reinigungsarbeiten mit ihrer Hand in eine Nudelmaschine.",
-  "translated_from": "German"
- },
- {
-  "id": "e2b6be965c1c7635",
-  "title": "Teenager who was driving a car dies after getting stuck in the wreckage in an accident with a trailer on BR-282 in SC",
-  "summary": "Teenager who was driving a car dies after getting stuck in the wreckage in an accident with a trailer on BR-282 in SC ND More",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWt4YjlGQWd6Yk5wYWtxTlpkaU9LOEktbm9OejhVdG1rZFBIaEM1TXFZdU1QOFZneHlVS05GREU1anZOQjVQeTJJNnQ4amxVdGVDTjdRNmtzSlV5TVkzdWlveXRkWGNBczdobXNHTHVyTi1aOFlKRS1NTUhKM090WDI0cWo5WGFEazF1S1RZTVZvaXNWVnFtbmlPc3REYnJmVi1zZlVfSTQ3alk5ekpqakZQTkRRZGhKSTE3aWgxUHZOWFhCSXpLZ19hSU51c0VQblFv?oc=5",
-  "source": "ND Mais",
-  "region": "Brazil",
-  "published": "2026-12-08T10:52:39+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-08T11:06:55.999100+00:00",
-  "lang": "pt",
-  "original_title": "Adolescente que dirigia carro morre após ficar preso às ferragens em acidente com carreta na BR-282 em SC",
-  "original_summary": "Adolescente que dirigia carro morre após ficar preso às ferragens em acidente com carreta na BR-282 em SC ND Mais",
-  "translated_from": "Portuguese"
  }
 ]
