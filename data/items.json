@@ -1,5 +1,26 @@
 [
  {
+  "id": "b0ca9c594075f78b",
+  "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
+  "summary": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver Press portal",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oQzBpX1pKRndSMWt0RTU5YVN6WXVVS1FTVW9NVkFBRi00SUFkWlZScVFqNkQyN2wzTEVOc1ZKeDNFZlIyU0oxUU9aUV9zcXJlbUQ4em5jb1ExbWhLdl9kZTY2U0UzUQ?oc=5",
+  "source": "Presseportal",
+  "region": "Germany",
+  "published": "2026-12-15T05:25:59+00:00",
+  "image": "",
+  "score": 12,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-15T05:52:44.647559+00:00",
+  "lang": "de",
+  "original_title": "FW Dresden: Verkehrsunfall mit zwei Verletzten, Feuerwehr befreit eingeklemmten Fahrer",
+  "original_summary": "FW Dresden: Verkehrsunfall mit zwei Verletzten, Feuerwehr befreit eingeklemmten Fahrer Presseportal",
+  "translated_from": "German"
+ },
+ {
   "id": "83006a9f8ec33f9f",
   "title": "Man, 34, cut from car and airlifted after serious Bruce Hwy crash",
   "summary": "Man, 34, cut from car and airlifted after serious Bruce Hwy crash The Courier Mail",
@@ -33,6 +54,26 @@
   "original_title": "Schwerer Verkehrsunfall zwischen Burtenbach und Jettingen: Eine Person eingeklemmt",
   "original_summary": "Wie die Polizei mitteilt, kam es auf der Staatsstraße zwischen Burtenbach und Jettingen zu einem schweren Unfall. Die Rettungskräfte sind inzwischen vor Ort.",
   "translated_from": "German"
+ },
+ {
+  "id": "eafda2887728c483",
+  "title": "\"Priority\" objective in Oia: refloat the plane today, joining firefighters with extrication equipment",
+  "summary": "\"Priority\" objective in Oia: refloat the plane today, joining Firefighters with VigoÉ release equipment",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQWRJRm8xNDB0bnNEY3JqMmZzN2xDU1NxRU1iZEE4UHBiQjd5dWdVdy0xOUoyTlNjbVNZclAwQmJjaURrMmtzUjg3WWoySDZtcnhia0FCOC1VTVlmT3Q0STJ1TWoyUHZBcldQZlRWMFhTcTNqVXBVNnlnQUZjNXFQZ3ExdzJSc1dlV2lXeHFwOWhaSlk2UEs5ejdHUVBuckZLN1NxTzloR1ZCTnVxa25NbWI2NGs2bXAyVFc0VTZYclRucEd2VGtKWUU1MGwycXB1RXRpNy1ROEFXX2lB?oc=5",
+  "source": "VigoÉ",
+  "region": "Spain",
+  "published": "2026-12-14T16:44:05+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "bomberos",
+   "excarcel"
+  ],
+  "first_seen": "2026-12-15T05:52:51.420973+00:00",
+  "lang": "es",
+  "original_title": "Objetivo «prioritario» en Oia: reflotar hoy la avioneta, sumándose Bomberos con equipo de excarcelación",
+  "original_summary": "Objetivo «prioritario» en Oia: reflotar hoy la avioneta, sumándose Bomberos con equipo de excarcelación VigoÉ",
+  "translated_from": "Spanish"
  },
  {
   "id": "987e235b4bab742b",
@@ -354,6 +395,23 @@
   "original_title": "USA: Lkw kracht auf Autobahn in Feuerwehrfahrzeug → eingeklemmten Lkw-Lenker nach Bergung des Rettungsgerätes befreit",
   "original_summary": "SEYMOUR (USA): Ein zur Absicherung einer Unfallstelle eingesetztes Feuerwehrfahrzeug wurde am späten Freitagabend, 11. Dezember 2026, auf der Interstate 65 im ...",
   "translated_from": "German"
+ },
+ {
+  "id": "3d35fd91318eab52",
+  "title": "Burton firefighters rescue driver trapped in flooded vehicle",
+  "summary": "Burton firefighters rescue driver trapped in flooded vehicle NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUVRKSEZqSk5BY2ptd25LWlpkYUp3dTg2YTI3dGItMUQ5RlJLamZiS0tNbHFKV2JaekU5bm16UjB6MmZybnU3SkU3Z3QxV1FBdjdCYS1FQjBDOUkzMzZDTGRmNHpPUjgwOWxUMlBpVGM4TWhFNGdQQlFLVndhSzl1bExRSDdVdFpsb19KZmNackJ2aFZrcVJkR0FjRWd4WkFwb1hUVGNfbnM1SGp3dlRsTGlpNA?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-13T22:01:01+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-15T05:52:30.931425+00:00",
+  "lang": "en"
  },
  {
   "id": "b2d7ec9e78e2f3aa",
@@ -3683,58 +3741,6 @@
    "cut free"
   ],
   "first_seen": "2026-12-07T21:05:02.207547+00:00",
-  "lang": "en"
- },
- {
-  "id": "91f0c4927d3a37e6",
-  "title": "Williamson County Crews Cut Away Part of Vehicle to Free Trapped Driver After Rollover",
-  "summary": "Williamson County Crews Cut Away Part of Vehicle to Free Trapped Driver After Rollover Hoodline",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa0VPV05WdEhCU2NCU19QTFpQSzMyZW1sc2NETFN6RWlGMGxwWGo4WHlydGdpTnl2c3JsMWtYR3BHU3RKWWFLWFlOUWRXTEZrM2xNams3UTB5aFA2TkRtSkhpeWdPYUw5aUYyR2tZaDMtOFJTZDA2S1U5R1Y3UFhHMVZkV1BfQWZ3Y3lqSTNrVjJ3cmUxTF9TbXQyeVlnbzk4R3BRODY3WU8wR1FTcEswYy1kNWowV28?oc=5",
-  "source": "Hoodline",
-  "region": "Australia",
-  "published": "2026-12-07T20:23:55+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-07T21:05:04.986818+00:00",
-  "lang": "en"
- },
- {
-  "id": "d60a2001b13153fb",
-  "title": "Man dies trapped in wreckage after car overturns on BR-343, in Piauí; wife and son are injured",
-  "summary": "Man dies trapped in wreckage after car overturns on BR-343, in Piauí; wife and son are injured Portal Clube News",
-  "url": "https://portalclubenews.com/2026/12/07/homem-morre-preso-as-ferragens-apos-carro-capotar-na-br-343-esposa-e-filho-ficaram-feridos/",
-  "source": "Portal Clube News",
-  "region": "Brazil",
-  "published": "2026-12-07T19:49:35+00:00",
-  "image": "https://portalclubenews.com/wp-content/uploads/2026/12/vxcfcvb.jpg",
-  "score": 6,
-  "tags": [
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-07T21:05:20.547595+00:00",
-  "lang": "pt",
-  "original_title": "Homem morre preso às ferragens após carro capotar na BR-343, no Piauí; esposa e filho ficam feridos",
-  "original_summary": "Homem morre preso às ferragens após carro capotar na BR-343, no Piauí; esposa e filho ficam feridos Portal Clube News",
-  "translated_from": "Portuguese"
- },
- {
-  "id": "59b5d91d4cec3c1e",
-  "title": "Garden Grove, CA – Two People Hurt after SUV Hits 2 Parked Vehicles, Sends 1 into Nearby Home on Dorada AvenueThe incident was reported just after…",
-  "summary": "Garden Grove, CA – Two People Hurt after SUV Hits 2 Parked Vehicles, Sends 1 into Nearby Home on Dorada AvenueThe incident was reported just after noon on December 5, 2026, in the 11700 block of Dorada Avenue. Garden Grove, CA – Two people were sent to the hospital after an SUV crashed into two parked vehicles and sent one of them into a nearby home Saturday afternoon in Garden Grove. The incident was reported just after noon on December 5, 2026, in the 11700 block of Dorada Avenue. According to the Garden Grove Police Department, a white Lexus SUV slammed into two parked vehicles, including a",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmgybm90alhYZjNHb3QzYVRYQjBzdFZNZXFPLWUzZXgteUZBMlZEd09QWV9LWVNyRFJ6VUd6b0k0X183Ri03ZEw3UnA0VHJTZXNlY21VSlpNc0IyOFBTV2I4SE9XMjl1eU5FNmxUeUNvVXl6TG5vNWNhMUZ4bThiOE95ckZMaXZnUFBNeHJFem1WS1pMTzZ1Q3NWZ1pmMjBFdXdqX2pLUnFqOUVjNVpaTWVlZTQ3MC1pcEpOM0E2SDlnN0t0WEkxOFBCa0R4cjRWQXduWUl5SHdxYUpjSnhF?oc=5",
-  "source": "Facebook",
-  "region": "USA",
-  "published": "2026-12-07T19:05:08+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-07T21:04:56.501999+00:00",
   "lang": "en"
  }
 ]

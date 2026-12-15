@@ -6,6 +6,21 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "b0ca9c594075f78b",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oQzBpX1pKRndSMWt0RTU5YVN6WXVVS1FTVW9NVkFBRi00SUFkWlZScVFqNkQyN2wzTEVOc1ZKeDNFZlIyU0oxUU9aUV9zcXJlbUQ4em5jb1ExbWhLdl9kZTY2U0UzUQ?oc=5",
+   "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
+   "content_text": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver Press portal",
+   "image": null,
+   "date_published": "2026-12-15T05:25:59+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Presseportal"
+  },
+  {
    "id": "83006a9f8ec33f9f",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNempRTXQ0SWM3MlZFdVg5WGM2anllR3RVdk8zSi1rMF9CU1ZVNXdqck13UWRmZW1NbmhLbi10c1kxTGNObDg2WTItdDByWGhSOXN2X21UV0M1dm1LUUFfMDB2RUV3TDVxSENxUWpzNThJNWJFNGZ6b21mS0JNMTdvWHNreS04eGdZamhxaHQ2NHRoOU9NbDdyRmlRa3NJd1dqWEVQdHEzZ3dPdFZjaURpZ3VCT3FHTUg2RDhZeEgta2Rka3NmUFMyek5nc21uWWVOTlpnUUMtMVJxRTBVREtUQnphNkN0WTEzRk1tMlVnWW1KZDB6dFR0R25GY0lCUWN4WlB3?oc=5",
    "title": "Man, 34, cut from car and airlifted after serious Bruce Hwy crash",
@@ -30,6 +45,20 @@
     "eingeklemmt"
    ],
    "_source": "augsburger-allgemeine"
+  },
+  {
+   "id": "eafda2887728c483",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQWRJRm8xNDB0bnNEY3JqMmZzN2xDU1NxRU1iZEE4UHBiQjd5dWdVdy0xOUoyTlNjbVNZclAwQmJjaURrMmtzUjg3WWoySDZtcnhia0FCOC1VTVlmT3Q0STJ1TWoyUHZBcldQZlRWMFhTcTNqVXBVNnlnQUZjNXFQZ3ExdzJSc1dlV2lXeHFwOWhaSlk2UEs5ejdHUVBuckZLN1NxTzloR1ZCTnVxa25NbWI2NGs2bXAyVFc0VTZYclRucEd2VGtKWUU1MGwycXB1RXRpNy1ROEFXX2lB?oc=5",
+   "title": "\"Priority\" objective in Oia: refloat the plane today, joining firefighters with extrication equipment",
+   "content_text": "\"Priority\" objective in Oia: refloat the plane today, joining Firefighters with VigoÉ release equipment",
+   "image": null,
+   "date_published": "2026-12-14T16:44:05+00:00",
+   "tags": [
+    "Spain",
+    "bomberos",
+    "excarcel"
+   ],
+   "_source": "VigoÉ"
   },
   {
    "id": "987e235b4bab742b",
@@ -261,6 +290,20 @@
     "feuerwehr"
    ],
    "_source": "Fireworld.at"
+  },
+  {
+   "id": "3d35fd91318eab52",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUVRKSEZqSk5BY2ptd25LWlpkYUp3dTg2YTI3dGItMUQ5RlJLamZiS0tNbHFKV2JaekU5bm16UjB6MmZybnU3SkU3Z3QxV1FBdjdCYS1FQjBDOUkzMzZDTGRmNHpPUjgwOWxUMlBpVGM4TWhFNGdQQlFLVndhSzl1bExRSDdVdFpsb19KZmNackJ2aFZrcVJkR0FjRWd4WkFwb1hUVGNfbnM1SGp3dlRsTGlpNA?oc=5",
+   "title": "Burton firefighters rescue driver trapped in flooded vehicle",
+   "content_text": "Burton firefighters rescue driver trapped in flooded vehicle NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-13T22:01:01+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
   },
   {
    "id": "b2d7ec9e78e2f3aa",
@@ -2697,46 +2740,6 @@
     "cut free"
    ],
    "_source": "Oldham Times"
-  },
-  {
-   "id": "91f0c4927d3a37e6",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa0VPV05WdEhCU2NCU19QTFpQSzMyZW1sc2NETFN6RWlGMGxwWGo4WHlydGdpTnl2c3JsMWtYR3BHU3RKWWFLWFlOUWRXTEZrM2xNams3UTB5aFA2TkRtSkhpeWdPYUw5aUYyR2tZaDMtOFJTZDA2S1U5R1Y3UFhHMVZkV1BfQWZ3Y3lqSTNrVjJ3cmUxTF9TbXQyeVlnbzk4R3BRODY3WU8wR1FTcEswYy1kNWowV28?oc=5",
-   "title": "Williamson County Crews Cut Away Part of Vehicle to Free Trapped Driver After Rollover",
-   "content_text": "Williamson County Crews Cut Away Part of Vehicle to Free Trapped Driver After Rollover Hoodline",
-   "image": null,
-   "date_published": "2026-12-07T20:23:55+00:00",
-   "tags": [
-    "Australia",
-    "trapped"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "d60a2001b13153fb",
-   "url": "https://portalclubenews.com/2026/12/07/homem-morre-preso-as-ferragens-apos-carro-capotar-na-br-343-esposa-e-filho-ficaram-feridos/",
-   "title": "Man dies trapped in wreckage after car overturns on BR-343, in Piauí; wife and son are injured",
-   "content_text": "Man dies trapped in wreckage after car overturns on BR-343, in Piauí; wife and son are injured Portal Clube News",
-   "image": "https://portalclubenews.com/wp-content/uploads/2026/12/vxcfcvb.jpg",
-   "date_published": "2026-12-07T19:49:35+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "Portal Clube News"
-  },
-  {
-   "id": "59b5d91d4cec3c1e",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmgybm90alhYZjNHb3QzYVRYQjBzdFZNZXFPLWUzZXgteUZBMlZEd09QWV9LWVNyRFJ6VUd6b0k0X183Ri03ZEw3UnA0VHJTZXNlY21VSlpNc0IyOFBTV2I4SE9XMjl1eU5FNmxUeUNvVXl6TG5vNWNhMUZ4bThiOE95ckZMaXZnUFBNeHJFem1WS1pMTzZ1Q3NWZ1pmMjBFdXdqX2pLUnFqOUVjNVpaTWVlZTQ3MC1pcEpOM0E2SDlnN0t0WEkxOFBCa0R4cjRWQXduWUl5SHdxYUpjSnhF?oc=5",
-   "title": "Garden Grove, CA – Two People Hurt after SUV Hits 2 Parked Vehicles, Sends 1 into Nearby Home on Dorada AvenueThe incident was reported just after…",
-   "content_text": "Garden Grove, CA – Two People Hurt after SUV Hits 2 Parked Vehicles, Sends 1 into Nearby Home on Dorada AvenueThe incident was reported just after noon on December 5, 2026, in the 11700 block of Dorada Avenue. Garden Grove, CA – Two people were sent to the hospital after an SUV crashed into two parked vehicles and sent one of them into a nearby home Saturday afternoon in Garden Grove. The incident was reported just after noon on December 5, 2026, in the 11700 block of Dorada Avenue. According to the Garden Grove Police Department, a white Lexus SUV slammed into two parked vehicles, including a",
-   "image": null,
-   "date_published": "2026-12-07T19:05:08+00:00",
-   "tags": [
-    "USA",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "Facebook"
   }
  ]
 }
