@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "83006a9f8ec33f9f",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNempRTXQ0SWM3MlZFdVg5WGM2anllR3RVdk8zSi1rMF9CU1ZVNXdqck13UWRmZW1NbmhLbi10c1kxTGNObDg2WTItdDByWGhSOXN2X21UV0M1dm1LUUFfMDB2RUV3TDVxSENxUWpzNThJNWJFNGZ6b21mS0JNMTdvWHNreS04eGdZamhxaHQ2NHRoOU9NbDdyRmlRa3NJd1dqWEVQdHEzZ3dPdFZjaURpZ3VCT3FHTUg2RDhZeEgta2Rka3NmUFMyek5nc21uWWVOTlpnUUMtMVJxRTBVREtUQnphNkN0WTEzRk1tMlVnWW1KZDB6dFR0R25GY0lCUWN4WlB3?oc=5",
+   "title": "Man, 34, cut from car and airlifted after serious Bruce Hwy crash",
+   "content_text": "Man, 34, cut from car and airlifted after serious Bruce Hwy crash The Courier Mail",
+   "image": null,
+   "date_published": "2026-12-14T22:39:07+00:00",
+   "tags": [
+    "Australia",
+    "cut from"
+   ],
+   "_source": "The Courier Mail"
+  },
+  {
    "id": "6ca314f22c7ad43b",
    "url": "https://www.augsburger-allgemeine.de/guenzburg/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt-115890465",
    "title": "Serious traffic accident between Burtenbach and Jettingen: One person trapped",
@@ -56,6 +69,20 @@
     "presa às ferragens"
    ],
    "_source": "JP Agora"
+  },
+  {
+   "id": "c778d887447d5288",
+   "url": "https://www.msn.com/en-us/news/news/firefighters-rescue-woman-trapped-in-sinking-car-on-flooded-beaufort-county-road/ar-AA2jxngb",
+   "title": "Firefighters rescue woman trapped in sinking car on flooded Beaufort County road",
+   "content_text": "Firefighters pulled a woman from her sinking vehicle as floodwaters left the intersection blocked for more than an hour.",
+   "image": null,
+   "date_published": "2026-12-14T13:25:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "WJCL on MSN"
   },
   {
    "id": "1df938163a04592d",
@@ -2710,33 +2737,6 @@
     "trapped"
    ],
    "_source": "Facebook"
-  },
-  {
-   "id": "08680c36e677b7bb",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSW5CSjFMSl9ZOHpkWWEtZGEyTXZjemlmSkZTZjFjT0t5Ti1VSDFRMjgzZnNHcjFma1I5ZzFaeHR3aFplaDFkWFJCNVcyQVM5SnRUTzV6QjNvazZ3SUE0MHZreE5oNVAwelVmbHNWUXQ2b0xCdHpHeUgtbXpwWDlWeGZGT2hKUEM2UHNINGNKZW5SWjZjanlQNERBbFdaR2wweVlYNGJBamQwd19lZ3VKbk52N1A2REw3RUhKSHEzRVlSVW9oeHNDaTVQajlmNWctTnJZczhDZkt5dW1xNzFZS24zUUJXRTl1UWcyczV3?oc=5",
-   "title": "1 trapped, 3 injured in Gaithersburg car crash",
-   "content_text": "1 trapped, 3 injured in Gaithersburg car crash WUSA9",
-   "image": null,
-   "date_published": "2026-12-07T18:32:00+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "WUSA9"
-  },
-  {
-   "id": "6bf7905db233f34b",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1REX2xNRDRHeUMwUGdsb0cwejF6ckdEbXlLQV82cU05c1dPV1ZnQUxaTmZrMlVkYVhZQ1pNN2x6LXVSVDB5MTNNQk5seUlOX2wyUUdwRmRNelJLTGdRcG9hSVU1SXlHRnBWNEJuTEVFMlhQcURGeFIzUkZ0eWE0SE9Cd19YRXl2cmxwQkNHclkxUnZOaURNYk5JQ3p6OFl2VFNQUA?oc=5",
-   "title": "Scioto Township firefighters train in vehicle extrication",
-   "content_text": "Scioto Township firefighters train in vehicle extrication Scioto Valley Guardian",
-   "image": null,
-   "date_published": "2026-12-07T17:51:29+00:00",
-   "tags": [
-    "USA",
-    "extrication",
-    "firefighters"
-   ],
-   "_source": "Scioto Valley Guardian"
   }
  ]
 }
