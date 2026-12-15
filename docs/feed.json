@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "f73e87fcb3177a8e",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeVl5U2R1c2h6NmZTSFFHek4teU4wbVFURFBkT3MteVB3OHppQnl6RTZIeEgwemdkMW9rWGRsMFdSUVllM3RUeVVuMDQzanh3eHo3QWZFdWFZbTdFa1o5YmNrcXVqaU5uNTlGa01lcDRBdUgtTTBmMG5JVkJVZURxT0tUMDFXUTkzVWs4UlVhc2RLeFNmR2FpQURWZkhtbnhNWlFzN0JKYUNKWkhOQ1NxbHFXSk4xU2xOWERtWVdfRWNhd25abkkwbTM3MndaVG8zZzE5S0U1UXJTUHV3QWdjVNIB_AFBVV95cUxQeXpUOUVrUTFDSS1TYlhVVmJCaHZNOHZQRkhTbDFLRVBNNm45eEpYWEowSDA0V1h3MlJfT1EtbWdkcTE1dVNtZmdKb2NkV3R4UDFRRVNKOFdYNEVISE5ucFNkclE4dDRlTXVQbTExSkZHeTEyTHdTbFI2eU5IQmdvc3poQWl2SVBqNm84R0t3aS1lQk5iNlJ4aUlMcGxVQUtQSmxhX0c0a2NvWTJPQVU1UTc2NDlfUURUeHhvbHJJOFpRRXVqQjhudXJEWUZ1TmxjUlAyLUMtRGFIS3VuTmotcjJNYVZkOEVEYXhZbW93SVFpR3lMUWNrakc0WWM?oc=5",
+   "title": "Dresden: Seriously injured man trapped in vehicle in car accident on Stübelallee - DNN",
+   "content_text": "Dresden: Seriously injured man trapped in vehicle in car accident on Stübelallee DNN - Dresden Latest News",
+   "image": null,
+   "date_published": "2026-12-15T08:56:26+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "DNN - Dresdner Neueste Nachrichten"
+  },
+  {
    "id": "3e6a82726f743a2f",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVVlGWnpsNHVSS3lkeFdZWnNFaW9GOG9WQTRvRkdjVFExbWprclFGdGU3b3BCYUpLZ3RFU2hRTEZZbFlrNDBuQVVMRE15N0pwRS1hYWNBbVIxTExOSWFNc3hCWHZaVkxPZmpDdkMxY3JaTlhTVVAwcnBMS2VndXNmNGpVb0VYdHdzT0NUb1pub3RXeWM1eGxXM0dveXpSb2JqcC1qanh5eVBRZktqREZ1QnJyZHNubzhOV28tdzdJa2k5bEV4dl8zN3ZQTmViZlU?oc=5",
    "title": "Accident in Dresden: Fire brigade has to free trapped driver from wreckage - t-online",
@@ -1339,8 +1352,8 @@
   {
    "id": "997c8438537c9ca3",
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOWjhkUUJKallRTWZReURKRjdqYW0zWGpTSUlIVF84ODVUUkQtWGlCS3RNbUdkMWFUS2tpRkJEcHJMZzdzZEpSbVNQbC1IQjl1RnEtZ2RtdTZSUzV0bElMWk9VazJ6aHdncE1URmJGUGNRVmQ4ZC1HZXo0aEVvcXdLSHo4VUlxbXVhN0pUSWozS0RvWHpYTzFoOWxSTTU4ZllDSlQ1NXZyTEpiUlZlZ2NPdjVQSmsybTY3NVJYNXI0dVBtQzlra3BVWkJ6T0xrWm9fNFlUVlUxQ3k1bXFGeXkyZ2hva09FREVmeXg1UkFoWG5wSGdEQm94UXNycTFUWUZJWGdUWUp1M2tuSzl0MzJReFRSSVo1UTI2?oc=5",
-   "title": "Santa Sofia, auto fuori strada si ribalta sotto un ponte e resta incastrata nelle scale del parco fluviale. Il conducente estratto dall'abitacolo",
-   "content_text": "Santa Sofia, auto fuori strada si ribalta sotto un ponte e resta incastrata nelle scale del parco fluviale. Il conducente estratto dall'abitacolo ForliNotizie",
+   "title": "Santa Sofia, off-road car overturns under a bridge and gets stuck in the stairs of the river park. The driver removed from the cockpit",
+   "content_text": "Santa Sofia, off-road car overturns under a bridge and gets stuck in the stairs of the river park. The driver removed from the cockpit ForliNotizie",
    "image": null,
    "date_published": "2026-12-11T14:10:00+00:00",
    "tags": [
@@ -2735,20 +2748,6 @@
     "eingeklemmt"
    ],
    "_source": "noz"
-  },
-  {
-   "id": "5d8b5f60b5b5647e",
-   "url": "https://lovinmalta.com/news/in-photos-firefighters-rescue-trapped-driver-following-early-morning-crash-in-kappara/",
-   "title": "In Photos: Firefighters Rescue Trapped Driver Following Early Morning Crash In Kappara",
-   "content_text": "The Civil Protection Department has shared photos of its emergency response to an early morning collision involving two cars in Kappara, which left three men injured. Firefighters from Fire Station 11 responded to the incident just before 4.00am this morning in Triq Mikiel Anton Vassalli. View this post on Instagram A post shared … Continued",
-   "image": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-13-1024x536.jpg",
-   "date_published": "2026-12-08T08:41:42+00:00",
-   "tags": [
-    "USA",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "Lovin Malta"
   }
  ]
 }
