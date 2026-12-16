@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "fccd43db1cc4d615",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGZjSVBrTGsyTDBPSFU2MjhxR3F5Uk9pczN6R0FEb0hYdjlRMTN5MnpUanJ2amw1cWpicTJKZmZxYWRYXzdhTnNMUTFCWXlVVWpiaTl1MjVLRkVkcFgwbWpkYm1CUVhrLXRiZmoxOVk1MFdWZEpVRU5uQUpoSkRabWFfazlldlBTR3h3SUZmUURtcmVpWGpVaTNWNmlGT09RcjJQT2o4azA2QWdxZjJ0MUxob9IBywFBVV95cUxOZkZIZy11T0Zja0R5MmFpY2pRVFdLbmdGLVBOb0prSUdjMkRxLUh2TS1JcmRFNFJGd1FZbHFna2NzcEJFMzE5WG5HcFVRZGxwaXhlRHhhX2J5dzA1ZzMwbTJnaEhNbm9hemZrMUVqOXVPZXBITnZLT29XNlI0aFJzWEFZMDJNUEdpNmQ5bzZqXzFQd2JqUlF1QVE0N083bTVSci0xcWlSWHNQMDZ1SmxvR3hNTEpSRnhEUE9mb2JTNlh2c1h5cENEc3c1MA?oc=5",
+   "title": "Woman, 88, Trapped Under Pickup Truck After It Plows Into Contra Costa Business",
+   "content_text": "Woman, 88, Trapped Under Pickup Truck After It Plows Into Contra Costa Business Patch",
+   "image": null,
+   "date_published": "2026-12-16T17:45:33+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Patch"
+  },
+  {
    "id": "ea5a01fa5d4e8397",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUUxLS1PdTdmZU9uM0hncy1EZDBWU00tWWlMZ3VvSTc0cTZ4cjBseGtyVEtFeXhmZ1g0Y1p0dVNaR3hzUEkteGVrLXhEb2tVVDhoT2k3d3hWaWdGUFlYNXNhYjFMVjd3bWdQUGg5UGRjd3NneXRUVi1VQUo3SW9GQ3JtN3ZRU3owSlB6bmFJVUtSUzdiMVF0Z0E4REZXeHp5UWc?oc=5",
    "title": "Man Freed From Car in Sun Valley Crash on Laurel Canyon Blvd",
@@ -85,6 +98,20 @@
     "trapped"
    ],
    "_source": "MyNewsLA.com"
+  },
+  {
+   "id": "202e4dc0de4200e6",
+   "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/auto-si-ribalta-sulla-provinciale-5-tra-mondovi-e-villanova-conducente-estratto-dalle-lamiere-dai-1.html",
+   "title": "Auto si ribalta sulla Provinciale 5 tra Mondovì e Villanova: conducente estratto dalle lamiere dai vigili del fuoco",
+   "content_text": "Incidente autonomo nel pomeriggio di mercoledì 16 dicembre nei pressi della cappella di San Giovanni: l'uomo, rimasto cosciente, è stato affidato alle cure dei sanitari del 118.",
+   "image": "https://www.targatocn.it/fileadmin/archivio/targatocn/2025/09/ambulanza.jpeg",
+   "date_published": "2026-12-15T21:04:00+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "vigili del fuoco"
+   ],
+   "_source": "Targatocn.it"
   },
   {
    "id": "8c199d9ad03e8baf",
@@ -2715,35 +2742,6 @@
     "pompiers"
    ],
    "_source": "letarnlibre.com"
-  },
-  {
-   "id": "1f0abb26ca1cc896",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazdvV3BKRzFmRG5mZ215SzQwY0RwVlE5eWlmWmZRVVdGaWhYMzZ5c1NzZG5HMmpqbXM2RHpmdmo3ZmNNd0NVTFZhcERRaW81d2NrZElmVkpEZkZxOU0xTmhYNC16N2JYYXlfUi1XRXgwZGlXUjd5Ujc4RG1nbDdYQW5ybGZ4LWVQS29EbE5DTE91R2VOd0RIUlZ1NFhYdw?oc=5",
-   "title": "OCCUPANT EXTRICATED FROM MOTOR VEHICLE COLLISION IN MCCULLY",
-   "content_text": "OCCUPANT EXTRICATED FROM MOTOR VEHICLE COLLISION IN MCCULLY Honolulu Fire Department (.gov)",
-   "image": null,
-   "date_published": "2026-12-09T06:42:20+00:00",
-   "tags": [
-    "USA",
-    "extricate",
-    "extricated",
-    "fire department"
-   ],
-   "_source": "Honolulu Fire Department (.gov)"
-  },
-  {
-   "id": "b6410933366a6748",
-   "url": "https://turnto10.com/news/local/dartmouth-fire-department-responds-to-2-rollover-crashes",
-   "title": "Dartmouth Fire Department responds to 2 rollover crashes",
-   "content_text": "The Dartmouth Fire Department responded to two rollover crashes on Dec. 5, 2026. (Dartmouth FD) The fire department said in one crash involved a trapped person. The department says all parties were ...",
-   "image": "https://turnto10.com/resources/media2/16x9/2048/1320/0x108/90/274c12ba-c9db-422d-aee9-42e9720d6b03-Dm2.jpg",
-   "date_published": "2026-12-09T06:41:00+00:00",
-   "tags": [
-    "USA",
-    "fire department",
-    "trapped"
-   ],
-   "_source": "WJAR"
   }
  ]
 }
