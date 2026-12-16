@@ -12,7 +12,8 @@
   "tags": [
    "trapped"
   ],
-  "first_seen": "2026-12-16T18:51:17.756800+00:00"
+  "first_seen": "2026-12-16T18:51:17.756800+00:00",
+  "lang": "en"
  },
  {
   "id": "ea5a01fa5d4e8397",
@@ -29,6 +30,26 @@
   ],
   "first_seen": "2026-12-16T16:48:38.401862+00:00",
   "lang": "en"
+ },
+ {
+  "id": "1a3763596ddbf10f",
+  "title": "They release a driver trapped on the N-6, near O Carballo",
+  "summary": "They release a driver trapped on the N-6, near O Carballo La Voz de Galicia",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaUtaSi0xcEczb0FtamNoYU5mTTFBclpoRXZsQmg5YmFBMXZNVUtmN3M2R3huNE85RDg2OEJoNS1hbHpObEdpa29BNUtxNjBkWWktMzduM1d0WjF5cWY0aUNfRGxBN1BMUmgtZnlZTGdHcVktaG9TZjlwQXRBU2U5SHlEekF6NGU0WFZGT1B4Q2FYMmVMekJQMjdHYThEUEF1Zkk0MFQwU1RtY3BlVnZDN0Q2Tm5fUWhwT2FqcG1zVnlnSVh5X0pWYWRxYm5uZXJWQlh3RFRwbVLSAfQBQVVfeXFMTTdCMUxQZHE5c0g0Qm1PdlVuTEZ2SUJjMzZMdjR2TWt2MnJTZVNENmk2SDM0NS1jUGRsYlZXSkZ2X3k5RW80UzI1VjNpMjRxNGxzY1RaZUtTUzJJZDN3cGJUMXpPYmZwS3hhM3B1aWt0OF9rdElZMlpTZjR5MjlNNlJJOU95NDA1cDYteGc2SDl3bDRLQy1xZm9PcUF6YmJuOXVfTEk1aW5iZmh6b0d3S1V5aWh1UHh2SFRzSENqbnRFRG0xZmFxdkM5Z3BELU93NzdueHdqSjFBOURKclVZX3hlOFNndWV4dnRJY2RKV0tDcGFXUQ?oc=5",
+  "source": "La Voz de Galicia",
+  "region": "Spain",
+  "published": "2026-12-16T15:29:55+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "atrapad",
+   "excarcel"
+  ],
+  "first_seen": "2026-12-16T19:45:40.529065+00:00",
+  "lang": "es",
+  "original_title": "Excarcelan a un conductor atrapado en la N-6, a la altura de O Carballo",
+  "original_summary": "Excarcelan a un conductor atrapado en la N-6, a la altura de O Carballo La Voz de Galicia",
+  "translated_from": "Spanish"
  },
  {
   "id": "602d5ea788b462ec",
@@ -121,8 +142,8 @@
  },
  {
   "id": "202e4dc0de4200e6",
-  "title": "Auto si ribalta sulla Provinciale 5 tra Mondovì e Villanova: conducente estratto dalle lamiere dai vigili del fuoco",
-  "summary": "Incidente autonomo nel pomeriggio di mercoledì 16 dicembre nei pressi della cappella di San Giovanni: l'uomo, rimasto cosciente, è stato affidato alle cure dei sanitari del 118.",
+  "title": "Car overturns on Provincial Road 5 between Mondovì and Villanova: driver pulled from the wreckage by firefighters",
+  "summary": "Independent accident on the afternoon of Wednesday 16 December near the chapel of San Giovanni: the man, who remained conscious, was entrusted to the care of the 118 health workers.",
   "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/auto-si-ribalta-sulla-provinciale-5-tra-mondovi-e-villanova-conducente-estratto-dalle-lamiere-dai-1.html",
   "source": "Targatocn.it",
   "region": "Italy",
@@ -133,7 +154,11 @@
    "estratt",
    "vigili del fuoco"
   ],
-  "first_seen": "2026-12-16T18:51:41.221296+00:00"
+  "first_seen": "2026-12-16T18:51:41.221296+00:00",
+  "lang": "it",
+  "original_title": "Auto si ribalta sulla Provinciale 5 tra Mondovì e Villanova: conducente estratto dalle lamiere dai vigili del fuoco",
+  "original_summary": "Incidente autonomo nel pomeriggio di mercoledì 16 dicembre nei pressi della cappella di San Giovanni: l'uomo, rimasto cosciente, è stato affidato alle cure dei sanitari del 118.",
+  "translated_from": "Italian"
  },
  {
   "id": "8c199d9ad03e8baf",
@@ -3723,27 +3748,6 @@
   "lang": "fr",
   "original_title": "Secours routier : 13 sapeurs-pompiers formés aux interventions de désincarcération",
   "original_summary": "Secours routier : 13 sapeurs-pompiers formés aux interventions de désincarcération Vosges Info",
-  "translated_from": "French"
- },
- {
-  "id": "f4c13d5237dfc00a",
-  "title": "Couffouleux. Accident on the A68: a woman in cardio-respiratory arrest after several rollovers",
-  "summary": "A violent accident occurred this Wednesday, December 9, around 5:30 p.m., on the A68 motorway, near Couffouleux, between Albi and Toulouse. Two people were extricated by firefighters. A woman, in cardio-respiratory arrest, was declared dead despite resuscitation attempts.",
-  "url": "https://www.letarnlibre.com/actualite-15973-couffouleux-accident-sur-l-a68-une-femme-decede-apres-plusieurs-tonneaux",
-  "source": "letarnlibre.com",
-  "region": "France",
-  "published": "2026-12-09T08:57:00+00:00",
-  "image": "https://medias.letarnlibre.com/photos/1200/15973-l-accident-a-eu-lieu-sur-l-autoroute-a68-vers-17h30?v=1796837235",
-  "score": 13,
-  "tags": [
-   "désincarcér",
-   "incarcéré",
-   "pompiers"
-  ],
-  "first_seen": "2026-12-09T17:40:02.698143+00:00",
-  "lang": "fr",
-  "original_title": "Couffouleux. Accident sur l'A68 : une femme en arrêt cardio-respiratoire après plusieurs tonneaux",
-  "original_summary": "Un violent accident s'est produit ce mercredi 9 décembre, vers 17h30, sur l'autoroute A68, à hauteur de Couffouleux, entre Albi et Toulouse. Deux personnes ont été désincarcérées par les pompiers. Une femme, en arrêt cardio-respiratoire, a été déclarée décédée malgré les tentatives de réanimation.",
   "translated_from": "French"
  }
 ]
