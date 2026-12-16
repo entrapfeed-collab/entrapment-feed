@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9a32e85465bcfcc4",
+   "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/alba-auto-cappottata-in-zona-industriale-conducente-estratto-dai-vigili-del-fuoco.html",
+   "title": "Alba, car overturned in industrial area. Driver pulled out by the Fire Brigade",
+   "content_text": "The accident occurred around 5.20pm in viale Artigianato, between the Mollo and Gls factories",
+   "image": "https://www.targatocn.it/fileadmin/archivio/targatocn/2026/11/Savigliano_nuovo_mezzo_antincendio_Aps_per_i_vigili_del_fuoco_.jpeg",
+   "date_published": "2026-12-16T19:18:00+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "vigili del fuoco"
+   ],
+   "_source": "Targatocn.it"
+  },
+  {
    "id": "fccd43db1cc4d615",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGZjSVBrTGsyTDBPSFU2MjhxR3F5Uk9pczN6R0FEb0hYdjlRMTN5MnpUanJ2amw1cWpicTJKZmZxYWRYXzdhTnNMUTFCWXlVVWpiaTl1MjVLRkVkcFgwbWpkYm1CUVhrLXRiZmoxOVk1MFdWZEpVRU5uQUpoSkRabWFfazlldlBTR3h3SUZmUURtcmVpWGpVaTNWNmlGT09RcjJQT2o4azA2QWdxZjJ0MUxob9IBywFBVV95cUxOZkZIZy11T0Zja0R5MmFpY2pRVFdLbmdGLVBOb0prSUdjMkRxLUh2TS1JcmRFNFJGd1FZbHFna2NzcEJFMzE5WG5HcFVRZGxwaXhlRHhhX2J5dzA1ZzMwbTJnaEhNbm9hemZrMUVqOXVPZXBITnZLT29XNlI0aFJzWEFZMDJNUEdpNmQ5bzZqXzFQd2JqUlF1QVE0N083bTVSci0xcWlSWHNQMDZ1SmxvR3hNTEpSRnhEUE9mb2JTNlh2c1h5cENEc3c1MA?oc=5",
    "title": "Woman, 88, Trapped Under Pickup Truck After It Plows Into Contra Costa Business",
@@ -345,6 +359,20 @@
     "eingeklemmt"
    ],
    "_source": "Augsburger Allgemeine on MSN"
+  },
+  {
+   "id": "3b77baf04066197d",
+   "url": "https://dresden.t-online.de/region/dresden/id_101577248/unfall-in-dresden-feuerwehr-schneidet-eingeklemmten-fahrer-aus-wrack-frei.html",
+   "title": "Firefighters cut the trapped driver out of the wreckage",
+   "content_text": "Two cars collide in the Saxon state capital on Monday evening. A man has to be rescued with heavy equipment.",
+   "image": "https://images.t-online.de/2026/12/L8NvCJB4DZkp/0x122:2048x1152/fit-in/1200x0/mit-einem-hydraulischen-spreizer-hat-die-feuerwehr-den-im-auto-eingeklemmten-schwerverletzten-befreit-symbolbild.jpg",
+   "date_published": "2026-12-15T00:29:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "t-online – Dresden"
   },
   {
    "id": "293b6279f0e26f60",
@@ -2708,36 +2736,6 @@
     "jaws of life"
    ],
    "_source": "tuscolatoday.com"
-  },
-  {
-   "id": "b2ff18f58e31a64b",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmFCUmVienJBckYyUWtQeTlvWGx1bWZHVWxkNGZIZmotS1YxVjBJSnJQNVk0OGZLZVhDTTl1dVRVQUNoQUs1OW1wNmhpdzMyNzZVWURhSjNLNUpKd0JoSjhtZk1ZdTN0emtaekdnNkx4WFZzSGdLaWVBTzFGQm5yYmxwX2RFc240TFhjNWt5bHlCZDJHbV9xNWZuOVhVTmlvcHpCOW41YXhYRlhSM3c3bkE1Smc0Q09WUk1NT1NnczJWT2FEVl90MDE1eFdsWlBVLUh3bEU3TVpNZGM?oc=5",
-   "title": "Head-on collision between two cars in Torre de' Roveri, man stuck between the sheets of metal | extracted by the firefighters",
-   "content_text": "Head-on collision between two cars in Torre de' Roveri, man stuck between the sheets of metal | excerpted from fire brigade Zazoom Social News",
-   "image": null,
-   "date_published": "2026-12-09T09:59:49+00:00",
-   "tags": [
-    "Italy",
-    "estratt",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Zazoom Social News"
-  },
-  {
-   "id": "d42e9c2136183ed7",
-   "url": "https://www.msn.com/de-de/nachrichten/other/unfall-bei-ludwigsfelde-mit-baby-in-auto-vier-verletzte-bei-kollision-auf-l795/ar-AA2jgm50",
-   "title": "Accident near Ludwigsfelde with baby in car: Four injured in collision on L795",
-   "content_text": "A car and a van collided on the L795 near Ludwigsfelde. Four people were injured. Two of them are heavy. The fire department freed a trapped driver and her baby...",
-   "image": null,
-   "date_published": "2026-12-09T09:50:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Märkische Allgemeine Zeitung on MSN"
   }
  ]
 }
