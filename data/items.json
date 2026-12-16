@@ -1,5 +1,21 @@
 [
  {
+  "id": "a6446bd3eca16797",
+  "title": "Man Suffers Minor Injuries Being Trapped in in Sun Valley Car Collision",
+  "summary": "Man Suffers Minor Injuries Being Trapped in in Sun Valley Car Collision MyNewsLA.com",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSEpGRmsxRDNlbV9LQVNlRnBkRnlEVXEtbXdMQXpNU1JOTmRRSjhib0x0aEhjcExZX2JNSDExNkloMXNnWmIxTUw4ZUE4c19FakJzcDlfbVY2cFdodXVTTjNsSml2RUlkQWJHMEhkeFJYUURLMVYzZ1Z2c1ZtZFNfS0twLURtVUwtMnRyTnBuaHVLYlVtdnpqOFdZUmJFOHVjVkQxWFl0ZFY?oc=5",
+  "source": "MyNewsLA.com",
+  "region": "USA",
+  "published": "2026-12-15T23:30:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-16T01:20:50.834059+00:00",
+  "lang": "en"
+ },
+ {
   "id": "8c199d9ad03e8baf",
   "title": "Driver trapped after crash in Bosschenhoofd, trauma helicopter lands nearby",
   "summary": "A car crashed hard into a tree on the Bredasebaan in Bosschenhoofd, the parallel road along the A58 near Breda International Airport, on Tuesday evening.",
@@ -3432,6 +3448,27 @@
   "translated_from": "German"
  },
  {
+  "id": "7cb3719fe7ceb1e2",
+  "title": "Accident between two cars in Torre de' Roveri, man stuck between the sheets of metal | extracted by the firefighters",
+  "summary": "Accident between two cars in Torre de' Roveri, man stuck between the sheets of metal | excerpted from fire brigade Zazoom Social News",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV1l6cW5xVlBUNXpvcjZDenJrbWN5RG9SUzU1bmhVM3FkR3hSM2lyRm5tLTVCRjhzR2NTWHBRMmFCdVJnV3k1MC1oUklxRkVPVjlzdUNzN1kzNG5KU3pNZng0Tlo2ZG9EclRCa1JhTHBEdXI2X3Nyd2Y4TUl4eG1aV3Y1UG4zSm5Id2RBRTFPXzh3WDhxNHJTc1Jfd1VoYVNRalE3WDY4VGYyTmNJQktabndYY210M2hLX2p1N3ZUSGVvZzFKUWJYVDM4LXZ1N3dJTmtHSkpKR0FaMllQ?oc=5",
+  "source": "Zazoom Social News",
+  "region": "Italy",
+  "published": "2026-12-09T09:48:10+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "estratt",
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-16T01:21:13.907183+00:00",
+  "lang": "it",
+  "original_title": "Incidente tra due auto a Torre de’ Roveri uomo incastrato tra le lamiere | estratto dai vigili del fuoco",
+  "original_summary": "Incidente tra due auto a Torre de’ Roveri uomo incastrato tra le lamiere | estratto dai vigili del fuoco Zazoom Social News",
+  "translated_from": "Italian"
+ },
+ {
   "id": "da4376d81efe788f",
   "title": "Another serious accident in the region: Fire brigade frees driver from van",
   "summary": "Another serious accident occurred in the Zollernalb district on Wednesday: a van crashed on the district road between Schörzingen and Weilen u.d.R. against a tree.",
@@ -3710,46 +3747,5 @@
   "original_title": "Scontro frontale all’alba a Torre de’ Roveri: 55enne incastrato tra le lamiere",
   "original_summary": "L’incidente all’alba di mercoledì 9 dicembre in via Brugali. L’uomo, residente a Nembro, è stato liberato dai vigili del fuoco e trasportato in ospedale in codice giallo.",
   "translated_from": "Italian"
- },
- {
-  "id": "c2a3c3547d2e0c49",
-  "title": "Car rolls over several times: Fire brigade frees trapped driver in Bad Endorf",
-  "summary": "A 52-year-old driver caused a traffic accident near Bad Endorf (Rosenhein district) on Tuesday evening under the influence of alcohol.",
-  "url": "https://www.pnp.de/lokales/stadt-und-landkreis-rosenheim/auto-ueberschlaegt-sich-mehrfach-feuerwehr-befreit-eingeklemmten-fahrer-in-bad-endorf-22596038",
-  "source": "Pnp.de",
-  "region": "Germany",
-  "published": "2026-12-08T12:39:00+00:00",
-  "image": "https://img.pnp.de/ezplatform/images/_aliases/detail_teaser_item_image_variation/9/2/8/8/459988829-1-ger-DE/ba379f902201-29-146324985.jpg",
-  "score": 13,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-09T09:59:56.401274+00:00",
-  "lang": "de",
-  "original_title": "Auto überschlägt sich mehrfach: Feuerwehr befreit eingeklemmten Fahrer in Bad Endorf",
-  "original_summary": "Ein 52-jähriger Autofahrer hat am Dienstagabend bei Bad Endorf (Landkreis Rosenhein) unter Alkoholeinfluss einen Verkehrsunfall verur ...",
-  "translated_from": "German"
- },
- {
-  "id": "42abe6e66f271f36",
-  "title": "Accident on the A1 near Stuhr: passenger freed from car",
-  "summary": "An automatic emergency call alerted the fire department on the A1 near Stuhr. Getting out of the car became a problem for a passenger.",
-  "url": "https://www.dk-online.de/lokales/stuhr/artikel/unfall-auf-der-a1-bei-stuhr-beifahrerin-aus-auto-befreit-51870844",
-  "source": "Delmenhorster Kreisblatt",
-  "region": "Germany",
-  "published": "2026-12-08T12:33:00+00:00",
-  "image": "https://images.noz-mhn.de/img/51870925/crop/cbase_16_9-w1200/1194691034/1379107084/2026-12-08-23633-1-ni-a1-bei-stuhr-unfall-autobahn-nwm-tv-10.jpg",
-  "score": 9,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-09T09:59:57.807575+00:00",
-  "lang": "de",
-  "original_title": "Unfall auf der A1 bei Stuhr: Beifahrerin aus Auto befreit",
-  "original_summary": "Ein automatischer Notruf alarmierte die Feuerwehr auf der A1 bei Stuhr. Für eine Beifahrerin wurde der Ausstieg aus dem Auto zum Problem.",
-  "translated_from": "German"
  }
 ]
