@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 14:01:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 14:56:32 +0000</lastBuildDate>
 <item>
 <title>Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15,…</title>
 <link>https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb3IzOEJLckVmZEF1dzAtOUJRTEptR0xWU2FoWU1oMUxrU0FCZlV1VlZnNjNFQldVcklmcGwwX3V4cEFtbmhGd2g5U1dtckp4VnNLU01OU0VpTzV2NGJfNHExYm5DbnlXaWJERktmY2tBUjRxc1VLRDVEQ1dTQlI0RzVkYTR1NkRLRER0OXd6cUVfNE1yX2RKRXd3TmxNRHY1aFV2Q1RkUnF4WFl4LXdydXN1MTdWcF9YaW5SLWhIeXNpU251TGVJaXhYRU83MmhOYjRtTlBxcC1aeTBIekZN?oc=5</link>
@@ -1498,6 +1498,14 @@
 <enclosure url="https://www.5min.at/wp-content/uploads/ogimages/761871.jpg?v=bf46e96cb6a50c1e21da31b066b22858" type="image/jpeg" length="0"/>
 </item>
 <item>
+<title>Rescuers Extricate Motorist After Highway Crash In Rocky Hill</title>
+<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNcGkyVlFMX2paOWs3S1JRcmhKWlJ0LW9YZTFiYXB4aWZ3d25lMnpnMzc2Um8xdUVUc19ocjlFTDZpRkZRLVgtRlpHZjNnYVVGcWY5SG53TmJXbm5QX291LW9BOEFqek5JemNhMVhzOWstMDRyRUMzdjhYak1BR1ptX05zM2g3Zm5rLUlBQ2txRjYyRWt2YUxRZ2hSaw?oc=5</link>
+<guid isPermaLink="false">0de38e1c79f1f4f2</guid>
+<pubDate>Wed, 09 Dec 2026 19:41:29 +0000</pubDate>
+<category>Canada</category>
+<description>[Canada] Rescuers Extricate Motorist After Highway Crash In Rocky Hill Patch (Source: Patch)</description>
+</item>
+<item>
 <title>Driver is trapped in wreckage after car overturns on BR-101, in Laranjeiras</title>
 <link>https://a8se.com/noticias/sergipe/2026/12/09/247525-motorista-fica-preso-as-ferragens-apos-carro-capotar-na-br-101-em-laranjeiras</link>
 <guid isPermaLink="false">2c451179dfbb468c</guid>
@@ -1718,15 +1726,5 @@
 <description>[Germany] When firefighters lifted the tram, the trapped man was already dead. It is still unclear how the accident could have happened. (Source: Süddeutsche.de)</description>
 <media:content url="https://www.sueddeutsche.de/2026/12/09/b75cf417-cafd-4903-8df9-056ffaa254ac.jpg?q=60&amp;fm=webp&amp;width=1200&amp;rect=undefined%2Cundefined%2Cundefined%2Cundefined" medium="image"/>
 <enclosure url="https://www.sueddeutsche.de/2026/12/09/b75cf417-cafd-4903-8df9-056ffaa254ac.jpg?q=60&amp;fm=webp&amp;width=1200&amp;rect=undefined%2Cundefined%2Cundefined%2Cundefined" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Fatal accident: tram hits man in Kassel</title>
-<link>https://www.welt.de/regionales/hessen/article6b1927ba01f97a0f173cc9db/toedlicher-unfall-strassenbahn-erfasst-mann-in-kassel.html</link>
-<guid isPermaLink="false">919d019786bde0c1</guid>
-<pubDate>Wed, 09 Dec 2026 02:04:00 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] When firefighters lifted the tram, the trapped man was already dead. It is still unclear how the accident could have happened. (Source: DIE WELT)</description>
-<media:content url="https://images.welt.de/6b1927ba01f97a0f173cc9db/5136ac7f3a9a6882e47b8a77fde6d4aa-master/ci16x9-w1200/toedlicher-strassenbahnunfall" medium="image"/>
-<enclosure url="https://images.welt.de/6b1927ba01f97a0f173cc9db/5136ac7f3a9a6882e47b8a77fde6d4aa-master/ci16x9-w1200/toedlicher-strassenbahnunfall" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>

@@ -3251,6 +3251,22 @@
   "translated_from": "German"
  },
  {
+  "id": "0de38e1c79f1f4f2",
+  "title": "Rescuers Extricate Motorist After Highway Crash In Rocky Hill",
+  "summary": "Rescuers Extricate Motorist After Highway Crash In Rocky Hill Patch",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcGkyVlFMX2paOWs3S1JRcmhKWlJ0LW9YZTFiYXB4aWZ3d25lMnpnMzc2Um8xdUVUc19ocjlFTDZpRkZRLVgtRlpHZjNnYVVGcWY5SG53TmJXbm5QX291LW9BOEFqek5JemNhMVhzOWstMDRyRUMzdjhYak1BR1ptX05zM2g3Zm5rLUlBQ2txRjYyRWt2YUxRZ2hSaw?oc=5",
+  "source": "Patch",
+  "region": "Canada",
+  "published": "2026-12-09T19:41:29+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "extricate"
+  ],
+  "first_seen": "2026-12-16T14:56:13.640072+00:00",
+  "lang": "en"
+ },
+ {
   "id": "2c451179dfbb468c",
   "title": "Driver is trapped in wreckage after car overturns on BR-101, in Laranjeiras",
   "summary": "A man was trapped in the wreckage after the car he was in overturned on the BR-101, near the main entrance to Laranjeiras, on Tuesday morning...",
@@ -3731,26 +3747,6 @@
   "first_seen": "2026-12-09T15:49:07.014687+00:00",
   "lang": "de",
   "original_title": "Ermittlungen laufen",
-  "original_summary": "Als Feuerwehrleute die Straßenbahn anheben, ist der eingeklemmte Mann bereits tot. Noch ist unklar, wie es zu dem Unfall kommen konnte.",
-  "translated_from": "German"
- },
- {
-  "id": "919d019786bde0c1",
-  "title": "Fatal accident: tram hits man in Kassel",
-  "summary": "When firefighters lifted the tram, the trapped man was already dead. It is still unclear how the accident could have happened.",
-  "url": "https://www.welt.de/regionales/hessen/article6b1927ba01f97a0f173cc9db/toedlicher-unfall-strassenbahn-erfasst-mann-in-kassel.html",
-  "source": "DIE WELT",
-  "region": "Germany",
-  "published": "2026-12-09T02:04:00+00:00",
-  "image": "https://images.welt.de/6b1927ba01f97a0f173cc9db/5136ac7f3a9a6882e47b8a77fde6d4aa-master/ci16x9-w1200/toedlicher-strassenbahnunfall",
-  "score": 7,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-09T11:48:38.009903+00:00",
-  "lang": "de",
-  "original_title": "Tödlicher Unfall: Straßenbahn erfasst Mann in Kassel",
   "original_summary": "Als Feuerwehrleute die Straßenbahn anheben, ist der eingeklemmte Mann bereits tot. Noch ist unklar, wie es zu dem Unfall kommen konnte.",
   "translated_from": "German"
  }
