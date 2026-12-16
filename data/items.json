@@ -16,6 +16,26 @@
   "lang": "en"
  },
  {
+  "id": "602d5ea788b462ec",
+  "title": "A driver is released after a collision between a car and a truck in Oleiros (A Coruña)",
+  "summary": "The motorist was trapped inside the vehicle after the impact, recorded this Wednesday in the N-VI You may be interested in: A Coruña adds new vaporizing machines to reinforce the service ...",
+  "url": "https://www.elespanol.com/quincemil/a-coruna/20261216/excarcelan-conductor-colision-turismo-camion-oleiros-coruna/1003744497493_0.html",
+  "source": "El Español",
+  "region": "Spain",
+  "published": "2026-12-16T08:51:00+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "atrapad",
+   "excarcel"
+  ],
+  "first_seen": "2026-12-16T17:43:31.486735+00:00",
+  "lang": "es",
+  "original_title": "Excarcelan a un conductor tras una colisión entre un turismo y un camión en Oleiros (A Coruña)",
+  "original_summary": "El automovilista quedó atrapado en el interior del vehículo tras el impacto, registrado este miércoles en la N-VI Te puede interesar: A Coruña suma nuevas máquinas vaporizadoras para reforzar el servi ...",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "931fd3de172a21b3",
   "title": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15,…",
   "summary": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15, 2026, in the 7300 block of North Laurel Canyon Boulevard near Valerio Street. Los Angeles, CA – A man was hospitalized after a two-vehicle collision that happened Tuesday afternoon in the Sun Valley neighborhood of Los Angeles, the Los Angeles Fire Department reported. The incident took place around 2:15 p.m. on December 15, 2026, in the 7300 block of North Laurel Canyon Boulevard near Valerio Street. Two vehicles were involved in the accident. A ",
@@ -3107,6 +3127,26 @@
   "translated_from": "Dutch"
  },
  {
+  "id": "1123d948775f0857",
+  "title": "Video: Pregnant woman trapped after four-car accident",
+  "summary": "Video: Pregnant woman trapped after four-car accident GelreNieuws",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcHRDSEw4c3J0Qy1aWURlU2tfWVRGVDdocU4ybndFZEU1XzFFcXYwQzlOTndvdll4TEI3NFd3ZHVCeFpHejJWQ0ktbHo1OTZQM0poSVRrSUNmM0VwY0VaaXAwbDRZMVZsZmJPS0lQbWl5Rk5pYktkUjcwUkRLcjlfOEtURGN2RXdW?oc=5",
+  "source": "GelreNieuws",
+  "region": "Netherlands",
+  "published": "2026-12-10T09:18:16+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-16T17:43:29.626905+00:00",
+  "lang": "nl",
+  "original_title": "Video: Zwangere vrouw bekneld na ongeval met vier auto’s",
+  "original_summary": "Video: Zwangere vrouw bekneld na ongeval met vier auto’s GelreNieuws",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "6214d4f2593a02f7",
   "title": "Firefighters’ daring rescue saves 6-month-old from burning car pinned between two semis",
   "summary": "CHICAGO, ILLINOIS: A horrific multi-vehicle collision on a busy Illinois highway turned into a desperate rescue mission on Wednesday, December 9, after a car became trapped in the middle of two ...",
@@ -3709,41 +3749,5 @@
   ],
   "first_seen": "2026-12-10T15:53:55.170143+00:00",
   "lang": "en"
- },
- {
-  "id": "903675f5e85e6d74",
-  "title": "1 rescued from vehicle after Montgomery County crash on southbound I-270",
-  "summary": "A person was rescued after a crash involving entrapment on southbound Interstate 270 in Montgomery County early Wednesday morning.",
-  "url": "https://www.msn.com/en-us/news/other/1-rescued-from-vehicle-after-montgomery-county-crash-on-southbound-i-270/ar-AA2jc6hX",
-  "source": "WJLA on MSN",
-  "region": "Canada",
-  "published": "2026-12-09T05:23:04+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "entrapment"
-  ],
-  "first_seen": "2026-12-09T17:39:53.935410+00:00",
-  "lang": "en"
- },
- {
-  "id": "5c629d2782bb0c4e",
-  "title": "Three people injured in an accident on the B85 near Saldenburg",
-  "summary": "According to PNP information, there were two traffic accidents on the B85 in Forstöd near Saldenburg (district of...",
-  "url": "https://www.pnp.de/lokales/landkreis-freyung-grafenau/derzeit-verkehrsbehinderungen-nach-vekehrsunfall-auf-der-b-85-22596992",
-  "source": "Pnp.de",
-  "region": "Germany",
-  "published": "2026-12-09T04:53:00+00:00",
-  "image": "https://img.pnp.de/ezplatform/images/_aliases/detail_teaser_item_image_variation/4/3/8/3/460013834-2-ger-DE/9e8c806ccfb9-29-146335899.jpg",
-  "score": 7,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-09T15:49:04.203717+00:00",
-  "lang": "de",
-  "original_title": "Drei Menschen bei Unfall auf der B85 bei Saldenburg verletzt",
-  "original_summary": "Laut PNP-Informationen ist es am Mittwochnachmittag zu gleich zwei Verkehrsunfällen auf der B85 im Forstöd bei Saldenburg (Landkreis ...",
-  "translated_from": "German"
  }
 ]
