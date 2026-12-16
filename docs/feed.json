@@ -20,6 +20,19 @@
    "_source": "Facebook"
   },
   {
+   "id": "9189ff3ab6668254",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTFNRDdjOUlCVUFRV01oRzJ2OGU1emlZcjZYNk1UN0JsUHFmTlJ1QVFocmhHQUd5QnMtaENpQ0FUUjF0aDQzWmJfZzJkdWlEaF96UkhYdkxmaVlpOEhzdEJjcnZQZnVLcVJSSUYzYlc5NC1VQXdCRGl3ZGFPYkQxbkgzWXMyWlFfcEtjR1p3YWFqYjA5c0xFdTlqRW4yNlZ1b1lOM3MyVTFHZTVyVUp5cWY2U28?oc=5",
+   "title": "Two-car crash with auto extrication on parkway, Queens NY",
+   "content_text": "Two-car crash with auto extrication on parkway, Queens NY NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-16T05:25:57+00:00",
+   "tags": [
+    "USA",
+    "extrication"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
    "id": "da4388692886a82c",
    "url": "https://www.nachrichten-heute.net/1809690-feuerwehr-befreit-eingeschlossenen-fahrer-nach-unfall-auf-der-a45-bei-dortmund.html",
    "title": "Fire brigade frees trapped driver after accident on the A45 near Dortmund",
@@ -2732,20 +2745,6 @@
     "feuerwehr"
    ],
    "_source": "DIE WELT"
-  },
-  {
-   "id": "daff307f16306bcb",
-   "url": "https://www.hessenschau.de/panorama/toedlicher-unfall-in-kassel-fussgaenger-wird-von-strassenbahn-ueberfahren-v1,tram-unfall-104.html",
-   "title": "Fatal accident in Kassel: Pedestrian is run over by a tram",
-   "content_text": "In Kassel, a pedestrian fell under a tram and died. He was trapped and the fire department could only rescue the man dead.",
-   "image": "https://www.hessenschau.de/panorama/kassel-unfall-108~_t-1796812008411_v-16to9.jpg",
-   "date_published": "2026-12-09T01:12:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "hessenschau.de"
   }
  ]
 }

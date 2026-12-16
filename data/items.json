@@ -17,6 +17,22 @@
   "lang": "en"
  },
  {
+  "id": "9189ff3ab6668254",
+  "title": "Two-car crash with auto extrication on parkway, Queens NY",
+  "summary": "Two-car crash with auto extrication on parkway, Queens NY NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTFNRDdjOUlCVUFRV01oRzJ2OGU1emlZcjZYNk1UN0JsUHFmTlJ1QVFocmhHQUd5QnMtaENpQ0FUUjF0aDQzWmJfZzJkdWlEaF96UkhYdkxmaVlpOEhzdEJjcnZQZnVLcVJSSUYzYlc5NC1VQXdCRGl3ZGFPYkQxbkgzWXMyWlFfcEtjR1p3YWFqYjA5c0xFdTlqRW4yNlZ1b1lOM3MyVTFHZTVyVUp5cWY2U28?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-16T05:25:57+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "extrication"
+  ],
+  "first_seen": "2026-12-16T14:00:34.068169+00:00",
+  "lang": "en"
+ },
+ {
   "id": "da4388692886a82c",
   "title": "Fire brigade frees trapped driver after accident on the A45 near Dortmund",
   "summary": "Dortmund () – On the morning of December 16th there was a traffic accident on the A45 in the direction of Frankfurt...",
@@ -3736,26 +3752,6 @@
   "lang": "de",
   "original_title": "Tödlicher Unfall: Straßenbahn erfasst Mann in Kassel",
   "original_summary": "Als Feuerwehrleute die Straßenbahn anheben, ist der eingeklemmte Mann bereits tot. Noch ist unklar, wie es zu dem Unfall kommen konnte.",
-  "translated_from": "German"
- },
- {
-  "id": "daff307f16306bcb",
-  "title": "Fatal accident in Kassel: Pedestrian is run over by a tram",
-  "summary": "In Kassel, a pedestrian fell under a tram and died. He was trapped and the fire department could only rescue the man dead.",
-  "url": "https://www.hessenschau.de/panorama/toedlicher-unfall-in-kassel-fussgaenger-wird-von-strassenbahn-ueberfahren-v1,tram-unfall-104.html",
-  "source": "hessenschau.de",
-  "region": "Germany",
-  "published": "2026-12-09T01:12:00+00:00",
-  "image": "https://www.hessenschau.de/panorama/kassel-unfall-108~_t-1796812008411_v-16to9.jpg",
-  "score": 7,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-09T11:48:38.009671+00:00",
-  "lang": "de",
-  "original_title": "Tödlicher Unfall in Kassel Fußgänger wird von Straßenbahn überfahren",
-  "original_summary": "In Kassel ist ein Fußgänger unter eine Straßenbahn geraten und gestorben. Er wurde eingeklemmt, die Feuerwehr konnte den Mann nur noch tot bergen.",
   "translated_from": "German"
  }
 ]
