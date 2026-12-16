@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "174c214f0401cac9",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSTJ5VFljYk9VcGR6bnNGV1Q2SWx2cm1TcTFhQW5HQUF1YTV0N2s5aE1MUDE2bUhFRTJJVE5DbUJacjJ1Q1hOVEpmd1ozZlVXYVR6a2ZtRjM5UVFfMHhMX0t2d2FtcTB4S0dyR3VieG5BU3ZNSUkyY0F6Y2pDZDVUOW90RUxwWGgzSmYwalowR21WYjZtWk1qc0tMSkxVenpNZ2hjRzhjc3F6eDlkQm9JSjIxUFJuYTFzck5nVWs1bno2MVIyNUtKNXo2ZVlPU0tXT0Zxajhaajc0ZC1ZdlNmck93SDA2UW5Hek9pQnQwVWpHcmJVYi13RzZ0OE5fMklxWXY5UQ?oc=5",
+   "title": "Man cut from wreckage after horror CQ crash",
+   "content_text": "Man cut from wreckage after horror CQ crash The Courier Mail",
+   "image": null,
+   "date_published": "2026-12-16T22:49:44+00:00",
+   "tags": [
+    "Australia",
+    "cut from"
+   ],
+   "_source": "The Courier Mail"
+  },
+  {
    "id": "9a32e85465bcfcc4",
    "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/alba-auto-cappottata-in-zona-industriale-conducente-estratto-dai-vigili-del-fuoco.html",
    "title": "Alba, car overturned in industrial area. Driver pulled out by the Fire Brigade",
@@ -2722,20 +2735,6 @@
     "pinned"
    ],
    "_source": "News12 | Long Island"
-  },
-  {
-   "id": "c702355d0cb036ba",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYjd3TkdNYlN2X2RiRWk0d1AxWEdHX3p2X191VU1QUkhEY2V0M2JwZ2t2aWVOdWpWbW1XTWRCSGRjdTRSbTgwWW9wVDR0dVhmOVZzR2NOWnRtWGlGVEZyX19IX3M0eE0tejk1ZE5FQ3J5YU94TVA5SEw4elY4SzF4bFRvZG9jLTcydWtWMTZ0MmdHZVprYWE0QmI4NlpsbEhJaWJwN19NU0ZnMjgzVUlEVXBUNzdnV3NLUnVUeDlNWFhTTXlxOFpSalR4N2s0T2VuY1lJ?oc=5",
-   "title": "Firefighters use Jaws of Life Following Crash in Caro",
-   "content_text": "Firefighters use Jaws of Life Following Crash in Caro tuscolatoday.com",
-   "image": null,
-   "date_published": "2026-12-09T10:00:00+00:00",
-   "tags": [
-    "USA",
-    "firefighters",
-    "jaws of life"
-   ],
-   "_source": "tuscolatoday.com"
   }
  ]
 }
