@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "ea5a01fa5d4e8397",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUUxLS1PdTdmZU9uM0hncy1EZDBWU00tWWlMZ3VvSTc0cTZ4cjBseGtyVEtFeXhmZ1g0Y1p0dVNaR3hzUEkteGVrLXhEb2tVVDhoT2k3d3hWaWdGUFlYNXNhYjFMVjd3bWdQUGg5UGRjd3NneXRUVi1VQUo3SW9GQ3JtN3ZRU3owSlB6bmFJVUtSUzdiMVF0Z0E4REZXeHp5UWc?oc=5",
+   "title": "Man Freed From Car in Sun Valley Crash on Laurel Canyon Blvd",
+   "content_text": "Man Freed From Car in Sun Valley Crash on Laurel Canyon Blvd Hoodline",
+   "image": null,
+   "date_published": "2026-12-16T16:03:25+00:00",
+   "tags": [
+    "USA",
+    "freed from"
+   ],
+   "_source": "Hoodline"
+  },
+  {
    "id": "931fd3de172a21b3",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb3IzOEJLckVmZEF1dzAtOUJRTEptR0xWU2FoWU1oMUxrU0FCZlV1VlZnNjNFQldVcklmcGwwX3V4cEFtbmhGd2g5U1dtckp4VnNLU01OU0VpTzV2NGJfNHExYm5DbnlXaWJERktmY2tBUjRxc1VLRDVEQ1dTQlI0RzVkYTR1NkRLRER0OXd6cUVfNE1yX2RKRXd3TmxNRHY1aFV2Q1RkUnF4WFl4LXdydXN1MTdWcF9YaW5SLWhIeXNpU251TGVJaXhYRU83MmhOYjRtTlBxcC1aeTBIekZN?oc=5",
    "title": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15,…",
@@ -2730,20 +2743,6 @@
     "feuerwehr"
    ],
    "_source": "Pnp.de"
-  },
-  {
-   "id": "d770dee5d1124c01",
-   "url": "https://www.sueddeutsche.de/panorama/ermittlungen-laufen-toedlicher-unfall-strassenbahn-erfasst-mann-in-kassel-dpa.urn-newsml-dpa-com-20090101-261209-930-120154",
-   "title": "Investigations are ongoing",
-   "content_text": "When firefighters lifted the tram, the trapped man was already dead. It is still unclear how the accident could have happened.",
-   "image": "https://www.sueddeutsche.de/2026/12/09/b75cf417-cafd-4903-8df9-056ffaa254ac.jpg?q=60&fm=webp&width=1200&rect=undefined%2Cundefined%2Cundefined%2Cundefined",
-   "date_published": "2026-12-09T03:02:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Süddeutsche.de"
   }
  ]
 }
