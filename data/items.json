@@ -851,6 +851,27 @@
   "lang": "en"
  },
  {
+  "id": "73e54d251fb8ce58",
+  "title": "Fire brigade frees trapped driver after accident on A40 - nachrichten-heute.net",
+  "summary": "Fire brigade frees trapped driver after accident on A40 nachrichten-heute.net",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZGgxanE1bzJNeGs2ZERCa3ZMTE9oT3h4dVA3cGdHU2tYUUFQOFJVMXhuRTlVX05uc3ZHbk9vcFNQalZvQUotNm9lbjNKdGQwSTJFc0lTRFNXcnpQNnpkdTFFSUdLUFZCa1Y1bjFDU1VPLTNFOHpnZUlvSEx4b28xeUF3dU1tUC1sZ2NfZ1RoWnNsY1V4WkZIbzZtSUVNV2I5NldHMGVFZHY?oc=5",
+  "source": "nachrichten-heute.net",
+  "region": "Germany",
+  "published": "2026-12-13T14:01:08+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-16T05:48:23.331431+00:00",
+  "lang": "de",
+  "original_title": "Feuerwehr befreit eingeklemmten Fahrer nach Unfall auf A40 - nachrichten-heute.net",
+  "original_summary": "Feuerwehr befreit eingeklemmten Fahrer nach Unfall auf A40 nachrichten-heute.net",
+  "translated_from": "German"
+ },
+ {
   "id": "a75918e312099f4a",
   "title": "News, North Rhine-Westphalia, Regional: Fire brigade frees trapped driver after accident on A40 - tixio",
   "summary": "News, North Rhine-Westphalia, Regional: Fire brigade frees trapped driver after accident on A40 tixio - News",
@@ -880,7 +901,7 @@
   "region": "USA",
   "published": "2026-12-13T13:39:36+00:00",
   "image": "",
-  "score": 6,
+  "score": 9,
   "tags": [
    "trapped"
   ],
@@ -3727,25 +3748,5 @@
   "original_title": "Schwerer Unfall in Emsbüren-Hesselte: Zwei Personen in Auto eingeklemmt",
   "original_summary": "Schwerer Unfall in Emsbüren-Hesselte: Zwei Personen in Auto eingeklemmt noz.de",
   "translated_from": "German"
- },
- {
-  "id": "aa7aa3aad9ba7710",
-  "title": "Head-on collision at dawn in Torre de' Roveri: 55-year-old stuck between the sheets of metal",
-  "summary": "The accident at dawn on Wednesday 9 December in via Brugali. The man, resident in Nembro, was freed by the firefighters and transported to hospital under code yellow.",
-  "url": "https://www.ecodibergamo.it/stories/premium/hinterland/scontro-frontale-allalba-a-torre-de-roveri-55enne-incastrato-tra-le-lamiere-o_4011734_11/",
-  "source": "L'Eco di Bergamo",
-  "region": "Italy",
-  "published": "2026-12-08T16:01:00+00:00",
-  "image": "https://storage.ecodibergamo.it/media/photologue/2026/12/9/photos/cache/scontro-frontale-allalba-a-torre-de-roveri-55enne-incastrato-tra-le-lamiere_e28cf8de-f39a-11f1-b1c1-906000f7a08b_1920_1080_v3_large_16_9.jpeg",
-  "score": 7,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-09T07:56:13.002638+00:00",
-  "lang": "it",
-  "original_title": "Scontro frontale all’alba a Torre de’ Roveri: 55enne incastrato tra le lamiere",
-  "original_summary": "L’incidente all’alba di mercoledì 9 dicembre in via Brugali. L’uomo, residente a Nembro, è stato liberato dai vigili del fuoco e trasportato in ospedale in codice giallo.",
-  "translated_from": "Italian"
  }
 ]
