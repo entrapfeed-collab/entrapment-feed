@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "931fd3de172a21b3",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb3IzOEJLckVmZEF1dzAtOUJRTEptR0xWU2FoWU1oMUxrU0FCZlV1VlZnNjNFQldVcklmcGwwX3V4cEFtbmhGd2g5U1dtckp4VnNLU01OU0VpTzV2NGJfNHExYm5DbnlXaWJERktmY2tBUjRxc1VLRDVEQ1dTQlI0RzVkYTR1NkRLRER0OXd6cUVfNE1yX2RKRXd3TmxNRHY1aFV2Q1RkUnF4WFl4LXdydXN1MTdWcF9YaW5SLWhIeXNpU251TGVJaXhYRU83MmhOYjRtTlBxcC1aeTBIekZN?oc=5",
+   "title": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15,…",
+   "content_text": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15, 2026, in the 7300 block of North Laurel Canyon Boulevard near Valerio Street. Los Angeles, CA – A man was hospitalized after a two-vehicle collision that happened Tuesday afternoon in the Sun Valley neighborhood of Los Angeles, the Los Angeles Fire Department reported. The incident took place around 2:15 p.m. on December 15, 2026, in the 7300 block of North Laurel Canyon Boulevard near Valerio Street. Two vehicles were involved in the accident. A ",
+   "image": null,
+   "date_published": "2026-12-16T07:53:32+00:00",
+   "tags": [
+    "Australia",
+    "fire department",
+    "trapped"
+   ],
+   "_source": "Facebook"
+  },
+  {
    "id": "a6446bd3eca16797",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSEpGRmsxRDNlbV9LQVNlRnBkRnlEVXEtbXdMQXpNU1JOTmRRSjhib0x0aEhjcExZX2JNSDExNkloMXNnWmIxTUw4ZUE4c19FakJzcDlfbVY2cFdodXVTTjNsSml2RUlkQWJHMEhkeFJYUURLMVYzZ1Z2c1ZtZFNfS0twLURtVUwtMnRyTnBuaHVLYlVtdnpqOFdZUmJFOHVjVkQxWFl0ZFY?oc=5",
    "title": "Man Suffers Minor Injuries Being Trapped in in Sun Valley Car Collision",
@@ -59,6 +73,20 @@
     "excarcel"
    ],
    "_source": "Official Press"
+  },
+  {
+   "id": "2b900dcae98239f8",
+   "url": "https://www.infranken.de/lk/bamberg/blaulicht/kreis-bamberg-unfall-auf-a70-schwerverletzte-und-beifahrer-eingeklemmt-art-6418863",
+   "title": "Bamberg district: Accident on A70",
+   "content_text": "A driver loses control of her car on the A70 in the Bamberg district and causes an accident. She and her passenger had to be cut out of the vehicle by the fire department.",
+   "image": "https://www.infranken.de/storage/image/1/4/1/7/4627141_27-jaehrige-schleudert-bei-unfall-im-kreis-bamberg-mit-auto-ueber-a70_ogimage_1H8A65_9mm1pR.png",
+   "date_published": "2026-12-15T16:00:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "inFranken.de"
   },
   {
    "id": "07186cf5a3cc2d50",
@@ -1018,8 +1046,8 @@
   {
    "id": "6a230c845c6eee04",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVldHUnpuNkliUmRETGRvZ256T1JwNDV4WUF2V2hrUWhwTHVjVnJRdm12XzJJdm5UdXFpc2VXS1FHNFlJT2NSZ0hfUVUtaVo5Q1Q2VjE4U3Z4Qml3WXQ3QmlKLV9rYVlUTkJiSEZ1N25EZzBmMzUyT2NRY2hYcXhaLTNVNHFSdU5zQkZkam9HRm1QX2ppRnFJNWEwWmN3WERfMTVsMG1nOUU5Z1RDTTlBZW5qVU1yV1BjUl91eGE0LUVyNEUwN3NBelJhQmJOLWdBcExwLTJWejdzZXJZaFBBazRn0gH-AUFVX3lxTFAtbFVoRDYtd3hxbjNmWEthVmNkNTZDR3RoVl9jMXl5MmVlWlEzQXhDMHA0LTlHUEt1OFlvMS1LWTdBX0xaaGRRcm1pTHhmWVRhVHRTdWFpZHNSMFAyVXdsWGdJMGNPOGgzbDltajZ3dnBkakFXQ1hEODgyOXRjMWVYMll6ekNpbjk3TDg4bkhVbUZFOWtIYTdhMkZSZThGM2pGM0ZoWkFaR0hQVjJ4RG8zZDhINnZRZjVZWUxMSTFkcjlZdXpvTXVrQnVpZExXUXdQTGdTQ0NzRTVxUFZJYUMwa19JWTZ5emtlUl9JdjJRMFpwUGhEZmZ1VnRiRV9B?oc=5",
-   "title": "Los bomberos excarcelan a una persona del interior de un coche volcado en Carral",
-   "content_text": "Los bomberos excarcelan a una persona del interior de un coche volcado en Carral La Voz de Galicia",
+   "title": "Firefighters free a person from inside an overturned car in Carral",
+   "content_text": "Firefighters free a person from inside an overturned car in Carral La Voz de Galicia",
    "image": null,
    "date_published": "2026-12-12T20:02:25+00:00",
    "tags": [
@@ -2717,33 +2745,6 @@
     "trapped"
    ],
    "_source": "The Southern Wire"
-  },
-  {
-   "id": "1f3ab28621dc4668",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc25BUUpiWXc2bGpGbXRONTNGdDdoNXZDT1ZlcTdTZmFidWZJdmtBNTRENFJBTFgyLWdkZnQ1TE43RXJGc2dlYi1uWDB0bnMzVGVwR0R4V1VUelJIX2JtV21udXZMUDMzOHdmUndRSlUxWGcwb2pGY051RXk5VVZhVzU4LXJ4SUdDX0RENm9lWmV1di1UYUNR?oc=5",
-   "title": "Updated: SES Crews Free Driver Trapped in Two-Car Crash",
-   "content_text": "Updated: SES Crews Free Driver Trapped in Two-Car Crash The Southern Wire",
-   "image": null,
-   "date_published": "2026-12-09T00:25:00+00:00",
-   "tags": [
-    "Australia",
-    "trapped"
-   ],
-   "_source": "The Southern Wire"
-  },
-  {
-   "id": "a9d287d6901d648e",
-   "url": "https://www.msn.com/en-us/news/other/extrication-needed-in-accident-with-injuries-in-evansville/ar-AA2j9C07",
-   "title": "Extrication needed in accident with injuries in Evansville",
-   "content_text": "EVANSVILLE, Ind. (WEHT) — An accident with injuries in Evansville trapped at least one person in their vehicle. Officials with Evansville Dispatch say they got a call about a crash at 7:27 p.m. on ...",
-   "image": null,
-   "date_published": "2026-12-08T17:53:15+00:00",
-   "tags": [
-    "USA",
-    "extrication",
-    "trapped"
-   ],
-   "_source": "WEHT Evansville on MSN"
   }
  ]
 }
