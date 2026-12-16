@@ -1379,6 +1379,22 @@
   "lang": "en"
  },
  {
+  "id": "6a230c845c6eee04",
+  "title": "Los bomberos excarcelan a una persona del interior de un coche volcado en Carral",
+  "summary": "Los bomberos excarcelan a una persona del interior de un coche volcado en Carral La Voz de Galicia",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVldHUnpuNkliUmRETGRvZ256T1JwNDV4WUF2V2hrUWhwTHVjVnJRdm12XzJJdm5UdXFpc2VXS1FHNFlJT2NSZ0hfUVUtaVo5Q1Q2VjE4U3Z4Qml3WXQ3QmlKLV9rYVlUTkJiSEZ1N25EZzBmMzUyT2NRY2hYcXhaLTNVNHFSdU5zQkZkam9HRm1QX2ppRnFJNWEwWmN3WERfMTVsMG1nOUU5Z1RDTTlBZW5qVU1yV1BjUl91eGE0LUVyNEUwN3NBelJhQmJOLWdBcExwLTJWejdzZXJZaFBBazRn0gH-AUFVX3lxTFAtbFVoRDYtd3hxbjNmWEthVmNkNTZDR3RoVl9jMXl5MmVlWlEzQXhDMHA0LTlHUEt1OFlvMS1LWTdBX0xaaGRRcm1pTHhmWVRhVHRTdWFpZHNSMFAyVXdsWGdJMGNPOGgzbDltajZ3dnBkakFXQ1hEODgyOXRjMWVYMll6ekNpbjk3TDg4bkhVbUZFOWtIYTdhMkZSZThGM2pGM0ZoWkFaR0hQVjJ4RG8zZDhINnZRZjVZWUxMSTFkcjlZdXpvTXVrQnVpZExXUXdQTGdTQ0NzRTVxUFZJYUMwa19JWTZ5emtlUl9JdjJRMFpwUGhEZmZ1VnRiRV9B?oc=5",
+  "source": "La Voz de Galicia",
+  "region": "Spain",
+  "published": "2026-12-12T20:02:25+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "bomberos",
+   "excarcel"
+  ],
+  "first_seen": "2026-12-16T07:01:02.875467+00:00"
+ },
+ {
   "id": "a7bb6a1c7fbbc1bc",
   "title": "Very serious accident in De Heurne: two cars collided head-on, several injured and trapped",
   "summary": "Very serious accident in De Heurne: two cars collided head-on, several injured and trapped 112 Achterhoek News",
@@ -3729,24 +3745,5 @@
   ],
   "first_seen": "2026-12-09T05:43:06.964229+00:00",
   "lang": "en"
- },
- {
-  "id": "d915609120738bd9",
-  "title": "Serious accident in Emsbüren-Hesselte: Two people trapped in the car",
-  "summary": "Serious accident in Emsbüren-Hesselte: Two people trapped in car noz.de",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY0lid1VxSXVfX3lPaXl6RzhRUGxsVk1oTDBrSF81dzBnWkJKY1dXb3NOQUhNVmMyVFpHSWhmSFl6SHNnQ2RyWVd6eTNOZzhlYk4xQnQydkFQWkJMV3VvUjN6R1NabHJPUTI4TDdCTjMtTnNjd1BRYkU0MzFScVJ2TG9DV3ZWN3hEWm5ESl9BWGg4aExjMnBtZm9UN0FaNHRYblhLUWpnTFZ5YnNXa3VTUzd6Z0hvcWtJVHFrY3VDSmk5YnpfaGhzZmVwY21nZw?oc=5",
-  "source": "noz.de",
-  "region": "Germany",
-  "published": "2026-12-08T16:54:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-08T18:00:31.635825+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall in Emsbüren-Hesselte: Zwei Personen in Auto eingeklemmt",
-  "original_summary": "Schwerer Unfall in Emsbüren-Hesselte: Zwei Personen in Auto eingeklemmt noz.de",
-  "translated_from": "German"
  }
 ]
