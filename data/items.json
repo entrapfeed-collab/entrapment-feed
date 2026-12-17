@@ -55,6 +55,22 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "1585cdb1000f6aa1",
+  "title": "Two-Vehicle Crash In Ephrata Traps Driver, Sends Several To Hospital",
+  "summary": "A two-vehicle crash at the intersection of Schoeneck Road and Church Avenue in Ephrata left one driver trapped after their car struck a nearby tree, and sent multiple people to the hospital Wednesday ...",
+  "url": "https://hoodline.com/2026/12/two-vehicle-crash-in-ephrata-traps-driver-sends-several-to-hospital/",
+  "source": "Hoodline",
+  "region": "USA",
+  "published": "2026-12-17T13:58:00+00:00",
+  "image": "https://img.hoodline.com/2026/12/two-vehicle-crash-in-ephrata-traps-driver-sends-several-to-hospital.webp",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-17T22:41:28.627912+00:00",
+  "lang": "en"
+ },
+ {
   "id": "8e220a7f04f5b064",
   "title": "Red Bank firefighters rescue 2 trapped in Highway 27 crash",
   "summary": "Red Bank firefighters rescue 2 trapped in Highway 27 crash WTVC",
@@ -3747,21 +3763,5 @@
   "original_title": "Incidente sulla Firenze-Mare, grave 39enne incastrato con l’auto sotto al Tir. Altra giornata nera sulla A11",
   "original_summary": "Incidente sulla Firenze-Mare, grave 39enne incastrato con l’auto sotto al Tir. Altra giornata nera sulla A11 La Nazione",
   "translated_from": "Italian"
- },
- {
-  "id": "0d0093d1561c8264",
-  "title": "Cumberland crash Monday results in heavy damage and two drivers hospitalized",
-  "summary": "Tuttle Road in Cumberland closed Monday night after a two-car crash heavily damaged both vehicles. One driver was freed with jaws of life after a 45-minute rescue. Two were hospitalized; investigation ongoing.",
-  "url": "https://wgme.com/news/local/cumberland-crash-monday-results-in-heavy-damage-and-two-drivers-hospitalized",
-  "source": "WGME",
-  "region": "USA",
-  "published": "2026-12-10T12:12:00+00:00",
-  "image": "https://wgme.com/resources/media2/16x9/443/1320/0x78/90/824d47a6-3ca5-416f-b925-6b9315f6c77d-927440546_1761317719373737_975265455298691201_n.jpg",
-  "score": 7,
-  "tags": [
-   "jaws of life"
-  ],
-  "first_seen": "2026-12-11T01:47:01.249267+00:00",
-  "lang": "en"
  }
 ]

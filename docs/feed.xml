@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 17 Dec 2026 21:45:49 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:41:54 +0000</lastBuildDate>
 <item>
 <title>Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Richmond Times-Dispatch</title>
 <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxPemIyZkFjZWN5cXFLNmxFanltdFdzNHM4SUNsRF9mSmlyZU93MEFMOWh6ZVFnZTlRWnh4SHNIUTdlTkpaT3RJWEpTSnhGSmkzbjJ2MUQwRXJJZzRaQlZIXzMwVWNBM0o1dlVhNHNpUTM5alNjVzNuVVR6M2ZqbVdnQ1BOd2ZjNDRfNEo0akVGWmhsOFRMc3FBT1hR?oc=5</link>
@@ -28,6 +28,16 @@
 <pubDate>Thu, 17 Dec 2026 16:27:00 +0000</pubDate>
 <category>Brazil</category>
 <description>[Brazil] Driver dies trapped in wreckage in accident between trailer and car | HiperNotícias - You are well informed HiperNotícias - You are well informed (Source: HiperNotícias - Você bem informado)</description>
+</item>
+<item>
+<title>Two-Vehicle Crash In Ephrata Traps Driver, Sends Several To Hospital</title>
+<link>https://hoodline.com/2026/12/two-vehicle-crash-in-ephrata-traps-driver-sends-several-to-hospital/</link>
+<guid isPermaLink="false">1585cdb1000f6aa1</guid>
+<pubDate>Thu, 17 Dec 2026 13:58:00 +0000</pubDate>
+<category>USA</category>
+<description>[USA] A two-vehicle crash at the intersection of Schoeneck Road and Church Avenue in Ephrata left one driver trapped after their car struck a nearby tree, and sent multiple people to the hospital Wednesday ... (Source: Hoodline)</description>
+<media:content url="https://img.hoodline.com/2026/12/two-vehicle-crash-in-ephrata-traps-driver-sends-several-to-hospital.webp" medium="image"/>
+<enclosure url="https://img.hoodline.com/2026/12/two-vehicle-crash-in-ephrata-traps-driver-sends-several-to-hospital.webp" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Red Bank firefighters rescue 2 trapped in Highway 27 crash</title>
@@ -1710,15 +1720,5 @@
 <pubDate>Thu, 10 Dec 2026 13:50:55 +0000</pubDate>
 <category>Italy</category>
 <description>[Italy] Accident on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11 La Nazione (Source: La Nazione)</description>
-</item>
-<item>
-<title>Cumberland crash Monday results in heavy damage and two drivers hospitalized</title>
-<link>https://wgme.com/news/local/cumberland-crash-monday-results-in-heavy-damage-and-two-drivers-hospitalized</link>
-<guid isPermaLink="false">0d0093d1561c8264</guid>
-<pubDate>Thu, 10 Dec 2026 12:12:00 +0000</pubDate>
-<category>USA</category>
-<description>[USA] Tuttle Road in Cumberland closed Monday night after a two-car crash heavily damaged both vehicles. One driver was freed with jaws of life after a 45-minute rescue. Two were hospitalized; investigation ongoing. (Source: WGME)</description>
-<media:content url="https://wgme.com/resources/media2/16x9/443/1320/0x78/90/824d47a6-3ca5-416f-b925-6b9315f6c77d-927440546_1761317719373737_975265455298691201_n.jpg" medium="image"/>
-<enclosure url="https://wgme.com/resources/media2/16x9/443/1320/0x78/90/824d47a6-3ca5-416f-b925-6b9315f6c77d-927440546_1761317719373737_975265455298691201_n.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>
