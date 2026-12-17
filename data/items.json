@@ -134,6 +134,27 @@
   "lang": "en"
  },
  {
+  "id": "1fc228ecd2129ee1",
+  "title": "Five vehicles involved in A2 accident: Fire brigade frees trapped driver",
+  "summary": "(Lamone TI). On Wednesday evening, December 16, 2026, there was an accident involving five vehicles on the A2 motorway shortly before 7:30 p.m. Two people were moderately injured. The fire department rescued...",
+  "url": "https://polizei.news/2026/12/17/fuenf-fahrzeuge-in-a2-unfall-verwickelt-feuerwehr-befreit-eingeklemmte-lenkerin/",
+  "source": "polizei",
+  "region": "Germany",
+  "published": "2026-12-16T16:00:00+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-17T05:49:43.175881+00:00",
+  "lang": "de",
+  "original_title": "Fünf Fahrzeuge in A2-Unfall verwickelt: Feuerwehr befreit eingeklemmte Lenkerin",
+  "original_summary": "(Lamone TI). Am Mittwochabend, 16. Dezember 2026, kam es kurz vor 19.30 Uhr auf der Autobahn A2 zu einem Unfall mit fünf Fahrzeugen. Zwei Personen wurden mittelschwer verletzt. Die Feuerwehr befreite ...",
+  "translated_from": "German"
+ },
+ {
   "id": "1a3763596ddbf10f",
   "title": "They release a driver trapped on the N-6, near O Carballo",
   "summary": "They release a driver trapped on the N-6, near O Carballo La Voz de Galicia",
@@ -211,6 +232,26 @@
   "original_title": "Excarcelan a un conductor tras una colisión entre un turismo y un camión en Oleiros (A Coruña)",
   "original_summary": "El automovilista quedó atrapado en el interior del vehículo tras el impacto, registrado este miércoles en la N-VI Te puede interesar: A Coruña suma nuevas máquinas vaporizadoras para reforzar el servi ...",
   "translated_from": "Spanish"
+ },
+ {
+  "id": "cee419b6da391841",
+  "title": "Head-on collision on B54: handlebar trapped and seriously injured",
+  "summary": "Three people were injured in a head-on collision between two cars on the B54 near Grafendorf in the Hartberg-Fürstenfeld district on Wednesday. A 34-year-old had to be freed from his vehicle...",
+  "url": "https://www.5min.at/steiermark/5202612170608/frontalkollision-auf-b54-lenker-eingeklemmt-und-schwer-verletzt/",
+  "source": "5 Minuten",
+  "region": "Austria",
+  "published": "2026-12-16T08:08:00+00:00",
+  "image": "https://www.5min.at/wp-content/uploads/ogimages/766129.jpg?v=e086140a554a957913947ab7352165a2",
+  "score": 10,
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-17T05:49:44.592123+00:00",
+  "lang": "de",
+  "original_title": "Frontalkollision auf B54: Lenker eingeklemmt und schwer verletzt",
+  "original_summary": "Bei einem Frontalzusammenstoß zweier Autos auf der B54 bei Grafendorf im Bezirk Hartberg-Fürstenfeld wurden am Mittwoch drei Menschen verletzt. Ein 34-Jähriger musste aus seinem Fahrzeug befreit werde ...",
+  "translated_from": "German"
  },
  {
   "id": "931fd3de172a21b3",
@@ -3699,41 +3740,5 @@
   ],
   "first_seen": "2026-12-14T20:30:20.408628+00:00",
   "lang": "en"
- },
- {
-  "id": "03d1fea74b6395c7",
-  "title": "Two-car crash leaves one person trapped as emergency crews rush to junction",
-  "summary": "Two-car crash leaves one person trapped as emergency crews rush to junction The Argus",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2l2cVBIVG1VRFhUQzMxUFVEVEZGWU9UV0ZCN3RlZkVFeUhYeVVJaEpza0Q2aDBOUW1mdUFrN2RaZXp2YUtROEYxaksxTGxhaVFnUXBjaEhNMjBYb1Nadk1rVFBsaE1Jb2VNc2NQbUl5R3VpbzJVLWJmLU9hTUpuWXQxU0VwbGtSaGI4?oc=5",
-  "source": "The Argus",
-  "region": "UK",
-  "published": "2026-12-09T12:57:09+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-09T13:46:51.324759+00:00",
-  "lang": "en"
- },
- {
-  "id": "52e81e3239eabdf0",
-  "title": "Driver trapped in car after collision with tree in Slootdorp, trauma helicopter landed",
-  "summary": "Driver trapped in car after collision with tree in Slootdorp, trauma helicopter landed Noordhollands Dagblad",
-  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbWpaWGx2eDZPLTFvUGhUR3c1OHVwUFlkSWZlNmVrS3hSVHlicW5wbDFxdldvYXBXSzFCZm11UTlRYjd6Q3VQamNUSnQwU01yOVFiWGZ4RHl2eFQ3MXM2ZUF2bUJ4LUgtbVF6YWJGMExCTUNLRHpycHNzVk5qQ2xjc1JhbWMzZFJ5V1NTeWxZM0sxU1RaeXY5N0t4N2ZPUEJQUXNyZG4wUEhXSE5KbmVaWEs5b3ZOTEVZMGtfVFhnUHNlUUhkcERvd1F4SE1ORTdsckRtbFVrbWtmTTdjVGJZcXE4VDBvRGZHMUx6ZGhkRmFjeEdQcWRJcjRQQlU?oc=5",
-  "source": "Noordhollands Dagblad",
-  "region": "Netherlands",
-  "published": "2026-12-09T12:47:16+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-09T13:47:11.168125+00:00",
-  "lang": "nl",
-  "original_title": "Bestuurder bekneld in auto na botsing tegen boom in Slootdorp, traumahelikopter geland",
-  "original_summary": "Bestuurder bekneld in auto na botsing tegen boom in Slootdorp, traumahelikopter geland Noordhollands Dagblad",
-  "translated_from": "Dutch"
  }
 ]
