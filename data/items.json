@@ -3374,6 +3374,26 @@
   "translated_from": "Italian"
  },
  {
+  "id": "c909636df78cd840",
+  "title": "Accident in Petrignano, the car 'hits' a votive shrine and gets stuck",
+  "summary": "Intervention of the Fire Brigade of the Assisi detachment around 4 am for a road accident which occurred in Petrignano, at the crossroads for ...",
+  "url": "https://www.assisinews.it/cronaca/incidente-a-petrignano-con-lauto-centra-una-edicola-votiva-e-rimane-incastrato/",
+  "source": "Assisi News",
+  "region": "Italy",
+  "published": "2026-12-10T23:56:00+00:00",
+  "image": "https://assisinews.fra1.digitaloceanspaces.com/wp-content/uploads/2026/12/11075324/whatsapp-image-2026-12-11-at-07-42-30-1.png",
+  "score": 9,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-17T21:45:41.026230+00:00",
+  "lang": "it",
+  "original_title": "Incidente a Petrignano, con l’auto ‘centra’ una edicola votiva e rimane incastrato",
+  "original_summary": "Intervento dei Vigili del Fuoco del distaccamento di Assisi intorno alle ore 4 per un incidente stradale verificatosi in località Petrignano, all'incrocio per ...",
+  "translated_from": "Italian"
+ },
+ {
   "id": "4ef0b878c9e96091",
   "title": "A traffic accident leaves three injured, including one seriously, last night near Draguignan",
   "summary": "The editorial team Created on December 11, 2026 • 07:45 Updated on December 11, 2026 • 07:45 Emergency services had deployed three ambulances, an extrication machine as well as 14 firefighters on site. Photo S...",
@@ -3743,25 +3763,5 @@
   ],
   "first_seen": "2026-12-11T01:47:01.249267+00:00",
   "lang": "en"
- },
- {
-  "id": "4e68c8b14ea14e85",
-  "title": "Assisi, car hits a votive shrine in Petrignano: young man rescued by firefighters",
-  "summary": "The accident occurred around 4am at the crossroads for San Gregorio. The driver was trapped in the passenger compartment. The air ambulance was also on site. Road accident in the early hours of Friday 11 December in Petrignano di Assisi, near the crossroads for San Gregorio. Around 4 a.m. a young man lost control of his car just before a curve, going to",
-  "url": "https://www.quotidianodellumbria.it/cronaca/assisi-auto-contro-unedicola-votiva-a-petrignano-giovane-soccorso-dai-vigili-del-fuoco/",
-  "source": "Quotidiano Dell'Umbria",
-  "region": "Italy",
-  "published": "2026-12-10T12:00:00+00:00",
-  "image": "https://www.quotidianodellumbria.it/wp-content/uploads/2026/12/Petrignano_incidente-contro-edicola-votiva_02-768x1024.jpg",
-  "score": 9,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-11T09:56:50.816924+00:00",
-  "lang": "it",
-  "original_title": "Assisi, auto contro un’edicola votiva a Petrignano: giovane soccorso dai vigili del fuoco",
-  "original_summary": "L’incidente intorno alle 4 all’incrocio per San Gregorio. Il conducente è rimasto incastrato nell’abitacolo. Sul posto anche l’elisoccorso Incidente stradale nelle prime ore di venerdì 11 dicembre a Petrignano di Assisi, all’altezza dell’incrocio per San Gregorio. Intorno alle 4 un giovane ha perso il controllo della propria auto poco prima di una curva, andando a",
-  "translated_from": "Italian"
  }
 ]

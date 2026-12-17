@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 17 Dec 2026 20:46:41 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:45:49 +0000</lastBuildDate>
 <item>
 <title>Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Richmond Times-Dispatch</title>
 <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxPemIyZkFjZWN5cXFLNmxFanltdFdzNHM4SUNsRF9mSmlyZU93MEFMOWh6ZVFnZTlRWnh4SHNIUTdlTkpaT3RJWEpTSnhGSmkzbjJ2MUQwRXJJZzRaQlZIXzMwVWNBM0o1dlVhNHNpUTM5alNjVzNuVVR6M2ZqbVdnQ1BOd2ZjNDRfNEo0akVGWmhsOFRMc3FBT1hR?oc=5</link>
@@ -1532,6 +1532,16 @@
 <enclosure url="https://umbrianotizieweb.it/images/upload_utenti/01072026/WhatsApp_Image_2026-12-11_at_07.42.30.jpeg" type="image/jpeg" length="0"/>
 </item>
 <item>
+<title>Accident in Petrignano, the car &#x27;hits&#x27; a votive shrine and gets stuck</title>
+<link>https://www.assisinews.it/cronaca/incidente-a-petrignano-con-lauto-centra-una-edicola-votiva-e-rimane-incastrato/</link>
+<guid isPermaLink="false">c909636df78cd840</guid>
+<pubDate>Thu, 10 Dec 2026 23:56:00 +0000</pubDate>
+<category>Italy</category>
+<description>[Italy] Intervention of the Fire Brigade of the Assisi detachment around 4 am for a road accident which occurred in Petrignano, at the crossroads for ... (Source: Assisi News)</description>
+<media:content url="https://assisinews.fra1.digitaloceanspaces.com/wp-content/uploads/2026/12/11075324/whatsapp-image-2026-12-11-at-07-42-30-1.png" medium="image"/>
+<enclosure url="https://assisinews.fra1.digitaloceanspaces.com/wp-content/uploads/2026/12/11075324/whatsapp-image-2026-12-11-at-07-42-30-1.png" type="image/jpeg" length="0"/>
+</item>
+<item>
 <title>A traffic accident leaves three injured, including one seriously, last night near Draguignan</title>
 <link>https://www.nicematin.com/faits-divers/un-accident-de-la-circulation-fait-trois-blesses-dont-un-grave-cette-nuit-pres-de-draguignan-10774419</link>
 <guid isPermaLink="false">4ef0b878c9e96091</guid>
@@ -1710,15 +1720,5 @@
 <description>[USA] Tuttle Road in Cumberland closed Monday night after a two-car crash heavily damaged both vehicles. One driver was freed with jaws of life after a 45-minute rescue. Two were hospitalized; investigation ongoing. (Source: WGME)</description>
 <media:content url="https://wgme.com/resources/media2/16x9/443/1320/0x78/90/824d47a6-3ca5-416f-b925-6b9315f6c77d-927440546_1761317719373737_975265455298691201_n.jpg" medium="image"/>
 <enclosure url="https://wgme.com/resources/media2/16x9/443/1320/0x78/90/824d47a6-3ca5-416f-b925-6b9315f6c77d-927440546_1761317719373737_975265455298691201_n.jpg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Assisi, car hits a votive shrine in Petrignano: young man rescued by firefighters</title>
-<link>https://www.quotidianodellumbria.it/cronaca/assisi-auto-contro-unedicola-votiva-a-petrignano-giovane-soccorso-dai-vigili-del-fuoco/</link>
-<guid isPermaLink="false">4e68c8b14ea14e85</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Italy</category>
-<description>[Italy] The accident occurred around 4am at the crossroads for San Gregorio. The driver was trapped in the passenger compartment. The air ambulance was also on site. Road accident in the early hours of Friday 11 December in Petrignano di Assisi, near the crossroads for San Gregorio. Around 4 a.m. a young man lost control of his car just before a curve, going to (Source: Quotidiano Dell&#x27;Umbria)</description>
-<media:content url="https://www.quotidianodellumbria.it/wp-content/uploads/2026/12/Petrignano_incidente-contro-edicola-votiva_02-768x1024.jpg" medium="image"/>
-<enclosure url="https://www.quotidianodellumbria.it/wp-content/uploads/2026/12/Petrignano_incidente-contro-edicola-votiva_02-768x1024.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>
