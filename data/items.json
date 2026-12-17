@@ -176,6 +176,26 @@
   "lang": "en"
  },
  {
+  "id": "06b7b2f2b25f6778",
+  "title": "Car overturns in Molassana, trapped elderly man saved by firefighters. Road closed for an hour",
+  "summary": "Moments of apprehension in Molassana, Genoa where around 12 a car overturned. An elderly man was driving and was stuck in the passenger compartment.",
+  "url": "https://www.primocanale.it/cronaca/74859-genova-molassana-auto-ribaltata-anziano-incastrato-vigili-del-fuoco.html",
+  "source": "Primocanale",
+  "region": "Italy",
+  "published": "2026-12-16T21:52:00+00:00",
+  "image": "https://www.primocanale.it/images/effettopioggiasufoto35p52331.png",
+  "score": 8,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-17T14:54:34.000513+00:00",
+  "lang": "it",
+  "original_title": "Auto si ribalta a Molassana, anziano incastrato salvato dai vigili del fuoco. Strada chiusa per un'ora",
+  "original_summary": "Momenti di apprensione a Molassana, a Genova dove intorno alle 12 un'auto si è ribaltata. Alla guida c'era un uomo anziano, rimasto incastrato nell'abitacolo.",
+  "translated_from": "Italian"
+ },
+ {
   "id": "f37fc6e5f8de5cd8",
   "title": "🚨 The M62 is currently closed eastbound between junction 18, for Simister Island, and junction 19 for Heywood, following a 'serious' crash involving…",
   "summary": "🚨 The M62 is currently closed eastbound between junction 18, for Simister Island, and junction 19 for Heywood, following a 'serious' crash involving six cars. There is a large emergency service response at the scene involving police, paramedics and firefighters. Two casualties have been cut free and transferred to the care of paramedics, according to the fire service. Police say the nature and seriousness of any injuries is 'yet to be confirmed'. A number of badly damaged vehicles are visible inside the closure. National Highways say the road closure is 'expected to be protracted' Facebook",
@@ -276,6 +296,26 @@
   ],
   "first_seen": "2026-12-17T01:57:13.469987+00:00",
   "lang": "en"
+ },
+ {
+  "id": "70722ddee5865b01",
+  "title": "Violent accident in Quévy this Thursday morning: firefighters had to extricate the driver",
+  "summary": "A violent traffic accident occurred this Thursday morning on the Mons-Maubeuge road, in Quévy, not far from the Vanheede company. Only one car is involved. The driver had to be...",
+  "url": "https://www.sudinfo.be/id1242105/article/2026-12-17/violent-accident-quevy-ce-jeudi-matin-les-pompiers-ont-du-desincarcerer-le",
+  "source": "Sudinfo.be",
+  "region": "Belgium",
+  "published": "2026-12-16T17:08:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-17T14:54:29.846845+00:00",
+  "lang": "fr",
+  "original_title": "Violent accident à Quévy ce jeudi matin : les pompiers ont dû désincarcérer le conducteur",
+  "original_summary": "Un violent accident de la circulation s’est produit ce jeudi matin sur la route de Mons-Maubeuge, à Quévy, non loin de l’entreprise Vanheede. Une seule voiture est en cause. Le conducteur a dû être dé ...",
+  "translated_from": "French"
  },
  {
   "id": "ea5a01fa5d4e8397",
@@ -3723,41 +3763,5 @@
   "original_title": "Siegen: Nach Zusammenstoß in Autos eingeklemmt – BMW schleudert in den Wald - WP",
   "original_summary": "Siegen: Nach Zusammenstoß in Autos eingeklemmt – BMW schleudert in den Wald WP | Westfalenpost",
   "translated_from": "German"
- },
- {
-  "id": "2ccbe0a1353115fd",
-  "title": "6-Month-Old Baby Rescued from Burning Car Crushed Between 2 Semi-Trucks in 7-Vehicle Highway Collision",
-  "summary": "The child, who was strapped into a car seat at the time of the collision on Illinois’ Interstate 294, was taken to a nearby hospital for a precautionary checkup ...",
-  "url": "https://www.msn.com/en-us/news/other/6-month-old-baby-rescued-from-burning-car-crushed-between-2-semi-trucks-in-7-vehicle-highway-collision/ar-AA2jgEKJ",
-  "source": "People on MSN",
-  "region": "USA",
-  "published": "2026-12-10T04:20:31+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-10T15:53:53.839691+00:00",
-  "lang": "en"
- },
- {
-  "id": "0bf0b957e8811d6c",
-  "title": "Sp 13 accident, five injured in hospital in Ragusa: two pulled from the wreckage",
-  "summary": "Sp 13 accident at km 5+800 between a Renault Clio and a Mercedes Class A: five people in hospital in Ragusa, two freed by firefighters ...",
-  "url": "https://www.quotidianodiragusa.it/2026/12/10/cronaca/incidente-sp-13-cinque-feriti-ragusa/",
-  "source": "Quotidiano di Ragusa",
-  "region": "Italy",
-  "published": "2026-12-10T03:36:00+00:00",
-  "image": "https://www.quotidianodiragusa.it/wp-content/uploads/2026/12/incidente-vigili-fuoco.webp",
-  "score": 7,
-  "tags": [
-   "estratt",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-10T13:56:39.290048+00:00",
-  "lang": "it",
-  "original_title": "Incidente Sp 13, cinque feriti in ospedale a Ragusa: due estratti dalle lamiere",
-  "original_summary": "Incidente Sp 13 al km 5+800 tra una Renault Clio e una Mercedes Classe A: cinque persone in ospedale a Ragusa, due liberate dai vigili del fuoco ...",
-  "translated_from": "Italian"
  }
 ]

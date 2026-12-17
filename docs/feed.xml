@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 17 Dec 2026 14:02:54 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 14:54:44 +0000</lastBuildDate>
 <item>
 <title>Car overturns after collision in Hurdegaryp, woman trapped</title>
 <link>https://www.waldnet.nl/wn/nieuws/86063/Auto_slaat_om_na_botsing_in_Hurdegaryp_vrouw_bekneld.html</link>
@@ -80,6 +80,16 @@
 <description>[Australia] Man cut from wreckage after horror CQ crash The Courier Mail (Source: The Courier Mail)</description>
 </item>
 <item>
+<title>Car overturns in Molassana, trapped elderly man saved by firefighters. Road closed for an hour</title>
+<link>https://www.primocanale.it/cronaca/74859-genova-molassana-auto-ribaltata-anziano-incastrato-vigili-del-fuoco.html</link>
+<guid isPermaLink="false">06b7b2f2b25f6778</guid>
+<pubDate>Wed, 16 Dec 2026 21:52:00 +0000</pubDate>
+<category>Italy</category>
+<description>[Italy] Moments of apprehension in Molassana, Genoa where around 12 a car overturned. An elderly man was driving and was stuck in the passenger compartment. (Source: Primocanale)</description>
+<media:content url="https://www.primocanale.it/images/effettopioggiasufoto35p52331.png" medium="image"/>
+<enclosure url="https://www.primocanale.it/images/effettopioggiasufoto35p52331.png" type="image/jpeg" length="0"/>
+</item>
+<item>
 <title>🚨 The M62 is currently closed eastbound between junction 18, for Simister Island, and junction 19 for Heywood, following a &#x27;serious&#x27; crash involving…</title>
 <link>https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVHpIb2VhTHFET1lUVnVLU2ZmVXdOTGREUEtjSnUxdEx2OV9BMEJCV2tjVzNmbFRyR0NqZEFRWDlRbXZ2QVhOcVV2SnZ4XzRZS0o0M0R0RkpUelJ1U1JjUjd1eVp0TmFKalhwOUo0aFpCSmhhbi05VnpJd1liYlpaNmJ6SF9vTWM1YmdpdmVuQjJBTE5IQ0N2VVRGTUJYc3ZOUm5kUUs1SV9naWhqR1cwa1h2aVBRZ05qNTNYOUhPVGYwamFna2dMcmIzYjVCSWpVRXdxODlhb2F4MWNid01DRkJleEVOdw?oc=5</link>
 <guid isPermaLink="false">f37fc6e5f8de5cd8</guid>
@@ -130,6 +140,14 @@
 <pubDate>Wed, 16 Dec 2026 17:45:33 +0000</pubDate>
 <category>USA</category>
 <description>[USA] Woman, 88, Trapped Under Pickup Truck After It Plows Into Contra Costa Business: Police Patch (Source: Patch)</description>
+</item>
+<item>
+<title>Violent accident in Quévy this Thursday morning: firefighters had to extricate the driver</title>
+<link>https://www.sudinfo.be/id1242105/article/2026-12-17/violent-accident-quevy-ce-jeudi-matin-les-pompiers-ont-du-desincarcerer-le</link>
+<guid isPermaLink="false">70722ddee5865b01</guid>
+<pubDate>Wed, 16 Dec 2026 17:08:00 +0000</pubDate>
+<category>Belgium</category>
+<description>[Belgium] A violent traffic accident occurred this Thursday morning on the Mons-Maubeuge road, in Quévy, not far from the Vanheede company. Only one car is involved. The driver had to be... (Source: Sudinfo.be)</description>
 </item>
 <item>
 <title>Man Freed From Car in Sun Valley Crash on Laurel Canyon Blvd</title>
@@ -1710,23 +1728,5 @@
 <pubDate>Thu, 10 Dec 2026 07:39:50 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Siegen: Trapped in cars after collision – BMW crashes into forest WP | Westfalenpost (Source: WP | Westfalenpost)</description>
-</item>
-<item>
-<title>6-Month-Old Baby Rescued from Burning Car Crushed Between 2 Semi-Trucks in 7-Vehicle Highway Collision</title>
-<link>https://www.msn.com/en-us/news/other/6-month-old-baby-rescued-from-burning-car-crushed-between-2-semi-trucks-in-7-vehicle-highway-collision/ar-AA2jgEKJ</link>
-<guid isPermaLink="false">2ccbe0a1353115fd</guid>
-<pubDate>Thu, 10 Dec 2026 04:20:31 +0000</pubDate>
-<category>USA</category>
-<description>[USA] The child, who was strapped into a car seat at the time of the collision on Illinois’ Interstate 294, was taken to a nearby hospital for a precautionary checkup ... (Source: People on MSN)</description>
-</item>
-<item>
-<title>Sp 13 accident, five injured in hospital in Ragusa: two pulled from the wreckage</title>
-<link>https://www.quotidianodiragusa.it/2026/12/10/cronaca/incidente-sp-13-cinque-feriti-ragusa/</link>
-<guid isPermaLink="false">0bf0b957e8811d6c</guid>
-<pubDate>Thu, 10 Dec 2026 03:36:00 +0000</pubDate>
-<category>Italy</category>
-<description>[Italy] Sp 13 accident at km 5+800 between a Renault Clio and a Mercedes Class A: five people in hospital in Ragusa, two freed by firefighters ... (Source: Quotidiano di Ragusa)</description>
-<media:content url="https://www.quotidianodiragusa.it/wp-content/uploads/2026/12/incidente-vigili-fuoco.webp" medium="image"/>
-<enclosure url="https://www.quotidianodiragusa.it/wp-content/uploads/2026/12/incidente-vigili-fuoco.webp" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>

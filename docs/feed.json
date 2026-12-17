@@ -131,6 +131,20 @@
    "_source": "The Courier Mail"
   },
   {
+   "id": "06b7b2f2b25f6778",
+   "url": "https://www.primocanale.it/cronaca/74859-genova-molassana-auto-ribaltata-anziano-incastrato-vigili-del-fuoco.html",
+   "title": "Car overturns in Molassana, trapped elderly man saved by firefighters. Road closed for an hour",
+   "content_text": "Moments of apprehension in Molassana, Genoa where around 12 a car overturned. An elderly man was driving and was stuck in the passenger compartment.",
+   "image": "https://www.primocanale.it/images/effettopioggiasufoto35p52331.png",
+   "date_published": "2026-12-16T21:52:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Primocanale"
+  },
+  {
    "id": "f37fc6e5f8de5cd8",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVHpIb2VhTHFET1lUVnVLU2ZmVXdOTGREUEtjSnUxdEx2OV9BMEJCV2tjVzNmbFRyR0NqZEFRWDlRbXZ2QVhOcVV2SnZ4XzRZS0o0M0R0RkpUelJ1U1JjUjd1eVp0TmFKalhwOUo0aFpCSmhhbi05VnpJd1liYlpaNmJ6SF9vTWM1YmdpdmVuQjJBTE5IQ0N2VVRGTUJYc3ZOUm5kUUs1SV9naWhqR1cwa1h2aVBRZ05qNTNYOUhPVGYwamFna2dMcmIzYjVCSWpVRXdxODlhb2F4MWNid01DRkJleEVOdw?oc=5",
    "title": "🚨 The M62 is currently closed eastbound between junction 18, for Simister Island, and junction 19 for Heywood, following a 'serious' crash involving…",
@@ -210,6 +224,20 @@
     "trapped"
    ],
    "_source": "Patch"
+  },
+  {
+   "id": "70722ddee5865b01",
+   "url": "https://www.sudinfo.be/id1242105/article/2026-12-17/violent-accident-quevy-ce-jeudi-matin-les-pompiers-ont-du-desincarcerer-le",
+   "title": "Violent accident in Quévy this Thursday morning: firefighters had to extricate the driver",
+   "content_text": "A violent traffic accident occurred this Thursday morning on the Mons-Maubeuge road, in Quévy, not far from the Vanheede company. Only one car is involved. The driver had to be...",
+   "image": null,
+   "date_published": "2026-12-16T17:08:00+00:00",
+   "tags": [
+    "Belgium",
+    "désincarcér",
+    "pompiers"
+   ],
+   "_source": "Sudinfo.be"
   },
   {
    "id": "ea5a01fa5d4e8397",
@@ -2715,33 +2743,6 @@
     "eingeklemmt"
    ],
    "_source": "WP | Westfalenpost"
-  },
-  {
-   "id": "2ccbe0a1353115fd",
-   "url": "https://www.msn.com/en-us/news/other/6-month-old-baby-rescued-from-burning-car-crushed-between-2-semi-trucks-in-7-vehicle-highway-collision/ar-AA2jgEKJ",
-   "title": "6-Month-Old Baby Rescued from Burning Car Crushed Between 2 Semi-Trucks in 7-Vehicle Highway Collision",
-   "content_text": "The child, who was strapped into a car seat at the time of the collision on Illinois’ Interstate 294, was taken to a nearby hospital for a precautionary checkup ...",
-   "image": null,
-   "date_published": "2026-12-10T04:20:31+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "People on MSN"
-  },
-  {
-   "id": "0bf0b957e8811d6c",
-   "url": "https://www.quotidianodiragusa.it/2026/12/10/cronaca/incidente-sp-13-cinque-feriti-ragusa/",
-   "title": "Sp 13 accident, five injured in hospital in Ragusa: two pulled from the wreckage",
-   "content_text": "Sp 13 accident at km 5+800 between a Renault Clio and a Mercedes Class A: five people in hospital in Ragusa, two freed by firefighters ...",
-   "image": "https://www.quotidianodiragusa.it/wp-content/uploads/2026/12/incidente-vigili-fuoco.webp",
-   "date_published": "2026-12-10T03:36:00+00:00",
-   "tags": [
-    "Italy",
-    "estratt",
-    "vigili del fuoco"
-   ],
-   "_source": "Quotidiano di Ragusa"
   }
  ]
 }
