@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 17 Dec 2026 15:47:18 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:50:07 +0000</lastBuildDate>
 <item>
 <title>Car overturns after collision in Hurdegaryp, woman trapped</title>
 <link>https://www.waldnet.nl/wn/nieuws/86063/Auto_slaat_om_na_botsing_in_Hurdegaryp_vrouw_bekneld.html</link>
@@ -62,6 +62,16 @@
 <pubDate>Thu, 17 Dec 2026 06:18:53 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Authorities rescued over 30 passengers who were trapped after an accident on the Bac Giang - Lang Son highway. Vietnam.vn (Source: Vietnam.vn)</description>
+</item>
+<item>
+<title>Accident in Sögel: Five people injured, woman in danger of death</title>
+<link>https://www.noz.de/lokales/polizeimeldungen-emsland/artikel/unfall-auf-l54-in-soegel-fuenf-menschen-verletzt-51912900</link>
+<guid isPermaLink="false">690bc19b8f9c1d2f</guid>
+<pubDate>Thu, 17 Dec 2026 04:27:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Five people were injured in a head-on crash on the L54 in Sögel. Two occupants had to be freed from their Opel. (Source: noz)</description>
+<media:content url="https://images.noz-mhn.de/img/51913537/crop/cbase_16_9-w1200/678891651/797459246/2026-12-17-13-03-anonymisieren.jpg" medium="image"/>
+<enclosure url="https://images.noz-mhn.de/img/51913537/crop/cbase_16_9-w1200/678891651/797459246/2026-12-17-13-03-anonymisieren.jpg" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Frontal crash massively jams the handlebars</title>
@@ -1718,15 +1728,5 @@
 <description>[USA] A child pedestrian was struck and pinned beneath a vehicle Wednesday afternoon near Shady Grove Road and Epsilon in Derwood, triggering a major emergency response and road closures as crews worked to ... (Source: Hoodline)</description>
 <media:content url="https://img.hoodline.com/2026/12/child-pinned-under-vehicle-on-shady-grove-road-flown-to-trauma-center.webp" medium="image"/>
 <enclosure url="https://img.hoodline.com/2026/12/child-pinned-under-vehicle-on-shady-grove-road-flown-to-trauma-center.webp" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>A truck driver was trapped in the cab after a crash in Mykolaiv Oblast</title>
-<link>https://korabelov.info/en/2026/12/644726/a-truck-driver-was-trapped-in-the-cab-after-a-crash-in-mykolaiv-oblast/</link>
-<guid isPermaLink="false">e8623827501b27e8</guid>
-<pubDate>Thu, 10 Dec 2026 08:10:52 +0000</pubDate>
-<category>Australia</category>
-<description>[Australia] 🚛 According to preliminary information, a truck with a semi-trailer went off the road into a ditch and crashed into a tree after the driver lost control. The accident happened overnight on the M-14 highway in the Vesnianska community. 🚑 Rescuers used special equipment to free the woman from the cab. They handed the driver over to paramedics, and she was taken to hospital with injuries of varying severity. | Корабелов.ИНФО (Source: Новости Николаева cегодня)</description>
-<media:content url="https://korabelov.info/wp-content/uploads/2026/12/news-ea393db44d19b81f333e83aa-18eeeb1ca1d27520.jpg" medium="image"/>
-<enclosure url="https://korabelov.info/wp-content/uploads/2026/12/news-ea393db44d19b81f333e83aa-18eeeb1ca1d27520.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>

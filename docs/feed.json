@@ -104,6 +104,19 @@
    "_source": "Vietnam.vn"
   },
   {
+   "id": "690bc19b8f9c1d2f",
+   "url": "https://www.noz.de/lokales/polizeimeldungen-emsland/artikel/unfall-auf-l54-in-soegel-fuenf-menschen-verletzt-51912900",
+   "title": "Accident in Sögel: Five people injured, woman in danger of death",
+   "content_text": "Five people were injured in a head-on crash on the L54 in Sögel. Two occupants had to be freed from their Opel.",
+   "image": "https://images.noz-mhn.de/img/51913537/crop/cbase_16_9-w1200/678891651/797459246/2026-12-17-13-03-anonymisieren.jpg",
+   "date_published": "2026-12-17T04:27:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit"
+   ],
+   "_source": "noz"
+  },
+  {
    "id": "1c3ea314c5884d1e",
    "url": "https://polizei.news/2026/12/17/frontalcrash-klemmt-lenker-massiv-ein-feuerwehr-befreit-ihn-mit-hydraulischem-geraet/",
    "title": "Frontal crash massively jams the handlebars",
@@ -2731,19 +2744,6 @@
     "pinned"
    ],
    "_source": "Hoodline"
-  },
-  {
-   "id": "e8623827501b27e8",
-   "url": "https://korabelov.info/en/2026/12/644726/a-truck-driver-was-trapped-in-the-cab-after-a-crash-in-mykolaiv-oblast/",
-   "title": "A truck driver was trapped in the cab after a crash in Mykolaiv Oblast",
-   "content_text": "🚛 According to preliminary information, a truck with a semi-trailer went off the road into a ditch and crashed into a tree after the driver lost control. The accident happened overnight on the M-14 highway in the Vesnianska community. 🚑 Rescuers used special equipment to free the woman from the cab. They handed the driver over to paramedics, and she was taken to hospital with injuries of varying severity. | Корабелов.ИНФО",
-   "image": "https://korabelov.info/wp-content/uploads/2026/12/news-ea393db44d19b81f333e83aa-18eeeb1ca1d27520.jpg",
-   "date_published": "2026-12-10T08:10:52+00:00",
-   "tags": [
-    "Australia",
-    "trapped"
-   ],
-   "_source": "Новости Николаева cегодня"
   }
  ]
 }
