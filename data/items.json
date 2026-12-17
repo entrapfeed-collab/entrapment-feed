@@ -1,5 +1,25 @@
 [
  {
+  "id": "52317d050f88753d",
+  "title": "Car overturns after collision in Hurdegaryp, woman trapped",
+  "summary": "A motorist was injured in an accident on the Wester-Omwei in Hurdegaryp on Thursday. She probably saw a parked car overhead...",
+  "url": "https://www.waldnet.nl/wn/nieuws/86063/Auto_slaat_om_na_botsing_in_Hurdegaryp_vrouw_bekneld.html",
+  "source": "WÃ¢ldNet",
+  "region": "Netherlands",
+  "published": "2026-12-17T12:15:31+00:00",
+  "image": "https://media.waldnet.nl/nieuws/2026/1797509731.webp",
+  "score": 10,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-17T12:58:09.299472+00:00",
+  "lang": "nl",
+  "original_title": "Auto slaat om na botsing in Hurdegaryp, vrouw bekneld",
+  "original_summary": "Een automobiliste is donderdag gewond geraakt bij een ongeval op de Wester-Omwei in Hurdegaryp. Ze zag vermoedelijk een geparkeerde auto over het hoof...",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "65757bfc095ba680",
   "title": "Woman trapped between cars in Lieshout, fire brigade frees her",
   "summary": "Woman trapped between cars in Lieshout, fire brigade frees her 112Meldkamer.nl",
@@ -3739,21 +3759,5 @@
   "original_title": "Incidente Sp 13, cinque feriti in ospedale a Ragusa: due estratti dalle lamiere",
   "original_summary": "Incidente Sp 13 al km 5+800 tra una Renault Clio e una Mercedes Classe A: cinque persone in ospedale a Ragusa, due liberate dai vigili del fuoco ...",
   "translated_from": "Italian"
- },
- {
-  "id": "c99d3c2e5cabaefa",
-  "title": "Child Pinned Beneath Vehicle In Derwood Crash, Medevac Called To Scene (DEVELOPING)",
-  "summary": "Child Pinned Beneath Vehicle In Derwood Crash, Medevac Called To Scene (DEVELOPING) DailyVoice.com",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQnR1LU5TNXBVVEp4VWVHNThhemdmNkhPTXZ1SkYwOU1leGRZWVlVNG5iX2NjZG43WjZlc3hqRFRwLXN3OUQ2bzc4aGJlNERGQnUtX3lZazdqaGpZTWxoOGMwRGxydWZkNERKRk1kcUYydXMxamJ4MzgtOVpHM21ZUW1BSEU1ZWNVTWZnc05aOWJsQXQtb1g4Tl95b3FhUzQ0b2VEZmhCVnpXZDBIb3EzWFk3VQ?oc=5",
-  "source": "DailyVoice.com",
-  "region": "USA",
-  "published": "2026-12-09T23:26:41+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-10T00:16:30.676158+00:00",
-  "lang": "en"
  }
 ]

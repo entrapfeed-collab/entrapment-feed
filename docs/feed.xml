@@ -4,7 +4,17 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 17 Dec 2026 11:47:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:58:20 +0000</lastBuildDate>
+<item>
+<title>Car overturns after collision in Hurdegaryp, woman trapped</title>
+<link>https://www.waldnet.nl/wn/nieuws/86063/Auto_slaat_om_na_botsing_in_Hurdegaryp_vrouw_bekneld.html</link>
+<guid isPermaLink="false">52317d050f88753d</guid>
+<pubDate>Thu, 17 Dec 2026 12:15:31 +0000</pubDate>
+<category>Netherlands</category>
+<description>[Netherlands] A motorist was injured in an accident on the Wester-Omwei in Hurdegaryp on Thursday. She probably saw a parked car overhead... (Source: WÃ¢ldNet)</description>
+<media:content url="https://media.waldnet.nl/nieuws/2026/1797509731.webp" medium="image"/>
+<enclosure url="https://media.waldnet.nl/nieuws/2026/1797509731.webp" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>Woman trapped between cars in Lieshout, fire brigade frees her</title>
 <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnFTcHoxcU5aRlY4eEkwQUt2MDJQX1ZkNE1fdWJqR1lsV2lBZnVtbVhWUGxnZnh0anlaVFM0QkVFc0w4bzRJcWRHdE0xX0pxOWw1RXk2NElPMHIydmNGN0tsMTNjdW45QXJ6aUIyUG1iTzRfRmpnZE5pWDV3dmw4OF9PNURPQmIwV3V0elVxc3NlM3J2Z0M0?oc=5</link>
@@ -1718,13 +1728,5 @@
 <description>[Italy] Sp 13 accident at km 5+800 between a Renault Clio and a Mercedes Class A: five people in hospital in Ragusa, two freed by firefighters ... (Source: Quotidiano di Ragusa)</description>
 <media:content url="https://www.quotidianodiragusa.it/wp-content/uploads/2026/12/incidente-vigili-fuoco.webp" medium="image"/>
 <enclosure url="https://www.quotidianodiragusa.it/wp-content/uploads/2026/12/incidente-vigili-fuoco.webp" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Child Pinned Beneath Vehicle In Derwood Crash, Medevac Called To Scene (DEVELOPING)</title>
-<link>https://news.google.com/rss/articles/CBMiswFBVV95cUxPQnR1LU5TNXBVVEp4VWVHNThhemdmNkhPTXZ1SkYwOU1leGRZWVlVNG5iX2NjZG43WjZlc3hqRFRwLXN3OUQ2bzc4aGJlNERGQnUtX3lZazdqaGpZTWxoOGMwRGxydWZkNERKRk1kcUYydXMxamJ4MzgtOVpHM21ZUW1BSEU1ZWNVTWZnc05aOWJsQXQtb1g4Tl95b3FhUzQ0b2VEZmhCVnpXZDBIb3EzWFk3VQ?oc=5</link>
-<guid isPermaLink="false">c99d3c2e5cabaefa</guid>
-<pubDate>Wed, 09 Dec 2026 23:26:41 +0000</pubDate>
-<category>USA</category>
-<description>[USA] Child Pinned Beneath Vehicle In Derwood Crash, Medevac Called To Scene (DEVELOPING) DailyVoice.com (Source: DailyVoice.com)</description>
 </item>
 </channel></rss>
