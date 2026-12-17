@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "05292fe2705954ae",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemIyZkFjZWN5cXFLNmxFanltdFdzNHM4SUNsRF9mSmlyZU93MEFMOWh6ZVFnZTlRWnh4SHNIUTdlTkpaT3RJWEpTSnhGSmkzbjJ2MUQwRXJJZzRaQlZIXzMwVWNBM0o1dlVhNHNpUTM5alNjVzNuVVR6M2ZqbVdnQ1BOd2ZjNDRfNEo0akVGWmhsOFRMc3FBT1hR?oc=5",
+   "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Richmond Times-Dispatch",
+   "content_text": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph Richmond Times-Dispatch",
+   "image": null,
+   "date_published": "2026-12-17T19:30:00+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Richmond Times-Dispatch"
+  },
+  {
    "id": "bf0f3c774fd73f66",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejJfeW1YekhqbzN3RkZHQ1o1azUyc0tKV3JFcWNRX3diRmh3TVhzNzhzT0hHTDBTc1dMTHZkTEY1NV9HUVB1UWU0WTNkQlFKVlJzdGdvbXBBRXdkdThOT0NfeUtaR283cW5LaW41THpGam9rVTlsWk9JcEIyZy1fMi1qdld5dw?oc=5",
    "title": "Motorist trapped after collision in Hurdegaryp",
@@ -31,6 +44,20 @@
     "preso às ferragens"
    ],
    "_source": "HiperNotícias - Você bem informado"
+  },
+  {
+   "id": "8e220a7f04f5b064",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWFQVTVlMUw5NkdjaTNnbk92aTFlTGVRNDBvVWtPaEdfT3JCbnZJYm9CcVR0UEEwTXk3ekpCX1BJMnQ0cTZrMkUyWUh5aVE5ak5kQ21HZ0s2aU9GRFJrc002dWE0SHpCZWpSYmVuUjBzb0QzcHpvbmVHdTFoTG9DbjlQR3Rpa2ROaTZ3SThWVWx5QlBRemF4OVFBSmxCN2h2T19wekR5Qi1uc0FDMXdv?oc=5",
+   "title": "Red Bank firefighters rescue 2 trapped in Highway 27 crash",
+   "content_text": "Red Bank firefighters rescue 2 trapped in Highway 27 crash WTVC",
+   "image": null,
+   "date_published": "2026-12-17T12:28:59+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "WTVC"
   },
   {
    "id": "52317d050f88753d",
@@ -2713,34 +2740,6 @@
     "vigili del fuoco"
    ],
    "_source": "Quotidiano Dell'Umbria"
-  },
-  {
-   "id": "c909636df78cd840",
-   "url": "https://www.assisinews.it/cronaca/incidente-a-petrignano-con-lauto-centra-una-edicola-votiva-e-rimane-incastrato/",
-   "title": "Accident in Petrignano, the car 'hits' a votive shrine and gets stuck",
-   "content_text": "Intervention of the Fire Brigade of the Assisi detachment around 4 am for a road accident that occurred in Petrignano, at the crossroads for ...",
-   "image": "https://assisinews.fra1.digitaloceanspaces.com/wp-content/uploads/2026/12/11075324/whatsapp-image-2026-12-11-at-07-42-30-1.png",
-   "date_published": "2026-12-10T09:56:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Assisi News"
-  },
-  {
-   "id": "0f6f677678070820",
-   "url": "https://laprovinciadibiella.it/cronaca/scontro-tra-auto-e-camion-a-carisio-conducente-incastrato-nellabitacolo/",
-   "title": "Collision between car and truck in Carisio: driver stuck in the passenger compartment",
-   "content_text": "Accident during the night on the A4 in Carisio, towards Turin: collision between car and truck. Driver freed by firefighters...",
-   "image": "https://laprovinciadibiella.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-16.02.08-1-e1796923210207.jpeg",
-   "date_published": "2026-12-10T09:24:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "La Provincia di Biella"
   }
  ]
 }
