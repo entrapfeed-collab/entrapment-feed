@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "83c16811cf681816",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRjRfWVpkRE5iSl9HQzQ4ZnpqY0dMZFF5WXRjYy1nRV9LbUVrUm1nd0duZkx6WDU2UXZrNjVYWmI4X2NQVGdwbENDNDRMQlItS2dZam9HOWtadGNuR3RZSUZ0enQ5NVR5Z3JocVZ3OVpRelNmZXNkTkcxQnpGcTVqcWxqUUgwNkZBZ1VqVXJuQlBINkVhSTI3S3RTOFZIRUYxSjhFeXFTdUp0UGlLWEJBM1FCZUVmM0E2WEwxOW56bWNrZUxTazJxbDF6elZNNXk2c2c0QWVuVl81VUNFUTJpRGFJS1M?oc=5",
+   "title": "Woman becomes trapped in car due to collision with tractor in Velddriel, had to brake for crossing dog",
+   "content_text": "Woman becomes trapped in car due to collision with tractor in Velddriel, had to brake for crossing dog Brabants Dagblad",
+   "image": null,
+   "date_published": "2026-12-17T10:40:00+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "Brabants Dagblad"
+  },
+  {
    "id": "b086ac1c9d1f427d",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3RYR1BiWkVjWXFJR2hNbjUzTmdfZDhydEVJNjU2eWkydWNLazJacE14UXA0TEc1WUxKLW1hS3pJd1c4ZDNGalQ4MXJZQzk3d3pZVl9yanpfX3QzVi1SSHlrTWRRVzhGbHh5WlFlVmVQUzBJSnktcjMwdmNlazVRVlF2MTVxbzlyd3dMc2xPWHRXNTZoUnEyeHp0RUlHU3ZZZS01VVRyRQ?oc=5",
    "title": "Authorities rescued over 30 passengers who were trapped after an accident on the Bac Giang - Lang Son highway.",
@@ -2723,19 +2737,6 @@
     "extrication"
    ],
    "_source": "https://www.wymt.com"
-  },
-  {
-   "id": "77bf4a35e537d377",
-   "url": "https://www.msn.com/en-us/news/news/child-pinned-beneath-vehicle-in-maryland-crash-medevac-called-to-scene-developing/ar-AA2jdtUe",
-   "title": "Child pinned beneath vehicle in Maryland crash, medevac called to scene (developing)",
-   "content_text": "A child was pinned beneath a vehicle in Maryland Wednesday afternoon, prompting a rescue operation and a medevac response. The juvenile pedestrian was struck at around 4:20 p.m. on Dec. 9 near Shady ...",
-   "image": null,
-   "date_published": "2026-12-09T15:26:41+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "Daily Voice on MSN"
   }
  ]
 }
