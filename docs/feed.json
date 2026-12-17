@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "fb92291ebb14b0ec",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWDRrTE5Ob0xXcnVHRTZCejVRb3gwSnExa1Z4ZDJmTGwxakdickxweUpac0VoR2JDN0JlWkdKT3REeHIzVGVKNWlhS01Ba3dkOXFnMTBVc0VuU0JiN0hHcEVaLTc5bW1UWldQXzd1YmRJMFo4bVJQVi1pTVotcmdJUHRfRlNnVVkwajF5R2xCLTZTaS1YU3hJc3ktNzV0QTV4QVFhQkZUR2Zudw?oc=5",
+   "title": "Driver dies trapped in wreckage in accident between trailer and car | HiperNotícias - You are well informed - HiperNotícias",
+   "content_text": "Driver dies trapped in wreckage in accident between trailer and car | HiperNotícias - You are well informed HiperNotícias - You are well informed",
+   "image": null,
+   "date_published": "2026-12-17T16:27:00+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "HiperNotícias - Você bem informado"
+  },
+  {
    "id": "52317d050f88753d",
    "url": "https://www.waldnet.nl/wn/nieuws/86063/Auto_slaat_om_na_botsing_in_Hurdegaryp_vrouw_bekneld.html",
    "title": "Car overturns after collision in Hurdegaryp, woman trapped",
@@ -2731,19 +2744,6 @@
     "trapped"
    ],
    "_source": "MEAWW News"
-  },
-  {
-   "id": "6a91a69a41fd0d46",
-   "url": "https://hoodline.com/2026/12/child-pinned-under-vehicle-on-shady-grove-road-flown-to-trauma-center/",
-   "title": "Child Pinned Under Vehicle on Shady Grove Road, Flown to Trauma Center",
-   "content_text": "A child pedestrian was struck and pinned beneath a vehicle Wednesday afternoon near Shady Grove Road and Epsilon in Derwood, triggering a major emergency response and road closures as crews worked to ...",
-   "image": "https://img.hoodline.com/2026/12/child-pinned-under-vehicle-on-shady-grove-road-flown-to-trauma-center.webp",
-   "date_published": "2026-12-10T08:33:00+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "Hoodline"
   }
  ]
 }
