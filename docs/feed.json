@@ -6,6 +6,63 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "65757bfc095ba680",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnFTcHoxcU5aRlY4eEkwQUt2MDJQX1ZkNE1fdWJqR1lsV2lBZnVtbVhWUGxnZnh0anlaVFM0QkVFc0w4bzRJcWRHdE0xX0pxOWw1RXk2NElPMHIydmNGN0tsMTNjdW45QXJ6aUIyUG1iTzRfRmpnZE5pWDV3dmw4OF9PNURPQmIwV3V0elVxc3NlM3J2Z0M0?oc=5",
+   "title": "Woman trapped between cars in Lieshout, fire brigade frees her",
+   "content_text": "Woman trapped between cars in Lieshout, fire brigade frees her 112Meldkamer.nl",
+   "image": null,
+   "date_published": "2026-12-17T11:14:36+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld",
+    "brandweer"
+   ],
+   "_source": "112Meldkamer.nl"
+  },
+  {
+   "id": "d97f06a25d1fc495",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclRUVVZHeXVGNEFhRllnS09QMURJc0drOFFfcGE0bkFPZlp3bWJTUzRQcFFyamdWV2dUazNvS1VVRTNfSml0MEZzdXc1QnMwYUNGbVpKVmVEUHV1YUpBQzlPU3R0WDRoM3VsWHlfWnAxbUFydmU1TTY5dlRaaUNOZnExTGN1SjBiT3AzWmtpZWpfT09BQXdmSThWWE5lVnpl?oc=5",
+   "title": "Motorist trapped after collision with tractor in Velddriel",
+   "content_text": "Motorist trapped after collision with tractor in Velddriel 112Meldkamer.nl",
+   "image": null,
+   "date_published": "2026-12-17T11:05:23+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "112Meldkamer.nl"
+  },
+  {
+   "id": "3457c6ed09ac0280",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTERsVUQzRnlwbFRPTGNFZ1Fyb21vRlhhYjF5ZGxkTFZPUjZpZHdkVUtrS05mbUF0NlZyc09CM2Ezb21wdmNEVU56LURzaklxY0JpMDl5cEIyQmhpYjNYVlc0MEdjSW9FRmZac0tvV0dXbDgyZHhld2E4MVNFakVsbnpoNkU1NV8zcjNmcXRaTE90b0ZSbEx1UUtuN0c?oc=5",
+   "title": "Motorist is trapped after collision with tractor",
+   "content_text": "Motorist becomes trapped after collision with tractor GelreNieuws",
+   "image": null,
+   "date_published": "2026-12-17T11:04:54+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "GelreNieuws"
+  },
+  {
+   "id": "4d0d779fd576d4d3",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQk9zc3U3clF6dzlDaDltd1NtdDVlWExoTXprSmNIZUd6aUc1aTc2Y3ByTkhDdEhRdFdqeldvWDRqX1Y5WWxsR1lLckFTOXFLOE1KUktLN0wyWmVpYl9sMEF2ZGgwRnZ6c25PY2JGSloyTEtlMzlOYVNYRlJpM3JkVE9GVGxnQnZwY0dFYTctMkE3MHAyQkY0TngzMXF3OWdGVDNPQVJFZHVnWlJ2Ymk4UkNzQlIyR004SzI0UGdubHp5aGl0MW1RWWFFUjJNcmw5U3JWZG1vbFZSUVdpU0FF?oc=5",
+   "title": "Fire brigade operation: Person trapped in a traffic accident - but things turned out differently",
+   "content_text": "Fire brigade operation: Person trapped in a traffic accident - but things turned out differently Seevetal Volunteer Fire Department",
+   "image": null,
+   "date_published": "2026-12-17T11:03:53+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Freiwillige Feuerwehr Seevetal"
+  },
+  {
    "id": "83c16811cf681816",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRjRfWVpkRE5iSl9HQzQ4ZnpqY0dMZFF5WXRjYy1nRV9LbUVrUm1nd0duZkx6WDU2UXZrNjVYWmI4X2NQVGdwbENDNDRMQlItS2dZam9HOWtadGNuR3RZSUZ0enQ5NVR5Z3JocVZ3OVpRelNmZXNkTkcxQnpGcTVqcWxqUUgwNkZBZ1VqVXJuQlBINkVhSTI3S3RTOFZIRUYxSjhFeXFTdUp0UGlLWEJBM1FCZUVmM0E2WEwxOW56bWNrZUxTazJxbDF6elZNNXk2c2c0QWVuVl81VUNFUTJpRGFJS1M?oc=5",
    "title": "Woman becomes trapped in car due to collision with tractor in Velddriel, had to brake for crossing dog",
@@ -195,6 +252,19 @@
     "excarcel"
    ],
    "_source": "La Voz de Galicia"
+  },
+  {
+   "id": "8925be0ebfffe8e6",
+   "url": "https://www.noz.de/lokales/polizeimeldungen-emsland/artikel/unfall-auf-l54-in-soegel-fuenf-menschen-verletzt-51912900",
+   "title": "Accident on L54 in Sögel: Five people injured",
+   "content_text": "Five people were injured in a head-on crash on the L54 in Sögel. Two occupants had to be freed from their Opel.",
+   "image": "https://images.noz-mhn.de/img/51913029/crop/cbase_16_9-w1200/1984478574/1690822001/2026-12-17-23661-1-ni-soegel-frontalzusammenstoss-nwm-tv-01.jpg",
+   "date_published": "2026-12-16T14:28:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit"
+   ],
+   "_source": "noz"
   },
   {
    "id": "c1fcada6f5a7f019",
@@ -2671,72 +2741,6 @@
     "pinned"
    ],
    "_source": "DailyVoice.com"
-  },
-  {
-   "id": "8c6eedb253fc7bff",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3F5emRpMW1ZQUU0ck85V1NuSllNb1k5S3YtMnNVYi1XWHFsTUFmU254R2pOdlZGbkJsNnNTbUVhaDVjejgwc1lhdjgweGVQVnhPU0VHUkRRczJOMDBfV1E5SDk1YlZvQldvNnYxYWwtLVJQVkNXUU5oanBwLWVCYlozdTU2TDE3cTZWX2NFOXRad0Vod2JUci03T01oSlotRC1OQkk3cTM?oc=5",
-   "title": "No people trapped: A vehicle was lying on its roof on the southern motorway",
-   "content_text": "No people trapped: A vehicle was lying on its roof on the southern motorway MeinBezirk.at",
-   "image": null,
-   "date_published": "2026-12-09T22:13:14+00:00",
-   "tags": [
-    "Austria",
-    "eingeklemmt"
-   ],
-   "_source": "MeinBezirk.at"
-  },
-  {
-   "id": "3d3c5e53e91af8f0",
-   "url": "https://www.5min.at/niederoesterreich/5202612101827/lkw-stuerzt-in-bach-feuerwehr-befreit-verletzten-lenker-aus-fuehrerhaus/",
-   "title": "Truck falls into stream: Fire brigade frees injured driver from driver's cab",
-   "content_text": "A truck accident caused a major emergency in Göstling an der Ybbs on Thursday. A tractor-trailer came off the B25 and ended up in a stream. The driver was taken to hospital with injuries.",
-   "image": "https://www.5min.at/wp-content/uploads/ogimages/761871.jpg?v=bf46e96cb6a50c1e21da31b066b22858",
-   "date_published": "2026-12-09T20:27:00+00:00",
-   "tags": [
-    "Austria",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "5 Minuten"
-  },
-  {
-   "id": "0de38e1c79f1f4f2",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcGkyVlFMX2paOWs3S1JRcmhKWlJ0LW9YZTFiYXB4aWZ3d25lMnpnMzc2Um8xdUVUc19ocjlFTDZpRkZRLVgtRlpHZjNnYVVGcWY5SG53TmJXbm5QX291LW9BOEFqek5JemNhMVhzOWstMDRyRUMzdjhYak1BR1ptX05zM2g3Zm5rLUlBQ2txRjYyRWt2YUxRZ2hSaw?oc=5",
-   "title": "Rescuers Extricate Motorist After Highway Crash In Rocky Hill",
-   "content_text": "Rescuers Extricate Motorist After Highway Crash In Rocky Hill Patch",
-   "image": null,
-   "date_published": "2026-12-09T19:41:29+00:00",
-   "tags": [
-    "Canada",
-    "extricate"
-   ],
-   "_source": "Patch"
-  },
-  {
-   "id": "2c451179dfbb468c",
-   "url": "https://a8se.com/noticias/sergipe/2026/12/09/247525-motorista-fica-preso-as-ferragens-apos-carro-capotar-na-br-101-em-laranjeiras",
-   "title": "Driver is trapped in wreckage after car overturns on BR-101, in Laranjeiras",
-   "content_text": "A man was trapped in the wreckage after the car he was in overturned on the BR-101, near the main entrance to Laranjeiras, on Tuesday morning...",
-   "image": "https://img.dhost.cloud/0MyXlBAxnm9wtLHdbwCVcK7877c=/1200x630/smart/https://cdn.a8se.com/images/4adb8/43cba2e7d4e1961dedc07baf1c6aba4b708.jpeg",
-   "date_published": "2026-12-09T17:19:38+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "A8 Sergipe"
-  },
-  {
-   "id": "b8a3377a909d0e43",
-   "url": "https://www.wymt.com/2026/12/10/rockfall-highway-80-results-crashes-extrication-hospitalization/",
-   "title": "Rockfall on Highway 80 results in crashes, extrication, and hospitalization",
-   "content_text": "A rockfall on the roadway late Tuesday night at the junction of KY-80 and KY-476 led to a chaotic scene and sent one man to the hospital.",
-   "image": "https://gray-wymt-prod.gtv-cdn.com/resizer/v2/OWECN5XTSBCO5GTNEPUGZBCARY.png?auth=a393750abb4383d2e26dbda11610db29ae0ca3845d1aa8b46bb6350db28607b9&width=1200&height=600&smart=true",
-   "date_published": "2026-12-09T16:00:00+00:00",
-   "tags": [
-    "USA",
-    "extrication"
-   ],
-   "_source": "https://www.wymt.com"
   }
  ]
 }
