@@ -19,6 +19,26 @@
   "translated_from": "German"
  },
  {
+  "id": "1c3ea314c5884d1e",
+  "title": "Frontal crash massively jams the handlebars",
+  "summary": "(Seibersdorf, municipality of Grafendorf near Hartberg, Styria). On Wednesday, December 16, 2026, the Grafendorf and Penzendorf volunteer fire departments were involved in a serious traffic accident at 2:27 p.m.",
+  "url": "https://polizei.news/2026/12/17/frontalcrash-klemmt-lenker-massiv-ein-feuerwehr-befreit-ihn-mit-hydraulischem-geraet/",
+  "source": "polizei",
+  "region": "Germany",
+  "published": "2026-12-17T00:10:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-17T08:57:24.412870+00:00",
+  "lang": "de",
+  "original_title": "Frontalcrash klemmt Lenker massiv ein",
+  "original_summary": "(Seibersdorf, Gemeinde Grafendorf bei Hartberg, Steiermark). Am Mittwoch, dem 16. Dezember 2026, wurden die Freiwilligen Feuerwehren Grafendorf und Penzendorf um 14:27 Uhr zu einem schweren Verkehrsun ...",
+  "translated_from": "German"
+ },
+ {
   "id": "174c214f0401cac9",
   "title": "Man cut from wreckage after horror CQ crash",
   "summary": "Man cut from wreckage after horror CQ crash The Courier Mail",
@@ -3721,24 +3741,5 @@
   ],
   "first_seen": "2026-12-10T00:16:31.283967+00:00",
   "lang": "en"
- },
- {
-  "id": "bf85a4a6d235d579",
-  "title": "Truck loaded with gas cylinder crashes into heavy vehicle in Morro dos Cavalos and driver is trapped in the wreckage",
-  "summary": "Truck loaded with gas cylinder crashes into heavy vehicle in Morro dos Cavalos and driver is trapped in the wreckage Click Xaxim",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTN0WUZYcElOQVdaX3ozMXotbW1Oa1doaEFQSV9kVzR5dVBXUXZZZ3hhWkF6SzBVUUVFN1Nta0loNWtFX0JraF82emhvR2RGRWZwbHNwNTAtSjd1RkRRR3FweE84b21Tcm9ha1kwZWZhbHpXZ2pxVG80bGVlOXNuTHZjMFRONldSVHd4OC16cTRaMnp0SkpyeE95VTR2czBRQmJxRGpsd2pRNm9XMjhYanFpOXNDVEJGOUpnMUQxNExqMUd0MjVSWXpfd2c2YzdMNkdnTmM5Y0RlMnVM?oc=5",
-  "source": "Click Xaxim",
-  "region": "Brazil",
-  "published": "2026-12-09T14:37:22+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-09T15:49:12.783149+00:00",
-  "lang": "pt",
-  "original_title": "Caminhão carregado com botijão de gás bate em veículo pesado no Morro dos Cavalos e motorista fica preso às ferragens",
-  "original_summary": "Caminhão carregado com botijão de gás bate em veículo pesado no Morro dos Cavalos e motorista fica preso às ferragens Click Xaxim",
-  "translated_from": "Portuguese"
  }
 ]
