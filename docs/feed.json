@@ -86,6 +86,19 @@
    "_source": "elperiodic.com"
   },
   {
+   "id": "2ba54383403e7999",
+   "url": "https://www.sudouest.fr/charente-maritime/boutenac-touvent/charente-maritime-deux-personnes-decedees-dans-un-accident-de-la-route-a-boutenac-touvent-31969196.php",
+   "title": "Accident in Charente-Maritime: two dead after a head-on collision between two vehicles in Boutenac-Touvent",
+   "content_text": "A terrible accident took place this Friday, December 18, 2026 on departmental road 730 involving two vehicles. The toll is heavy with two victims and a third in the process of being extricated...",
+   "image": "https://media.sudouest.fr/31969196/1200x600/sudouest-photo-1-35500904.jpg",
+   "date_published": "2026-12-18T08:23:00+00:00",
+   "tags": [
+    "France",
+    "désincarcér"
+   ],
+   "_source": "SudOuest.fr"
+  },
+  {
    "id": "8c4c963eee0e9f09",
    "url": "https://www.vogelsberger-zeitung.de/2026/12/18/toedlicher-unfall-auf-a-7-bei-uttrichshausen-drei-personen-in-pkw-eingeklemmt/",
    "title": "Fatal accident on the A7 near Uttrichshausen: three people trapped in a car",
@@ -139,6 +152,19 @@
    "_source": "Osthessen|News"
   },
   {
+   "id": "adb7fc96437b9525",
+   "url": "https://osthessen-news.de/n11805226/toedlicher-frontalzusammenstoss-auf-der-a7-vier-menschen-schwer-verletzt.html",
+   "title": "Accident on the L3069",
+   "content_text": "There was a serious accident with several people trapped on the A7 near Kalbach-Uttrichshausen (Fulda district) on Friday around 11:15 a.m. in the southbound direction. The highway is fully loaded in both directions...",
+   "image": "https://oshessen-news.b-cdn.net/images/26/12/xl/11805226-261218-kalbach-uttrichshausen-a7-unfall-t1-33.jpg?crop=1280,721,0,133&width=1080",
+   "date_published": "2026-12-18T03:15:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Osthessen|News"
+  },
+  {
    "id": "48226b3856fb8b31",
    "url": "https://56aktuell.de/diez-beifahrerin-muss-aus-auto-befreit-werden/",
    "title": "Diez: The passenger has to be freed from the car",
@@ -167,6 +193,20 @@
     "feuerwehr"
    ],
    "_source": "Mittelhessen"
+  },
+  {
+   "id": "d56fd58e4ef49305",
+   "url": "https://www.topelegance.com.br/transito/engavetamento-com-quatro-caminhoes-deixa-motorista-preso-as-ferragens-na-br-116-em-monte-castelo",
+   "title": "Clash with four trucks leaves driver trapped in wreckage on BR-116, in Monte Castelo",
+   "content_text": "The driver, around 35 years old, was trapped in the cabin and taken to the hospital; accident was on Thursday night...",
+   "image": null,
+   "date_published": "2026-12-17T23:19:00+00:00",
+   "tags": [
+    "Brazil",
+    "encarcerad",
+    "preso às ferragens"
+   ],
+   "_source": "TopElegance"
   },
   {
    "id": "a368c7d3ad972ab4",
@@ -754,6 +794,20 @@
    "_source": "Facebook"
   },
   {
+   "id": "e3a39c227cf810db",
+   "url": "https://www.malagahoy.es/malaga/coche-precipita-desnivel-20-metros_0_2008755092.html",
+   "title": "A car falls down a slope of about 20 meters in Cártama: firefighters free the driver",
+   "content_text": "The traffic accident took place in the El Lagar area, next to the Virgen de los Remedios hermitage in the town...",
+   "image": "https://static.grupojoly.com/clip/1298694f-5619-482a-bfa2-f9bd0145b52c_facebook-aspect-ratio_default_0.jpg",
+   "date_published": "2026-12-16T06:49:00+00:00",
+   "tags": [
+    "Spain",
+    "bomberos",
+    "excarcel"
+   ],
+   "_source": "Málaga Hoy"
+  },
+  {
    "id": "9189ff3ab6668254",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTFNRDdjOUlCVUFRV01oRzJ2OGU1emlZcjZYNk1UN0JsUHFmTlJ1QVFocmhHQUd5QnMtaENpQ0FUUjF0aDQzWmJfZzJkdWlEaF96UkhYdkxmaVlpOEhzdEJjcnZQZnVLcVJSSUYzYlc5NC1VQXdCRGl3ZGFPYkQxbkgzWXMyWlFfcEtjR1p3YWFqYjA5c0xFdTlqRW4yNlZ1b1lOM3MyVTFHZTVyVUp5cWY2U28?oc=5",
    "title": "Two-car crash with auto extrication on parkway, Queens NY",
@@ -1053,6 +1107,21 @@
     "feuerwehr"
    ],
    "_source": "ZEIT ONLINE"
+  },
+  {
+   "id": "f814489cb048447c",
+   "url": "https://www.n-tv.de/regionales/sachsen/Feuerwehr-befreit-eingeklemmten-Autofahrer-id31646268.html",
+   "title": "Saxony fire brigade frees trapped driver",
+   "content_text": "Two cars collide and a man is seriously injured. What special equipment the fire department could use to help the man.",
+   "image": "https://www.n-tv.de/img/31646267/1797319230/Img_16_9/1200/image.jpg",
+   "date_published": "2026-12-14T23:20:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "n-tv.de"
   },
   {
    "id": "feed8b335f708116",
@@ -2667,75 +2736,6 @@
     "eingeklemmt"
    ],
    "_source": "SWR"
-  },
-  {
-   "id": "ee274684a13068c6",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFdPNF8yWm9ELWVLX092Y2FfMDE1ZC1kcjJST2c0cGRJaXlld0VtOWJSQzN1YkFCbk9USjhOZG9pSmNpNGNQcGI1bXlFb0lKcHlGOFlUQWVRNmxTaF9mV3FWYjcycUIwQjhuMFlPVEhBZklWZ3JVS3BPQ1kwVGlKdUp4YkxvcVZvVW42ZHNTQV8xRThKYlVjNzgzNlR1cXhXV3pUME1QRUx4QzNFRnhvOVBodEVHR1RHZ24xaEhremt1Qk0?oc=5",
-   "title": "Two drivers trapped after a frontal crash: Fire brigade on duty for three hours",
-   "content_text": "Two drivers trapped after a frontal crash: Fire brigade on duty for three hours SWR",
-   "image": null,
-   "date_published": "2026-12-11T05:00:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "SWR"
-  },
-  {
-   "id": "2fee4dd4a920c7c7",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjc2MGJkdnZ4cnRkZlVhYXVOb3NlVGhna3JVTWRCYXJ3eTNLN0psdm15T2VKUkszcDBDNk5OV2IzaHJ5Nm9yVnZUd2NfMkZrR2xhQmZMTnlfOUJtbkxiLUp0c3hDYl9LelJ6ZGJpMmU2NVhXcnNWSEVHOUE2aXZCLUxaR29yNWw3WVlmNDFSOHNFaEhfcXlDMVJuajJOanBm?oc=5",
-   "title": "Accident on A5 Malsch: person was trapped and had to be freed",
-   "content_text": "Accident on A5 Malsch: person was trapped and had to be freed SWR",
-   "image": null,
-   "date_published": "2026-12-11T05:00:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt"
-   ],
-   "_source": "SWR"
-  },
-  {
-   "id": "13698c455a107328",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2FoemMzMjBaczFTd1hRRm93cGV3TTd5c25fOXFSZGxvR1BteFQ4NWVuYnZwYjZLR1ctNkF3OFJnSGZoc3JDZGs4RWhUZkJuV19VY1NZMzJlU2FDR29wWXo1MDZqVUdZTDNRMlYzNDVOUS1fOHZ4OVlmbGp3Y0NUdFllRk56N2gtcFF1TmNzSTdhOW5RWWxLRGpWX1hqam9zWjRJ?oc=5",
-   "title": "Car drives into construction vehicle: construction worker trapped and critically injured",
-   "content_text": "Car drives into construction vehicle: construction worker trapped and critically injured SWR",
-   "image": null,
-   "date_published": "2026-12-11T05:00:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "SWR"
-  },
-  {
-   "id": "6299e7944d8387f8",
-   "url": "https://www.msn.com/de-de/nachrichten/other/wieder-ein-schwerer-unfall-in-der-region-feuerwehr-befreit-fahrer-aus-transporter/ar-AA2jcqrm",
-   "title": "Another serious accident in the region: Fire brigade frees driver from van",
-   "content_text": "Another serious accident occurred in the Zollernalb district on Wednesday: a van crashed on the district road between Schörzingen and Weilen u.d.R. against a tree.",
-   "image": null,
-   "date_published": "2026-12-11T02:59:43+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "Schwäbische Zeitung on MSN"
-  },
-  {
-   "id": "554e94b9490e45f9",
-   "url": "https://umbrianotizieweb.it/cronaca/55598-petrignano-auto-fuori-strada-contro-una-madonnina-giovane-incastrato-nell-abitacolo-salvato-dai-vigili-del-fuoco",
-   "title": "Petrignano, car off the road against a Madonnina: young man stuck in the passenger compartment, saved by the Fire Brigade",
-   "content_text": "The accident occurred around 4 in the morning at the intersection for San Gregorio. The driver, conscious but in pain, was extricated and entrusted to care…",
-   "image": "https://umbrianotizieweb.it/images/upload_utenti/01072026/WhatsApp_Image_2026-12-11_at_07.42.30.jpeg",
-   "date_published": "2026-12-11T00:43:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Umbria Notizie Web"
   }
  ]
 }
