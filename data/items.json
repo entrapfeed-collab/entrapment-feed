@@ -129,6 +129,26 @@
   "translated_from": "German"
  },
  {
+  "id": "16a0b2663598780e",
+  "title": "Accident during beet harvest in the Helmstedt district: arm caught in the conveyor belt",
+  "summary": "The fire department responds to a beet harvesting accident. The emergency services have to use a saw.",
+  "url": "https://regionalheute.de/helmstedt/unfall-bei-der-ruebenernte-person-mit-dem-arm-im-foerderband-eingeklemmt-helmstedt-1797589520/",
+  "source": "regionalHeute.de",
+  "region": "Germany",
+  "published": "2026-12-18T03:24:00+00:00",
+  "image": "https://cdn.regionalheute.de/img/1200x675/2026/12/f3e0926431bb4001beefe26efc88c57a.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-18T17:42:20.351409+00:00",
+  "lang": "de",
+  "original_title": "Unfall bei Rübenernte im Landkreis Helmstedt: Arm im Förderband eingeklemmt",
+  "original_summary": "Die Feuerwehr rückt aus, um bei einem Rübenernte-Unfall zu helfen. Dabei müssen die Einsatzkräfte zur Säge greifen.",
+  "translated_from": "German"
+ },
+ {
   "id": "04f1f820b3c5f193",
   "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer",
   "summary": "There was a serious accident on the A7 near Kalbach-Uttrichshausen on Friday around 11:15 a.m. with several people trapped. The motorway is completely closed in both directions and a large number of emergency services are deployed...",
@@ -145,6 +165,25 @@
   "lang": "de",
   "original_title": "Schwerer Unfall auf A7 bei Uttrichshausen: Auto unter Sattelzug eingeklemmt",
   "original_summary": "Auf der A7 bei Kalbach-Uttrichshausen ist es am Freitag gegen 11:15 Uhr zu einem schweren Unfall mit mehreren eingeklemmten Personen gekommen. Die Autobahn ist in beide Richtungen voll gesperrt, ein Großaufgebot an Einsatzkräften ...",
+  "translated_from": "German"
+ },
+ {
+  "id": "89c0337f9831da6f",
+  "title": "There was a serious accident on the A7 near Kalbach-Uttrichshausen on Friday around 11:15 a.m. with several people trapped.",
+  "summary": "There was a serious accident with several people trapped on the A7 near Kalbach-Uttrichshausen (Fulda district) on Friday around 11:15 a.m. in the southbound direction. The highway is fully loaded in both directions...",
+  "url": "https://osthessen-news.de/n11805226/toedlicher-frontalzusammenstoss-auf-der-a7-vier-menschen-schwer-verletzt.html",
+  "source": "Osthessen|News",
+  "region": "Germany",
+  "published": "2026-12-18T03:15:00+00:00",
+  "image": "https://oshessen-news.b-cdn.net/images/26/12/xl/11805226-261218-kalbach-uttrichshausen-a7-unfall-t1-33.jpg?crop=1280,721,0,133&width=1080",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-18T17:42:17.555121+00:00",
+  "lang": "de",
+  "original_title": "Auf der A7 bei Kalbach-Uttrichshausen ist es am Freitag gegen 11:15 Uhr zu einem schweren Unfall mit mehreren eingeklemmten Personen gekommen.",
+  "original_summary": "Auf der A7 bei Kalbach-Uttrichshausen (Landkreis Fulda) ist es am Freitag gegen 11:15 Uhr in Fahrtrichtung Süden zu einem schweren Unfall mit mehreren eingeklemmten Personen gekommen. Die Autobahn ist in beide Richtungen voll gespe...",
   "translated_from": "German"
  },
  {
@@ -263,6 +302,23 @@
   "original_title": "Motorista morre preso às ferragens em acidente entre carreta e carro | HiperNotícias - Você bem informado - HiperNotícias",
   "original_summary": "Motorista morre preso às ferragens em acidente entre carreta e carro | HiperNotícias - Você bem informado HiperNotícias - Você bem informado",
   "translated_from": "Portuguese"
+ },
+ {
+  "id": "eb76bf64d15ce58a",
+  "title": "Driver freed after car ends up in Limassol ditch",
+  "summary": "Firefighters freed a woman who was trapped in her car after it ended up in a ditch in Kato Polemidia in the Limassol district, on Thursday afternoon. She was freed using rescue equipment and handed ...",
+  "url": "https://en.philenews.com/local/kato-polemidia-limassol-driver-freed-car-ditch-fire-service-live/",
+  "source": "en.philenews",
+  "region": "Australia",
+  "published": "2026-12-17T16:00:00+00:00",
+  "image": "https://en.philenews.com/wp-content/uploads/2026/12/Driver-freed-after-car-ends-up-in-Limassol-ditch.jpg",
+  "score": 7,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-18T17:42:12.114706+00:00",
+  "lang": "en"
  },
  {
   "id": "4e08e1f6bd450aa7",
@@ -3697,62 +3753,5 @@
   "original_title": "Petrignano, auto fuori strada contro una Madonnina: giovane incastrato nell’abitacolo, salvato dai Vigili del Fuoco",
   "original_summary": "L’incidente è avvenuto intorno alle 4 del mattino all’incrocio per San Gregorio. Il conducente, cosciente ma dolorante, è stato estricato e affidato alle cure…",
   "translated_from": "Italian"
- },
- {
-  "id": "c909636df78cd840",
-  "title": "Accident in Petrignano, the car 'hits' a votive shrine and gets stuck",
-  "summary": "Intervention of the Fire Brigade of the Assisi detachment around 4 am for a road accident which occurred in Petrignano, at the crossroads for ...",
-  "url": "https://www.assisinews.it/cronaca/incidente-a-petrignano-con-lauto-centra-una-edicola-votiva-e-rimane-incastrato/",
-  "source": "Assisi News",
-  "region": "Italy",
-  "published": "2026-12-10T23:56:00+00:00",
-  "image": "https://assisinews.fra1.digitaloceanspaces.com/wp-content/uploads/2026/12/11075324/whatsapp-image-2026-12-11-at-07-42-30-1.png",
-  "score": 9,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-17T21:45:41.026230+00:00",
-  "lang": "it",
-  "original_title": "Incidente a Petrignano, con l’auto ‘centra’ una edicola votiva e rimane incastrato",
-  "original_summary": "Intervento dei Vigili del Fuoco del distaccamento di Assisi intorno alle ore 4 per un incidente stradale verificatosi in località Petrignano, all'incrocio per ...",
-  "translated_from": "Italian"
- },
- {
-  "id": "4ef0b878c9e96091",
-  "title": "A traffic accident leaves three injured, including one seriously, last night near Draguignan",
-  "summary": "The editorial team Created on December 11, 2026 • 07:45 Updated on December 11, 2026 • 07:45 Emergency services had deployed three ambulances, an extrication machine as well as 14 firefighters on site. Photo S...",
-  "url": "https://www.nicematin.com/faits-divers/un-accident-de-la-circulation-fait-trois-blesses-dont-un-grave-cette-nuit-pres-de-draguignan-10774419",
-  "source": "Nice-Matin",
-  "region": "France",
-  "published": "2026-12-10T23:45:00+00:00",
-  "image": "https://assets.nicematin.com/articles/10/77/44/19/OG-10774419-1200-800-a689d3a_upload-from-url-1-eeozdiva2uns-nicxxq610-sb-sapeurs-17572879-e1539326391720.jpg?width=1200&crop=3:2,smart&format=auto&quality=75&optimize=medium&upscale=false",
-  "score": 8,
-  "tags": [
-   "désincarcér",
-   "pompiers"
-  ],
-  "first_seen": "2026-12-11T07:56:07.474636+00:00",
-  "lang": "fr",
-  "original_title": "Un accident de la circulation fait trois blessés dont un grave, cette nuit près de Draguignan",
-  "original_summary": "La rédaction Créé le 11 décembre 2026 • 07:45 Mis à jour le 11 décembre 2026 • 07:45 Les secours avaient déployé trois ambulances, un engin de désincarcération ainsi que 14 pompiers sur place. Photo S ...",
-  "translated_from": "French"
- },
- {
-  "id": "a1ea790217ecd128",
-  "title": "Firefighters rescue baby trapped in car crushed between two semis on I-294",
-  "summary": "Firefighters rescue baby trapped in car crushed between two semis on I-294 Southwest Regional Publishing",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORjdiZUh2ekRCS1c0LTdENVFUTVJkaHFzYWNYblJNMEpuMHJocWZ6cDVaejA5QnREV2JTeWNUQVZIUEJhZThoT0YweG9sWXFXUzlFYi1fYl9ZU2tocWtfZ3pGSzJpY1FnMWIxUHdfd241VG9tMGM3akVoOUV0ZXlqMnMzSHY1RnZ3ZnptUERwSVI0Ym9zMjNEcWpkaWVCM2YydjVwUzY5bVhNaGpuaVNFcDgyREdndjBveDNGZEtWRHh6Nnlm?oc=5",
-  "source": "Southwest Regional Publishing",
-  "region": "USA",
-  "published": "2026-12-10T19:44:03+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-10T21:26:31.693371+00:00",
-  "lang": "en"
  }
 ]
