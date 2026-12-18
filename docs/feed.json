@@ -265,6 +265,19 @@
    "_source": "Primocanale"
   },
   {
+   "id": "f1e8cfde05172168",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFZHS0hKZTctVnUxRHBYMWk4ZF9sZTUyX0V1V1R1M0dBcHAyOGJNVV9saDdtNUM4MDM1a21jbnZJWFlha1VPcFRpWEVzMWQ5UlVSeTI0WjVTZFVQT05xQnoyTmx4WVU5QW1MdWtXdW1kY09Pd2ExWjV0cmctN21kblJHVUhmT1JORDJjVXMwckMyOEdRMXItczVJSQ?oc=5",
+   "title": "Driver trapped in rollover crash at Kelowna intersection",
+   "content_text": "Driver trapped in rollover crash at Kelowna intersection Kelowna Capital News",
+   "image": null,
+   "date_published": "2026-12-16T21:33:37+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Kelowna Capital News"
+  },
+  {
    "id": "f37fc6e5f8de5cd8",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVHpIb2VhTHFET1lUVnVLU2ZmVXdOTGREUEtjSnUxdEx2OV9BMEJCV2tjVzNmbFRyR0NqZEFRWDlRbXZ2QVhOcVV2SnZ4XzRZS0o0M0R0RkpUelJ1U1JjUjd1eVp0TmFKalhwOUo0aFpCSmhhbi05VnpJd1liYlpaNmJ6SF9vTWM1YmdpdmVuQjJBTE5IQ0N2VVRGTUJYc3ZOUm5kUUs1SV9naWhqR1cwa1h2aVBRZ05qNTNYOUhPVGYwamFna2dMcmIzYjVCSWpVRXdxODlhb2F4MWNid01DRkJleEVOdw?oc=5",
    "title": "🚨 The M62 is currently closed eastbound between junction 18, for Simister Island, and junction 19 for Heywood, following a 'serious' crash involving…",
@@ -1236,6 +1249,19 @@
     "trapped"
    ],
    "_source": "MassLive on MSN"
+  },
+  {
+   "id": "751a118f397922b5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DVFJzeTdpaEN1TUZyc0hRYmVfdXBpckFabWhxRUJxaUxGYUlVS0RON3NiSlQxUTFpTk90SXhwY1VXSTJ3S2ZmWFRHeG16c3ZFUE5HWWVHWi1CZ2s4SVViU2pVcDhLaG96cjdOVjRYSnZ3QQ?oc=5",
+   "title": "Driver Trapped For Over 90 Minutes After Log Truck's Cargo Crushes Golf R",
+   "content_text": "Driver Trapped For Over 90 Minutes After Log Truck's Cargo Crushes Golf R Jalopnik",
+   "image": null,
+   "date_published": "2026-12-13T14:05:00+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Jalopnik"
   },
   {
    "id": "73e54d251fb8ce58",
@@ -2714,32 +2740,6 @@
     "pinned"
    ],
    "_source": "NST Online"
-  },
-  {
-   "id": "5693447c7221f50d",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZXlIRzVHQjVxRmltQWZ4VkxaRkxCUmc3R0xaYVMwZGQ3ZEhmVWVLd2xGdnl5aVRXVXVfWi1saTcwT05QZXY5OW9YQTVPM3BLNUM2NUh3UThqd3Rvb1FHOU9Ucm5SSmVvTlFhM01ULUxJbUhhXzJXZDBUOE1GZUFONi1OYw?oc=5",
-   "title": "Crash on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11",
-   "content_text": "Crash on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11 La Nazione",
-   "image": null,
-   "date_published": "2026-12-10T13:50:55+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "La Nazione"
-  },
-  {
-   "id": "090d723f214a19a9",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZXlIRzVHQjVxRmltQWZ4VkxaRkxCUmc3R0xaYVMwZGQ3ZEhmVWVLd2xGdnl5aVRXVXVfWi1saTcwT05QZXY5OW9YQTVPM3BLNUM2NUh3UThqd3Rvb1FHOU9Ucm5SSmVvTlFhM01ULUxJbUhhXzJXZDBUOE1GZUFONi1OYw?oc=5",
-   "title": "Accident on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11",
-   "content_text": "Accident on the Firenze-Mare, serious 39-year-old stuck with the car under the truck. Another black day on the A11 La Nazione",
-   "image": null,
-   "date_published": "2026-12-10T13:50:55+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "La Nazione"
   }
  ]
 }
