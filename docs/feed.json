@@ -6,6 +6,21 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "bcb78cff3fdd5a22",
+   "url": "https://www.mittelhessen.de/lokales/kreis-limburg-weilburg/weilmuenster/unfall-in-weilmuenster-feuerwehr-befreit-eingeklemmte-person-7475732",
+   "title": "Weilmünster: Fire brigade frees trapped person after accident on L3025",
+   "content_text": "After an accident in Weilmünster, the fire department frees a person trapped in the car. A rescue helicopter is also in use. The person involved was slightly injured.",
+   "image": null,
+   "date_published": "2026-12-18T00:01:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Mittelhessen"
+  },
+  {
    "id": "05292fe2705954ae",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemIyZkFjZWN5cXFLNmxFanltdFdzNHM4SUNsRF9mSmlyZU93MEFMOWh6ZVFnZTlRWnh4SHNIUTdlTkpaT3RJWEpTSnhGSmkzbjJ2MUQwRXJJZzRaQlZIXzMwVWNBM0o1dlVhNHNpUTM5alNjVzNuVVR6M2ZqbVdnQ1BOd2ZjNDRfNEo0akVGWmhsOFRMc3FBT1hR?oc=5",
    "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Richmond Times-Dispatch",
@@ -2724,21 +2739,6 @@
     "bekneld"
    ],
    "_source": "AD.nl"
-  },
-  {
-   "id": "969d1a3a2b7d2a76",
-   "url": "https://home.nzcity.co.nz/news/article.aspx?id=459716",
-   "title": "A person's had to be cut free by firefighters - after crashing into an Auckland Council office building last night",
-   "content_text": "Fire and Emergency says it was called to the scene at Osterley Way in Manukau City Centre after 10:30pm. They found one person trapped, who was taken to Middlemore Hospital in a serious condition.",
-   "image": null,
-   "date_published": "2026-12-10T14:31:00+00:00",
-   "tags": [
-    "New Zealand",
-    "cut free",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "NZCity Personal Start Page"
   }
  ]
 }

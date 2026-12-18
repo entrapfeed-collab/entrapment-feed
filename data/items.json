@@ -1,5 +1,26 @@
 [
  {
+  "id": "bcb78cff3fdd5a22",
+  "title": "Weilmünster: Fire brigade frees trapped person after accident on L3025",
+  "summary": "After an accident in Weilmünster, the fire department frees a person trapped in the car. A rescue helicopter is also in use. The person involved was slightly injured.",
+  "url": "https://www.mittelhessen.de/lokales/kreis-limburg-weilburg/weilmuenster/unfall-in-weilmuenster-feuerwehr-befreit-eingeklemmte-person-7475732",
+  "source": "Mittelhessen",
+  "region": "Germany",
+  "published": "2026-12-18T00:01:00+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-18T08:11:03.374824+00:00",
+  "lang": "de",
+  "original_title": "Weilmünster: Feuerwehr befreit eingeklemmte Person nach Unfall auf L3025",
+  "original_summary": "Nach einem Unfall in Weilmünster befreit die Feuerwehr eine im Auto eingeklemmte Person. Auch ein Rettungshubschrauber ist im Einsatz. Die beteiligte Person wurde leicht verletzt.",
+  "translated_from": "German"
+ },
+ {
   "id": "05292fe2705954ae",
   "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Richmond Times-Dispatch",
   "summary": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph Richmond Times-Dispatch",
@@ -3738,23 +3759,5 @@
   "original_title": "Auto botst tegen boom op de Johan van Zwedenlaan in Groningen, automobilist bekneld",
   "original_summary": "Een automobilist is donderdagmiddag klem komen te zitten in zijn auto nadat die tegen een boom was gebotst op de Johan van Zwedenlaan in Groningen.",
   "translated_from": "Dutch"
- },
- {
-  "id": "969d1a3a2b7d2a76",
-  "title": "A person's had to be cut free by firefighters - after crashing into an Auckland Council office building last night",
-  "summary": "Fire and Emergency says it was called to the scene at Osterley Way in Manukau City Centre after 10:30pm. They found one person trapped, who was taken to Middlemore Hospital in a serious condition.",
-  "url": "https://home.nzcity.co.nz/news/article.aspx?id=459716",
-  "source": "NZCity Personal Start Page",
-  "region": "New Zealand",
-  "published": "2026-12-10T14:31:00+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "cut free",
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-11T11:42:45.765695+00:00",
-  "lang": "en"
  }
 ]
