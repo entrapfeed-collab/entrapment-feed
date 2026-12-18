@@ -70,6 +70,25 @@
   "translated_from": "Spanish"
  },
  {
+  "id": "bea560922bd1d113",
+  "title": "Serious accident on the A661 near Offenbach: three cars collided",
+  "summary": "Three cars collided on the A661 near Offenbach on Friday evening. One person was trapped and the motorway had to be completely closed in the direction of Egelsbach. Offenbach – Am Freita...",
+  "url": "https://lomazoma.com/schwerer-unfall-auf-der-a661-bei-offenbach-drei-autos-kollidierten/",
+  "source": "Die heutigen Nachrichten",
+  "region": "Switzerland",
+  "published": "2026-12-18T11:39:00+00:00",
+  "image": "https://lomazoma.com/wp-content/uploads/2026/12/auf-der-a661-ereignete-sich-ein-schwerer-unfall-h2jkuyx0r82pa3qv8wf9r1t.webp",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-18T20:44:02.528316+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf der A661 bei Offenbach: Drei Autos kollidierten",
+  "original_summary": "Auf der A661 bei Offenbach sind am Freitagabend drei Autos zusammengestoßen. Eine Person wurde eingeklemmt und die Autobahn musste in Richtung Egelsbach komplett gesperrt werden. Offenbach – Am Freita ...",
+  "translated_from": "German"
+ },
+ {
   "id": "65483c754f6210ee",
   "title": "Person cut free from vehicle in Lyme Regis crash",
   "summary": "Person cut free from vehicle in Lyme Regis crash Howl.link",
@@ -732,6 +751,26 @@
   "lang": "de",
   "original_title": "Die Behörden retteten über 30 Passagiere, die nach einem Unfall auf der Autobahn Bac Giang - Lang Son eingeklemmt waren.",
   "original_summary": "Die Behörden retteten über 30 Passagiere, die nach einem Unfall auf der Autobahn Bac Giang - Lang Son eingeklemmt waren. Vietnam.vn",
+  "translated_from": "German"
+ },
+ {
+  "id": "1c81c5f143a6ae1b",
+  "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
+  "summary": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+  "source": "SWR",
+  "region": "Germany",
+  "published": "2026-12-17T05:00:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-18T20:44:01.683204+00:00",
+  "lang": "de",
+  "original_title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
+  "original_summary": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR",
   "translated_from": "German"
  },
  {
@@ -3711,43 +3750,5 @@
   ],
   "first_seen": "2026-12-11T17:41:16.790552+00:00",
   "lang": "en"
- },
- {
-  "id": "1d1556d09664b71b",
-  "title": "A3 near Oberhausen: Motorhome trapped between two trucks",
-  "summary": "Serious accident on the A3 near Oberhausen: Two people in the motorhome were trapped between trucks and suffered minor injuries.",
-  "url": "https://www1.wdr.de/nrw/ruhrgebiet/oberhausen/oberhausen-a3-unfall-wohnmobil-100.html",
-  "source": "WDR",
-  "region": "Germany",
-  "published": "2026-12-11T07:18:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-11T15:45:22.495620+00:00",
-  "lang": "de",
-  "original_title": "A3 bei Oberhausen: Wohnmobil zwischen zwei Lkw eingeklemmt",
-  "original_summary": "Schwerer Unfall auf der A3 bei Oberhausen: Zwei Menschen wurden im Wohnmobil zwischen Lkw eingeklemmt und leicht verletzt.",
-  "translated_from": "German"
- },
- {
-  "id": "04315eda4af3eaca",
-  "title": "A3 near Oberhausen: Motorhome was trapped between two trucks",
-  "summary": "Serious accident on the A3 near Oberhausen: Two people in the motorhome were trapped between trucks and slightly injured.",
-  "url": "https://www1.wdr.de/nrw/ruhrgebiet/oberhausen/oberhausen-a3-unfall-wohnmobil-100.html",
-  "source": "WDR",
-  "region": "Germany",
-  "published": "2026-12-11T07:18:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-12T09:32:22.906027+00:00",
-  "lang": "de",
-  "original_title": "A3 bei Oberhausen: Wohnmobil war zwischen zwei Lkw eingeklemmt",
-  "original_summary": "Schwerer Unfall auf der A3 bei Oberhausen: Zwei Menschen wurden im Wohnmobil zwischen Lkw eingeklemmt und leicht verletzt.",
-  "translated_from": "German"
  }
 ]

@@ -58,6 +58,19 @@
    "_source": "Valencia Noticias"
   },
   {
+   "id": "bea560922bd1d113",
+   "url": "https://lomazoma.com/schwerer-unfall-auf-der-a661-bei-offenbach-drei-autos-kollidierten/",
+   "title": "Serious accident on the A661 near Offenbach: three cars collided",
+   "content_text": "Three cars collided on the A661 near Offenbach on Friday evening. One person was trapped and the motorway had to be completely closed in the direction of Egelsbach. Offenbach – Am Freita...",
+   "image": "https://lomazoma.com/wp-content/uploads/2026/12/auf-der-a661-ereignete-sich-ein-schwerer-unfall-h2jkuyx0r82pa3qv8wf9r1t.webp",
+   "date_published": "2026-12-18T11:39:00+00:00",
+   "tags": [
+    "Switzerland",
+    "eingeklemmt"
+   ],
+   "_source": "Die heutigen Nachrichten"
+  },
+  {
    "id": "65483c754f6210ee",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYeUVJYi05SkNxdEd5T1dKUkJaRkJmOFI0bUpSSTRwRm0wU3FMM0tTVi1yYklYanRENUNN?oc=5",
    "title": "Person cut free from vehicle in Lyme Regis crash",
@@ -532,6 +545,20 @@
     "eingeklemmt"
    ],
    "_source": "Vietnam.vn"
+  },
+  {
+   "id": "1c81c5f143a6ae1b",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+   "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
+   "content_text": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
+   "image": null,
+   "date_published": "2026-12-17T05:00:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt"
+   ],
+   "_source": "SWR"
   },
   {
    "id": "690bc19b8f9c1d2f",
@@ -2709,32 +2736,6 @@
     "jaws of life"
    ],
    "_source": "RochesterFirst on MSN"
-  },
-  {
-   "id": "1d1556d09664b71b",
-   "url": "https://www1.wdr.de/nrw/ruhrgebiet/oberhausen/oberhausen-a3-unfall-wohnmobil-100.html",
-   "title": "A3 near Oberhausen: Motorhome trapped between two trucks",
-   "content_text": "Serious accident on the A3 near Oberhausen: Two people in the motorhome were trapped between trucks and suffered minor injuries.",
-   "image": null,
-   "date_published": "2026-12-11T07:18:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "WDR"
-  },
-  {
-   "id": "04315eda4af3eaca",
-   "url": "https://www1.wdr.de/nrw/ruhrgebiet/oberhausen/oberhausen-a3-unfall-wohnmobil-100.html",
-   "title": "A3 near Oberhausen: Motorhome was trapped between two trucks",
-   "content_text": "Serious accident on the A3 near Oberhausen: Two people in the motorhome were trapped between trucks and slightly injured.",
-   "image": null,
-   "date_published": "2026-12-11T07:18:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "WDR"
   }
  ]
 }
