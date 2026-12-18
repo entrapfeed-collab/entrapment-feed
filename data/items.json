@@ -1,5 +1,21 @@
 [
  {
+  "id": "043e3524b66e533d",
+  "title": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized",
+  "summary": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized The BayNet",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1M2cUJfdmVjbFQwNnl5endwblpPVzZuUlRRNkowdVExZmU2bm54aHpUZkFuZ0xua0U5SXFpbzgzaUlleDRfRUI1MVY5N3VFd0ZWbFBCNFM1dzRpdDJzYVF4QWhLcWFjUWFzVGoySjRSdDFqcENhakNqVmU2Rm9SLU9ieDhTZG5RMXE3MEZybm01UQ?oc=5",
+  "source": "The BayNet",
+  "region": "USA",
+  "published": "2026-12-18T13:06:29+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-18T13:57:48.817875+00:00",
+  "lang": "en"
+ },
+ {
   "id": "cba3de1e4e9b9cae",
   "title": "A person is trapped in his car after a nighttime accident on the A-7",
   "summary": "A person is trapped in his car after a nighttime accident on the A-7 Valencia News",
@@ -758,6 +774,22 @@
   "original_title": "Excarcelan a un conductor atrapado en la N-6, a la altura de O Carballo",
   "original_summary": "Excarcelan a un conductor atrapado en la N-6, a la altura de O Carballo La Voz de Galicia",
   "translated_from": "Spanish"
+ },
+ {
+  "id": "653cbea7c80c5d56",
+  "title": "Truck slams into Ross home after hitting car; driver trapped for 35 minutes",
+  "summary": "First responders cut off part of a truck’s roof Wednesday to free a trapped motorist after the driver appeared to lose control of the vehicle, strike an oncoming SUV and roll into the corner of a Ross house. Police said the truck driver was hospitalized with non-life-threatening injuries. The resident",
+  "url": "https://triblive.com/local/driver-hospitalized-after-crashing-into-ross-home/",
+  "source": "TribLIVE.com",
+  "region": "USA",
+  "published": "2026-12-16T14:48:00+00:00",
+  "image": "https://assets-varnish.triblive.com/2026/12/10225680_web1_PTR-Ross-Crash-121826-001.jpeg",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-18T13:57:49.700262+00:00",
+  "lang": "en"
  },
  {
   "id": "8925be0ebfffe8e6",
@@ -3720,40 +3752,5 @@
   "original_title": "Unfall auf der A3: Wohnmobil zwischen Lkw eingeklemmt",
   "original_summary": "Auf der A3 in Oberhausen haben sich zwei Insassen eines Wohnmobils verletzt. Das Fahrzeug wurde zwischen zwei Lkw eingeklemmt.",
   "translated_from": "German"
- },
- {
-  "id": "71f279c26b2ca75d",
-  "title": "Car against truck, crash in Carisio: driver stuck in the passenger compartment - PHOTO",
-  "summary": "Car against truck, crash in Carisio: driver stuck in the passenger compartment - PHOTO The Province of Biella",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVdNQUlEUnRnLXNkQW8ydlpVeU9vTmc2NDRFOXJaRzJiZFAxVXV3RWpQaThVZUNRc3ZRTmVBaUVCekJvR2hsLUF1QndhTzE3Wm1GZUdxTVpEbDNtOGVPZlpqeDZhUl90WmJuNFJWbW9xV1IydVNTVGVocFZidlNsOEtHRTByRGRBWkFuaUpQck45R01Nc0c3cUZzcGhyN1Iwc3RBa3ZYaEFzM0dOSHNsWA?oc=5",
-  "source": "La Provincia di Biella",
-  "region": "Italy",
-  "published": "2026-12-10T17:28:09+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-10T17:45:21.823686+00:00",
-  "lang": "it",
-  "original_title": "Auto contro camion, schianto a Carisio: conducente incastrato nell'abitacolo - FOTO",
-  "original_summary": "Auto contro camion, schianto a Carisio: conducente incastrato nell'abitacolo - FOTO La Provincia di Biella",
-  "translated_from": "Italian"
- },
- {
-  "id": "cd9357b2e8008841",
-  "title": "Child Struck, Pinned Under Vehicle on Shady Grove Road, Derwood",
-  "summary": "Child Struck, Pinned Under Vehicle on Shady Grove Road, Derwood Hoodline",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXFJUng5Z0NRSzVsRkM3MzJ0ZW9hU0VIbVB5ZmtNb1VXSkVLb0I0NUFCZXhvbW1pUWFVa3oxNWNqUkNDQ25kRHIwTmpaZlVkY3gyWHBHaEFVWFRGTW5ydEowc2FfM19sMnJTay1BcWZRNWRFT1hxNE5rQUZqc2pkblVGUmZpUGpnY21ZZFJDbkZSLVcxRVFJRm1icncydHVK?oc=5",
-  "source": "Hoodline",
-  "region": "USA",
-  "published": "2026-12-10T16:38:36+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-10T17:44:58.700556+00:00",
-  "lang": "en"
  }
 ]
