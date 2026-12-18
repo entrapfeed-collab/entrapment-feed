@@ -1,5 +1,24 @@
 [
  {
+  "id": "c01963547cda2826",
+  "title": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent",
+  "summary": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent elperiodic.com",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGZlQU9lN1YzOEd1LUFQZ0l0OUl0bE5aZ1QxNXkwTVEyYVFCaW5JbF90SVF0SjhUU1pKcHNiOU9zYXBGNTRQSU5NbFJaXzBRV1RWeUNmS3RPY2RoLWdzZHZOcU5QZ2RKUTZfNDI2dThwY1Z4RVJQV2FBSDVnUGJkZnl0SGtXUElyUlN2aHZJaW0tWXpvYWJvRlRmZHRoNlhTZjliZ2Z6c005VDQ?oc=5",
+  "source": "elperiodic.com",
+  "region": "Spain",
+  "published": "2026-12-18T09:42:21+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "atrapad"
+  ],
+  "first_seen": "2026-12-18T09:53:10.195635+00:00",
+  "lang": "oc",
+  "original_title": "Rescatan a una persona atrapada tras un accidente en la A-7 entre Torrent y Picassent",
+  "original_summary": "Rescatan a una persona atrapada tras un accidente en la A-7 entre Torrent y Picassent elperiodic.com",
+  "translated_from": "OC"
+ },
+ {
   "id": "bcb78cff3fdd5a22",
   "title": "Weilmünster: Fire brigade frees trapped person after accident on L3025",
   "summary": "After an accident in Weilmünster, the fire department frees a person trapped in the car. A rescue helicopter is also in use. The person involved was slightly injured.",
@@ -3739,25 +3758,5 @@
   "original_title": "Schianto in A11, auto incastrata sotto un tir",
   "original_summary": "PRATO: L'automobilista, soccorso da vigili del fuoco e 118, è stato portato in ospedale in codice rosso. Traffico bloccato e lunghe code",
   "translated_from": "Italian"
- },
- {
-  "id": "d933323263dbee9c",
-  "title": "Car crashes into tree on Johan van Zwedenlaan in Groningen, motorist trapped",
-  "summary": "A motorist became stuck in his car on Thursday afternoon after it collided with a tree on Johan van Zwedenlaan in Groningen.",
-  "url": "https://www.ad.nl/112-nieuws-groningen/auto-botst-tegen-boom-op-de-johan-van-zwedenlaan-in-groningen-automobilist-bekneld~af8aedd4/",
-  "source": "AD.nl",
-  "region": "Netherlands",
-  "published": "2026-12-10T14:39:12+00:00",
-  "image": "https://images.ad.nl/ZGJhODJlZTkxNjVjYThhMDg5YTgvZGlvLzI4MTIwMzYxNy9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-bestuurder-kon-uit-de-auto-worden-bevrijd",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-13T21:07:07.288110+00:00",
-  "lang": "nl",
-  "original_title": "Auto botst tegen boom op de Johan van Zwedenlaan in Groningen, automobilist bekneld",
-  "original_summary": "Een automobilist is donderdagmiddag klem komen te zitten in zijn auto nadat die tegen een boom was gebotst op de Johan van Zwedenlaan in Groningen.",
-  "translated_from": "Dutch"
  }
 ]

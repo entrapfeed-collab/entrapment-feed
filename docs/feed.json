@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "c01963547cda2826",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGZlQU9lN1YzOEd1LUFQZ0l0OUl0bE5aZ1QxNXkwTVEyYVFCaW5JbF90SVF0SjhUU1pKcHNiOU9zYXBGNTRQSU5NbFJaXzBRV1RWeUNmS3RPY2RoLWdzZHZOcU5QZ2RKUTZfNDI2dThwY1Z4RVJQV2FBSDVnUGJkZnl0SGtXUElyUlN2aHZJaW0tWXpvYWJvRlRmZHRoNlhTZjliZ2Z6c005VDQ?oc=5",
+   "title": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent",
+   "content_text": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent elperiodic.com",
+   "image": null,
+   "date_published": "2026-12-18T09:42:21+00:00",
+   "tags": [
+    "Spain",
+    "atrapad"
+   ],
+   "_source": "elperiodic.com"
+  },
+  {
    "id": "bcb78cff3fdd5a22",
    "url": "https://www.mittelhessen.de/lokales/kreis-limburg-weilburg/weilmuenster/unfall-in-weilmuenster-feuerwehr-befreit-eingeklemmte-person-7475732",
    "title": "Weilmünster: Fire brigade frees trapped person after accident on L3025",
@@ -2725,20 +2738,6 @@
     "incastrat"
    ],
    "_source": "www.toscanamedianews.it"
-  },
-  {
-   "id": "d933323263dbee9c",
-   "url": "https://www.ad.nl/112-nieuws-groningen/auto-botst-tegen-boom-op-de-johan-van-zwedenlaan-in-groningen-automobilist-bekneld~af8aedd4/",
-   "title": "Car crashes into tree on Johan van Zwedenlaan in Groningen, motorist trapped",
-   "content_text": "A motorist became stuck in his car on Thursday afternoon after it collided with a tree on Johan van Zwedenlaan in Groningen.",
-   "image": "https://images.ad.nl/ZGJhODJlZTkxNjVjYThhMDg5YTgvZGlvLzI4MTIwMzYxNy9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-bestuurder-kon-uit-de-auto-worden-bevrijd",
-   "date_published": "2026-12-10T14:39:12+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "AD.nl"
   }
  ]
 }
