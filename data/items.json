@@ -110,6 +110,25 @@
   "translated_from": "OC"
  },
  {
+  "id": "8c4c963eee0e9f09",
+  "title": "Fatal accident on the A7 near Uttrichshausen: three people trapped in a car",
+  "summary": "One person dies, four others are seriously injured - 120 emergency services on site - Bundeswehr soldiers provide first aid...",
+  "url": "https://www.vogelsberger-zeitung.de/2026/12/18/toedlicher-unfall-auf-a-7-bei-uttrichshausen-drei-personen-in-pkw-eingeklemmt/",
+  "source": "Vogelsberger Zeitung",
+  "region": "Germany",
+  "published": "2026-12-18T08:12:00+00:00",
+  "image": "https://www.vogelsberger-zeitung.de/wp-content/uploads/2026/12/2026-12-18-A7-Unfall-Uttrichshausen_FDM_001.jpg",
+  "score": 6,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-18T16:44:15.197305+00:00",
+  "lang": "de",
+  "original_title": "Tödlicher Unfall auf A 7 bei Uttrichshausen: Drei Personen in Pkw eingeklemmt",
+  "original_summary": "Ein Mensch stirbt, vier weitere werden schwer verletzt – 120 Einsatzkräfte vor Ort – Bundeswehrsoldaten leisten Erste Hilfe ...",
+  "translated_from": "German"
+ },
+ {
   "id": "04f1f820b3c5f193",
   "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer",
   "summary": "There was a serious accident on the A7 near Kalbach-Uttrichshausen on Friday around 11:15 a.m. with several people trapped. The motorway is completely closed in both directions and a large number of emergency services are deployed...",
@@ -3735,24 +3754,5 @@
   ],
   "first_seen": "2026-12-10T21:26:31.693371+00:00",
   "lang": "en"
- },
- {
-  "id": "6f80762266c5e58f",
-  "title": "Kempen: Driver trapped in vehicle in traffic accident at intersection",
-  "summary": "Kempen: Driver trapped in vehicle in traffic accident at intersection Welle Niederrhein",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDVGRlNHVENYbnNkbmRqaDBMOTRrZXRyVDJHRm0tLThCQXBpSjhhVTlNVUsxYW9NdmtlbTlhaV93QjMwcHpUMUluUHZLOXBiRDlzWkw2S3JJZFBzSXNfQ2pwdVdhNmFoOW1BQm5wbmk3ckNlcWJsZ1Q3RDFZUTUzNGpaNzV6MTdZRm42N3g1UFdHQXZ3eE1faWdn?oc=5",
-  "source": "Welle Niederrhein",
-  "region": "Germany",
-  "published": "2026-12-10T19:18:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-10T21:26:44.180116+00:00",
-  "lang": "de",
-  "original_title": "Kempen: Fahrzeugführerin bei Verkehrsunfall im Kreuzungsbereich im Fahrzeug eingeklemmt",
-  "original_summary": "Kempen: Fahrzeugführerin bei Verkehrsunfall im Kreuzungsbereich im Fahrzeug eingeklemmt Welle Niederrhein",
-  "translated_from": "German"
  }
 ]

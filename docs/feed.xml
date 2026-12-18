@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 15:44:35 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:44:32 +0000</lastBuildDate>
 <item>
 <title>Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized</title>
 <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1M2cUJfdmVjbFQwNnl5endwblpPVzZuUlRRNkowdVExZmU2bm54aHpUZkFuZ0xua0U5SXFpbzgzaUlleDRfRUI1MVY5N3VFd0ZWbFBCNFM1dzRpdDJzYVF4QWhLcWFjUWFzVGoySjRSdDFqcENhakNqVmU2Rm9SLU9ieDhTZG5RMXE3MEZybm01UQ?oc=5</link>
@@ -52,6 +52,16 @@
 <pubDate>Fri, 18 Dec 2026 09:42:21 +0000</pubDate>
 <category>Spain</category>
 <description>[Spain] Rescue a person trapped after an accident on the A-7 between Torrent and Picassent elperiodic.com (Source: elperiodic.com)</description>
+</item>
+<item>
+<title>Fatal accident on the A7 near Uttrichshausen: three people trapped in a car</title>
+<link>https://www.vogelsberger-zeitung.de/2026/12/18/toedlicher-unfall-auf-a-7-bei-uttrichshausen-drei-personen-in-pkw-eingeklemmt/</link>
+<guid isPermaLink="false">8c4c963eee0e9f09</guid>
+<pubDate>Fri, 18 Dec 2026 08:12:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] One person dies, four others are seriously injured - 120 emergency services on site - Bundeswehr soldiers provide first aid... (Source: Vogelsberger Zeitung)</description>
+<media:content url="https://www.vogelsberger-zeitung.de/wp-content/uploads/2026/12/2026-12-18-A7-Unfall-Uttrichshausen_FDM_001.jpg" medium="image"/>
+<enclosure url="https://www.vogelsberger-zeitung.de/wp-content/uploads/2026/12/2026-12-18-A7-Unfall-Uttrichshausen_FDM_001.jpg" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer</title>
@@ -1700,13 +1710,5 @@
 <pubDate>Thu, 10 Dec 2026 19:44:03 +0000</pubDate>
 <category>USA</category>
 <description>[USA] Firefighters rescue baby trapped in car crushed between two semis on I-294 Southwest Regional Publishing (Source: Southwest Regional Publishing)</description>
-</item>
-<item>
-<title>Kempen: Driver trapped in vehicle in traffic accident at intersection</title>
-<link>https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDVGRlNHVENYbnNkbmRqaDBMOTRrZXRyVDJHRm0tLThCQXBpSjhhVTlNVUsxYW9NdmtlbTlhaV93QjMwcHpUMUluUHZLOXBiRDlzWkw2S3JJZFBzSXNfQ2pwdVdhNmFoOW1BQm5wbmk3ckNlcWJsZ1Q3RDFZUTUzNGpaNzV6MTdZRm42N3g1UFdHQXZ3eE1faWdn?oc=5</link>
-<guid isPermaLink="false">6f80762266c5e58f</guid>
-<pubDate>Thu, 10 Dec 2026 19:18:00 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] Kempen: Driver trapped in vehicle in traffic accident at intersection Welle Niederrhein (Source: Welle Niederrhein)</description>
 </item>
 </channel></rss>
