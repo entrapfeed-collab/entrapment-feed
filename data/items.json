@@ -1,5 +1,61 @@
 [
  {
+  "id": "65483c754f6210ee",
+  "title": "Person cut free from vehicle in Lyme Regis crash",
+  "summary": "Person cut free from vehicle in Lyme Regis crash Howl.link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYeUVJYi05SkNxdEd5T1dKUkJaRkJmOFI0bUpSSTRwRm0wU3FMM0tTVi1yYklYanRENUNN?oc=5",
+  "source": "Howl.link",
+  "region": "Colombia",
+  "published": "2026-12-18T11:28:16+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "cut free"
+  ],
+  "first_seen": "2026-12-18T11:47:02.706632+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "1b473fc858881109",
+  "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
+  "summary": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer East Hesse|News",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5",
+  "source": "Osthessen|News",
+  "region": "Germany",
+  "published": "2026-12-18T11:14:17+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-18T11:47:13.904272+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf A7 bei Uttrichshausen: Auto unter Sattelzug eingeklemmt - Osthessen|News",
+  "original_summary": "Schwerer Unfall auf A7 bei Uttrichshausen: Auto unter Sattelzug eingeklemmt Osthessen|News",
+  "translated_from": "German"
+ },
+ {
+  "id": "e50af31913ff7891",
+  "title": "Firefighters free a person trapped after an accident with two vehicles on the A-7",
+  "summary": "Firefighters free a person trapped after an accident with two vehicles on the A-7 Citizen News",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aNWxacUFLcTctSWFhMkMzdWhza2pvMGFvLWtlNVAyZVpvTkpwS204X2RPcTliRVczRnhVRGkxNWhKcHFBVDFCdkFJRDdvZUh0OTE1RjRDWnNPRkNfblZEelZIX2ZMQzdZc2pmRDdMUQ?oc=5",
+  "source": "Noticias Ciudadanas",
+  "region": "Spain",
+  "published": "2026-12-18T10:56:45+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "first_seen": "2026-12-18T11:47:17.665252+00:00",
+  "lang": "es",
+  "original_title": "Los bomberos excarcelan a una persona atrapada tras un accidente con dos vehículos en la A-7",
+  "original_summary": "Los bomberos excarcelan a una persona atrapada tras un accidente con dos vehículos en la A-7 Noticias Ciudadanas",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "c01963547cda2826",
   "title": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent",
   "summary": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent elperiodic.com",
@@ -17,6 +73,46 @@
   "original_title": "Rescatan a una persona atrapada tras un accidente en la A-7 entre Torrent y Picassent",
   "original_summary": "Rescatan a una persona atrapada tras un accidente en la A-7 entre Torrent y Picassent elperiodic.com",
   "translated_from": "OC"
+ },
+ {
+  "id": "04f1f820b3c5f193",
+  "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer",
+  "summary": "There was a serious accident on the A7 near Kalbach-Uttrichshausen on Friday around 11:15 a.m. with several people trapped. The motorway is completely closed in both directions and a large number of emergency services are deployed...",
+  "url": "https://osthessen-news.de/n11805226/schwerer-unfall-auf-a7-bei-uttrichshausen-auto-unter-sattelzug-eingeklemmt.html",
+  "source": "Osthessen|News",
+  "region": "Germany",
+  "published": "2026-12-18T03:15:00+00:00",
+  "image": "https://oshessen-news.b-cdn.net/images/26/12/xl/11805226-whatsapp-image-2026-12-18-at-12.39.00.jpeg?crop=1280,721,0,124&width=1080",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-18T11:47:11.571691+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf A7 bei Uttrichshausen: Auto unter Sattelzug eingeklemmt",
+  "original_summary": "Auf der A7 bei Kalbach-Uttrichshausen ist es am Freitag gegen 11:15 Uhr zu einem schweren Unfall mit mehreren eingeklemmten Personen gekommen. Die Autobahn ist in beide Richtungen voll gesperrt, ein Großaufgebot an Einsatzkräften ...",
+  "translated_from": "German"
+ },
+ {
+  "id": "48226b3856fb8b31",
+  "title": "Diez: The passenger has to be freed from the car",
+  "summary": "Diez | December 18, 2026 | (www). Yesterday around 5:50 p.m. the Diez-Freiendiez fire department was called to an accident with a person trapped on...",
+  "url": "https://56aktuell.de/diez-beifahrerin-muss-aus-auto-befreit-werden/",
+  "source": "56aktuell",
+  "region": "Germany",
+  "published": "2026-12-18T02:54:00+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-18T11:47:12.950020+00:00",
+  "lang": "de",
+  "original_title": "Diez: Beifahrerin muss aus Auto befreit werden",
+  "original_summary": "Diez | 18. Dezember 2026 | (ww). Gestern gegen 17.50 Uhr wurde die Feuerwehr Diez-Freiendiez zu einem Unfall mit einer eingeklemmten Person auf ...",
+  "translated_from": "German"
  },
  {
   "id": "bcb78cff3fdd5a22",
@@ -3658,105 +3754,6 @@
   "lang": "it",
   "original_title": "Paura nella notte a Petrignano: auto contro una Madonnina, giovane incastrato nell'abitacolo",
   "original_summary": "Momenti di apprensione nelle prime ore di venerdì 11 dicembre mattina a Petrignano di Assisi, dove intorno alle 4 si è verificato un incidente stradale all'incrocio per San Gregorio. Per cause ancora ...",
-  "translated_from": "Italian"
- },
- {
-  "id": "7aa1135d5a0ea93a",
-  "title": "Road accident in Petrignano di Assisi: young man stuck in the car after colliding with a Madonnina",
-  "summary": "Intervention of the Fire Brigade of the Assisi detachment around 4 am this morning for a road accident in Petrignano, ...",
-  "url": "https://www.laprimapagina.it/2026/12/11/incidente-stradale-a-petrignano-di-assisi-giovane-incastrato-nellauto-dopo-lurto-contro-una-madonnina/",
-  "source": "La Prima Pagina",
-  "region": "Italy",
-  "published": "2026-12-10T16:00:00+00:00",
-  "image": "https://www.laprimapagina.it/wp-content/uploads/2026/12/incidente-Assisi-immagini-vigili-del-fuoco.jpeg",
-  "score": 9,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-11T07:56:11.530056+00:00",
-  "lang": "it",
-  "original_title": "Incidente stradale a Petrignano di Assisi: giovane incastrato nell’auto dopo l’urto contro una Madonnina",
-  "original_summary": "Intervento dei Vigili del Fuoco del distaccamento di Assisi intorno alle ore 4 di questa mattina per un incidente stradale in località Petrignano, ...",
-  "translated_from": "Italian"
- },
- {
-  "id": "4893e8f11ad612cb",
-  "title": "Assisi: crashes into sacred shrine. Young man trapped and injured: rescue at dawn",
-  "summary": "The road accident occurred around 4 am in Petrignano. Firefighters, 118 and law enforcement were on site...",
-  "url": "https://www.umbriaon.it/assisi-si-schianta-contro-edicola-sacra-giovane-incastrato-e-ferito-soccorso-allalba/",
-  "source": "UmbriaON",
-  "region": "Italy",
-  "published": "2026-12-10T16:00:00+00:00",
-  "image": "https://www.umbriaon.it/2015/wp-content/uploads/2026/12/Incidente-Petrignano-dAssisi-11-dicembre-2026-1.jpg",
-  "score": 8,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-11T07:56:11.530410+00:00",
-  "lang": "it",
-  "original_title": "Assisi: si schianta contro edicola sacra. Giovane incastrato e ferito: soccorso all’alba",
-  "original_summary": "L'incidente stradale è avvenuto intorno alle ore 4 a Petrignano. Sul posto vigili del fuoco, 118 e forze dell'ordine ...",
-  "translated_from": "Italian"
- },
- {
-  "id": "3b9a86ad91d39a30",
-  "title": "Collision in the night along the Casilina in Cervaro, driver pulled from the wreckage by the Fire Brigade",
-  "summary": "Fear in the night along the Casilina where a violent road accident required the immediate intervention of the emergency services and the forces…",
-  "url": "https://www.ilpuntoamezzogiorno.it/2026/12/scontro-nella-notte-lungo-la-casilina-a-cervaro-automobilista-estratto-dalle-lamiere-dai-vigili-del-fuoco/",
-  "source": "Notizie dall’Italia",
-  "region": "Italy",
-  "published": "2026-12-10T16:00:00+00:00",
-  "image": "https://www.ilpuntoamezzogiorno.it/wp-content/uploads/2026/12/IMG-20261211-WA0004-scaled.jpg",
-  "score": 9,
-  "tags": [
-   "estratt",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-11T09:56:50.816537+00:00",
-  "lang": "it",
-  "original_title": "Scontro nella notte lungo la Casilina a Cervaro, automobilista estratto dalle lamiere dai Vigili del Fuoco",
-  "original_summary": "Paura nella notte lungo la Casilina dove un violento incidente stradale ha richiesto l’intervento immediato dei soccorsi e delle forze…",
-  "translated_from": "Italian"
- },
- {
-  "id": "36a92d125bf7d190",
-  "title": "Serious accident in Kempen: driver trapped",
-  "summary": "A 61-year-old driver was seriously injured in an accident on the Kempen outer ring on Thursday, December 10th. The fire department had to free her from her car.",
-  "url": "https://www.extra-tipp-am-sonntag.de/kempen-toenisvorst/schwerer-unfall-in-kempen-autofahrerin-eingeklemmt_aid-159889775",
-  "source": "Meine Woche",
-  "region": "Germany",
-  "published": "2026-12-10T15:47:00+00:00",
-  "image": "http://www.extra-tipp-am-sonntag.de/imgs/64/2/9/1/5/6/3/6/0/5/tok_6ec96f7a675647d79710b52afb080309/w1200_h630_x1123_y842_48154a8d-29ef-4d93-956f-47755dd2b6b6-860b2a4e8a66fcbe.jpeg",
-  "score": 9,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-11T13:47:38.683749+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall in Kempen: Autofahrerin eingeklemmt",
-  "original_summary": "Eine 61-jährige Autofahrerin wurde am Donnerstag, 10. Dezember, bei einem Unfall auf dem Kempener Außenring schwer verletzt. Die Feuerwehr musste sie aus ihrem Pkw befreien.",
-  "translated_from": "German"
- },
- {
-  "id": "034c2fb057166fb8",
-  "title": "Crash on the A11, car stuck under a lorry",
-  "summary": "PRATO: The motorist, rescued by firefighters and 118, was taken to hospital under code red. Blocked traffic and long queues",
-  "url": "https://www.toscanamedianews.it/prato-schianto-in-a11-auto-incastrata-sotto-un-tir.htm",
-  "source": "www.toscanamedianews.it",
-  "region": "Italy",
-  "published": "2026-12-10T15:07:00+00:00",
-  "image": "https://cdn.quinews.net/slir/w1200-h630/images/6/2/62-whatsapp-image-2026-12-10-at-16-17-15.jpeg",
-  "score": 6,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-10T17:45:21.820971+00:00",
-  "lang": "it",
-  "original_title": "Schianto in A11, auto incastrata sotto un tir",
-  "original_summary": "PRATO: L'automobilista, soccorso da vigili del fuoco e 118, è stato portato in ospedale in codice rosso. Traffico bloccato e lunghe code",
   "translated_from": "Italian"
  }
 ]
