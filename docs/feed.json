@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "cba3de1e4e9b9cae",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3VTTXBWc1NtcG80eUtCT1BTaEU2LVRWRzh0RGtUdS1raVhzb3U4b0ZiOFRuTzFxaFMtbVhJNFlhS2tQZFZwVGJudWd5RkdfM2QyUC16b3JWZnliQnJITnIwem91UnQ3eXlaaEFWaDJ4bG5hUWxmS1R0TUwxMEg0TnRxeVhWNjZqWkJlNDduUlBqV3BCMmVUTVFtQUVlYmpXYUU3ei1rSWM?oc=5",
+   "title": "A person is trapped in his car after a nighttime accident on the A-7",
+   "content_text": "A person is trapped in his car after a nighttime accident on the A-7 Valencia News",
+   "image": null,
+   "date_published": "2026-12-18T12:00:06+00:00",
+   "tags": [
+    "Spain",
+    "atrapad"
+   ],
+   "_source": "Valencia Noticias"
+  },
+  {
    "id": "65483c754f6210ee",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYeUVJYi05SkNxdEd5T1dKUkJaRkJmOFI0bUpSSTRwRm0wU3FMM0tTVi1yYklYanRENUNN?oc=5",
    "title": "Person cut free from vehicle in Lyme Regis crash",
@@ -2725,19 +2738,6 @@
     "pinned"
    ],
    "_source": "Hoodline"
-  },
-  {
-   "id": "17d35d9d0523ceef",
-   "url": "https://news-umbria.tuttoggi.info/articolo/1939/paura-nella-notte-a-petrignano-auto-contro-una-madonnina-giovane-incastrato-nell-abitacolo",
-   "title": "Fear in the night in Petrignano: car against a Madonnina, young man stuck in the passenger compartment",
-   "content_text": "Moments of apprehension in the early hours of Friday 11 December morning in Petrignano di Assisi, where around 4am a road accident occurred at the crossroads for San Gregorio. For reasons still ...",
-   "image": "https://news-umbria.tuttoggi.info/media/container/images/portal/general/1796971903972-whatsapp-image-2026-12-11-at-07.42.30.webp",
-   "date_published": "2026-12-10T16:00:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "Notizie Umbria: idee, dati, storie | TuttOggi"
   }
  ]
 }

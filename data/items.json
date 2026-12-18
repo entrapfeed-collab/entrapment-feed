@@ -1,5 +1,24 @@
 [
  {
+  "id": "cba3de1e4e9b9cae",
+  "title": "A person is trapped in his car after a nighttime accident on the A-7",
+  "summary": "A person is trapped in his car after a nighttime accident on the A-7 Valencia News",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3VTTXBWc1NtcG80eUtCT1BTaEU2LVRWRzh0RGtUdS1raVhzb3U4b0ZiOFRuTzFxaFMtbVhJNFlhS2tQZFZwVGJudWd5RkdfM2QyUC16b3JWZnliQnJITnIwem91UnQ3eXlaaEFWaDJ4bG5hUWxmS1R0TUwxMEg0TnRxeVhWNjZqWkJlNDduUlBqV3BCMmVUTVFtQUVlYmpXYUU3ei1rSWM?oc=5",
+  "source": "Valencia Noticias",
+  "region": "Spain",
+  "published": "2026-12-18T12:00:06+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "atrapad"
+  ],
+  "first_seen": "2026-12-18T12:58:35.541918+00:00",
+  "lang": "es",
+  "original_title": "Una persona queda atrapada en su coche tras un accidente nocturno en la A-7",
+  "original_summary": "Una persona queda atrapada en su coche tras un accidente nocturno en la A-7 Valencia Noticias",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "65483c754f6210ee",
   "title": "Person cut free from vehicle in Lyme Regis crash",
   "summary": "Person cut free from vehicle in Lyme Regis crash Howl.link",
@@ -3736,24 +3755,5 @@
   ],
   "first_seen": "2026-12-10T17:44:58.700556+00:00",
   "lang": "en"
- },
- {
-  "id": "17d35d9d0523ceef",
-  "title": "Fear in the night in Petrignano: car against a Madonnina, young man stuck in the passenger compartment",
-  "summary": "Moments of apprehension in the early hours of Friday 11 December morning in Petrignano di Assisi, where around 4am a road accident occurred at the crossroads for San Gregorio. For reasons still ...",
-  "url": "https://news-umbria.tuttoggi.info/articolo/1939/paura-nella-notte-a-petrignano-auto-contro-una-madonnina-giovane-incastrato-nell-abitacolo",
-  "source": "Notizie Umbria: idee, dati, storie | TuttOggi",
-  "region": "Italy",
-  "published": "2026-12-10T16:00:00+00:00",
-  "image": "https://news-umbria.tuttoggi.info/media/container/images/portal/general/1796971903972-whatsapp-image-2026-12-11-at-07.42.30.webp",
-  "score": 7,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-11T07:56:11.530294+00:00",
-  "lang": "it",
-  "original_title": "Paura nella notte a Petrignano: auto contro una Madonnina, giovane incastrato nell'abitacolo",
-  "original_summary": "Momenti di apprensione nelle prime ore di venerdì 11 dicembre mattina a Petrignano di Assisi, dove intorno alle 4 si è verificato un incidente stradale all'incrocio per San Gregorio. Per cause ancora ...",
-  "translated_from": "Italian"
  }
 ]
