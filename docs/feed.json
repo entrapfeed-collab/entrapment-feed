@@ -6,6 +6,32 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "cbb611a33a4e0f36",
+   "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-auf-der-a661-drei-autos-kollidiert-person-eingeklemmt-vollsperrung/ar-AA2jSNA9",
+   "title": "Serious accident on the A661: Three cars collided, person trapped - full closure",
+   "content_text": "Serious accident on the A661: Three cars collided, person trapped - complete closure of the Frankfurter Rundschau",
+   "image": null,
+   "date_published": "2026-12-18T19:23:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Frankfurter Rundschau"
+  },
+  {
+   "id": "356db356b7517f45",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3laWVlHWm9EWkViUHZpbFJVZnlra2laSXBZWTlIdnVidWR0WGRGQWRHQ0RKb3VJb2xYZFZxQ3E4RVFkQkJIMU5SNnhyS0dOcUl3bVJLdFhpLVdvZGdqV2RKV2pITTdTbTQ0dF90N09VM3V3di1MeDRQeVNiU1BFT3Bvd0FuMXJRQVBoWWRWekl0VkNmNlNqZmhCUkxuSExEdHdZVllwM01ZV2ZqcnRsdnNQTGNUZw?oc=5",
+   "title": "Driver ejected, pinned under own car after crashing into NH gas station",
+   "content_text": "Driver ejected, pinned under own car after crashing into NH gas station NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-18T18:29:41+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
    "id": "043e3524b66e533d",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1M2cUJfdmVjbFQwNnl5endwblpPVzZuUlRRNkowdVExZmU2bm54aHpUZkFuZ0xua0U5SXFpbzgzaUlleDRfRUI1MVY5N3VFd0ZWbFBCNFM1dzRpdDJzYVF4QWhLcWFjUWFzVGoySjRSdDFqcENhakNqVmU2Rm9SLU9ieDhTZG5RMXE3MEZybm01UQ?oc=5",
    "title": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized",
@@ -43,6 +69,19 @@
     "cut free"
    ],
    "_source": "Howl.link"
+  },
+  {
+   "id": "895c2a3f0bd8edfc",
+   "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-auf-der-a661-drei-autos-kollidiert-person-eingeklemmt-vollsperrung/ar-AA2jSNA9",
+   "title": "Serious accident on the A661: three cars collided, person trapped",
+   "content_text": "Three cars collided on the A661 near Offenbach on Friday evening. One person was trapped and the motorway had to be completely closed in the direction of Egelsbach.",
+   "image": null,
+   "date_published": "2026-12-18T11:23:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Frankfurter Rundschau on MSN"
   },
   {
    "id": "1b473fc858881109",
@@ -84,6 +123,20 @@
     "atrapad"
    ],
    "_source": "elperiodic.com"
+  },
+  {
+   "id": "e3488e1559e0adc1",
+   "url": "https://www.quotidianocanavese.it/cronaca/castellamonte-incidente-auto-elettrica-ribaltata-strada-per-filia-due-feriti-63497",
+   "title": "Terrible accident between Castellamonte and Filia: electric car overturns in the ditch",
+   "content_text": "There were two people on board the car, who were stuck between the crumpled sheets of the vehicle. They were extracted from the vehicle by firefighters and entrusted to the care of 118 operators...",
+   "image": "https://image.trecentodieci.it/serve/image/castellamonte-incidente-auto-elettrica-ribaltata-strada-per-filia-due-feriti-18DIC2026-QUGBEB.jpg?res=og",
+   "date_published": "2026-12-18T09:10:00+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "incastrat"
+   ],
+   "_source": "QC Quotidiano del Canavese"
   },
   {
    "id": "2ba54383403e7999",
@@ -2682,60 +2735,6 @@
     "eingeklemmt"
    ],
    "_source": "WDR"
-  },
-  {
-   "id": "61e594ea73654e1e",
-   "url": "https://nachrichten.jetzt/2026/12/pkw-lenkerin-nach-frontalcrash-auf-lb2-in-der-wild-befreit/",
-   "title": "Car driver freed after frontal crash on LB2 in the wild",
-   "content_text": "A van with a trailer and a car collided head-on on LB2 in Wild. The driver of the car was freed and taken to hospital.",
-   "image": "https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/156583-770b9aa7c1f210e1.jpg",
-   "date_published": "2026-12-11T07:15:00+00:00",
-   "tags": [
-    "Austria",
-    "befreit"
-   ],
-   "_source": "Nachrichten.jetzt"
-  },
-  {
-   "id": "342bcebf3e208257",
-   "url": "https://www.msn.com/de-de/auto/allgemein/schwerer-unfall-bei-frankfurt-24-j%C3%A4hriger-schleudert-durch-b%C3%A4ume/ar-AA2jmljV",
-   "title": "Serious accident near Frankfurt: 24-year-old falls through trees",
-   "content_text": "A 24-year-old driver lost control of his car on the A648 near Frankfurt and was trapped. The man is taken to the hospital seriously injured.",
-   "image": null,
-   "date_published": "2026-12-11T05:42:39+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Frankfurter Rundschau on MSN"
-  },
-  {
-   "id": "cf2fad7413bfb5a3",
-   "url": "https://polizei.news/2026/12/11/wohnmobil-zwischen-zwei-lkw-geschoben-feuerwehr-befreit-beide-insassen/",
-   "title": "Motorhome pushed between two trucks: Fire brigade frees both occupants",
-   "content_text": "(Oberhausen, North Rhine-Westphalia). At around 1:15 p.m. this Friday, the Oberhausen fire department's control center received several emergency calls about a serious traffic accident on the BAB 3, in the direction of ...",
-   "image": null,
-   "date_published": "2026-12-11T05:15:00+00:00",
-   "tags": [
-    "Austria",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "polizei"
-  },
-  {
-   "id": "1c81c5f143a6ae1b",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
-   "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
-   "content_text": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
-   "image": null,
-   "date_published": "2026-12-11T05:00:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt"
-   ],
-   "_source": "SWR"
   }
  ]
 }
