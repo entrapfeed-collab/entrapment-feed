@@ -1,5 +1,22 @@
 [
  {
+  "id": "c29d46b798236ef9",
+  "title": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike",
+  "summary": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3c1cGlpNEFJUjhSUGNGdllMSHExWEJNSGsxTmZtV3NjdDJBWS1XLXlZSm53SkR6RnlXdmhaVG5yQXU1WjRqVnZIQ0FURzFxT01wbXFXcVZqcGVLd015eXBpYTFUSEVHNWRwSThyWGhyYkxoWXVwNXhVZDV0blFGeUtCZ3BYQVBpXzFxS0hSSlkyUnRkU2NFWlQxOVJMaVMzaWxB?oc=5",
+  "source": "Hoodline",
+  "region": "Canada",
+  "published": "2026-12-19T17:43:01+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-19T18:46:17.178821+00:00",
+  "lang": "en"
+ },
+ {
   "id": "7fb9ac7fa5163392",
   "title": "Car crashes into a pole in Paluzza: driver pulled from the wreckage",
   "summary": "Car crashes into a pole in Paluzza: driver pulled from the wreckage UdineToday",
@@ -17,6 +34,25 @@
   "original_title": "Auto si schianta contro un palo a Paluzza: conducente estratto dalle lamiere",
   "original_summary": "Auto si schianta contro un palo a Paluzza: conducente estratto dalle lamiere UdineToday",
   "translated_from": "Italian"
+ },
+ {
+  "id": "ca48f64f2c7c2bb7",
+  "title": "Accident near Schlepzig: Car falls down the embankment and overturns, driver trapped",
+  "summary": "Accident near Schlepzig: Car falls down the embankment and overturns, driver trapped Lausitzer Rundschau",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSk1TaGxqZS1ESWtrYTNDYUtSSWpIR3dSbDJtcUpoVWM0Mk0wNVA0cXcyZEhCbHhwV3owaXcwbWdfOXRiaHRYMVdmUFdKOGZLSnZFSnJaODR6UVdrbXF2S3RNQ0xWZTB5NFA3eXJYdl8xMGRlNF9DS1VDSWlZeXBleUVkdmdzMzh3cEo0SGtCTll3TS1HWDZXaGNMWXZUMTFYZXVtcmVFR1BIM0FqNi1NUWRsUzhoeHlRenhXTjNIM3JUN0h0UkE?oc=5",
+  "source": "Lausitzer Rundschau",
+  "region": "Germany",
+  "published": "2026-12-19T14:22:49+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-19T18:46:21.523328+00:00",
+  "lang": "de",
+  "original_title": "Unfall bei Schlepzig: Auto stürzt Böschung hinab und überschlägt sich, Fahrer eingeklemmt",
+  "original_summary": "Unfall bei Schlepzig: Auto stürzt Böschung hinab und überschlägt sich, Fahrer eingeklemmt Lausitzer Rundschau",
+  "translated_from": "German"
  },
  {
   "id": "6dc0e1782132de91",
@@ -95,6 +131,22 @@
   "original_title": "Rettungseinsatz - Feuerwehr befreite Verletzten aus Unfallwrack",
   "original_summary": "Rettungseinsatz - Feuerwehr befreite Verletzten aus Unfallwrack Kronen Zeitung",
   "translated_from": "German"
+ },
+ {
+  "id": "8346fbdf826b1e14",
+  "title": "Head-On Crash Traps Drivers on Maury County's Hampshire Pike, Both Freed",
+  "summary": "A head-on crash on Hampshire Pike near Cross Bridges Road left two drivers trapped in their vehicles Monday morning, prompting a multi-agency response from Maury County emergency crews who worked to ...",
+  "url": "https://hoodline.com/2026/12/head-on-crash-traps-drivers-on-maury-county-s-hampshire-pike-both-freed/",
+  "source": "Hoodline",
+  "region": "Canada",
+  "published": "2026-12-19T09:38:00+00:00",
+  "image": "https://img.hoodline.com/2026/12/head-on-crash-traps-drivers-on-maury-county-s-hampshire-pike-both-freed.webp",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-19T18:46:17.774560+00:00",
+  "lang": "en"
  },
  {
   "id": "746f973c92f285aa",
@@ -3703,60 +3755,5 @@
   "original_title": "Auto esce di strada e si ribalta, ferito il conducente incastrato tra le lamiere",
   "original_summary": "Un uomo è rimasto incastrato tra le lamiere della sua auto finita capovolta tra la vegetazione dopo che ne aveva perso il controllo. Paura questa notte ...",
   "translated_from": "Italian"
- },
- {
-  "id": "9dc87aa9893fa933",
-  "title": "Car is between two trucks and driver dies stuck in the wreckage on BR-101 in São José",
-  "summary": "Car is between two trucks and driver dies trapped in the wreckage on BR-101 in São José Visor Notícias",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOejV4T19uQTgzLTM3aWR2T1FYM0dWNFkzaVRvYzJDOGtUUVZFbWc2Z0RBTjRGb0pOZG53TF9vSmJSdncxRk44aWVHejVTU3JuanJvaEVXTUU3eGxZLWJUNld1NlhIeHdUa2prTE9Pa05NY01GeThMV0tRWmNQeFV3SklGUQ?oc=5",
-  "source": "Visor Notícias",
-  "region": "Brazil",
-  "published": "2026-12-12T00:23:22+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-12T01:44:44.944794+00:00",
-  "lang": "pt",
-  "original_title": "Carro fica entre dois caminhões e motorista morre preso às ferragens na BR-101 em São José",
-  "original_summary": "Carro fica entre dois caminhões e motorista morre preso às ferragens na BR-101 em São José Visor Notícias",
-  "translated_from": "Portuguese"
- },
- {
-  "id": "6c30b3fb2b464336",
-  "title": "Firefighters free an immigrant under a trailer with clamps",
-  "summary": "Ceuta firefighters have freed an immigrant who had been trapped at the bottom of a trailer. To get him out, the troops had to...",
-  "url": "https://www.elperiodico.digital/ceuta/bomberos-liberan-a-un-inmigrante-bajo-un-trailer-con-una-pinza-547601.html",
-  "source": "ElPeriodico.digital",
-  "region": "Spain",
-  "published": "2026-12-11T23:57:00+00:00",
-  "image": "https://media.elperiodico.digital/uploads/2026/12/elperiodico-digital-547601.jpg.webp",
-  "score": 7,
-  "tags": [
-   "atrapad",
-   "bomberos"
-  ],
-  "first_seen": "2026-12-12T12:18:55.182583+00:00",
-  "lang": "es",
-  "original_title": "Bomberos liberan a un inmigrante bajo un tráiler con una pinza",
-  "original_summary": "Los bomberos de Ceuta han liberado a un inmigrante que había quedado atrapado en la parte inferior de un tráiler. Para sacarlo, los efectivos tuvieron que ...",
-  "translated_from": "Spanish"
- },
- {
-  "id": "6a47341c327323b5",
-  "title": "Wilmington crews rescue person trapped in vehicle after crash",
-  "summary": "Wilmington crews rescue person trapped in vehicle after crash WECT",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlZuNmk4aW5VcmZFVDZlcXhUM3ZDSkd5M1ZTdzlwbG5NRF9WakJyYk5VaXVjMjlGMzVUeldjZDNRZ0U1bFhrdFNnbldiNW5UY3lveVFXYkxMU2xRQ19hVDRaaEFZR2U0QlRZMGkzSnhKZDd4QVI3TGxibFY3eXlpdktCUFM5N2ZFdk9BTk4tbzFxUDV5OUHSAaoBQVVfeXFMTmRTckhTSGVOQnNacjdfU1YwVXZPOE56MFlUNVNUbE9EdkV5WDJyRU90MXB6NS1YczhIck5jVkFjRTQ2d0E2UzVZQkNYZTUzeWtGb3loZW1WOUFOc01GVklaT2dSVkNsYzNzRDhLbE1BWEZiQjJfcU4zZGtsalptMzQxTTVNa0U0azgyVVBwY0pRaWdHOTFxTkx2UE5tdXBjdlk2ekZhQlRPZ2c?oc=5",
-  "source": "WECT",
-  "region": "USA",
-  "published": "2026-12-11T22:16:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-11T23:17:53.427415+00:00",
-  "lang": "en"
  }
 ]

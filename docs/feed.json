@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "c29d46b798236ef9",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3c1cGlpNEFJUjhSUGNGdllMSHExWEJNSGsxTmZtV3NjdDJBWS1XLXlZSm53SkR6RnlXdmhaVG5yQXU1WjRqVnZIQ0FURzFxT01wbXFXcVZqcGVLd015eXBpYTFUSEVHNWRwSThyWGhyYkxoWXVwNXhVZDV0blFGeUtCZ3BYQVBpXzFxS0hSSlkyUnRkU2NFWlQxOVJMaVMzaWxB?oc=5",
+   "title": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike",
+   "content_text": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike Hoodline",
+   "image": null,
+   "date_published": "2026-12-19T17:43:01+00:00",
+   "tags": [
+    "Canada",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "Hoodline"
+  },
+  {
    "id": "7fb9ac7fa5163392",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGphb21KMGd4cXNHNTBJcjZYYlh0WER2U0lEdm5VQi1pb2FEZnlERE0wTWRzaHJVU0M1NTNBNmQ5TkowNlZwWmJTRFFxakZ1ZTFaR0hUMHJ0Z0Z1VXE0RmU0S29OVXY4TE9sWWt0OXJ2ZTNzaEpIbXhNbXNEZU43TkdoTVpGVWR0WWVCMW9SRHZtV2FpNTl1bVRwWnE0UW5QelpKcEFKbXpEaU04c2h4X0FB?oc=5",
    "title": "Car crashes into a pole in Paluzza: driver pulled from the wreckage",
@@ -17,6 +31,19 @@
     "estratt"
    ],
    "_source": "UdineToday"
+  },
+  {
+   "id": "ca48f64f2c7c2bb7",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSk1TaGxqZS1ESWtrYTNDYUtSSWpIR3dSbDJtcUpoVWM0Mk0wNVA0cXcyZEhCbHhwV3owaXcwbWdfOXRiaHRYMVdmUFdKOGZLSnZFSnJaODR6UVdrbXF2S3RNQ0xWZTB5NFA3eXJYdl8xMGRlNF9DS1VDSWlZeXBleUVkdmdzMzh3cEo0SGtCTll3TS1HWDZXaGNMWXZUMTFYZXVtcmVFR1BIM0FqNi1NUWRsUzhoeHlRenhXTjNIM3JUN0h0UkE?oc=5",
+   "title": "Accident near Schlepzig: Car falls down the embankment and overturns, driver trapped",
+   "content_text": "Accident near Schlepzig: Car falls down the embankment and overturns, driver trapped Lausitzer Rundschau",
+   "image": null,
+   "date_published": "2026-12-19T14:22:49+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Lausitzer Rundschau"
   },
   {
    "id": "6dc0e1782132de91",
@@ -71,6 +98,19 @@
     "feuerwehr"
    ],
    "_source": "Kronen Zeitung"
+  },
+  {
+   "id": "8346fbdf826b1e14",
+   "url": "https://hoodline.com/2026/12/head-on-crash-traps-drivers-on-maury-county-s-hampshire-pike-both-freed/",
+   "title": "Head-On Crash Traps Drivers on Maury County's Hampshire Pike, Both Freed",
+   "content_text": "A head-on crash on Hampshire Pike near Cross Bridges Road left two drivers trapped in their vehicles Monday morning, prompting a multi-agency response from Maury County emergency crews who worked to ...",
+   "image": "https://img.hoodline.com/2026/12/head-on-crash-traps-drivers-on-maury-county-s-hampshire-pike-both-freed.webp",
+   "date_published": "2026-12-19T09:38:00+00:00",
+   "tags": [
+    "Canada",
+    "trapped"
+   ],
+   "_source": "Hoodline"
   },
   {
    "id": "746f973c92f285aa",
@@ -2701,46 +2741,6 @@
     "incastrat"
    ],
    "_source": "L'Eco Vicentino"
-  },
-  {
-   "id": "9dc87aa9893fa933",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOejV4T19uQTgzLTM3aWR2T1FYM0dWNFkzaVRvYzJDOGtUUVZFbWc2Z0RBTjRGb0pOZG53TF9vSmJSdncxRk44aWVHejVTU3JuanJvaEVXTUU3eGxZLWJUNld1NlhIeHdUa2prTE9Pa05NY01GeThMV0tRWmNQeFV3SklGUQ?oc=5",
-   "title": "Car is between two trucks and driver dies stuck in the wreckage on BR-101 in São José",
-   "content_text": "Car is between two trucks and driver dies trapped in the wreckage on BR-101 in São José Visor Notícias",
-   "image": null,
-   "date_published": "2026-12-12T00:23:22+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "Visor Notícias"
-  },
-  {
-   "id": "6c30b3fb2b464336",
-   "url": "https://www.elperiodico.digital/ceuta/bomberos-liberan-a-un-inmigrante-bajo-un-trailer-con-una-pinza-547601.html",
-   "title": "Firefighters free an immigrant under a trailer with clamps",
-   "content_text": "Ceuta firefighters have freed an immigrant who had been trapped at the bottom of a trailer. To get him out, the troops had to...",
-   "image": "https://media.elperiodico.digital/uploads/2026/12/elperiodico-digital-547601.jpg.webp",
-   "date_published": "2026-12-11T23:57:00+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos"
-   ],
-   "_source": "ElPeriodico.digital"
-  },
-  {
-   "id": "6a47341c327323b5",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlZuNmk4aW5VcmZFVDZlcXhUM3ZDSkd5M1ZTdzlwbG5NRF9WakJyYk5VaXVjMjlGMzVUeldjZDNRZ0U1bFhrdFNnbldiNW5UY3lveVFXYkxMU2xRQ19hVDRaaEFZR2U0QlRZMGkzSnhKZDd4QVI3TGxibFY3eXlpdktCUFM5N2ZFdk9BTk4tbzFxUDV5OUHSAaoBQVVfeXFMTmRTckhTSGVOQnNacjdfU1YwVXZPOE56MFlUNVNUbE9EdkV5WDJyRU90MXB6NS1YczhIck5jVkFjRTQ2d0E2UzVZQkNYZTUzeWtGb3loZW1WOUFOc01GVklaT2dSVkNsYzNzRDhLbE1BWEZiQjJfcU4zZGtsalptMzQxTTVNa0U0azgyVVBwY0pRaWdHOTFxTkx2UE5tdXBjdlk2ekZhQlRPZ2c?oc=5",
-   "title": "Wilmington crews rescue person trapped in vehicle after crash",
-   "content_text": "Wilmington crews rescue person trapped in vehicle after crash WECT",
-   "image": null,
-   "date_published": "2026-12-11T22:16:00+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "WECT"
   }
  ]
 }
