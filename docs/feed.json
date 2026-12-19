@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9f9cd304a2d6990b",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZmxYYklSa2MxekkxbkdXUExhQkl0bTdFSEM4b3ducVVBOURqRndpUUlHUDlZdjFqbTVyNnJaR1dLSDZnMi1uc1hCU0JYSGstMk8yZWRFUGZmaWx1d2h3WHRHYmJqOXhOWHRjX0owTHNEY21PRG1UbXFBTU5Jc2FKZTFXRmFwb2VrV1RKT3NnU2lpVk5kOGw4MGdSUjhrMnJwdnQ0MlBSaXRGQkxkTkoxb3hZOWVscjBSSDZzbG03RmlMejhLbDZwcXFGOGxCQQ?oc=5",
+   "title": "Serious traffic accident as a practice scenario - several people trapped - kfv-ab.de",
+   "content_text": "Serious traffic accident as a practice scenario - several people trapped kfv-ab.de",
+   "image": null,
+   "date_published": "2026-12-19T13:08:56+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "kfv-ab.de"
+  },
+  {
    "id": "e9b565e463c85a26",
    "url": "https://www.salzburg24.at/news/salzburg/flachgau/mann-bei-auto-crash-in-thalgau-eingeklemmt-drei-teils-schwerverletzte-art-348401",
    "title": "Man trapped in car crash in Thalgau, three injured, some seriously",
@@ -2725,19 +2738,6 @@
     "vigili del fuoco"
    ],
    "_source": "Zoom 24"
-  },
-  {
-   "id": "65ce108433fcaf70",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2hVVTVQbllxRmwyVk9Cd1ZYLUdEWXkxamppaXQwUzFrVlY4cDZhOW83NFNVZE40RUlZZV9Zb3dNbGN4eGhSVVNwVXR3WjFubjJINTJaMEdsOW1TelExWWNhMFBBelY4OUJQNVFab19HU1NwV2hfdlUwbUlYanlYb0dBWG5VTGtIbEw0LURfTElyRVNSVm12dmhTbkE?oc=5",
-   "title": "He loses control of the car and overturns: he gets stuck in the passenger compartment",
-   "content_text": "He loses control of the car and overturns: he gets stuck in the Nordest24 passenger compartment",
-   "image": null,
-   "date_published": "2026-12-11T19:55:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "Nordest24"
   }
  ]
 }
