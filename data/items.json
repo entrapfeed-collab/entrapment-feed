@@ -1,5 +1,24 @@
 [
  {
+  "id": "7fb9ac7fa5163392",
+  "title": "Car crashes into a pole in Paluzza: driver pulled from the wreckage",
+  "summary": "Car crashes into a pole in Paluzza: driver pulled from the wreckage UdineToday",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGphb21KMGd4cXNHNTBJcjZYYlh0WER2U0lEdm5VQi1pb2FEZnlERE0wTWRzaHJVU0M1NTNBNmQ5TkowNlZwWmJTRFFxakZ1ZTFaR0hUMHJ0Z0Z1VXE0RmU0S29OVXY4TE9sWWt0OXJ2ZTNzaEpIbXhNbXNEZU43TkdoTVpGVWR0WWVCMW9SRHZtV2FpNTl1bVRwWnE0UW5QelpKcEFKbXpEaU04c2h4X0FB?oc=5",
+  "source": "UdineToday",
+  "region": "Italy",
+  "published": "2026-12-19T14:34:15+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "estratt"
+  ],
+  "first_seen": "2026-12-19T15:40:03.875657+00:00",
+  "lang": "it",
+  "original_title": "Auto si schianta contro un palo a Paluzza: conducente estratto dalle lamiere",
+  "original_summary": "Auto si schianta contro un palo a Paluzza: conducente estratto dalle lamiere UdineToday",
+  "translated_from": "Italian"
+ },
+ {
   "id": "9f9cd304a2d6990b",
   "title": "Serious traffic accident as a practice scenario - several people trapped - kfv-ab.de",
   "summary": "Serious traffic accident as a practice scenario - several people trapped kfv-ab.de",
@@ -3726,25 +3745,5 @@
   ],
   "first_seen": "2026-12-11T21:17:53.126966+00:00",
   "lang": "en"
- },
- {
-  "id": "9eadb8ee27ee3648",
-  "title": "Tragic road accident on the highway: one dead and two injured",
-  "summary": "Firefighters intervened on site to extract the people stuck in the cars involved, who were then rescued by medical staff...",
-  "url": "https://www.zoom24.it/news/240069283334/tragico-incidente-stradale-sulla-statale-un-morto-e-due-feriti",
-  "source": "Zoom 24",
-  "region": "Italy",
-  "published": "2026-12-11T19:56:00+00:00",
-  "image": "https://slyvi-tstorage.fra1.cdn.digitaloceanspaces.com/l195239493832_tml3554808936193_93945353429_1797080656925940.webp",
-  "score": 9,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-12T17:26:15.176185+00:00",
-  "lang": "it",
-  "original_title": "Tragico incidente stradale sulla statale: un morto e due feriti",
-  "original_summary": "Sul posto sono intervenuti i vigili del fuoco per estrarre le persone rimaste incastrate nelle auto coinvolte, poi soccorse dal personale medico sanitario ...",
-  "translated_from": "Italian"
  }
 ]

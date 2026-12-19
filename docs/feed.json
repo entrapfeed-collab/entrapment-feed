@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "7fb9ac7fa5163392",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGphb21KMGd4cXNHNTBJcjZYYlh0WER2U0lEdm5VQi1pb2FEZnlERE0wTWRzaHJVU0M1NTNBNmQ5TkowNlZwWmJTRFFxakZ1ZTFaR0hUMHJ0Z0Z1VXE0RmU0S29OVXY4TE9sWWt0OXJ2ZTNzaEpIbXhNbXNEZU43TkdoTVpGVWR0WWVCMW9SRHZtV2FpNTl1bVRwWnE0UW5QelpKcEFKbXpEaU04c2h4X0FB?oc=5",
+   "title": "Car crashes into a pole in Paluzza: driver pulled from the wreckage",
+   "content_text": "Car crashes into a pole in Paluzza: driver pulled from the wreckage UdineToday",
+   "image": null,
+   "date_published": "2026-12-19T14:34:15+00:00",
+   "tags": [
+    "Italy",
+    "estratt"
+   ],
+   "_source": "UdineToday"
+  },
+  {
    "id": "9f9cd304a2d6990b",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZmxYYklSa2MxekkxbkdXUExhQkl0bTdFSEM4b3ducVVBOURqRndpUUlHUDlZdjFqbTVyNnJaR1dLSDZnMi1uc1hCU0JYSGstMk8yZWRFUGZmaWx1d2h3WHRHYmJqOXhOWHRjX0owTHNEY21PRG1UbXFBTU5Jc2FKZTFXRmFwb2VrV1RKT3NnU2lpVk5kOGw4MGdSUjhrMnJwdnQ0MlBSaXRGQkxkTkoxb3hZOWVscjBSSDZzbG03RmlMejhLbDZwcXFGOGxCQQ?oc=5",
    "title": "Serious traffic accident as a practice scenario - several people trapped - kfv-ab.de",
@@ -2724,20 +2737,6 @@
     "pinned"
    ],
    "_source": "News4JAX"
-  },
-  {
-   "id": "9eadb8ee27ee3648",
-   "url": "https://www.zoom24.it/news/240069283334/tragico-incidente-stradale-sulla-statale-un-morto-e-due-feriti",
-   "title": "Tragic road accident on the highway: one dead and two injured",
-   "content_text": "Firefighters intervened on site to extract the people stuck in the cars involved, who were then rescued by medical staff...",
-   "image": "https://slyvi-tstorage.fra1.cdn.digitaloceanspaces.com/l195239493832_tml3554808936193_93945353429_1797080656925940.webp",
-   "date_published": "2026-12-11T19:56:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Zoom 24"
   }
  ]
 }
