@@ -1,5 +1,24 @@
 [
  {
+  "id": "33ba2151bdbfad96",
+  "title": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal",
+  "summary": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal Il Resto del Carlino",
+  "url": "https://www.msn.com/it-it/notizie/other/auto-si-ribalta-sulle-colline-marito-e-moglie-feriti-gravi-e-incastrati-tra-le-lamiere/ar-AA2jU1RV",
+  "source": "Il Resto del Carlino",
+  "region": "Italy",
+  "published": "2026-12-19T05:14:27+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-19T05:43:35.840788+00:00",
+  "lang": "it",
+  "original_title": "Auto si ribalta sulle colline. Marito e moglie feriti gravi e incastrati tra le lamiere",
+  "original_summary": "Auto si ribalta sulle colline. Marito e moglie feriti gravi e incastrati tra le lamiere Il Resto del Carlino",
+  "translated_from": "Italian"
+ },
+ {
   "id": "bb9a89c71e5c5edf",
   "title": "Driver extricated from car after crashing into Brownsburg building",
   "summary": "Driver extricated from car after crashing into Brownsburg building WTHR",
@@ -3723,26 +3742,5 @@
   ],
   "first_seen": "2026-12-11T19:31:06.001308+00:00",
   "lang": "en"
- },
- {
-  "id": "a1b910e0cd561d6b",
-  "title": "A 30-year-old man is injured after a car and a truck collide in Melide (A Coruña)",
-  "summary": "The driver of the car had to be freed by the firefighters when he was trapped inside the vehicle, which ended up overturned on the N-547. You may be interested in: Injured in Culleredo (A Coruña) a woman after being hit by a car at a pedestrian crossing",
-  "url": "https://www.elespanol.com/quincemil/santiago/20261211/hombre-anos-resulta-herido-chocar-coche-camion-melide-coruna/1003744491678_0.html",
-  "source": "El Español",
-  "region": "Spain",
-  "published": "2026-12-11T08:29:00+00:00",
-  "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/10693695.jpg?p=f:jpeg/w:1706/h:960&h=8q8I3Nbi",
-  "score": 13,
-  "tags": [
-   "atrapad",
-   "bomberos",
-   "excarcel"
-  ],
-  "first_seen": "2026-12-11T21:18:10.429574+00:00",
-  "lang": "es",
-  "original_title": "Un hombre de 30 años resulta herido tras chocar un coche y un camión en Melide (A Coruña)",
-  "original_summary": "El conductor del turismo tuvo que ser excarcelado por los bomberos al quedar atrapado en el interior del vehículo, que terminó volcado en la N-547 Te puede interesar: Herida en Culleredo (A Coruña) una mujer tras ser atropellada por un coche en un paso de peatones",
-  "translated_from": "Spanish"
  }
 ]

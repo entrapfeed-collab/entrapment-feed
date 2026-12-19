@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "33ba2151bdbfad96",
+   "url": "https://www.msn.com/it-it/notizie/other/auto-si-ribalta-sulle-colline-marito-e-moglie-feriti-gravi-e-incastrati-tra-le-lamiere/ar-AA2jU1RV",
+   "title": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal",
+   "content_text": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal Il Resto del Carlino",
+   "image": null,
+   "date_published": "2026-12-19T05:14:27+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Il Resto del Carlino"
+  },
+  {
    "id": "bb9a89c71e5c5edf",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQclMtSHpfbk1wVmRtTm9VOWFtclZqUWdTMmVtRmtUZ2JyWng3TmJ2UHcyUmY5eko4UWpmek52UUdqel85bDF2QnVta2VDdDlfMy1PMlBpb3RmVXkwb21iMWQzTldrY2l5Q0JNekpGQk9ManRaNW84bElnVFo5aFFGbVc5M2hSR0lLb1NvMzVDekU3dzZGYzQwNklxS0lPbnppU1hyNVRrSTBId3RXX0tDS2xYQlRsbjVMVlBOSlVRMUwxOEFBQnhlQmhuNjVwb1h6dmpYMUFZQlFCZEYydnpYVVU1UzAtOGFUY0lYLUFOQW5BTE8yUmdjclJVMTE0bVJJOWc?oc=5",
    "title": "Driver extricated from car after crashing into Brownsburg building",
@@ -2721,21 +2734,6 @@
     "trapped"
    ],
    "_source": "Hoodline"
-  },
-  {
-   "id": "a1b910e0cd561d6b",
-   "url": "https://www.elespanol.com/quincemil/santiago/20261211/hombre-anos-resulta-herido-chocar-coche-camion-melide-coruna/1003744491678_0.html",
-   "title": "A 30-year-old man is injured after a car and a truck collide in Melide (A Coruña)",
-   "content_text": "The driver of the car had to be freed by the firefighters when he was trapped inside the vehicle, which ended up overturned on the N-547. You may be interested in: Injured in Culleredo (A Coruña) a woman after being hit by a car at a pedestrian crossing",
-   "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/10693695.jpg?p=f:jpeg/w:1706/h:960&h=8q8I3Nbi",
-   "date_published": "2026-12-11T08:29:00+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "El Español"
   }
  ]
 }
