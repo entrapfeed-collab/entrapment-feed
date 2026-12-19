@@ -1,8 +1,28 @@
 [
  {
+  "id": "00b0779412ba3305",
+  "title": "Person gets trapped at PostNL parcel depot",
+  "summary": "Person becomes trapped at PostNL Drimble parcel depot",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVFpVFQyVHJxSGpVcDRwS0pZUkZIV0FXcGVhZEd4VzZMdFJibllpekE1N2lmdnQyRU8xWUpPRkpUUFpBTnQtM01jRUIxTlE5aDllSWZiM280QXQ4SGV2aG8telFlN21DNy1DOXZPVVVhcHA2SGotRUt1a00zbERaWEVjY3Y4VkwzbUpLdE5TU2FKUWJGSC1jQkEtdl9FMVVzTkNla1ZLY2l5Zw?oc=5",
+  "source": "Drimble",
+  "region": "Netherlands",
+  "published": "2026-12-19T22:49:44+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-19T23:37:13.286731+00:00",
+  "lang": "nl",
+  "original_title": "Persoon raakt bekneld bij pakketdepot van PostNL",
+  "original_summary": "Persoon raakt bekneld bij pakketdepot van PostNL Drimble",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "4922878bb2f8c452",
-  "title": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen",
-  "summary": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen Numeppel",
+  "title": "Person trapped in accident in PostNL Hoogeveen sorting center",
+  "summary": "Person trapped in accident in PostNL Hoogeveen Numeppel sorting center",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMV9EYTR6UFctNVk2ZUhQWmk5Yk9rSUM0azJlRlZzSUdJS0pQM0Zub0pBS0VjLVRlOEpCNG1JOTF5UnZGV2tkYUJJNVRZVTQzcEhXWW80THF2N2dhenBhdl9TTTMtUnZGeWVTTGdodm1kNnhhRDNRcWsxRnFUN2llMldSS1VDNkdPQUJV?oc=5",
   "source": "Numeppel",
   "region": "Netherlands",
@@ -13,7 +33,11 @@
    "beknel",
    "bekneld"
   ],
-  "first_seen": "2026-12-19T22:38:59.069648+00:00"
+  "first_seen": "2026-12-19T22:38:59.069648+00:00",
+  "lang": "nl",
+  "original_title": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen",
+  "original_summary": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen Numeppel",
+  "translated_from": "Dutch"
  },
  {
   "id": "64d824955fb0cf50",
@@ -3736,24 +3760,5 @@
   "original_title": "Motorista fica encarcerado após capotamento de caminhonete na BR-470",
   "original_summary": "Um capotamento envolvendo uma caminhonete mobilizou o Corpo de Bombeiros na tarde de sexta-feira, 11 de dezembro, na BR-470, em Gaspar. A ocorrência foi registrada por volta das 16h28min, na altura do ...",
   "translated_from": "Portuguese"
- },
- {
-  "id": "01c2c97eba615d21",
-  "title": "Accident at the Villach motorway junction with no people trapped",
-  "summary": "Two vehicles were parked at the Villach motorway junction after a traffic accident. There were no people trapped.",
-  "url": "https://nachrichten.jetzt/2026/12/unfall-am-autobahnknoten-villach-ohne-eingeklemmte-personen/",
-  "source": "Nachrichten.jetzt",
-  "region": "Germany",
-  "published": "2026-12-12T05:09:00+00:00",
-  "image": "https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/156973-bbfd72b738a88a2c.jpg",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-12T16:17:09.539434+00:00",
-  "lang": "de",
-  "original_title": "Unfall am Autobahnknoten Villach ohne eingeklemmte Personen",
-  "original_summary": "Am Autobahnknoten Villach standen nach einem Verkehrsunfall zwei verunfallte Fahrzeuge. Eingeklemmte Personen gab es nicht.",
-  "translated_from": "German"
  }
 ]
