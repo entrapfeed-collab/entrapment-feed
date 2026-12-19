@@ -6,6 +6,21 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "68cc306a3db149b9",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTWRSblpkeW4yOVdEam9fS0hIQ2hEU29Lb0Vqb3hGVUdRdklORGk5akhzOUMxeHNBRHRxZWc2cThSczF3ZS1KeWZvZ3dVdHA5TWRpSkl3UGM2cTBBT2pNTzI1c2dIR3BYM0laWkFlX1M0ZGNhbWVkMUM4czktYmVZdjNBMzlWbkFBNjZicUJqRmxTTGNtT3FJdENsZHl0TV9Wb3NQQ3FZTGRBQWxhU2lBVmVlTDd0RGpTLTItZTFZajJSSXZmN3NZdThVcHVob0Y5WWFTVWNkM3JHMnRweDFtU3FieGw?oc=5",
+   "title": "Serious accident on the L227: A trapped passenger had to be freed by the fire department",
+   "content_text": "Serious accident on the L227: A trapped passenger had to be freed by the fire department salzburg24",
+   "image": null,
+   "date_published": "2026-12-19T05:56:27+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "salzburg24"
+  },
+  {
    "id": "33ba2151bdbfad96",
    "url": "https://www.msn.com/it-it/notizie/other/auto-si-ribalta-sulle-colline-marito-e-moglie-feriti-gravi-e-incastrati-tra-le-lamiere/ar-AA2jU1RV",
    "title": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal",
@@ -204,6 +219,20 @@
     "incastrat"
    ],
    "_source": "QC Quotidiano del Canavese"
+  },
+  {
+   "id": "07058b83911d614c",
+   "url": "https://www.salzburg24.at/news/salzburg/flachgau/schwerer-unfall-auf-der-l227-eingeklemmter-pkw-insasse-musste-von-feuerwehr-befreit-werden-art-348401",
+   "title": "Car occupant trapped in crash in Thalgau, three injured, some seriously",
+   "content_text": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three people were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
+   "image": "https://www.salzburg24.at/storage/image/7/5/3/0/1170357_vu-in-thalgau_metadaten_1H9xOg_J45XoQ.jpg",
+   "date_published": "2026-12-18T08:56:00+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "SALZBURG24"
   },
   {
    "id": "2ba54383403e7999",
@@ -2703,34 +2732,6 @@
    "tags": [
     "USA",
     "firefighters",
-    "trapped"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "397f903ef23e2277",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00YjczZWNkMUpLeC12cHVmNXNKcUlfYlc0RTU2ak5sOU1QbVBXWk05M3FFdjhNUjZDU3FCSDZiS2R3NmVJcUhWZXhBQS13elVUZE84Z0NuQ2c1UGZvN1RBQzhYNm1oZ0laN2JlaVZ1MWN6YlVn?oc=5",
-   "title": "Trapped after collision in Pernis Rotterdam: fire brigade cuts driver from car",
-   "content_text": "Trapped after collision in Pernis Rotterdam: fire brigade cuts driver from car 112 in picture",
-   "image": null,
-   "date_published": "2026-12-11T09:47:31+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld",
-    "brandweer"
-   ],
-   "_source": "112 in Beeld"
-  },
-  {
-   "id": "168b2e8e3408b68e",
-   "url": "https://hoodline.com/2026/12/rockville-crews-free-passenger-trapped-in-trunk-after-i-270-crash-near-montrose-road/",
-   "title": "Rockville Crews Free Passenger Trapped in Trunk After I-270 Crash Near Montrose Road",
-   "content_text": "A passenger was found trapped in a trunk after a multi-vehicle crash on I-270 near Montrose Road. Crews cut the lid away to free them.",
-   "image": "https://img.hoodline.com/2026/12/rockville-crews-free-passenger-trapped-in-trunk-after-i-270-crash-near-montrose-road.webp",
-   "date_published": "2026-12-11T09:37:00+00:00",
-   "tags": [
-    "USA",
     "trapped"
    ],
    "_source": "Hoodline"

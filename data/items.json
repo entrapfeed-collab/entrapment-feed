@@ -1,5 +1,26 @@
 [
  {
+  "id": "68cc306a3db149b9",
+  "title": "Serious accident on the L227: A trapped passenger had to be freed by the fire department",
+  "summary": "Serious accident on the L227: A trapped passenger had to be freed by the fire department salzburg24",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTWRSblpkeW4yOVdEam9fS0hIQ2hEU29Lb0Vqb3hGVUdRdklORGk5akhzOUMxeHNBRHRxZWc2cThSczF3ZS1KeWZvZ3dVdHA5TWRpSkl3UGM2cTBBT2pNTzI1c2dIR3BYM0laWkFlX1M0ZGNhbWVkMUM4czktYmVZdjNBMzlWbkFBNjZicUJqRmxTTGNtT3FJdENsZHl0TV9Wb3NQQ3FZTGRBQWxhU2lBVmVlTDd0RGpTLTItZTFZajJSSXZmN3NZdThVcHVob0Y5WWFTVWNkM3JHMnRweDFtU3FieGw?oc=5",
+  "source": "salzburg24",
+  "region": "Austria",
+  "published": "2026-12-19T05:56:27+00:00",
+  "image": "",
+  "score": 12,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-19T06:55:22.267438+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf der L227: Eingeklemmter Pkw-Insasse musste von Feuerwehr befreit werden",
+  "original_summary": "Schwerer Unfall auf der L227: Eingeklemmter Pkw-Insasse musste von Feuerwehr befreit werden salzburg24",
+  "translated_from": "German"
+ },
+ {
   "id": "33ba2151bdbfad96",
   "title": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal",
   "summary": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal Il Resto del Carlino",
@@ -270,6 +291,26 @@
   "original_title": "Terribile incidente tra Castellamonte e Filia: auto elettrica si ribalta nel fosso",
   "original_summary": "A bordo dell'auto c'erano due persone, che sono rimaste incastrate tra le lamiere accartocciate del mezzo. Sono state estratte dal veicolo dai pompieri e affidate alle cure degli operatori del 118 ...",
   "translated_from": "Italian"
+ },
+ {
+  "id": "07058b83911d614c",
+  "title": "Car occupant trapped in crash in Thalgau, three injured, some seriously",
+  "summary": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three people were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
+  "url": "https://www.salzburg24.at/news/salzburg/flachgau/schwerer-unfall-auf-der-l227-eingeklemmter-pkw-insasse-musste-von-feuerwehr-befreit-werden-art-348401",
+  "source": "SALZBURG24",
+  "region": "Austria",
+  "published": "2026-12-18T08:56:00+00:00",
+  "image": "https://www.salzburg24.at/storage/image/7/5/3/0/1170357_vu-in-thalgau_metadaten_1H9xOg_J45XoQ.jpg",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-19T06:55:24.236210+00:00",
+  "lang": "de",
+  "original_title": "Pkw-Insasse bei Crash in Thalgau eingeklemmt, drei teils Schwerverletzte",
+  "original_summary": "Schwerer Verkehrsunfall am Freitagabend auf der Fuschler Straße (L227) in Thalgau: Drei Menschen wurden verletzt, zwei davon schwer. Eine Person musste von der Feuerwehr mit hydraulischem Rettungsgerät aus dem Wrack befreit werden.",
+  "translated_from": "German"
  },
  {
   "id": "2ba54383403e7999",
@@ -3704,43 +3745,6 @@
    "trapped"
   ],
   "first_seen": "2026-12-11T23:17:54.217244+00:00",
-  "lang": "en"
- },
- {
-  "id": "397f903ef23e2277",
-  "title": "Trapped after collision in Pernis Rotterdam: fire brigade cuts driver from car",
-  "summary": "Trapped after collision in Pernis Rotterdam: fire brigade cuts driver from car 112 in picture",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00YjczZWNkMUpLeC12cHVmNXNKcUlfYlc0RTU2ak5sOU1QbVBXWk05M3FFdjhNUjZDU3FCSDZiS2R3NmVJcUhWZXhBQS13elVUZE84Z0NuQ2c1UGZvN1RBQzhYNm1oZ0laN2JlaVZ1MWN6YlVn?oc=5",
-  "source": "112 in Beeld",
-  "region": "Netherlands",
-  "published": "2026-12-11T09:47:31+00:00",
-  "image": "",
-  "score": 12,
-  "tags": [
-   "beknel",
-   "bekneld",
-   "brandweer"
-  ],
-  "first_seen": "2026-12-11T11:42:51.656651+00:00",
-  "lang": "nl",
-  "original_title": "Bekneld na botsing in Pernis Rotterdam: brandweer knipt bestuurder uit auto",
-  "original_summary": "Bekneld na botsing in Pernis Rotterdam: brandweer knipt bestuurder uit auto 112 in Beeld",
-  "translated_from": "Dutch"
- },
- {
-  "id": "168b2e8e3408b68e",
-  "title": "Rockville Crews Free Passenger Trapped in Trunk After I-270 Crash Near Montrose Road",
-  "summary": "A passenger was found trapped in a trunk after a multi-vehicle crash on I-270 near Montrose Road. Crews cut the lid away to free them.",
-  "url": "https://hoodline.com/2026/12/rockville-crews-free-passenger-trapped-in-trunk-after-i-270-crash-near-montrose-road/",
-  "source": "Hoodline",
-  "region": "USA",
-  "published": "2026-12-11T09:37:00+00:00",
-  "image": "https://img.hoodline.com/2026/12/rockville-crews-free-passenger-trapped-in-trunk-after-i-270-crash-near-montrose-road.webp",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-11T19:31:06.001308+00:00",
   "lang": "en"
  }
 ]
