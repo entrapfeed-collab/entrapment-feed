@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "4922878bb2f8c452",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMV9EYTR6UFctNVk2ZUhQWmk5Yk9rSUM0azJlRlZzSUdJS0pQM0Zub0pBS0VjLVRlOEpCNG1JOTF5UnZGV2tkYUJJNVRZVTQzcEhXWW80THF2N2dhenBhdl9TTTMtUnZGeWVTTGdodm1kNnhhRDNRcWsxRnFUN2llMldSS1VDNkdPQUJV?oc=5",
+   "title": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen",
+   "content_text": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen Numeppel",
+   "image": null,
+   "date_published": "2026-12-19T22:21:56+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "Numeppel"
+  },
+  {
    "id": "64d824955fb0cf50",
    "url": "https://francesnews.com.br/post/2026/12/19/50234-homem-fica-preso-as-ferragens-apos-colisao-entre-carro-e-carreta-em-coruripe",
    "title": "Man is trapped in wreckage after collision between car and trailer in Coruripe",
@@ -2728,19 +2742,6 @@
     "eingeklemmt"
    ],
    "_source": "Nachrichten.jetzt"
-  },
-  {
-   "id": "9bbe03dec3011981",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVVNVEtBYmlmN24zN3dWcVlraGt2MU5VWkpvdy1NdmdnYkNRbC03VVB1RFBoOWI4NEttRTRfRkVPa0k5WU5nYW45ZUpHeUd2dzFZdjRfZTMtbXZxbTVBOWdGWGNkR2ZlZ1FSdmxDcmI0Mjl3cTZodTRlMUFYN1dGTjFEV3dPT2hEOTVvRmtwVUtYbm1vR3pCeWlkbDZ6d1Nxd3fSAaIBQVVfeXFMT3VVTVRLQWJpZjduMzd3VnFZa2hrdjFOVVpKb3ctTXZnZ2JDUWwtN1VQdURQaDliODRLbUU0X0ZFT2tJOVlOZ2FuOWVKR3lHdncxWXY0X2UzLW12cW01QTlnRlhjZEdmZWdRUnZsQ3JiNDI5d3E2aHU0ZTFBWDdXRk4xRFd3T09oRDk1b0ZrcFVLWG5tb0d6QnlpZGw2endTcXd3?oc=5",
-   "title": "One trapped, two injured in highway lorry crash",
-   "content_text": "One trapped, two injured in highway lorry crash NST Online",
-   "image": null,
-   "date_published": "2026-12-12T03:45:45+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "NST Online"
   }
  ]
 }
