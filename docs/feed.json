@@ -261,6 +261,20 @@
    "_source": "Vogelsberger Zeitung"
   },
   {
+   "id": "5614c04585806761",
+   "url": "https://polizei.news/2026/12/19/bewusstlos-im-unfallauto-eingeklemmt-feuerwehr-klappt-dach-fuer-schnelle-rettung-auf/",
+   "title": "Unconscious trapped in the accident car: Fire brigade opens the roof for a quick rescue",
+   "content_text": "(Emmerthal-Grohnde, Lower Saxony). On Friday, December 18th, 2026, emergency services from the Emmerthal municipal fire department were called to the Federal ...",
+   "image": null,
+   "date_published": "2026-12-18T03:41:00+00:00",
+   "tags": [
+    "Switzerland",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "polizei"
+  },
+  {
    "id": "16a0b2663598780e",
    "url": "https://regionalheute.de/helmstedt/unfall-bei-der-ruebenernte-person-mit-dem-arm-im-foerderband-eingeklemmt-helmstedt-1797589520/",
    "title": "Accident during beet harvest in the Helmstedt district: arm caught in the conveyor belt",
@@ -2721,20 +2735,6 @@
     "preso às ferragens"
    ],
    "_source": "TopElegance"
-  },
-  {
-   "id": "69ce0eb2fd51b535",
-   "url": "https://hoodline.com/2026/12/chambersburg-driver-freed-in-two-minutes-after-car-slams-into-tree-on-scotland-avenue/",
-   "title": "Chambersburg Driver Freed in Two Minutes After Car Slams Into Tree on Scotland Avenue",
-   "content_text": "A driver became trapped inside a car after it struck a tree in the 900 block of Scotland Avenue in Chambersburg on Wednesday, and firefighters had the person freed within two minutes. The car ...",
-   "image": "https://img.hoodline.com/2026/12/chambersburg-driver-freed-in-two-minutes-after-car-slams-into-tree-on-scotland-avenue.webp",
-   "date_published": "2026-12-11T10:05:00+00:00",
-   "tags": [
-    "USA",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "Hoodline"
   }
  ]
 }

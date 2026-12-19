@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 06:55:39 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 07:51:47 +0000</lastBuildDate>
 <item>
 <title>Serious accident on the L227: A trapped passenger had to be freed by the fire department</title>
 <link>https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTWRSblpkeW4yOVdEam9fS0hIQ2hEU29Lb0Vqb3hGVUdRdklORGk5akhzOUMxeHNBRHRxZWc2cThSczF3ZS1KeWZvZ3dVdHA5TWRpSkl3UGM2cTBBT2pNTzI1c2dIR3BYM0laWkFlX1M0ZGNhbWVkMUM4czktYmVZdjNBMzlWbkFBNjZicUJqRmxTTGNtT3FJdENsZHl0TV9Wb3NQQ3FZTGRBQWxhU2lBVmVlTDd0RGpTLTItZTFZajJSSXZmN3NZdThVcHVob0Y5WWFTVWNkM3JHMnRweDFtU3FieGw?oc=5</link>
@@ -166,6 +166,14 @@
 <description>[Germany] One person dies, four others are seriously injured - 120 emergency services on site - Bundeswehr soldiers provide first aid... (Source: Vogelsberger Zeitung)</description>
 <media:content url="https://www.vogelsberger-zeitung.de/wp-content/uploads/2026/12/2026-12-18-A7-Unfall-Uttrichshausen_FDM_001.jpg" medium="image"/>
 <enclosure url="https://www.vogelsberger-zeitung.de/wp-content/uploads/2026/12/2026-12-18-A7-Unfall-Uttrichshausen_FDM_001.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Unconscious trapped in the accident car: Fire brigade opens the roof for a quick rescue</title>
+<link>https://polizei.news/2026/12/19/bewusstlos-im-unfallauto-eingeklemmt-feuerwehr-klappt-dach-fuer-schnelle-rettung-auf/</link>
+<guid isPermaLink="false">5614c04585806761</guid>
+<pubDate>Fri, 18 Dec 2026 03:41:00 +0000</pubDate>
+<category>Switzerland</category>
+<description>[Switzerland] (Emmerthal-Grohnde, Lower Saxony). On Friday, December 18th, 2026, emergency services from the Emmerthal municipal fire department were called to the Federal ... (Source: polizei)</description>
 </item>
 <item>
 <title>Accident during beet harvest in the Helmstedt district: arm caught in the conveyor belt</title>
@@ -1708,15 +1716,5 @@
 <pubDate>Fri, 11 Dec 2026 10:59:22 +0000</pubDate>
 <category>Brazil</category>
 <description>[Brazil] Four-car pileup leaves driver trapped in wreckage on BR-280, in Mafra TopElegance (Source: TopElegance)</description>
-</item>
-<item>
-<title>Chambersburg Driver Freed in Two Minutes After Car Slams Into Tree on Scotland Avenue</title>
-<link>https://hoodline.com/2026/12/chambersburg-driver-freed-in-two-minutes-after-car-slams-into-tree-on-scotland-avenue/</link>
-<guid isPermaLink="false">69ce0eb2fd51b535</guid>
-<pubDate>Fri, 11 Dec 2026 10:05:00 +0000</pubDate>
-<category>USA</category>
-<description>[USA] A driver became trapped inside a car after it struck a tree in the 900 block of Scotland Avenue in Chambersburg on Wednesday, and firefighters had the person freed within two minutes. The car ... (Source: Hoodline)</description>
-<media:content url="https://img.hoodline.com/2026/12/chambersburg-driver-freed-in-two-minutes-after-car-slams-into-tree-on-scotland-avenue.webp" medium="image"/>
-<enclosure url="https://img.hoodline.com/2026/12/chambersburg-driver-freed-in-two-minutes-after-car-slams-into-tree-on-scotland-avenue.webp" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>
