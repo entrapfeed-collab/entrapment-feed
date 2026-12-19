@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9df1973475936f34",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBKdXBQM040Vm9CNEdmS1FHd1hZcHZ2ZWxMZVhaNGVRamdSQXN5blcwT2gzZi1WRnhxY0VLRzV1UTVlUQ?oc=5",
+   "title": "Rescue operation - Fire brigade freed injured people from accident wreckage",
+   "content_text": "Rescue operation - Fire brigade freed injured people from accident wreck Kronen Zeitung",
+   "image": null,
+   "date_published": "2026-12-19T09:52:00+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "Kronen Zeitung"
+  },
+  {
    "id": "746f973c92f285aa",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXdPUHNFX25RY044Qzh5em95M2d5bjg2YjZLNEx4SkdCWS1OVC1YaUg4SkRFc2xDb3ZLejd4bUhXTGVpT1MtNlpwMWNFRlNhS1lBLVdrU21nOFU1MUoxWmswVGtJVWZQbnc0dEFJaEctZi1FcVF6RnBnbE1VZXczSXZQWjZjUFZZdzliemUwbnQ5M2d3YlN1SUtzV3p1MG56ZmhwQmlUczlzYVlOR1NnTGJhMGFwM1ltZVNCT2FPUm1NTDliVkE3QjhhZTVadw?oc=5",
    "title": "Paluzza, car crashes into a pole: 21 year old boy stuck between the sheets of metal",
@@ -86,6 +100,20 @@
     "extricated"
    ],
    "_source": "WSMV"
+  },
+  {
+   "id": "0848fa1e69750d17",
+   "url": "https://www.msn.com/de-at/nachrichten/other/feuerwehr-befreite-verletzten-aus-unfallwrack/ar-AA2jVl9v",
+   "title": "Firefighters freed injured people from the wreckage of the accident",
+   "content_text": "A serious traffic accident occurred on Friday evening on Fuschler Straße (L227) in Thalgau (Salzburg): three occupants suffered injuries. One person had to be taken by the Floriani disciples with...",
+   "image": null,
+   "date_published": "2026-12-19T02:33:20+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "Kronen Zeitung on MSN"
   },
   {
    "id": "c8ada7c3db4d8f4e",
@@ -2710,33 +2738,6 @@
     "feuerwehr"
    ],
    "_source": "Instagram"
-  },
-  {
-   "id": "64fe2c1f18555933",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaEtmcW5wRDBiZE0zNVJQNG5oU0xNb054T2dZVkNYLXZydGxnSElPckFYdDFZSmhLaGtmWG5GNk14UHNJckJsY1g1bFJuQ1lPRTRGamhmNklaR21VaUtfU1Q2SFFUWjJrRS1wNVM5d1V5ei1kTHNyMnNxRWVFbGN4c295WHRYT0ZxSFQzbE5ORG0yQjBCd0IyYlRGS3ZxMFFnNl8ybERBWVVVcUVIZ0pqdGt2WERZS0VwVXMxVw?oc=5",
-   "title": "A blessing in disguise: Serious car accident on ice - driver trapped in the wreckage after a crash",
-   "content_text": "A blessing in disguise: Serious car accident on ice - driver trapped in wreckage after crash MeinBezirk.at",
-   "image": null,
-   "date_published": "2026-12-11T15:38:02+00:00",
-   "tags": [
-    "Austria",
-    "eingeklemmt"
-   ],
-   "_source": "MeinBezirk.at"
-  },
-  {
-   "id": "d583c24ba0fbcc6c",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQTVKb05DYjdmcThIRGgxTzN2NTVYcXZPemx1Y1lkRmNvUjR4WC1yMlFldUhjT0RvWkd6T3l2ZVc4a1hzeWp5WmUyVzZ3OEhOdVM0QjJUdG1zeVRwbFdHdnRhTHN2S3g0Q0FpbUt6QTZqNEY1X3JYUFh0R3JzVWdHT2J5MlBIX1pReWZCT1UzZw?oc=5",
-   "title": "Scio Township Firefighters Free Driver Trapped in Vehicle",
-   "content_text": "Scio Township Firefighters Free Driver Trapped in Vehicle The Sun Times News",
-   "image": null,
-   "date_published": "2026-12-11T15:16:58+00:00",
-   "tags": [
-    "Australia",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "The Sun Times News"
   }
  ]
 }
