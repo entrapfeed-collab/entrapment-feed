@@ -533,6 +533,20 @@
    "_source": "Vogelsberger Zeitung"
   },
   {
+   "id": "91c89785b7a24744",
+   "url": "https://www.meine-onlinezeitung.de/weser-ith-news/eschershausen-stadtoldendorf/blaulicht/unfall-auf-der-l-583-zwischen-stadtoldendorf-und-arholzen-feuerwehr-befreit-fahrer-aus-pkw",
+   "title": "Unfall auf der L 583 zwischen Stadtoldendorf und Arholzen: Feuerwehr befreit Fahrer aus Pkw",
+   "content_text": "Die Feuerwehr befreite den Mann aus dem Fahrzeug, versorgte und betreute ihn bis zum Eintreffen des Rettungsdienstes. Dieser brachte ihn in ein nahegelegenes Krankenhaus. Während der Rettungsarbeiten ...",
+   "image": "https://meine-onlinezeitung.de/images/2026/71/1837.jpg#joomlaImage://local-images/2026/71/1837.jpg?width=1600&height=900",
+   "date_published": "2026-12-18T05:46:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "Meine Onlinezeitung"
+  },
+  {
    "id": "5614c04585806761",
    "url": "https://polizei.news/2026/12/19/bewusstlos-im-unfallauto-eingeklemmt-feuerwehr-klappt-dach-fuer-schnelle-rettung-auf/",
    "title": "Unconscious trapped in the accident car: Fire brigade opens the roof for a quick rescue",
@@ -804,6 +818,19 @@
     "bekneld"
    ],
    "_source": "WÃ¢ldNet"
+  },
+  {
+   "id": "5996469b9124c784",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUIzNklBSURfSjlCeGlfdjItelpnY2RINE93cGhObXhxcHVING9pYTctTXA4THg3bWtRZkwwYkZiZWJWZmswaGxCZmxBWVQ4aWlRRVlIbDBHWFhNM0VMeUhHVnY3OGNmNFV4WDRnN3RMNkdObktBWC1Ba003RjViNFVFQVM4WGdnTFdQWE52Wnk3aUZRYnN0NW1tRzJBOFdyS1I5M2VCQU1fZw?oc=5",
+   "title": "Woman cut free from car after collision with parked van in Luton",
+   "content_text": "Woman cut free from car after collision with parked van in Luton Luton Today",
+   "image": null,
+   "date_published": "2026-12-17T12:11:00+00:00",
+   "tags": [
+    "UK",
+    "cut free"
+   ],
+   "_source": "Luton Today"
   },
   {
    "id": "7a4bbafb86dc4d5c",
@@ -2714,33 +2741,6 @@
     "trapped"
    ],
    "_source": "China Labour Bulletin"
-  },
-  {
-   "id": "e2d06bc39a6ab5dd",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZGNsaktPSjllbWQxWjUwU2owWm91X3ZJU19fWjdjdUlDbko4YWczMm5IRk1vVzU0ZlBwZl9Lek1HRmpsa0ptR2s5bEt4aFh0eGpUWWVXN29QVGF2aTNWanR3S2Q5ZlRmRWZobGhTRll2ZXl2dU5sZFRCeHBWZS1qalkxVWgtSXJQVTY5V0U1QnAtNm1zNnQ4dk1tblRMX19JeHRVWmZobDB4YmFVUXFZbm0zXzFsd3MzcUVndGxyeWVIeHp5Y2VlM083aExiMkVUSEtHRjdNOA?oc=5",
-   "title": "MT-020; Firefighters extricate cattle trapped in wreckage after trailer overturns",
-   "content_text": "MT-020; Firefighters extricate cattle trapped in wreckage after trailer overturns www.almeidanews.com.br",
-   "image": null,
-   "date_published": "2026-12-12T02:08:00+00:00",
-   "tags": [
-    "Brazil",
-    "bombeiros",
-    "desencarcer"
-   ],
-   "_source": "www.almeidanews.com.br"
-  },
-  {
-   "id": "47ad29cf712e6c9b",
-   "url": "https://www.ecovicentino.it/vicenza/arcugnano/auto-esce-di-strada-e-si-ribalta-ferito-il-conducente-incastrato-tra-le-lamiere/",
-   "title": "The car goes off the road and overturns, the driver is injured and stuck between the sheets of metal",
-   "content_text": "A man was stuck between the sheets of his car which ended up upside down among the vegetation after he lost control of it. Scared tonight...",
-   "image": "https://www.ecovicentino.it/wp-content/uploads/2026/12/Incidente.jpeg",
-   "date_published": "2026-12-12T02:04:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "L'Eco Vicentino"
   }
  ]
 }
