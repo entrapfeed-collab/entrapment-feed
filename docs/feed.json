@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "64d824955fb0cf50",
+   "url": "https://francesnews.com.br/post/2026/12/19/50234-homem-fica-preso-as-ferragens-apos-colisao-entre-carro-e-carreta-em-coruripe",
+   "title": "Man is trapped in wreckage after collision between car and trailer in Coruripe",
+   "content_text": "A 50-year-old victim was rescued by Samu with serious injuries in the village of Poxim and transferred by helicopter to HGE, in Maceió.",
+   "image": "https://img.dhost.cloud/eHXwVFxTngwlx2J-RW5-r9SFKyo=/1200x630/smart/https://fcomunic.s3.us-west-004.backblazeb2.com/images/04650/9723b9695b45c1950f2c9eea813ad543fb2.png?name=homem-fica-preso-as-ferragens.png",
+   "date_published": "2026-12-19T20:50:00+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Francês News"
+  },
+  {
    "id": "c29d46b798236ef9",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3c1cGlpNEFJUjhSUGNGdllMSHExWEJNSGsxTmZtV3NjdDJBWS1XLXlZSm53SkR6RnlXdmhaVG5yQXU1WjRqVnZIQ0FURzFxT01wbXFXcVZqcGVLd015eXBpYTFUSEVHNWRwSThyWGhyYkxoWXVwNXhVZDV0blFGeUtCZ3BYQVBpXzFxS0hSSlkyUnRkU2NFWlQxOVJMaVMzaWxB?oc=5",
    "title": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike",
@@ -535,8 +548,8 @@
   {
    "id": "91c89785b7a24744",
    "url": "https://www.meine-onlinezeitung.de/weser-ith-news/eschershausen-stadtoldendorf/blaulicht/unfall-auf-der-l-583-zwischen-stadtoldendorf-und-arholzen-feuerwehr-befreit-fahrer-aus-pkw",
-   "title": "Unfall auf der L 583 zwischen Stadtoldendorf und Arholzen: Feuerwehr befreit Fahrer aus Pkw",
-   "content_text": "Die Feuerwehr befreite den Mann aus dem Fahrzeug, versorgte und betreute ihn bis zum Eintreffen des Rettungsdienstes. Dieser brachte ihn in ein nahegelegenes Krankenhaus. Während der Rettungsarbeiten ...",
+   "title": "Accident on the L 583 between Stadtoldendorf and Arholzen: Fire brigade frees driver from car",
+   "content_text": "The fire department freed the man from the vehicle and looked after him until the emergency services arrived. He took him to a nearby hospital. During the rescue work...",
    "image": "https://meine-onlinezeitung.de/images/2026/71/1837.jpg#joomlaImage://local-images/2026/71/1837.jpg?width=1600&height=900",
    "date_published": "2026-12-18T05:46:00+00:00",
    "tags": [
@@ -2728,19 +2741,6 @@
     "trapped"
    ],
    "_source": "NST Online"
-  },
-  {
-   "id": "ca426bbb131ee8d1",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXlNTXJ3MFFsWEhBSzdNdHpsSG15TzZNZF9lR3NpUHhYLWRzUExORkQtUW41NlNnc05HRkNReHA2ZWNpX0E2UUt4d2VsaXRKZDVhTFZCRjl5NmdEeFhiNF8tSTJqZHdEdGs1SU1hQWhLbG1RNVRuMlpCNnF3SVppQ3E1Wllyd2hnbGNXZmd2RHgwRUwyMjZwa0hRWQ?oc=5",
-   "title": "Bus driver rescues trapped motorist after Tuen Mun crash",
-   "content_text": "Bus driver rescues trapped motorist after Tuen Mun crash China Labour Bulletin",
-   "image": null,
-   "date_published": "2026-12-12T03:05:28+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "China Labour Bulletin"
   }
  ]
 }

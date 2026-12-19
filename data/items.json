@@ -1,5 +1,24 @@
 [
  {
+  "id": "64d824955fb0cf50",
+  "title": "Man is trapped in wreckage after collision between car and trailer in Coruripe",
+  "summary": "A 50-year-old victim was rescued by Samu with serious injuries in the village of Poxim and transferred by helicopter to HGE, in Maceió.",
+  "url": "https://francesnews.com.br/post/2026/12/19/50234-homem-fica-preso-as-ferragens-apos-colisao-entre-carro-e-carreta-em-coruripe",
+  "source": "Francês News",
+  "region": "Brazil",
+  "published": "2026-12-19T20:50:00+00:00",
+  "image": "https://img.dhost.cloud/eHXwVFxTngwlx2J-RW5-r9SFKyo=/1200x630/smart/https://fcomunic.s3.us-west-004.backblazeb2.com/images/04650/9723b9695b45c1950f2c9eea813ad543fb2.png?name=homem-fica-preso-as-ferragens.png",
+  "score": 7,
+  "tags": [
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-19T21:38:43.802842+00:00",
+  "lang": "pt",
+  "original_title": "Homem fica preso às ferragens após colisão entre carro e carreta em Coruripe",
+  "original_summary": "Vítima de 50 anos foi resgatada pelo Samu com ferimentos graves no povoado Poxim e transferida de helicóptero para o HGE, em Maceió.",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "c29d46b798236ef9",
   "title": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike",
   "summary": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike Hoodline",
@@ -738,8 +757,8 @@
  },
  {
   "id": "91c89785b7a24744",
-  "title": "Unfall auf der L 583 zwischen Stadtoldendorf und Arholzen: Feuerwehr befreit Fahrer aus Pkw",
-  "summary": "Die Feuerwehr befreite den Mann aus dem Fahrzeug, versorgte und betreute ihn bis zum Eintreffen des Rettungsdienstes. Dieser brachte ihn in ein nahegelegenes Krankenhaus. Während der Rettungsarbeiten ...",
+  "title": "Accident on the L 583 between Stadtoldendorf and Arholzen: Fire brigade frees driver from car",
+  "summary": "The fire department freed the man from the vehicle and looked after him until the emergency services arrived. He took him to a nearby hospital. During the rescue work...",
   "url": "https://www.meine-onlinezeitung.de/weser-ith-news/eschershausen-stadtoldendorf/blaulicht/unfall-auf-der-l-583-zwischen-stadtoldendorf-und-arholzen-feuerwehr-befreit-fahrer-aus-pkw",
   "source": "Meine Onlinezeitung",
   "region": "Germany",
@@ -750,7 +769,11 @@
    "befreit",
    "feuerwehr"
   ],
-  "first_seen": "2026-12-19T20:41:32.524725+00:00"
+  "first_seen": "2026-12-19T20:41:32.524725+00:00",
+  "lang": "de",
+  "original_title": "Unfall auf der L 583 zwischen Stadtoldendorf und Arholzen: Feuerwehr befreit Fahrer aus Pkw",
+  "original_summary": "Die Feuerwehr befreite den Mann aus dem Fahrzeug, versorgte und betreute ihn bis zum Eintreffen des Rettungsdienstes. Dieser brachte ihn in ein nahegelegenes Krankenhaus. Während der Rettungsarbeiten ...",
+  "translated_from": "German"
  },
  {
   "id": "5614c04585806761",
@@ -1137,7 +1160,8 @@
   "tags": [
    "cut free"
   ],
-  "first_seen": "2026-12-19T20:41:22.856850+00:00"
+  "first_seen": "2026-12-19T20:41:22.856850+00:00",
+  "lang": "en"
  },
  {
   "id": "7a4bbafb86dc4d5c",
@@ -3730,22 +3754,6 @@
    "trapped"
   ],
   "first_seen": "2026-12-12T07:42:26.099040+00:00",
-  "lang": "en"
- },
- {
-  "id": "ca426bbb131ee8d1",
-  "title": "Bus driver rescues trapped motorist after Tuen Mun crash",
-  "summary": "Bus driver rescues trapped motorist after Tuen Mun crash China Labour Bulletin",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXlNTXJ3MFFsWEhBSzdNdHpsSG15TzZNZF9lR3NpUHhYLWRzUExORkQtUW41NlNnc05HRkNReHA2ZWNpX0E2UUt4d2VsaXRKZDVhTFZCRjl5NmdEeFhiNF8tSTJqZHdEdGs1SU1hQWhLbG1RNVRuMlpCNnF3SVppQ3E1Wllyd2hnbGNXZmd2RHgwRUwyMjZwa0hRWQ?oc=5",
-  "source": "China Labour Bulletin",
-  "region": "USA",
-  "published": "2026-12-12T03:05:28+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-13T00:12:33.144305+00:00",
   "lang": "en"
  }
 ]
