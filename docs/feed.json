@@ -19,6 +19,20 @@
    "_source": "UdineToday"
   },
   {
+   "id": "6dc0e1782132de91",
+   "url": "https://www.deltafm.fr/trois-blesses-apres-un-refus-de-priorite-a-longuenesse-un-jeune-homme-desincarcere",
+   "title": "Three injured after a refusal of priority in Longuenesse: a young woman extricated",
+   "content_text": "Three people were injured this Saturday morning in Longuenesse after a collision on Avenue Georges-Clemenceau. A 26-year-old young woman had to be extricated.",
+   "image": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/filters:format(jpeg)/medias/ZXlfPmROz9/image/bocid-688-908d07028274-format16by9.jpg",
+   "date_published": "2026-12-19T13:27:47+00:00",
+   "tags": [
+    "France",
+    "désincarcér",
+    "incarcéré"
+   ],
+   "_source": "Delta FM"
+  },
+  {
    "id": "9f9cd304a2d6990b",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZmxYYklSa2MxekkxbkdXUExhQkl0bTdFSEM4b3ducVVBOURqRndpUUlHUDlZdjFqbTVyNnJaR1dLSDZnMi1uc1hCU0JYSGstMk8yZWRFUGZmaWx1d2h3WHRHYmJqOXhOWHRjX0owTHNEY21PRG1UbXFBTU5Jc2FKZTFXRmFwb2VrV1RKT3NnU2lpVk5kOGw4MGdSUjhrMnJwdnQ0MlBSaXRGQkxkTkoxb3hZOWVscjBSSDZzbG03RmlMejhLbDZwcXFGOGxCQQ?oc=5",
    "title": "Serious traffic accident as a practice scenario - several people trapped - kfv-ab.de",
@@ -901,6 +915,21 @@
     "eingeklemmt"
    ],
    "_source": "SWR"
+  },
+  {
+   "id": "3965b5b2551903d3",
+   "url": "https://www.portalbraniewo.pl/artykul/8587,dostawczak-zderzyl-sie-z-ciezarowka-kierowca-byl-uwieziony-w-rozbitym-aucie",
+   "title": "A delivery van collided with a truck. The driver was trapped in the crashed car",
+   "content_text": "A serious accident near Sawymi in the Pieniężno commune. A delivery van collided with a truck. Firefighters freed the stuck driver.",
+   "image": null,
+   "date_published": "2026-12-17T04:46:00+00:00",
+   "tags": [
+    "Poland",
+    "strażacy",
+    "uwięzion",
+    "zakleszcz"
+   ],
+   "_source": "portalbraniewo"
   },
   {
    "id": "690bc19b8f9c1d2f",
@@ -2712,32 +2741,6 @@
     "trapped"
    ],
    "_source": "WECT"
-  },
-  {
-   "id": "fce872e9d9ffc956",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFBSSnRGMVBKLVlEeTFueGIwekNQSU9LaTZVeEprVG14U1c0TEJGbUZiaVdETGpGb0c1aTQ5Mi1PanlnM001YVotamRKUW9NNzFNdWZYeEdITEI2UHpJU1h2bzUzdXFudjh4NWpYZ0RZSEd0cWJ1U2ZnODUxd0ZIZ1pWY2U4OVF5SjFv?oc=5",
-   "title": "Aston PA Crash: Woman Freed From Wreck After Collision Involving School Van",
-   "content_text": "Aston PA Crash: Woman Freed From Wreck After Collision Involving School Van Hoodline",
-   "image": null,
-   "date_published": "2026-12-11T21:15:14+00:00",
-   "tags": [
-    "UK",
-    "freed from"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "59809e3f98d54ecd",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX3RjRHlvWnBNWldiYUp6NHJhUVJ1b2E5czJCeS1weWVBampkZE1hdHpBUlVaWDdjVVllV0M2cV9DTVpxNlUtSlVhcjBpeDZXOEYyUi1qaHhpTVBNeWFyNDBNWHdlVGZHaVNfemFmczlpR0F5RWY3NUxBVlJ1M3JzRFFuSVAwc2NVMVBfdEFaQTZnTHpYQk5kUndxYkxrTGFJTlUyOVhVWUZmd2gxenpkS0VIdVJDNkVXbFo1cGNESEhIbk80WUF2ZUYxSDRIY2x5?oc=5",
-   "title": "JSO officers rush to help truck driver pinned after semi overturns near I-95, I-10",
-   "content_text": "JSO officers rush to help truck driver pinned after semi overturns near I-95, I-10 News4JAX",
-   "image": null,
-   "date_published": "2026-12-11T20:11:22+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "News4JAX"
   }
  ]
 }

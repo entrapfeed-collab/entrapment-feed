@@ -19,6 +19,26 @@
   "translated_from": "Italian"
  },
  {
+  "id": "6dc0e1782132de91",
+  "title": "Three injured after a refusal of priority in Longuenesse: a young woman extricated",
+  "summary": "Three people were injured this Saturday morning in Longuenesse after a collision on Avenue Georges-Clemenceau. A 26-year-old young woman had to be extricated.",
+  "url": "https://www.deltafm.fr/trois-blesses-apres-un-refus-de-priorite-a-longuenesse-un-jeune-homme-desincarcere",
+  "source": "Delta FM",
+  "region": "France",
+  "published": "2026-12-19T13:27:47+00:00",
+  "image": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/filters:format(jpeg)/medias/ZXlfPmROz9/image/bocid-688-908d07028274-format16by9.jpg",
+  "score": 9,
+  "tags": [
+   "désincarcér",
+   "incarcéré"
+  ],
+  "first_seen": "2026-12-19T17:36:46.614207+00:00",
+  "lang": "fr",
+  "original_title": "Trois blessées après un refus de priorité à Longuenesse : une jeune femme désincarcérée",
+  "original_summary": "Trois personnes ont été blessées ce samedi matin à Longuenesse après une collision avenue Georges-Clemenceau. Une jeune femme de 26 ans a dû être désincarcérée.",
+  "translated_from": "French"
+ },
+ {
   "id": "9f9cd304a2d6990b",
   "title": "Serious traffic accident as a practice scenario - several people trapped - kfv-ab.de",
   "summary": "Serious traffic accident as a practice scenario - several people trapped kfv-ab.de",
@@ -240,7 +260,7 @@
   "region": "Canada",
   "published": "2026-12-19T02:41:00+00:00",
   "image": "",
-  "score": 9,
+  "score": 11,
   "tags": [
    "extricate",
    "extricated"
@@ -1249,6 +1269,27 @@
   "original_title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
   "original_summary": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR",
   "translated_from": "German"
+ },
+ {
+  "id": "3965b5b2551903d3",
+  "title": "A delivery van collided with a truck. The driver was trapped in the crashed car",
+  "summary": "A serious accident near Sawymi in the Pieniężno commune. A delivery van collided with a truck. Firefighters freed the stuck driver.",
+  "url": "https://www.portalbraniewo.pl/artykul/8587,dostawczak-zderzyl-sie-z-ciezarowka-kierowca-byl-uwieziony-w-rozbitym-aucie",
+  "source": "portalbraniewo",
+  "region": "Poland",
+  "published": "2026-12-17T04:46:00+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "strażacy",
+   "uwięzion",
+   "zakleszcz"
+  ],
+  "first_seen": "2026-12-19T17:36:54.023555+00:00",
+  "lang": "pl",
+  "original_title": "Dostawczak zderzył się z ciężarówką. Kierowca był uwięziony w rozbitym aucie",
+  "original_summary": "Groźny wypadek pod Sawitami w gminie Pieniężno. Dostawczak zderzył się z ciężarówką. Strażacy uwalniali zakleszczonego kierowcę.",
+  "translated_from": "Polish"
  },
  {
   "id": "690bc19b8f9c1d2f",
@@ -3716,38 +3757,6 @@
    "trapped"
   ],
   "first_seen": "2026-12-11T23:17:53.427415+00:00",
-  "lang": "en"
- },
- {
-  "id": "fce872e9d9ffc956",
-  "title": "Aston PA Crash: Woman Freed From Wreck After Collision Involving School Van",
-  "summary": "Aston PA Crash: Woman Freed From Wreck After Collision Involving School Van Hoodline",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFBSSnRGMVBKLVlEeTFueGIwekNQSU9LaTZVeEprVG14U1c0TEJGbUZiaVdETGpGb0c1aTQ5Mi1PanlnM001YVotamRKUW9NNzFNdWZYeEdITEI2UHpJU1h2bzUzdXFudjh4NWpYZ0RZSEd0cWJ1U2ZnODUxd0ZIZ1pWY2U4OVF5SjFv?oc=5",
-  "source": "Hoodline",
-  "region": "UK",
-  "published": "2026-12-11T21:15:14+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "freed from"
-  ],
-  "first_seen": "2026-12-11T23:17:59.353174+00:00",
-  "lang": "en"
- },
- {
-  "id": "59809e3f98d54ecd",
-  "title": "JSO officers rush to help truck driver pinned after semi overturns near I-95, I-10",
-  "summary": "JSO officers rush to help truck driver pinned after semi overturns near I-95, I-10 News4JAX",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX3RjRHlvWnBNWldiYUp6NHJhUVJ1b2E5czJCeS1weWVBampkZE1hdHpBUlVaWDdjVVllV0M2cV9DTVpxNlUtSlVhcjBpeDZXOEYyUi1qaHhpTVBNeWFyNDBNWHdlVGZHaVNfemFmczlpR0F5RWY3NUxBVlJ1M3JzRFFuSVAwc2NVMVBfdEFaQTZnTHpYQk5kUndxYkxrTGFJTlUyOVhVWUZmd2gxenpkS0VIdVJDNkVXbFo1cGNESEhIbk80WUF2ZUYxSDRIY2x5?oc=5",
-  "source": "News4JAX",
-  "region": "USA",
-  "published": "2026-12-11T20:11:22+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-12T19:19:14.789760+00:00",
   "lang": "en"
  }
 ]
