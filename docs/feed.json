@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "e9b565e463c85a26",
+   "url": "https://www.salzburg24.at/news/salzburg/flachgau/mann-bei-auto-crash-in-thalgau-eingeklemmt-drei-teils-schwerverletzte-art-348401",
+   "title": "Man trapped in car crash in Thalgau, three injured, some seriously",
+   "content_text": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three men between the ages of 23 and 26 were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
+   "image": "https://www.salzburg24.at/storage/image/8/5/3/0/1170358_vu-in-thalgau_metadaten_1H9xOh_tLQiH5.jpg",
+   "date_published": "2026-12-19T11:04:30+00:00",
+   "tags": [
+    "Austria",
+    "eingeklemmt"
+   ],
+   "_source": "SALZBURG24"
+  },
+  {
    "id": "9df1973475936f34",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBKdXBQM040Vm9CNEdmS1FHd1hZcHZ2ZWxMZVhaNGVRamdSQXN5blcwT2gzZi1WRnhxY0VLRzV1UTVlUQ?oc=5",
    "title": "Rescue operation - Fire brigade freed injured people from accident wreckage",
@@ -86,6 +99,21 @@
     "extricated"
    ],
    "_source": "WTHR"
+  },
+  {
+   "id": "119de74e2301e8f4",
+   "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/auto-contro-un-palo-a-paluzza-conducente-incastrato-liberato-dai-vigili--b1060aa7-102b-4414-ad07-e012b6d1f612.html",
+   "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
+   "content_text": "The accident during the night on the SS52 bis. The Fire Brigade used shears and a spreader and extracted the injured person with the medical staff...",
+   "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2023/12/28/1703791207482_Intervento_vigili_del_fuoco.PNG",
+   "date_published": "2026-12-19T03:19:00+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "RaiNews"
   },
   {
    "id": "113c64ac9dd952be",
@@ -2710,34 +2738,6 @@
     "incastrat"
    ],
    "_source": "OggiTreviso"
-  },
-  {
-   "id": "6074669954c60b20",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbTIwcjBBWElob3RSdzZ0T1ZiVEJIMlRSTFJ3Q21FNkZ5dXBoZlZqQVd4REhaQ09LYUtPWDRhWlRPV0RmdExuZHFPMkVkM3hHYnhpeEFadWpVS25sRVVOMU5UWUZJZHhFbDI1Q2JjQWRYdGlZTzFadjV5ZTRKMWR1ZE9Za3BrTU5DbVl5elN5SWZXZE5razRSNDVsdzRxenFTaGRwb2pMZGdEc0FYNDJ5NDhCNDd6ZHlJYjJJZXVKRlRiZjF0TE9iUXdsaUdYWnVFaUZzUGtzNFB3VzNLU3hV?oc=5",
-   "title": "1 Killed in Pacoima Pedestrian Accident on Branford StreetParamedics pronounced the unidentified pedestrian dead at the scene Pacoima, CA. – A…",
-   "content_text": "1 Killed in Pacoima Pedestrian Accident on Branford StreetParamedics pronounced the unidentified pedestrian dead at the scene Pacoima, CA. – A pedestrian died after being struck by a vehicle in Pacoima on Friday morning. According to the Los Angeles Fire Department, the accident happened around 7 a.m. at 12455 W. Branford Street. A pedestrian was struck by a vehicle in unclear circumstances. The victim was pinned beneath the vehicle. Paramedics pronounced the unidentified pedestrian dead at the scene. More information on the accident was not available The Los Angeles Police Department is inves",
-   "image": null,
-   "date_published": "2026-12-11T18:35:18+00:00",
-   "tags": [
-    "USA",
-    "fire department",
-    "pinned"
-   ],
-   "_source": "Facebook"
-  },
-  {
-   "id": "88534af80096d334",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQXpZaVlwTUlCeTY0Y3NFQW0tVlp5TGRYRTZaUTg1bGtVS3dpeFZDcm1lOVRJb296c3N6U25FZ3k3dENlTHFlTzB0c1ltUzdnNkVsYVRn?oc=5",
-   "title": "Three completely destroyed cars - and for one woman any help comes too late: In a serious accident on the B8 between Neumarkt in der Oberpfalz and...",
-   "content_text": "Three completely destroyed cars - and any help comes too late for a woman: A woman died in a serious accident on the B8 between Neumarkt in der Oberpfalz and Postbauer-Heng on Friday afternoon. The fire department freed the trapped Instagram",
-   "image": null,
-   "date_published": "2026-12-11T17:15:42+00:00",
-   "tags": [
-    "Switzerland",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "Instagram"
   }
  ]
 }
