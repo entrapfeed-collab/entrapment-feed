@@ -155,6 +155,20 @@
    "_source": "RaiNews"
   },
   {
+   "id": "981948b5fe24fac0",
+   "url": "https://nachrichten.jetzt/2026/12/eingeklemmte-person-stirbt-nach-pkw-unfall-auf-der-b6/",
+   "title": "Trapped person dies after car accident on the B6",
+   "content_text": "A traffic accident on the B6 was fatal. Emergency services freed a person who was trapped in a car on a steep embankment.",
+   "image": "https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/162413-84f2f78d9d5fdc88.jpg",
+   "date_published": "2026-12-19T03:02:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt"
+   ],
+   "_source": "Nachrichten.jetzt"
+  },
+  {
    "id": "113c64ac9dd952be",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0syMmZDSG9iVF9IX0ZTQ2NXS1BnUUVyRllMemh5REZWT1E2OWUyempPVTZCLXhwejlHRG1tWUI3dkVLSWJsY3A5QXYzLW1HTVdWQlJHT1pmeDRGZ3FzQXBBUVlWQXlwQjk3QmhaZHY4WEFUeEpYSURmR1VpMHFzQVg0Vk1wbXZGVzMzTQ?oc=5",
    "title": "2 people extricated after Monday crash in Maury County",
@@ -2719,19 +2733,6 @@
    "content_text": "JSO officers rush to help truck driver pinned after semi overturns near I-95, I-10 News4JAX",
    "image": null,
    "date_published": "2026-12-11T20:11:22+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "News4JAX"
-  },
-  {
-   "id": "88392a1ead49d883",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOG5OakxhN1FDdTluSHFSU2daQjVyRWFwaUx3SEdUTGtMTlRacmZmV0RBd2pvVm9TRmJqUl96Vlhic3JVNHJJbzJyM3U0a2dXbGt6a1djN0RnalpibGNTTjFNSFVPQTliZkVTQjBvWjYyZ0thOG1wQTJJbG1NS0pRamlpeGpLc1dnYzBFcnRlX24yZEZuRC0xTnRLZDdla0NrWVhkUGNMWUY2TmZUUElHZWRTaVpSWWk0RlVqZGZIUGRQb0Q3bUhYUG1wOUl3amZCYzBJNg?oc=5",
-   "title": "Jacksonville officers rush to help truck driver pinned after semi overturns near I-95, I-10",
-   "content_text": "Jacksonville officers rush to help truck driver pinned after semi overturns near I-95, I-10 News4JAX",
-   "image": null,
-   "date_published": "2026-12-11T19:58:14+00:00",
    "tags": [
     "USA",
     "pinned"

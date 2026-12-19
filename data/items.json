@@ -212,6 +212,26 @@
   "translated_from": "Italian"
  },
  {
+  "id": "981948b5fe24fac0",
+  "title": "Trapped person dies after car accident on the B6",
+  "summary": "A traffic accident on the B6 was fatal. Emergency services freed a person who was trapped in a car on a steep embankment.",
+  "url": "https://nachrichten.jetzt/2026/12/eingeklemmte-person-stirbt-nach-pkw-unfall-auf-der-b6/",
+  "source": "Nachrichten.jetzt",
+  "region": "Germany",
+  "published": "2026-12-19T03:02:00+00:00",
+  "image": "https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/162413-84f2f78d9d5fdc88.jpg",
+  "score": 11,
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-19T16:44:12.630629+00:00",
+  "lang": "de",
+  "original_title": "Eingeklemmte Person stirbt nach Pkw-Unfall auf der B6",
+  "original_summary": "Auf der B6 endete ein Verkehrsunfall tödlich. Einsatzkräfte befreiten eine eingeklemmte Person aus einem Pkw in einer steilen Böschung.",
+  "translated_from": "German"
+ },
+ {
   "id": "113c64ac9dd952be",
   "title": "2 people extricated after Monday crash in Maury County",
   "summary": "2 people extricated after Monday crash in Maury County WSMV",
@@ -3728,22 +3748,6 @@
    "pinned"
   ],
   "first_seen": "2026-12-12T19:19:14.789760+00:00",
-  "lang": "en"
- },
- {
-  "id": "88392a1ead49d883",
-  "title": "Jacksonville officers rush to help truck driver pinned after semi overturns near I-95, I-10",
-  "summary": "Jacksonville officers rush to help truck driver pinned after semi overturns near I-95, I-10 News4JAX",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOG5OakxhN1FDdTluSHFSU2daQjVyRWFwaUx3SEdUTGtMTlRacmZmV0RBd2pvVm9TRmJqUl96Vlhic3JVNHJJbzJyM3U0a2dXbGt6a1djN0RnalpibGNTTjFNSFVPQTliZkVTQjBvWjYyZ0thOG1wQTJJbG1NS0pRamlpeGpLc1dnYzBFcnRlX24yZEZuRC0xTnRLZDdla0NrWVhkUGNMWUY2TmZUUElHZWRTaVpSWWk0RlVqZGZIUGRQb0Q3bUhYUG1wOUl3amZCYzBJNg?oc=5",
-  "source": "News4JAX",
-  "region": "USA",
-  "published": "2026-12-11T19:58:14+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-11T21:17:53.126966+00:00",
   "lang": "en"
  }
 ]

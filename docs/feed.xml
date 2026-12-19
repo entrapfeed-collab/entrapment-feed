@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 15:40:12 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 16:44:28 +0000</lastBuildDate>
 <item>
 <title>Car crashes into a pole in Paluzza: driver pulled from the wreckage</title>
 <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxObGphb21KMGd4cXNHNTBJcjZYYlh0WER2U0lEdm5VQi1pb2FEZnlERE0wTWRzaHJVU0M1NTNBNmQ5TkowNlZwWmJTRFFxakZ1ZTFaR0hUMHJ0Z0Z1VXE0RmU0S29OVXY4TE9sWWt0OXJ2ZTNzaEpIbXhNbXNEZU43TkdoTVpGVWR0WWVCMW9SRHZtV2FpNTl1bVRwWnE0UW5QelpKcEFKbXpEaU04c2h4X0FB?oc=5</link>
@@ -98,6 +98,16 @@
 <description>[Italy] The accident during the night on the SS52 bis. The Fire Brigade used shears and a spreader and extracted the injured person with the medical staff... (Source: RaiNews)</description>
 <media:content url="https://www.rainews.it/cropgd/1200x630/dl/img/2023/12/28/1703791207482_Intervento_vigili_del_fuoco.PNG" medium="image"/>
 <enclosure url="https://www.rainews.it/cropgd/1200x630/dl/img/2023/12/28/1703791207482_Intervento_vigili_del_fuoco.PNG" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Trapped person dies after car accident on the B6</title>
+<link>https://nachrichten.jetzt/2026/12/eingeklemmte-person-stirbt-nach-pkw-unfall-auf-der-b6/</link>
+<guid isPermaLink="false">981948b5fe24fac0</guid>
+<pubDate>Sat, 19 Dec 2026 03:02:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] A traffic accident on the B6 was fatal. Emergency services freed a person who was trapped in a car on a steep embankment. (Source: Nachrichten.jetzt)</description>
+<media:content url="https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/162413-84f2f78d9d5fdc88.jpg" medium="image"/>
+<enclosure url="https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/162413-84f2f78d9d5fdc88.jpg" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>2 people extricated after Monday crash in Maury County</title>
@@ -1718,13 +1728,5 @@
 <pubDate>Fri, 11 Dec 2026 20:11:22 +0000</pubDate>
 <category>USA</category>
 <description>[USA] JSO officers rush to help truck driver pinned after semi overturns near I-95, I-10 News4JAX (Source: News4JAX)</description>
-</item>
-<item>
-<title>Jacksonville officers rush to help truck driver pinned after semi overturns near I-95, I-10</title>
-<link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOG5OakxhN1FDdTluSHFSU2daQjVyRWFwaUx3SEdUTGtMTlRacmZmV0RBd2pvVm9TRmJqUl96Vlhic3JVNHJJbzJyM3U0a2dXbGt6a1djN0RnalpibGNTTjFNSFVPQTliZkVTQjBvWjYyZ0thOG1wQTJJbG1NS0pRamlpeGpLc1dnYzBFcnRlX24yZEZuRC0xTnRLZDdla0NrWVhkUGNMWUY2TmZUUElHZWRTaVpSWWk0RlVqZGZIUGRQb0Q3bUhYUG1wOUl3amZCYzBJNg?oc=5</link>
-<guid isPermaLink="false">88392a1ead49d883</guid>
-<pubDate>Fri, 11 Dec 2026 19:58:14 +0000</pubDate>
-<category>USA</category>
-<description>[USA] Jacksonville officers rush to help truck driver pinned after semi overturns near I-95, I-10 News4JAX (Source: News4JAX)</description>
 </item>
 </channel></rss>
