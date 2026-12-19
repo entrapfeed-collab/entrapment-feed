@@ -1,5 +1,24 @@
 [
  {
+  "id": "746f973c92f285aa",
+  "title": "Paluzza, car crashes into a pole: 21 year old boy stuck between the sheets of metal",
+  "summary": "Paluzza, car crashes into a pole: 21 year old boy stuck between the sheets of metal Messaggero Veneto",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXdPUHNFX25RY044Qzh5em95M2d5bjg2YjZLNEx4SkdCWS1OVC1YaUg4SkRFc2xDb3ZLejd4bUhXTGVpT1MtNlpwMWNFRlNhS1lBLVdrU21nOFU1MUoxWmswVGtJVWZQbnc0dEFJaEctZi1FcVF6RnBnbE1VZXczSXZQWjZjUFZZdzliemUwbnQ5M2d3YlN1SUtzV3p1MG56ZmhwQmlUczlzYVlOR1NnTGJhMGFwM1ltZVNCT2FPUm1NTDliVkE3QjhhZTVadw?oc=5",
+  "source": "Messaggero Veneto",
+  "region": "Italy",
+  "published": "2026-12-19T08:41:35+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-19T09:42:59.019146+00:00",
+  "lang": "it",
+  "original_title": "Paluzza, auto si schianta contro un palo: ragazzo di 21 anni incastrato tra le lamiere",
+  "original_summary": "Paluzza, auto si schianta contro un palo: ragazzo di 21 anni incastrato tra le lamiere Messaggero Veneto",
+  "translated_from": "Italian"
+ },
+ {
   "id": "fea72cfdb0dfec54",
   "title": "Off the road on the snowy slope: the car gets stuck in the ditch",
   "summary": "Off the road on the snowy climb: the car gets stuck in the ditch BresciaToday",
@@ -109,6 +128,66 @@
   "lang": "en"
  },
  {
+  "id": "9e2b52020e594470",
+  "title": "Fatal accident in Isla Mayor: a driver dies after overturning on the Rincón curve",
+  "summary": "The car left the road and was left in a mess, with the driver trapped inside. The Civil Traffic Guard investigates the fatal accident on Isla Mayor...",
+  "url": "https://www.lavozdelsur.es/ediciones/sevilla-provincia/accidente-mortal-en-isla-mayor-muere-un-conductor-al-volcar-en-la-curva-del-rincon.html",
+  "source": "lavozdelsur.es",
+  "region": "Spain",
+  "published": "2026-12-19T01:28:00+00:00",
+  "image": "https://d2mqpxndxh0mbq.cloudfront.net/articulos/articulos-212997.jpg",
+  "score": 7,
+  "tags": [
+   "atrapad"
+  ],
+  "first_seen": "2026-12-19T09:42:58.212592+00:00",
+  "lang": "es",
+  "original_title": "Accidente mortal en Isla Mayor: muere un conductor al volcar en la curva del Rincón",
+  "original_summary": "El turismo se salió de la vía y quedó hecho un amasijo, con el conductor atrapado dentro. La Guardia Civil de Tráfico investiga el accidente mortal en Isla Mayor ...",
+  "translated_from": "Spanish"
+ },
+ {
+  "id": "58ed3d9adc3b2c33",
+  "title": "Serious accident on the A661 near Offenbach brings rush-hour traffic to a standstill",
+  "summary": "Three cars collide on the A661 near Offenbach. The fire brigade frees a trapped person and the motorway is temporarily completely closed.",
+  "url": "https://ms-aktuell.de/welt/a661-offenbach-unfall-19-12-2026/",
+  "source": "Münster Aktuell",
+  "region": "Germany",
+  "published": "2026-12-19T00:55:00+00:00",
+  "image": "https://ms-aktuell.de/wp-content/uploads/2023/07/technology-g04fd6cc6a_1280.jpg",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-19T09:42:51.707524+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf der A661 bei Offenbach legt Feierabendverkehr lahm",
+  "original_summary": "Drei Autos kollidieren auf der A661 bei Offenbach. Die Feuerwehr befreit eine eingeklemmte Person, die Autobahn wird zeitweise voll gesperrt.",
+  "translated_from": "German"
+ },
+ {
+  "id": "f94f9d77ce64d67f",
+  "title": "A driver dies after overturning his vehicle in a traffic accident on Isla Mayor",
+  "summary": "The vehicle went off the road and overturned on the Rincón curve, where it was completely deformed and its driver trapped inside. Firefighters...",
+  "url": "https://www.diarioavanza.es/provincia/muere-conductor-volcar-vehiculo-accidente-trafico-isla-mayor/20261219095230032928.html",
+  "source": "Diario Avanza",
+  "region": "Spain",
+  "published": "2026-12-19T00:52:00+00:00",
+  "image": "https://www.diarioavanza.es/media/diarioavanza/images/2026/12/19/2026121909502628460.jpg",
+  "score": 9,
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "first_seen": "2026-12-19T09:42:58.211987+00:00",
+  "lang": "es",
+  "original_title": "Muere un conductor tras volcar su vehículo en un accidente de tráfico en Isla Mayor",
+  "original_summary": "El vehículo sufrió una salida de vía y volcó en la curva del Rincón, donde quedó completamente deformado y su conductor atrapado en el interior. Bomberos de ...",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "40a5bd95f74b7940",
   "title": "He crashes into a pole in Paluzza, the driver stuck between the sheets of metal",
   "summary": "In Paluzza a motorist was injured and trapped in the car after crashing into a pole. Freed by firefighters.",
@@ -197,6 +276,26 @@
   ],
   "first_seen": "2026-12-18T13:57:48.817875+00:00",
   "lang": "en"
+ },
+ {
+  "id": "375d20159eeb916f",
+  "title": "Serious accident in Flachgau: 3 injured, person trapped",
+  "summary": "Three people were injured in a traffic accident in Thalgau on Friday evening, two of them seriously. The fire department had to free one person from the car.",
+  "url": "https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf",
+  "source": "weekend.at",
+  "region": "Austria",
+  "published": "2026-12-18T12:22:00+00:00",
+  "image": "https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-19T09:42:53.076423+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall im Flachgau: 3 Verletzte, Person eingeklemmt",
+  "original_summary": "Bei einem Verkehrsunfall in Thalgau wurden am Freitagabend drei Personen verletzt, zwei davon schwer. Die Feuerwehr musste eine Person aus dem Pkw befreien.",
+  "translated_from": "German"
  },
  {
   "id": "cba3de1e4e9b9cae",
@@ -3640,102 +3739,5 @@
   ],
   "first_seen": "2026-12-11T15:45:16.100295+00:00",
   "lang": "en"
- },
- {
-  "id": "e7627046836b7d64",
-  "title": "Accident on the A3: motorhome trapped between trucks – two injured",
-  "summary": "Two occupants of a mobile home were injured on the A3 in Oberhausen. The vehicle was trapped between two trucks.",
-  "url": "https://www.waz.de/lokales/oberhausen/article413923734/unfall-auf-der-a3-wohnmobil-zwischen-lkw-eingeklemmt-zwei-verletzte.html",
-  "source": "WAZ",
-  "region": "Germany",
-  "published": "2026-12-11T14:52:49+00:00",
-  "image": "https://img.sparknews.funkemedien.de/413923890/413923890_1797003515_v16_9_1600.jpeg",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-11T15:45:25.182436+00:00",
-  "lang": "de",
-  "original_title": "Unfall auf der A3: Wohnmobil zwischen Lkw eingeklemmt – zwei Verletzte",
-  "original_summary": "Auf der A3 in Oberhausen haben sich zwei Insassen eines Wohnmobils verletzt. Das Fahrzeug wurde zwischen zwei Lkw eingeklemmt.",
-  "translated_from": "German"
- },
- {
-  "id": "7785ca54ec98fa17",
-  "title": "Serious accident on the A3 near Oberhausen: Two people in a motorhome trapped between trucks",
-  "summary": "Serious accident on the A3 near Oberhausen: Two people in a motorhome trapped between trucks WDR",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaW5zTE95dDlVb2JNMkZRQkpXbmQ5MVdwYThNVzRveU1Ga2I4dnpJSXNjWTd4N2dsa0RQdjFLMml5bm1EZi1xRlMtTU5rTXZZano2cTFZTkt2S0F2aGlORm9mQl9tVTVTeFhiZkdHM2lKLU9aSmNJbktSTDBjcEJEbW1OWkp3c0RjeTY4c213?oc=5",
-  "source": "WDR",
-  "region": "Germany",
-  "published": "2026-12-11T14:18:56+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-11T15:45:23.398157+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall auf A3 bei Oberhausen: Zwei Menschen im Wohnmobil zwischen Lkw eingeklemmt",
-  "original_summary": "Schwerer Unfall auf A3 bei Oberhausen: Zwei Menschen im Wohnmobil zwischen Lkw eingeklemmt WDR",
-  "translated_from": "German"
- },
- {
-  "id": "cd8c36a5448c9030",
-  "title": "Accident in Ratingen-Lintorf: Fire brigade frees trapped person - blue light report",
-  "summary": "Accident in Ratingen-Lintorf: Fire brigade frees trapped person Blue light report",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYzRVbkRab3FJWjNNZmVkREUxTXpFTTFCZUNjamNLUkxwSGViRGJ2Y2haMjZvZElPelhmMEF3clNVeWhzYjJ3QW04RWpwaExzREpCX09ZX0tZNnB4bklhd2lXRHh5VWtHdG5QeEtqQWRtdDU4WV94ZlRpbjdib1lpdEJjMUhGbW4tOW92TkxpM2FiS1BGaVpJ?oc=5",
-  "source": "Blaulicht-Report",
-  "region": "Germany",
-  "published": "2026-12-11T14:10:30+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-11T15:45:21.854720+00:00",
-  "lang": "de",
-  "original_title": "Unfall in Ratingen-Lintorf: Feuerwehr befreit eingeschlossene Person - Blaulicht-Report",
-  "original_summary": "Unfall in Ratingen-Lintorf: Feuerwehr befreit eingeschlossene Person Blaulicht-Report",
-  "translated_from": "German"
- },
- {
-  "id": "997c8438537c9ca3",
-  "title": "Santa Sofia, off-road car overturns under a bridge and gets stuck in the stairs of the river park. The driver removed from the cockpit",
-  "summary": "Santa Sofia, off-road car overturns under a bridge and gets stuck in the stairs of the river park. The driver removed from the cockpit ForliNotizie",
-  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOWjhkUUJKallRTWZReURKRjdqYW0zWGpTSUlIVF84ODVUUkQtWGlCS3RNbUdkMWFUS2tpRkJEcHJMZzdzZEpSbVNQbC1IQjl1RnEtZ2RtdTZSUzV0bElMWk9VazJ6aHdncE1URmJGUGNRVmQ4ZC1HZXo0aEVvcXdLSHo4VUlxbXVhN0pUSWozS0RvWHpYTzFoOWxSTTU4ZllDSlQ1NXZyTEpiUlZlZ2NPdjVQSmsybTY3NVJYNXI0dVBtQzlra3BVWkJ6T0xrWm9fNFlUVlUxQ3k1bXFGeXkyZ2hva09FREVmeXg1UkFoWG5wSGdEQm94UXNycTFUWUZJWGdUWUp1M2tuSzl0MzJReFRSSVo1UTI2?oc=5",
-  "source": "ForliNotizie",
-  "region": "Italy",
-  "published": "2026-12-11T14:10:00+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "estratt",
-   "incastrat"
-  ],
-  "first_seen": "2026-12-15T11:47:17.034982+00:00",
-  "lang": "it",
-  "original_title": "Santa Sofia, auto fuori strada si ribalta sotto un ponte e resta incastrata nelle scale del parco fluviale. Il conducente estratto dall'abitacolo",
-  "original_summary": "Santa Sofia, auto fuori strada si ribalta sotto un ponte e resta incastrata nelle scale del parco fluviale. Il conducente estratto dall'abitacolo ForliNotizie",
-  "translated_from": "Italian"
- },
- {
-  "id": "12f0f4481d25f0a8",
-  "title": "Car ends up off the road and gets stuck under the bridge: the shocking accident on the provincial road",
-  "summary": "Car ends up off the road and gets stuck under the bridge: the shocking accident on the ForlìToday provincial road",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd19aUjVGM1Q4T1l1c09TampqT1ZaMml3SlEyaHQyWm90V0dCVlJBUTFtUWJuaXhTWHdROWQ2Z1ZRWXk1UXRNSUgyS25Hb1dIaThFVkQ5c3BxWE0xWS1ncXlwU1JBNElqSnE0d2Zjbi1SNThCN21YRGVzQ242VnF2bk1mbWI3aFdoOEZwenhHM0Ztb2Y0SzhKQTVURXA5c082Z0lsT3FiMmMtWEVaVVRJ?oc=5",
-  "source": "ForlìToday",
-  "region": "Italy",
-  "published": "2026-12-11T13:29:28+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-11T13:47:46.570292+00:00",
-  "lang": "it",
-  "original_title": "Auto finisce fuori strada e rimane incastrata sotto il ponte: il roccambolesco incidente sulla provinciale",
-  "original_summary": "Auto finisce fuori strada e rimane incastrata sotto il ponte: il roccambolesco incidente sulla provinciale ForlìToday",
-  "translated_from": "Italian"
  }
 ]
