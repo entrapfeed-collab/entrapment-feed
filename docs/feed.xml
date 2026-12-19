@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 12:52:24 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:45:15 +0000</lastBuildDate>
 <item>
 <title>Man trapped in car crash in Thalgau, three injured, some seriously</title>
 <link>https://www.salzburg24.at/news/salzburg/flachgau/mann-bei-auto-crash-in-thalgau-eingeklemmt-drei-teils-schwerverletzte-art-348401</link>
@@ -54,6 +54,16 @@
 <pubDate>Sat, 19 Dec 2026 05:14:27 +0000</pubDate>
 <category>Italy</category>
 <description>[Italy] Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal Il Resto del Carlino (Source: Il Resto del Carlino)</description>
+</item>
+<item>
+<title>Serious traffic accident as a practice scenario</title>
+<link>https://www.kfv-ab.de/index.php/news/nachrichten/nachrichten/schwerer-verkehrsunfall-als-uebungsszenario-mehrere-personen-eingeklemmt</link>
+<guid isPermaLink="false">4e0b8dfd98acec88</guid>
+<pubDate>Sat, 19 Dec 2026 04:49:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Fortunately, what initially looked like a serious traffic accident was just a realistic practice scenario. During the exercise we were confronted with a demanding operational situation... (Source: kfv-ab)</description>
+<media:content url="https://www.kfv-ab.de/images/image9.jpeg" medium="image"/>
+<enclosure url="https://www.kfv-ab.de/images/image9.jpeg" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Driver extricated from car after crashing into Brownsburg building</title>
@@ -1718,13 +1728,5 @@
 <pubDate>Fri, 11 Dec 2026 19:55:00 +0000</pubDate>
 <category>Italy</category>
 <description>[Italy] He loses control of the car and overturns: he gets stuck in the Nordest24 passenger compartment (Source: Nordest24)</description>
-</item>
-<item>
-<title>Car overturns in Godega di Sant&#x27;Urbano: a person stuck in the passenger compartment</title>
-<link>https://news.google.com/rss/articles/CBMitgFBVV95cUxOM3ZFZHY1SHByRkRoOHBkSk1TcDFqV1VvanJUNU1UdWxOTmoydlVqSEJGWS1qNVkzZkNnOENXdEdlMmJBREpRMnB1cU1uZ3h2RTU2d0gzd1U4TGtleTFmVmszM2x6ekJCOWVHa2VfeXFIWXA3SEdzTjRIOTgxNWRxeF9DYmVwNjZWWVltVExnS0FOZ05GSTBMUWRiYng5S29vWGplSF9NU2hlY0JLWTV4ZEdmd003dw?oc=5</link>
-<guid isPermaLink="false">eb74c9cd09309a24</guid>
-<pubDate>Fri, 11 Dec 2026 19:52:00 +0000</pubDate>
-<category>Italy</category>
-<description>[Italy] Car overturns in Godega di Sant&#x27;Urbano: a person stuck in the passenger compartment OggiTreviso (Source: OggiTreviso)</description>
 </item>
 </channel></rss>

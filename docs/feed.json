@@ -87,6 +87,19 @@
    "_source": "Il Resto del Carlino"
   },
   {
+   "id": "4e0b8dfd98acec88",
+   "url": "https://www.kfv-ab.de/index.php/news/nachrichten/nachrichten/schwerer-verkehrsunfall-als-uebungsszenario-mehrere-personen-eingeklemmt",
+   "title": "Serious traffic accident as a practice scenario",
+   "content_text": "Fortunately, what initially looked like a serious traffic accident was just a realistic practice scenario. During the exercise we were confronted with a demanding operational situation...",
+   "image": "https://www.kfv-ab.de/images/image9.jpeg",
+   "date_published": "2026-12-19T04:49:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "kfv-ab"
+  },
+  {
    "id": "bb9a89c71e5c5edf",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQclMtSHpfbk1wVmRtTm9VOWFtclZqUWdTMmVtRmtUZ2JyWng3TmJ2UHcyUmY5eko4UWpmek52UUdqel85bDF2QnVta2VDdDlfMy1PMlBpb3RmVXkwb21iMWQzTldrY2l5Q0JNekpGQk9ManRaNW84bElnVFo5aFFGbVc5M2hSR0lLb1NvMzVDekU3dzZGYzQwNklxS0lPbnppU1hyNVRrSTBId3RXX0tDS2xYQlRsbjVMVlBOSlVRMUwxOEFBQnhlQmhuNjVwb1h6dmpYMUFZQlFCZEYydnpYVVU1UzAtOGFUY0lYLUFOQW5BTE8yUmdjclJVMTE0bVJJOWc?oc=5",
    "title": "Driver extricated from car after crashing into Brownsburg building",
@@ -2725,19 +2738,6 @@
     "incastrat"
    ],
    "_source": "Nordest24"
-  },
-  {
-   "id": "eb74c9cd09309a24",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM3ZFZHY1SHByRkRoOHBkSk1TcDFqV1VvanJUNU1UdWxOTmoydlVqSEJGWS1qNVkzZkNnOENXdEdlMmJBREpRMnB1cU1uZ3h2RTU2d0gzd1U4TGtleTFmVmszM2x6ekJCOWVHa2VfeXFIWXA3SEdzTjRIOTgxNWRxeF9DYmVwNjZWWVltVExnS0FOZ05GSTBMUWRiYng5S29vWGplSF9NU2hlY0JLWTV4ZEdmd003dw?oc=5",
-   "title": "Car overturns in Godega di Sant'Urbano: a person stuck in the passenger compartment",
-   "content_text": "Car overturns in Godega di Sant'Urbano: a person stuck in the passenger compartment OggiTreviso",
-   "image": null,
-   "date_published": "2026-12-11T19:52:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "OggiTreviso"
   }
  ]
 }

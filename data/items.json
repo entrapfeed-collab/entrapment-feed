@@ -117,6 +117,25 @@
   "translated_from": "Italian"
  },
  {
+  "id": "4e0b8dfd98acec88",
+  "title": "Serious traffic accident as a practice scenario",
+  "summary": "Fortunately, what initially looked like a serious traffic accident was just a realistic practice scenario. During the exercise we were confronted with a demanding operational situation...",
+  "url": "https://www.kfv-ab.de/index.php/news/nachrichten/nachrichten/schwerer-verkehrsunfall-als-uebungsszenario-mehrere-personen-eingeklemmt",
+  "source": "kfv-ab",
+  "region": "Germany",
+  "published": "2026-12-19T04:49:00+00:00",
+  "image": "https://www.kfv-ab.de/images/image9.jpeg",
+  "score": 6,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-19T13:45:00.540458+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Verkehrsunfall als Übungsszenario",
+  "original_summary": "Was im ersten Moment wie ein schwerer Verkehrsunfall aussah, war glücklicherweise nur ein realitätsnahes Übungsszenario. Bei der Übung wurden wir mit einer anspruchsvollen Einsatzlage konfrontiert, ...",
+  "translated_from": "German"
+ },
+ {
   "id": "bb9a89c71e5c5edf",
   "title": "Driver extricated from car after crashing into Brownsburg building",
   "summary": "Driver extricated from car after crashing into Brownsburg building WTHR",
@@ -3726,25 +3745,6 @@
   "lang": "it",
   "original_title": "Perde il controllo dell’auto e si ribalta: rimane incastrato nell’abitacolo",
   "original_summary": "Perde il controllo dell’auto e si ribalta: rimane incastrato nell’abitacolo Nordest24",
-  "translated_from": "Italian"
- },
- {
-  "id": "eb74c9cd09309a24",
-  "title": "Car overturns in Godega di Sant'Urbano: a person stuck in the passenger compartment",
-  "summary": "Car overturns in Godega di Sant'Urbano: a person stuck in the passenger compartment OggiTreviso",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM3ZFZHY1SHByRkRoOHBkSk1TcDFqV1VvanJUNU1UdWxOTmoydlVqSEJGWS1qNVkzZkNnOENXdEdlMmJBREpRMnB1cU1uZ3h2RTU2d0gzd1U4TGtleTFmVmszM2x6ekJCOWVHa2VfeXFIWXA3SEdzTjRIOTgxNWRxeF9DYmVwNjZWWVltVExnS0FOZ05GSTBMUWRiYng5S29vWGplSF9NU2hlY0JLWTV4ZEdmd003dw?oc=5",
-  "source": "OggiTreviso",
-  "region": "Italy",
-  "published": "2026-12-11T19:52:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-11T21:18:11.268083+00:00",
-  "lang": "it",
-  "original_title": "Auto si ribalta a Godega di Sant'Urbano: una persona incastrata nell'abitacolo",
-  "original_summary": "Auto si ribalta a Godega di Sant'Urbano: una persona incastrata nell'abitacolo OggiTreviso",
   "translated_from": "Italian"
  }
 ]
