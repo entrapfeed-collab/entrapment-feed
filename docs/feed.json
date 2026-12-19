@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "fea72cfdb0dfec54",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGJyb0dUb0JkMGdBbndySjlZTFQ5ZkdlWmNCVnBrY0lHdTlQQXdIUnZSRlRTSkUwUnZrM0xlTlJTXzUtTGk1bkNPQnBPSzV3VTZWYXNMMXhTUnNENUhWTXdHSVJNbEhWVVBJLWdSQ0tiYWRncEVGM2kxWkZ5TmNlZzVJWG5xajJwNFItNW1qZ2FPSDlpR0FpdQ?oc=5",
+   "title": "Off the road on the snowy slope: the car gets stuck in the ditch",
+   "content_text": "Off the road on the snowy climb: the car gets stuck in the ditch BresciaToday",
+   "image": null,
+   "date_published": "2026-12-19T08:01:53+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "BresciaToday"
+  },
+  {
    "id": "68cc306a3db149b9",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTWRSblpkeW4yOVdEam9fS0hIQ2hEU29Lb0Vqb3hGVUdRdklORGk5akhzOUMxeHNBRHRxZWc2cThSczF3ZS1KeWZvZ3dVdHA5TWRpSkl3UGM2cTBBT2pNTzI1c2dIR3BYM0laWkFlX1M0ZGNhbWVkMUM4czktYmVZdjNBMzlWbkFBNjZicUJqRmxTTGNtT3FJdENsZHl0TV9Wb3NQQ3FZTGRBQWxhU2lBVmVlTDd0RGpTLTItZTFZajJSSXZmN3NZdThVcHVob0Y5WWFTVWNkM3JHMnRweDFtU3FieGw?oc=5",
    "title": "Serious accident on the L227: A trapped passenger had to be freed by the fire department",
@@ -73,6 +86,33 @@
     "pinned"
    ],
    "_source": "Hoodline"
+  },
+  {
+   "id": "40a5bd95f74b7940",
+   "url": "https://www.friulioggi.it/cronaca/incidente-schianta-contro-palo-paluzza-automobilista-incastrato-lamiere-19-dicembre-2026/",
+   "title": "He crashes into a pole in Paluzza, the driver stuck between the sheets of metal",
+   "content_text": "In Paluzza a motorist was injured and trapped in the car after crashing into a pole. Freed by firefighters.",
+   "image": "https://www.friulioggi.it/wp-content/uploads/2023/03/incidente-vigili-del-fuoco-carabinieri-notte-gen.jpg?v=1680031617",
+   "date_published": "2026-12-19T00:22:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli"
+  },
+  {
+   "id": "d1a628f04aa9b58b",
+   "url": "https://www.diariodesevilla.es/provincia/muere-hombre-accidente-trafico-isla_0_2008776443.html",
+   "title": "A 56-year-old man dies in a traffic accident on Isla Mayor",
+   "content_text": "The accident occurred after leaving the road and the subsequent overturning of the car, which was severely deformed and with the driver trapped inside, according to sources from the Consortium. The victim...",
+   "image": "https://static.grupojoly.com/clip/cb97a41c-dceb-438d-adf6-7b8d8074509d_facebook-aspect-ratio_default_0.jpg",
+   "date_published": "2026-12-19T00:12:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad"
+   ],
+   "_source": "Diario de Sevilla"
   },
   {
    "id": "cbb611a33a4e0f36",
@@ -370,6 +410,33 @@
     "preso às ferragens"
    ],
    "_source": "TopElegance"
+  },
+  {
+   "id": "e2942c0b26653f09",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGF2WGNLX2VaaGo3MVV0eDlGNHRzRGtFYjI4QlhEWTRab1A5MlZYcmtTZVFRR3oxZzM1bTFXUU5fVFBkVDR4am54aFZuY1JPNUtzWGlxTnFOTDdtWEVNNUo1Nlg5ZE9iTnc0bDE3UFpFN25sSTV6LV9nMThWU3EtYnZFNFNRWWdOX09La3ozUGpqVFRJc0NjX1diWXZKcWVXd1FWb2hDaGU1RTF3bnNsZVZJTjRaVUpTeVE?oc=5",
+   "title": "Two-vehicle crash with passenger trapped in SUV, Lansing MI",
+   "content_text": "Two-vehicle crash with passenger trapped in SUV, Lansing MI NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-17T23:15:19+00:00",
+   "tags": [
+    "Canada",
+    "trapped"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
+   "id": "7284e791627d748b",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUcydmwxdjI0Y2JlLTVnaXdHZjIzUW9IM1VCdUdKWmN5emxvTWN3dmxiOHI5NmxDcWZKMmgwajdKa0prc3habG9UTTYxN3JMUUxYaF85Wno1TFV1dV9Xb2htN24yYlZicjBBTnJsSWtTdUlvWDVzMFNTaGVDM2tjcnk2QlpCMUVESGF1U050NFIyMFFxWWpVSzIxQWN5RHdQYnM5cmFDNGZORG8?oc=5",
+   "title": "Cherry Valley Crash: Patient Extricated, Two Hospitalized",
+   "content_text": "Cherry Valley Crash: Patient Extricated, Two Hospitalized Hoodline",
+   "image": null,
+   "date_published": "2026-12-17T22:21:54+00:00",
+   "tags": [
+    "Canada",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "Hoodline"
   },
   {
    "id": "a368c7d3ad972ab4",
@@ -671,6 +738,19 @@
    "_source": "noz"
   },
   {
+   "id": "81be0c7cabeb45bc",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3JTc0pEU1E0YmFFRnZEOGpGU2FFc09sSGd4MlhzZi1WdUxqQVdoQnZyTWdfMEpHeDR1dV91X1RGUlFPcFBzV0dSQTBIY3NNZnpWaW9yWXJLZWw5TjVobDJ1MnVKSXZEa2t6QURod3Z3Mm91REhuUW5aNFMzZWtiMkFQaElvTWZqcmo4ekVfSkVOaHBRclc4UHVsREplQkxneDZHd2hCbmxxclh0Nm5Eb2RiTXd4dw?oc=5",
+   "title": "Vehicle crash with person trapped on Oak Street, Queens NY",
+   "content_text": "Vehicle crash with person trapped on Oak Street, Queens NY NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-17T01:19:47+00:00",
+   "tags": [
+    "Canada",
+    "trapped"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
    "id": "1c3ea314c5884d1e",
    "url": "https://polizei.news/2026/12/17/frontalcrash-klemmt-lenker-massiv-ein-feuerwehr-befreit-ihn-mit-hydraulischem-geraet/",
    "title": "Frontal crash massively jams the handlebars",
@@ -737,6 +817,19 @@
     "firefighters"
    ],
    "_source": "Facebook"
+  },
+  {
+   "id": "bc9e926bfed0f845",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOWVGQ2ZZRWh1aW5FTEVZd0tZdXpab1N0anhxRjRkV091VG5pd3pQdnZfcVZVMHI4eGxaTzBmYnNEbkREMUJjbjBWR1V6X2hXMndHSTZfQU5RV3hkb0k1WGFrMFd2YXF6MVZmenNNakc5MXRDYzZsd3RGT29WTlgzYmNudDJVeHhzNVIzZEN3ME91dkRJRzcyZGlrMTF3OHRtWXFKUDdFRTdxX0NLRWpxaEtoNGdhRVFyci01R21mcXJxNnVk?oc=5",
+   "title": "Crash with extrication on North Ohio and East Broad, Columbus OH",
+   "content_text": "Crash with extrication on North Ohio and East Broad, Columbus OH NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-16T20:51:52+00:00",
+   "tags": [
+    "Canada",
+    "extrication"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
   },
   {
    "id": "5eb1e94736947bea",
@@ -2642,99 +2735,6 @@
     "incastrat"
    ],
    "_source": "ForlìToday"
-  },
-  {
-   "id": "dd2a2e98eb8d78cb",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd19aUjVGM1Q4T1l1c09TampqT1ZaMml3SlEyaHQyWm90V0dCVlJBUTFtUWJuaXhTWHdROWQ2Z1ZRWXk1UXRNSUgyS25Hb1dIaThFVkQ5c3BxWE0xWS1ncXlwU1JBNElqSnE0d2Zjbi1SNThCN21YRGVzQ242VnF2bk1mbWI3aFdoOEZwenhHM0Ztb2Y0SzhKQTVURXA5c082Z0lsT3FiMmMtWEVaVVRJ?oc=5",
-   "title": "Car runs off the road and gets stuck under the bridge: the daring accident on the provincial road",
-   "content_text": "Car ends up off the road and gets stuck under the bridge: the daring accident on the ForlìToday provincial road",
-   "image": null,
-   "date_published": "2026-12-11T13:29:28+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "ForlìToday"
-  },
-  {
-   "id": "99a27a416acc30a8",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTNYclFrUUZWTGpDWndRVUNUTFNsakVqXzZ1LWhmdzRpQWMzdE9qU0RoUWFHQm5fMnJkVVZrVnJaanA5Zjc5Yk1LLV9Rb0prVmdNUmhpQWpsblVVV1gyckNaazc1RjFaSDVBVG5PZWJaRVhqSnBIQ0tMRVoxRHBTalU2LUh6UFdPcHpzNnZoYWdzQmFuR0xIdzFJenFZLWpQUWJua1ByWGdyZHFpQzZV?oc=5",
-   "title": "Viersen district: Driver trapped in car after accident",
-   "content_text": "Viersen district: Driver trapped in car after accident RP Online",
-   "image": null,
-   "date_published": "2026-12-11T13:15:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "RP Online"
-  },
-  {
-   "id": "ef5e02a691db9e8a",
-   "url": "https://www.ilgazzettino.it/nordest/treviso/incidente_godega_via_levada_auto_capovolta-9945680.html",
-   "title": "He loses control of the car which overturns, the injured driver trapped in the passenger compartment",
-   "content_text": "GODEGA DI SANT'URBANO (TREVISO) - Serious accident this evening, 11 December, in via Levada in Godega di Sant'Urbano. Two cars crashed. One of these ended up upside down:...",
-   "image": "https://statics.cedscdn.it/photos/MED_HIGH/2026/12/11/9945680_11212114_incidente_godega_via_levada_auto_capovolta.jpg",
-   "date_published": "2026-12-11T13:01:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "Il Gazzettino"
-  },
-  {
-   "id": "d06e11e4f49cf8c0",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcG16VnhJdXplOWZBSGxFZHZlYkdieHRyV1JmZ2ktWXV6VldDLUJKX0l4LWVDVUZfTmVYb0RQVkFtQ0M2QTF5SVVzUjJHNDdNc2RkNWVOQWVta1RMU2ctWVpjZFJhcmxKN1Z4c0ZUYzB2dURWajFna3dSOFJBTFREUzBfZVMwRWVZLS03cXFiM29VSkpSeTRHUzlGNFMyREM2SVc0aGtOcHJ1ZElBc0hVVThwbE9qY3RodVFZTQ?oc=5",
-   "title": "Serious accident in Kempen: driver trapped - extra tip on Sunday",
-   "content_text": "Serious accident in Kempen: driver trapped Extra tip on Sunday",
-   "image": null,
-   "date_published": "2026-12-11T12:47:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Extra-Tipp am Sonntag"
-  },
-  {
-   "id": "b68d60aa8556c74e",
-   "url": "https://polizei.news/2026/12/12/audi-und-streifenwagen-kollidieren-feuerwehr-befreit-eingeklemmten-fahrer/",
-   "title": "Audi and patrol car collide: Fire brigade frees trapped driver",
-   "content_text": "(Thiedenwiese/Vardegötzen, Lower Saxony). A collision between a car (Audi) and a police vehicle occurred on December 11th, 2026 at around 8:40 p.m. on federal highway 3 near the junction to Vard...",
-   "image": null,
-   "date_published": "2026-12-11T12:40:00+00:00",
-   "tags": [
-    "Austria",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "polizei"
-  },
-  {
-   "id": "ae44f35c987d5d81",
-   "url": "https://radioclubedecanoinhas.com.br/motorista-fica-preso-as-ferragens-em-acidente-envolvendo-quatro-veiculos-na-br-280-em-mafra",
-   "title": "Driver is trapped in wreckage in accident involving four vehicles on BR-280, in Mafra",
-   "content_text": "Driver is trapped in wreckage in accident involving four vehicles on BR-280, in Mafra Rádio Clube de Canoinhas",
-   "image": "https://radioclubedecanoinhas.com.br/admin/uploads/media_1796988181_0e19752d.jpg",
-   "date_published": "2026-12-11T11:23:09+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "Rádio Clube de Canoinhas"
-  },
-  {
-   "id": "4a0d217f9bb5b869",
-   "url": "https://www.topelegance.com.br/transito/engavetamento-com-quatro-carros-deixa-motorista-preso-as-ferragens-na-br-280-em-mafra",
-   "title": "Four-car pileup leaves driver trapped in wreckage on BR-280, in Mafra",
-   "content_text": "Four-car pileup leaves driver trapped in wreckage on BR-280, in Mafra TopElegance",
-   "image": null,
-   "date_published": "2026-12-11T10:59:22+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "TopElegance"
   }
  ]
 }
