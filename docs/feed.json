@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "bb9a89c71e5c5edf",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQclMtSHpfbk1wVmRtTm9VOWFtclZqUWdTMmVtRmtUZ2JyWng3TmJ2UHcyUmY5eko4UWpmek52UUdqel85bDF2QnVta2VDdDlfMy1PMlBpb3RmVXkwb21iMWQzTldrY2l5Q0JNekpGQk9ManRaNW84bElnVFo5aFFGbVc5M2hSR0lLb1NvMzVDekU3dzZGYzQwNklxS0lPbnppU1hyNVRrSTBId3RXX0tDS2xYQlRsbjVMVlBOSlVRMUwxOEFBQnhlQmhuNjVwb1h6dmpYMUFZQlFCZEYydnpYVVU1UzAtOGFUY0lYLUFOQW5BTE8yUmdjclJVMTE0bVJJOWc?oc=5",
+   "title": "Driver extricated from car after crashing into Brownsburg building",
+   "content_text": "Driver extricated from car after crashing into Brownsburg building WTHR",
+   "image": null,
+   "date_published": "2026-12-19T03:29:00+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "WTHR"
+  },
+  {
    "id": "113c64ac9dd952be",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0syMmZDSG9iVF9IX0ZTQ2NXS1BnUUVyRllMemh5REZWT1E2OWUyempPVTZCLXhwejlHRG1tWUI3dkVLSWJsY3A5QXYzLW1HTVdWQlJHT1pmeDRGZ3FzQXBBUVlWQXlwQjk3QmhaZHY4WEFUeEpYSURmR1VpMHFzQVg0Vk1wbXZGVzMzTQ?oc=5",
    "title": "2 people extricated after Monday crash in Maury County",
@@ -2722,19 +2736,6 @@
     "excarcel"
    ],
    "_source": "El Español"
-  },
-  {
-   "id": "2404e92e756b7dfe",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGNqUkJvS2xvVGRiNWw3Y2dJSlp5cEt0SjRXc0ZBaE9TcGhJVmFqSUNxTXBFcW14b3NubkRiU3ZaNkZJUHoyYkE2NGZkYlpEZ24ydFA3M3FHRlpDbHczRHppSDlWdXAwSGZETkVGY2drU2dJM1F4dEFBSk9oYUhGRTJmZUhJM2lXNEhxcWxHZ3BzTlBNT2dLcmtTTDgxTjJRX3Y3eGpZNFpGX3k4VUhrV0hySElCZw?oc=5",
-   "title": "Petrignano, car hits a votive shrine: young man gets stuck in the passenger compartment",
-   "content_text": "Petrignano, car hits a votive shrine: young man gets stuck in the passenger compartment La Voce del Territorio Umbria",
-   "image": null,
-   "date_published": "2026-12-11T08:27:03+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "La Voce del Territorio Umbro"
   }
  ]
 }
