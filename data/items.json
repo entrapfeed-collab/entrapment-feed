@@ -1,5 +1,22 @@
 [
  {
+  "id": "113c64ac9dd952be",
+  "title": "2 people extricated after Monday crash in Maury County",
+  "summary": "2 people extricated after Monday crash in Maury County WSMV",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0syMmZDSG9iVF9IX0ZTQ2NXS1BnUUVyRllMemh5REZWT1E2OWUyempPVTZCLXhwejlHRG1tWUI3dkVLSWJsY3A5QXYzLW1HTVdWQlJHT1pmeDRGZ3FzQXBBUVlWQXlwQjk3QmhaZHY4WEFUeEpYSURmR1VpMHFzQVg0Vk1wbXZGVzMzTQ?oc=5",
+  "source": "WSMV",
+  "region": "Canada",
+  "published": "2026-12-19T02:41:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-19T02:49:47.768311+00:00",
+  "lang": "en"
+ },
+ {
   "id": "c8ada7c3db4d8f4e",
   "title": "Hampstead Driver Pinned Under Own Car After Gas Station Crash, Airlifted to Boston",
   "summary": "Hampstead Driver Pinned Under Own Car After Gas Station Crash, Airlifted to Boston Hoodline",
@@ -3729,25 +3746,5 @@
   "original_title": "Petrignano, auto contro un’edicola votiva: giovane rimane incastrato nell’abitacolo",
   "original_summary": "Petrignano, auto contro un’edicola votiva: giovane rimane incastrato nell’abitacolo La Voce del Territorio Umbro",
   "translated_from": "Italian"
- },
- {
-  "id": "8a685694c9ecdff6",
-  "title": "Speichersdorf: Car slips into pond – fire brigade frees driver from water - Bavaria - SZ.de",
-  "summary": "Speichersdorf: Car slips into pond – fire brigade frees driver from water - Bavaria - SZ.de SZ.de",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHdkaTVXQmdHeWVXbldnTUlfNHVaNk44Unh6bjVDUjlNVzZZckM1dnlLVWYxZnBPSjRncVZuZHA4bmdPU2xtWHRPMVFuaUtyT3Ftd0xVLXNIS29vVzBtbEo3OS1TYTFjQ1FuR09aMmJxVDF3bDNad3pRLUpYYm4tY2QzdWVDbld5WDJCc3Z3TThEOWpENkdaT2dyYWlPb1NBMmo0?oc=5",
-  "source": "SZ.de",
-  "region": "Germany",
-  "published": "2026-12-11T08:21:55+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-11T13:47:40.973066+00:00",
-  "lang": "de",
-  "original_title": "Speichersdorf: Auto rutscht in Teich – Feuerwehr befreit Fahrerin aus Wasser - Bayern - SZ.de",
-  "original_summary": "Speichersdorf: Auto rutscht in Teich – Feuerwehr befreit Fahrerin aus Wasser - Bayern - SZ.de SZ.de",
-  "translated_from": "German"
  }
 ]

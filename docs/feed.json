@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "113c64ac9dd952be",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0syMmZDSG9iVF9IX0ZTQ2NXS1BnUUVyRllMemh5REZWT1E2OWUyempPVTZCLXhwejlHRG1tWUI3dkVLSWJsY3A5QXYzLW1HTVdWQlJHT1pmeDRGZ3FzQXBBUVlWQXlwQjk3QmhaZHY4WEFUeEpYSURmR1VpMHFzQVg0Vk1wbXZGVzMzTQ?oc=5",
+   "title": "2 people extricated after Monday crash in Maury County",
+   "content_text": "2 people extricated after Monday crash in Maury County WSMV",
+   "image": null,
+   "date_published": "2026-12-19T02:41:00+00:00",
+   "tags": [
+    "Canada",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "WSMV"
+  },
+  {
    "id": "c8ada7c3db4d8f4e",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVDBHUC1WN0hTQjNobDlHYjdhVldDdlpVRkhWbXlDQUo0bWFUZXZNWkhFVXAxNm9iSGhIb29VNnhqMV9kblU4R1lrMzhTR3UzUDJ3WERJa1E4MlpjTW9xUW9uakIyLWc0cTlDVlZ6bVdON0RYN1NzaHhnRTkxRjZMQ0NQUGhFY3AxWkNUTTJRMXc1Q05Md3RlNmlNbU5MYkdJd1JrMTJOWWFNUFZ6cnQtZA?oc=5",
    "title": "Hampstead Driver Pinned Under Own Car After Gas Station Crash, Airlifted to Boston",
@@ -2721,20 +2735,6 @@
     "incastrat"
    ],
    "_source": "La Voce del Territorio Umbro"
-  },
-  {
-   "id": "8a685694c9ecdff6",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHdkaTVXQmdHeWVXbldnTUlfNHVaNk44Unh6bjVDUjlNVzZZckM1dnlLVWYxZnBPSjRncVZuZHA4bmdPU2xtWHRPMVFuaUtyT3Ftd0xVLXNIS29vVzBtbEo3OS1TYTFjQ1FuR09aMmJxVDF3bDNad3pRLUpYYm4tY2QzdWVDbld5WDJCc3Z3TThEOWpENkdaT2dyYWlPb1NBMmo0?oc=5",
-   "title": "Speichersdorf: Car slips into pond – fire brigade frees driver from water - Bavaria - SZ.de",
-   "content_text": "Speichersdorf: Car slips into pond – fire brigade frees driver from water - Bavaria - SZ.de SZ.de",
-   "image": null,
-   "date_published": "2026-12-11T08:21:55+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "SZ.de"
   }
  ]
 }
