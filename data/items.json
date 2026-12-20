@@ -188,6 +188,22 @@
   "translated_from": "German"
  },
  {
+  "id": "f4cce67e503a7a1a",
+  "title": "Driver rescued after vehicle hits Brownsburg building",
+  "summary": "BROWNSBURG, Ind. — Firefighters freed a driver who was trapped inside a truck after it ran into a building in Brownsburg. According to a Facebook post from the Brownsburg Fire Territory, crews were ...",
+  "url": "https://www.msn.com/en-us/news/other/driver-rescued-after-vehicle-hits-brownsburg-building/ar-AA2jWQWW",
+  "source": "WRTV on MSN",
+  "region": "Australia",
+  "published": "2026-12-19T10:13:00+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-20T05:42:24.403356+00:00"
+ },
+ {
   "id": "584fd619af91917c",
   "title": "Driver rescued after truck crashes into building in Brownsburg",
   "summary": "BROWNSBURG, Ind. - Firefighters freed a driver who was trapped inside a truck after it ran into a building in Brownsburg. According to a Facebook post from the Brownsburg Fire Territory, crews were ...",
@@ -3734,24 +3750,5 @@
   ],
   "first_seen": "2026-12-12T14:32:46.365795+00:00",
   "lang": "en"
- },
- {
-  "id": "d6aa6b3e3f72deaa",
-  "title": "After horror crash - trapped by car - woman (64) died at the scene of the accident",
-  "summary": "After horror crash - trapped by car - woman (64) died at the scene of the accident today",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXlMVTdreHdWaFMtU2ZfWnJVWVJBdGdJa29PZUtPZlUwNF9XLVVkekVvRkpKMW01MmcwUE02QmY4eVdpSFJyMEppTGxybXRTQUtXNEstRjlWX0F6VGlkVGJhNTIzal9QVUxHOUo4N3JzeDlTRGcwMG4tX1doOVJqMTdXcWVxMnFJTUNNeg?oc=5",
-  "source": "Heute",
-  "region": "Austria",
-  "published": "2026-12-12T10:56:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-12T19:19:25.886384+00:00",
-  "lang": "de",
-  "original_title": "Nach Horror-Crash – Von Wagen eingeklemmt – Frau (64) starb an Unfallstelle",
-  "original_summary": "Nach Horror-Crash – Von Wagen eingeklemmt – Frau (64) starb an Unfallstelle Heute",
-  "translated_from": "German"
  }
 ]

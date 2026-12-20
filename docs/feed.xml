@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 04:47:54 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:42:43 +0000</lastBuildDate>
 <item>
 <title>Person gets trapped at PostNL parcel depot</title>
 <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVFpVFQyVHJxSGpVcDRwS0pZUkZIV0FXcGVhZEd4VzZMdFJibllpekE1N2lmdnQyRU8xWUpPRkpUUFpBTnQtM01jRUIxTlE5aDllSWZiM280QXQ4SGV2aG8telFlN21DNy1DOXZPVVVhcHA2SGotRUt1a00zbERaWEVjY3Y4VkwzbUpLdE5TU2FKUWJGSC1jQkEtdl9FMVVzTkNla1ZLY2l5Zw?oc=5</link>
@@ -90,6 +90,14 @@
 <description>[Austria] Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three men between the ages of 23 and 26 were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment. (Source: SALZBURG24)</description>
 <media:content url="https://www.salzburg24.at/storage/image/8/5/3/0/1170358_vu-in-thalgau_metadaten_1H9xOh_tLQiH5.jpg" medium="image"/>
 <enclosure url="https://www.salzburg24.at/storage/image/8/5/3/0/1170358_vu-in-thalgau_metadaten_1H9xOh_tLQiH5.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Driver rescued after vehicle hits Brownsburg building</title>
+<link>https://www.msn.com/en-us/news/other/driver-rescued-after-vehicle-hits-brownsburg-building/ar-AA2jWQWW</link>
+<guid isPermaLink="false">f4cce67e503a7a1a</guid>
+<pubDate>Sat, 19 Dec 2026 10:13:00 +0000</pubDate>
+<category>Australia</category>
+<description>[Australia] BROWNSBURG, Ind. — Firefighters freed a driver who was trapped inside a truck after it ran into a building in Brownsburg. According to a Facebook post from the Brownsburg Fire Territory, crews were ... (Source: WRTV on MSN)</description>
 </item>
 <item>
 <title>Driver rescued after truck crashes into building in Brownsburg</title>
@@ -1720,13 +1728,5 @@
 <pubDate>Sat, 12 Dec 2026 11:22:00 +0000</pubDate>
 <category>UK</category>
 <description>[UK] Person trapped in vehicle after A259 collision in West Sussex SussexWorld (Source: SussexWorld)</description>
-</item>
-<item>
-<title>After horror crash - trapped by car - woman (64) died at the scene of the accident</title>
-<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXlMVTdreHdWaFMtU2ZfWnJVWVJBdGdJa29PZUtPZlUwNF9XLVVkekVvRkpKMW01MmcwUE02QmY4eVdpSFJyMEppTGxybXRTQUtXNEstRjlWX0F6VGlkVGJhNTIzal9QVUxHOUo4N3JzeDlTRGcwMG4tX1doOVJqMTdXcWVxMnFJTUNNeg?oc=5</link>
-<guid isPermaLink="false">d6aa6b3e3f72deaa</guid>
-<pubDate>Sat, 12 Dec 2026 10:56:00 +0000</pubDate>
-<category>Austria</category>
-<description>[Austria] After horror crash - trapped by car - woman (64) died at the scene of the accident today (Source: Heute)</description>
 </item>
 </channel></rss>
