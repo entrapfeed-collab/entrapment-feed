@@ -128,6 +128,19 @@
    "_source": "County News Service"
   },
   {
+   "id": "7040f508725a1658",
+   "url": "https://www.nachrichten-heute.net/1813145-schwerer-verkehrsunfall-bei-paderborn-fahrerin-nach-75-minuten-befreit.html",
+   "title": "Serious traffic accident near Paderborn",
+   "content_text": "Paderborn () – A serious traffic accident on the Weltsöden road (L 752) near Paderborn on Sunday caused a ...",
+   "image": "https://www.nachrichten-heute.net/wp-content/uploads/2026/12/Schwerer-Verkehrsunfall-bei-Paderborn-–-Fahrerin-nach-75-Minuten-befreit.jpg",
+   "date_published": "2026-12-20T09:00:00+00:00",
+   "tags": [
+    "Austria",
+    "befreit"
+   ],
+   "_source": "nachrichten-heute.net"
+  },
+  {
    "id": "f289c87e005fb634",
    "url": "https://www.nw.de/lokal/kreis_paderborn/paderborn/24489659_25-jaehrige-Autofahrerin-in-Wewer-bei-Verkehrsunfall-massiv-eingeklemmt.html",
    "title": "25-year-old driver massively trapped in a traffic accident in Wewer",
@@ -195,6 +208,19 @@
     "brandweer"
    ],
    "_source": "Westlanders.nu"
+  },
+  {
+   "id": "f9b56acfc901fc55",
+   "url": "https://polizei.news/2026/12/20/fahrerin-25-nach-baumkollision-eingeklemmt-rettung-dauert-75-minuten/",
+   "title": "Driver (25) trapped after collision with tree",
+   "content_text": "(Paderborn, North Rhine-Westphalia). On Sunday, December 20, 2026, a 25-year-old driver drove her Ford Focus off the road on the Weltsöden road (L 752) and crashed into several ...",
+   "image": null,
+   "date_published": "2026-12-20T05:43:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "polizei"
   },
   {
    "id": "c0bea4e37d6f9603",
@@ -2712,34 +2738,6 @@
     "feuerwehr"
    ],
    "_source": "polizei"
-  },
-  {
-   "id": "4f5776351e3c3b22",
-   "url": "https://www.tag24.de/mecklenburg-vorpommern/mecklenburg-vorpommern-unfall/schwangere-frau-eingeklemmt-tote-bei-flixbus-unfall-auf-a24-3557025",
-   "title": "Pregnant woman trapped: dead in Flixbus accident on A24",
-   "content_text": "Two people died and several people were injured in a Flixbus accident on the A24. The bus was on the way from Vilnius to Paris. | DAY24 ...",
-   "image": "https://media.tag24.de/1200x800/5/9/5925t6vspa7cvil3vyb55gxzhbc1r5q7.jpg",
-   "date_published": "2026-12-13T06:05:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "TAG24"
-  },
-  {
-   "id": "bbbbfadf0b0fb704",
-   "url": "https://www.tixio.de/1391903-feuerwehr-befreit-eingeklemmten-fahrer-nach-unfall-auf-a40.html",
-   "title": "Fire brigade frees trapped driver after accident on A40",
-   "content_text": "Traffic accident in Bochum Bochum () - In a serious traffic accident on the A40 in the direction of Essen on Sunday morning, a car left the road between the Bochum-Wattenscheid entrance and exit... | More at: https://www.tixio.de/?p=1391903",
-   "image": "https://www.tixio.de/wp-content/uploads/2026/12/Feuerwehr-befreit-eingeklemmten-Fahrer-nach-Unfall-auf-A40.jpg",
-   "date_published": "2026-12-13T05:54:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "tixio"
   }
  ]
 }
