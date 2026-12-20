@@ -1,5 +1,24 @@
 [
  {
+  "id": "e53deda6d280513d",
+  "title": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital",
+  "summary": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital Il Tirreno",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSlRhVTN1MWIzbkhUR2N5bVJjdmI1S0E4WHNpbzg1Q1MzUDUxcHl3bXZjUjU5bF96cXNKSmNnQXZhUi0yckdTbEFLcDRSY0FCcW5rOGdrb2dCaVMxVDFHVHNzU0pITEtWSXNWRXRjR1NmNXMyVUliVDE2OVk0NmtpOUlGYi1mckp2dElwcVFLT1JJdU1BbG9hVXRkZVplT1ljbWZwQmZSUkswOElvS0dzZnhyN1YxdG5ENFlEMl8wUmxIRElUaXFEbF9rZElwU0tSLWVmei0tRnk3Zw?oc=5",
+  "source": "Il Tirreno",
+  "region": "Italy",
+  "published": "2026-12-20T12:44:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-20T12:55:35.247011+00:00",
+  "lang": "it",
+  "original_title": "Arezzo, si ribalta con l’auto e resta incastrato nell’abitacolo: 42enne in ospedale",
+  "original_summary": "Arezzo, si ribalta con l’auto e resta incastrato nell’abitacolo: 42enne in ospedale Il Tirreno",
+  "translated_from": "Italian"
+ },
+ {
   "id": "7c138cf86b11d2c0",
   "title": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle",
   "summary": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle County News Service",
@@ -14,6 +33,25 @@
   ],
   "first_seen": "2026-12-20T11:39:20.944909+00:00",
   "lang": "en"
+ },
+ {
+  "id": "7a8cd1110ca0d635",
+  "title": "Crashed car and stuck driver - accident on the route between Lubawa and Nowe Miasto!",
+  "summary": "The Sunday morning before Christmas begins anxiously on the roads of our region. In Rakowice, on national road number 15, an accident occurred",
+  "url": "https://www.infoilawa.pl/aktualnosci/item/83920-rozbite-auto-i-zakleszczony-kierowca-wypadek-na-trasie-miedzy-lubawa-a-nowym-miastem",
+  "source": "Info Iława",
+  "region": "Poland",
+  "published": "2026-12-20T07:35:00+00:00",
+  "image": "http://www.infoilawa.pl/img/artykuly/83920_rozbite-auto-i-zakleszczony-kierowca-wypad_1.jpg",
+  "score": 7,
+  "tags": [
+   "zakleszcz"
+  ],
+  "first_seen": "2026-12-20T12:55:37.925421+00:00",
+  "lang": "pl",
+  "original_title": "Rozbite auto i zakleszczony kierowca - wypadek na trasie między Lubawą a Nowym Miastem!",
+  "original_summary": "Niespokojnie rozpoczÄ Å siÄ przedÅwiÄ teczny niedzielny poranek na drogach naszego regionu. W miejscowoÅci Rakowice na drodze krajowej numer 15 doszÅo do",
+  "translated_from": "Polish"
  },
  {
   "id": "5156ac4921aff571",
@@ -34,6 +72,26 @@
   "original_title": "Auto belandt ondersteboven in de sloot, twee inzittenden bekneld",
   "original_summary": "Auto belandt ondersteboven in de sloot, twee inzittenden bekneld StadIndex.nl",
   "translated_from": "Dutch"
+ },
+ {
+  "id": "c0bea4e37d6f9603",
+  "title": "Four injured in an accident at the roundabout in Greven",
+  "summary": "Four people were injured in an accident in Greven on Saturday evening. The fire department had to free a trapped passenger.",
+  "url": "https://ms-aktuell.de/region/unfall-greven-kreisverkehr-airportallee/",
+  "source": "Münster Aktuell",
+  "region": "Germany",
+  "published": "2026-12-20T03:30:00+00:00",
+  "image": "https://ms-aktuell.de/wp-content/uploads/2026/12/Feuerwehr-Geraet-MarIna-Zvada-28495265.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-20T12:55:28.061562+00:00",
+  "lang": "de",
+  "original_title": "Vier Verletzte bei Unfall am Kreisverkehr in Greven",
+  "original_summary": "Bei einem Unfall in Greven wurden am Samstagabend vier Menschen verletzt. Die Feuerwehr musste einen eingeklemmten Beifahrer befreien.",
+  "translated_from": "German"
  },
  {
   "id": "ecf1bcb1734a2ce1",
@@ -3701,60 +3759,5 @@
   ],
   "first_seen": "2026-12-13T00:12:33.140500+00:00",
   "lang": "en"
- },
- {
-  "id": "fb065e872840fe64",
-  "title": "Peoria Firefighters Rescue Trapped Driver From Two-Vehicle Crash Near Wayne and Adams Streets",
-  "summary": "Peoria Firefighters Rescue Trapped Driver From Two-Vehicle Crash Near Wayne and Adams Streets Wisevoter",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRUtKUU9iSFdWbC0tNlFPN1c5WW42Yl9HMnNOR0hIbHUweERvazlKVTg5MkhZbDNGcEZRSUVoN3lUN2FhYTdLWDd5TEozUzBTQUdPNHNZdkE0Rk8zSmhHVDNjLUgyOXBXZGpndlI1VTAteDlNb2E5Xzk3SjVRbU9Db0xKTGJrUEZDazh2V1FUc2E0RnhLNjVMVlp6NjMxWmNxUHc?oc=5",
-  "source": "Wisevoter",
-  "region": "USA",
-  "published": "2026-12-12T21:50:00+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-12T22:25:09.700411+00:00",
-  "lang": "en"
- },
- {
-  "id": "57e9ff841de841e7",
-  "title": "Rollover crash at Westwood and Dorr sends woman to hospital",
-  "summary": "Toledo Fire & Rescue crews extricated a 70-year-old woman trapped inside an overturned vehicle following a west Toledo crash.",
-  "url": "https://www.msn.com/en-us/video/other/rollover-crash-at-westwood-and-dorr-sends-woman-to-hospital/vi-AA2jrCNS",
-  "source": "WTOL on MSN",
-  "region": "Canada",
-  "published": "2026-12-12T20:30:56+00:00",
-  "image": "",
-  "score": 13,
-  "tags": [
-   "extricate",
-   "fire & rescue",
-   "trapped"
-  ],
-  "first_seen": "2026-12-13T06:10:00.515008+00:00",
-  "lang": "en"
- },
- {
-  "id": "6a230c845c6eee04",
-  "title": "Firefighters free a person from inside an overturned car in Carral",
-  "summary": "Firefighters free a person from inside an overturned car in Carral La Voz de Galicia",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVldHUnpuNkliUmRETGRvZ256T1JwNDV4WUF2V2hrUWhwTHVjVnJRdm12XzJJdm5UdXFpc2VXS1FHNFlJT2NSZ0hfUVUtaVo5Q1Q2VjE4U3Z4Qml3WXQ3QmlKLV9rYVlUTkJiSEZ1N25EZzBmMzUyT2NRY2hYcXhaLTNVNHFSdU5zQkZkam9HRm1QX2ppRnFJNWEwWmN3WERfMTVsMG1nOUU5Z1RDTTlBZW5qVU1yV1BjUl91eGE0LUVyNEUwN3NBelJhQmJOLWdBcExwLTJWejdzZXJZaFBBazRn0gH-AUFVX3lxTFAtbFVoRDYtd3hxbjNmWEthVmNkNTZDR3RoVl9jMXl5MmVlWlEzQXhDMHA0LTlHUEt1OFlvMS1LWTdBX0xaaGRRcm1pTHhmWVRhVHRTdWFpZHNSMFAyVXdsWGdJMGNPOGgzbDltajZ3dnBkakFXQ1hEODgyOXRjMWVYMll6ekNpbjk3TDg4bkhVbUZFOWtIYTdhMkZSZThGM2pGM0ZoWkFaR0hQVjJ4RG8zZDhINnZRZjVZWUxMSTFkcjlZdXpvTXVrQnVpZExXUXdQTGdTQ0NzRTVxUFZJYUMwa19JWTZ5emtlUl9JdjJRMFpwUGhEZmZ1VnRiRV9B?oc=5",
-  "source": "La Voz de Galicia",
-  "region": "Spain",
-  "published": "2026-12-12T20:02:25+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "bomberos",
-   "excarcel"
-  ],
-  "first_seen": "2026-12-16T07:01:02.875467+00:00",
-  "lang": "es",
-  "original_title": "Los bomberos excarcelan a una persona del interior de un coche volcado en Carral",
-  "original_summary": "Los bomberos excarcelan a una persona del interior de un coche volcado en Carral La Voz de Galicia",
-  "translated_from": "Spanish"
  }
 ]
