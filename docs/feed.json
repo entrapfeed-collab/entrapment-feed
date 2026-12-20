@@ -6,6 +6,49 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "ecf1bcb1734a2ce1",
+   "url": "https://www.wn.de/muensterland/kreis-steinfurt/greven/unfall-im-kreisverkehr-vier-verletzte-an-der-airportallee-3764120?pid=true&ueg=default",
+   "title": "Accident in the roundabout: Four injured on Airportallee",
+   "content_text": "Four people were injured in an accident in the roundabout at Airportallee and Schmedehausener Straße. The fire department had to free a trapped passenger.",
+   "image": "https://asc-images.forward-publishing.io/2026/12/20/e2ae36cf-4806-4dcd-889f-25861866a606.jpg?rect=150%2C0%2C1620%2C1080&w=1024&auto=compress%2Cformat",
+   "date_published": "2026-12-20T00:47:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Westfälische Nachrichten"
+  },
+  {
+   "id": "8c94c93bc6090c5b",
+   "url": "https://www.n-tv.de/regionales/bayern/Zwei-Schwerverletzte-nach-Unfall-auf-der-B15-id31664873.html",
+   "title": "BavariaTwo seriously injured after accident on the B15",
+   "content_text": "A car skids and a second car overturns. The fire department has to free two trapped people from the wreckage.",
+   "image": "https://www.n-tv.de/img/31664872/1797755115/Img_16_9/1200/image.jpg",
+   "date_published": "2026-12-20T00:25:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "n-tv.de"
+  },
+  {
+   "id": "c835715048547ae2",
+   "url": "https://www.frankenpost.de/inhalt.unfall-in-neu-ulm-87-jaehriger-rast-mit-wohnmobil-gegen-baum.5d6f5a20-340b-436d-ade3-24ee8c7e00f2.html",
+   "title": "Accident in Neu-Ulm: 87-year-old crashes his motorhome into a tree",
+   "content_text": "An old driver loses control of his motorhome. The man is trapped inside the vehicle and has to be freed by the fire department.",
+   "image": "https://www.frankenpost.de/media.media.c05e8f6a-6541-4f3d-bc55-14d9881ca537.original1024.jpg",
+   "date_published": "2026-12-20T00:08:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Frankenpost"
+  },
+  {
    "id": "9510458dc1f4c40e",
    "url": "https://www.welt.de/regionales/bayern/article6b2782f60cf392f75acb9e6b/zwei-schwerverletzte-nach-unfall-auf-der-b15.html",
    "title": "Two seriously injured after accident on the B15",
@@ -427,6 +470,19 @@
     "atrapad"
    ],
    "_source": "Diario de Sevilla"
+  },
+  {
+   "id": "36417f7e2f1835cc",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2gzR19sWkgtZ25mQnBhSnJVTVdTV0V4MnFkLXBCYkowSTBmbGtGeHQxU01NOThDX2NuazkyV2RkZG5uSTZZWUFPSjc0RXBVaGQ4czJLS205SmhfYk05VnJyZ3BEa0ZGakRPWHphTmFrUlpIV2x0WXhyenZpaVpoRFY3bFUwUG85eEhjRU5PZGlVa0hROXJFZ09CTGFSZkQ1U1BXb0E0VzdFbWlpc0dXazY3T3E4RDlUYTM0bFpB?oc=5",
+   "title": "Vehicle extrication incident on West Case Road, Columbus OH",
+   "content_text": "Vehicle extrication incident on West Case Road, Columbus OH NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-18T23:42:26+00:00",
+   "tags": [
+    "USA",
+    "extrication"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
   },
   {
    "id": "cbb611a33a4e0f36",
@@ -2689,61 +2745,6 @@
     "bekneld"
    ],
    "_source": "Mooischijndel.nl"
-  },
-  {
-   "id": "25e99b61c8e272b8",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNFY5dmZ1VFprWFZQV2hzbVBmd2s3WHFXOVhfekJHa21pU0wyQTBCTjhXaC1vdktjdXM3cjBBV2JlQV9xcWVYblB5U25hVDlyempGY2x1RTlXbXQySERXWE5UYzh1UERNc09nSGpNQmVqblJpd1JqWkhlTUlWMWZYQUxEVmU0djMxSjNyN29reTRQMEZrYzZWRFg1c3VsQ0xwRThkenVhZnNwZE1aYUZxeVVlYlpuRUZ5NWJOVjYzbmUzOExFclJJZGtrTFpLdw?oc=5",
-   "title": "Driver trapped after one-sided accident in a bend, Houterdsedijk in Schijndel",
-   "content_text": "Driver trapped after one-sided accident in a bend, Houterdsedijk in Schijndel Hardnieuws",
-   "image": null,
-   "date_published": "2026-12-12T13:59:00+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "Hardnieuws"
-  },
-  {
-   "id": "971f74de54936f8d",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLUlSRkpVeEtzRHVlamNCM0swT2J0NF95MkdacGh6bWJYd09GOVBfN3NJVjFJU0FTYUM4c1g5RW9ZQmJXT0tWRzFQdFphNXFGYlc2YlVReXdmUk1CaUJZeHktZ1l5Zlp6WkR6MnBIZjN1aHNSUTlGbF80V0FCbkVRemo3Y1BfdG5WNFFPazYyYmR3YTdkQTRLdDBBTDlkZlRERy1yRw?oc=5",
-   "title": "Car overturns in Treviso, driver stuck between the sheets of metal",
-   "content_text": "Car overturns in Treviso, driver stuck between the sheets of metal OggiTreviso",
-   "image": null,
-   "date_published": "2026-12-12T13:45:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "OggiTreviso"
-  },
-  {
-   "id": "8b8acb7b66a928ad",
-   "url": "https://www.shz.de/lokales/flensburg/artikel/mann-in-flensburg-zwischen-auto-und-tiefgaragenwand-eingeklemmt-51890588",
-   "title": "Man trapped between car and underground car park wall in Flensburg",
-   "content_text": "In Flensburg, a Fiat slipped on an icy underground car park exit. How firefighters freed the trapped helper.",
-   "image": "https://images.noz-mhn.de/img/51890595/crop/cbase_16_9-w1200/1564569346/1397653560/20261213-schnee-003.jpg",
-   "date_published": "2026-12-12T13:41:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "shz"
-  },
-  {
-   "id": "086b34a9ca042ed1",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbDU2YnZialZOU2pCUlNlWVhxTm5mWE5QQ1V6ekNUSE1uUTM5aEc2Y2FyN29HN3NUR1k1Z3F3NmRJNW94QUxHc0c0bnN5U2hnaVRIcDVNSm9kaGNXX1ZkZXE1VkpnckUxZW1nRTNNeUlVTFVhZU9DZnF2WHo5M1BfOHhZcnV1cW92eWFPNUxSWFNFNzR6c2xHYmRPYnVZWHhlM2xrbjJtZzN2M2ladU9DdnhoX21NQ1RsdUY5YnBzcDFvREJCX3lyWmwwcTV4Z0U?oc=5",
-   "title": "Accident involves four vehicles on BR-280, in Mafra, and leaves driver trapped in wreckage",
-   "content_text": "Accident involves four vehicles on BR-280, in Mafra, and leaves driver trapped in Riomafra Mix hardware",
-   "image": null,
-   "date_published": "2026-12-12T12:10:55+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "Riomafra Mix"
   }
  ]
 }

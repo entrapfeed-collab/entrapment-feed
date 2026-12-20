@@ -1,5 +1,66 @@
 [
  {
+  "id": "ecf1bcb1734a2ce1",
+  "title": "Accident in the roundabout: Four injured on Airportallee",
+  "summary": "Four people were injured in an accident in the roundabout at Airportallee and Schmedehausener Straße. The fire department had to free a trapped passenger.",
+  "url": "https://www.wn.de/muensterland/kreis-steinfurt/greven/unfall-im-kreisverkehr-vier-verletzte-an-der-airportallee-3764120?pid=true&ueg=default",
+  "source": "Westfälische Nachrichten",
+  "region": "Germany",
+  "published": "2026-12-20T00:47:00+00:00",
+  "image": "https://asc-images.forward-publishing.io/2026/12/20/e2ae36cf-4806-4dcd-889f-25861866a606.jpg?rect=150%2C0%2C1620%2C1080&w=1024&auto=compress%2Cformat",
+  "score": 7,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-20T08:49:16.622747+00:00",
+  "lang": "de",
+  "original_title": "Unfall im Kreisverkehr: Vier Verletzte an der Airportallee",
+  "original_summary": "Im Kreisverkehr an der Airportallee und der Schmedehausener Straße sind vier Menschen bei einem Unfall verletzt worden. Die Feuerwehr musste einen eingeklemmten Beifahrer befreien.",
+  "translated_from": "German"
+ },
+ {
+  "id": "8c94c93bc6090c5b",
+  "title": "BavariaTwo seriously injured after accident on the B15",
+  "summary": "A car skids and a second car overturns. The fire department has to free two trapped people from the wreckage.",
+  "url": "https://www.n-tv.de/regionales/bayern/Zwei-Schwerverletzte-nach-Unfall-auf-der-B15-id31664873.html",
+  "source": "n-tv.de",
+  "region": "Germany",
+  "published": "2026-12-20T00:25:00+00:00",
+  "image": "https://www.n-tv.de/img/31664872/1797755115/Img_16_9/1200/image.jpg",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-20T08:49:15.293335+00:00",
+  "lang": "de",
+  "original_title": "BayernZwei Schwerverletzte nach Unfall auf der B15",
+  "original_summary": "Ein Wagen gerät ins Schleudern, ein zweites Auto überschlägt sich. Die Feuerwehr muss zwei Eingeklemmte aus dem Wrack befreien.",
+  "translated_from": "German"
+ },
+ {
+  "id": "c835715048547ae2",
+  "title": "Accident in Neu-Ulm: 87-year-old crashes his motorhome into a tree",
+  "summary": "An old driver loses control of his motorhome. The man is trapped inside the vehicle and has to be freed by the fire department.",
+  "url": "https://www.frankenpost.de/inhalt.unfall-in-neu-ulm-87-jaehriger-rast-mit-wohnmobil-gegen-baum.5d6f5a20-340b-436d-ade3-24ee8c7e00f2.html",
+  "source": "Frankenpost",
+  "region": "Germany",
+  "published": "2026-12-20T00:08:00+00:00",
+  "image": "https://www.frankenpost.de/media.media.c05e8f6a-6541-4f3d-bc55-14d9881ca537.original1024.jpg",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-20T08:49:18.049736+00:00",
+  "lang": "de",
+  "original_title": "Unfall in Neu-Ulm 87-Jähriger rast mit Wohnmobil gegen Baum",
+  "original_summary": "Ein alter Autofahrer verliert die Kontrolle über sein Wohnmobil. Der Mann wird im Inneren des Fahrzeugs eingeklemmt und muss von der Feuerwehr befreit werden.",
+  "translated_from": "German"
+ },
+ {
   "id": "9510458dc1f4c40e",
   "title": "Two seriously injured after accident on the B15",
   "summary": "A car skids and a second car overturns. The fire department has to free two trapped people from the wreckage.",
@@ -583,6 +644,22 @@
   "original_title": "Muere un hombre de 56 años en un accidente de tráfico en Isla Mayor",
   "original_summary": "El accidente se produjo tras una salida de vía y el posterior vuelco del turismo, que quedó muy deformado y con el conductor atrapado en su interior, según informaron fuentes del Consorcio. La víctima ...",
   "translated_from": "Spanish"
+ },
+ {
+  "id": "36417f7e2f1835cc",
+  "title": "Vehicle extrication incident on West Case Road, Columbus OH",
+  "summary": "Vehicle extrication incident on West Case Road, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2gzR19sWkgtZ25mQnBhSnJVTVdTV0V4MnFkLXBCYkowSTBmbGtGeHQxU01NOThDX2NuazkyV2RkZG5uSTZZWUFPSjc0RXBVaGQ4czJLS205SmhfYk05VnJyZ3BEa0ZGakRPWHphTmFrUlpIV2x0WXhyenZpaVpoRFY3bFUwUG85eEhjRU5PZGlVa0hROXJFZ09CTGFSZkQ1U1BXb0E0VzdFbWlpc0dXazY3T3E4RDlUYTM0bFpB?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-18T23:42:26+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "extrication"
+  ],
+  "first_seen": "2026-12-20T08:49:02.603927+00:00",
+  "lang": "en"
  },
  {
   "id": "cbb611a33a4e0f36",
@@ -3676,84 +3753,5 @@
   "original_title": "Bestuurder bekneld na eenzijdig ongeval in bocht",
   "original_summary": "Bestuurder bekneld na eenzijdig ongeval in bocht Mooischijndel.nl",
   "translated_from": "Dutch"
- },
- {
-  "id": "25e99b61c8e272b8",
-  "title": "Driver trapped after one-sided accident in a bend, Houterdsedijk in Schijndel",
-  "summary": "Driver trapped after one-sided accident in a bend, Houterdsedijk in Schijndel Hardnieuws",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNFY5dmZ1VFprWFZQV2hzbVBmd2s3WHFXOVhfekJHa21pU0wyQTBCTjhXaC1vdktjdXM3cjBBV2JlQV9xcWVYblB5U25hVDlyempGY2x1RTlXbXQySERXWE5UYzh1UERNc09nSGpNQmVqblJpd1JqWkhlTUlWMWZYQUxEVmU0djMxSjNyN29reTRQMEZrYzZWRFg1c3VsQ0xwRThkenVhZnNwZE1aYUZxeVVlYlpuRUZ5NWJOVjYzbmUzOExFclJJZGtrTFpLdw?oc=5",
-  "source": "Hardnieuws",
-  "region": "Netherlands",
-  "published": "2026-12-12T13:59:00+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-12T14:33:05.232084+00:00",
-  "lang": "nl",
-  "original_title": "Bestuurder bekneld na eenzijdig ongeval in bocht, Houterdsedijk in Schijndel",
-  "original_summary": "Bestuurder bekneld na eenzijdig ongeval in bocht, Houterdsedijk in Schijndel Hardnieuws",
-  "translated_from": "Dutch"
- },
- {
-  "id": "971f74de54936f8d",
-  "title": "Car overturns in Treviso, driver stuck between the sheets of metal",
-  "summary": "Car overturns in Treviso, driver stuck between the sheets of metal OggiTreviso",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLUlSRkpVeEtzRHVlamNCM0swT2J0NF95MkdacGh6bWJYd09GOVBfN3NJVjFJU0FTYUM4c1g5RW9ZQmJXT0tWRzFQdFphNXFGYlc2YlVReXdmUk1CaUJZeHktZ1l5Zlp6WkR6MnBIZjN1aHNSUTlGbF80V0FCbkVRemo3Y1BfdG5WNFFPazYyYmR3YTdkQTRLdDBBTDlkZlRERy1yRw?oc=5",
-  "source": "OggiTreviso",
-  "region": "Italy",
-  "published": "2026-12-12T13:45:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-12T22:25:32.874504+00:00",
-  "lang": "it",
-  "original_title": "Auto si ribalta a Treviso, conducente incastrato tra le lamiere",
-  "original_summary": "Auto si ribalta a Treviso, conducente incastrato tra le lamiere OggiTreviso",
-  "translated_from": "Italian"
- },
- {
-  "id": "8b8acb7b66a928ad",
-  "title": "Man trapped between car and underground car park wall in Flensburg",
-  "summary": "In Flensburg, a Fiat slipped on an icy underground car park exit. How firefighters freed the trapped helper.",
-  "url": "https://www.shz.de/lokales/flensburg/artikel/mann-in-flensburg-zwischen-auto-und-tiefgaragenwand-eingeklemmt-51890588",
-  "source": "shz",
-  "region": "Germany",
-  "published": "2026-12-12T13:41:00+00:00",
-  "image": "https://images.noz-mhn.de/img/51890595/crop/cbase_16_9-w1200/1564569346/1397653560/20261213-schnee-003.jpg",
-  "score": 12,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-13T11:30:01.781966+00:00",
-  "lang": "de",
-  "original_title": "Mann in Flensburg zwischen Auto und Tiefgaragenwand eingeklemmt",
-  "original_summary": "In Flensburg rutschte ein Fiat auf vereister Tiefgaragenausfahrt. Wie Feuerwehrleute den eingeklemmten Helfer befreiten.",
-  "translated_from": "German"
- },
- {
-  "id": "086b34a9ca042ed1",
-  "title": "Accident involves four vehicles on BR-280, in Mafra, and leaves driver trapped in wreckage",
-  "summary": "Accident involves four vehicles on BR-280, in Mafra, and leaves driver trapped in Riomafra Mix hardware",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbDU2YnZialZOU2pCUlNlWVhxTm5mWE5QQ1V6ekNUSE1uUTM5aEc2Y2FyN29HN3NUR1k1Z3F3NmRJNW94QUxHc0c0bnN5U2hnaVRIcDVNSm9kaGNXX1ZkZXE1VkpnckUxZW1nRTNNeUlVTFVhZU9DZnF2WHo5M1BfOHhZcnV1cW92eWFPNUxSWFNFNzR6c2xHYmRPYnVZWHhlM2xrbjJtZzN2M2ladU9DdnhoX21NQ1RsdUY5YnBzcDFvREJCX3lyWmwwcTV4Z0U?oc=5",
-  "source": "Riomafra Mix",
-  "region": "Brazil",
-  "published": "2026-12-12T12:10:55+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-12T12:18:57.437411+00:00",
-  "lang": "pt",
-  "original_title": "Acidente envolve quatro veículos na BR-280, em Mafra, e deixa motorista preso às ferragens",
-  "original_summary": "Acidente envolve quatro veículos na BR-280, em Mafra, e deixa motorista preso às ferragens Riomafra Mix",
-  "translated_from": "Portuguese"
  }
 ]
