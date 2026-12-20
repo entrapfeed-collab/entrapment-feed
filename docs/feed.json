@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "5156ac4921aff571",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXVmY3M3RWExbi1JWGFya2lqRWwtcHlESXlwaUpxbmstYVI4bGQtaGJQcVJ4QW1jSEI1bGJiTmxqRTFreDhjcE1aZGZhZHAtRnJ2OE9tRHdqOTg2RGEwUVdTYWpMb3lLSmhMWHlWdDNfUFBKS1g4VURtZ1dkTjBJem1ZMDlDVm0yMlNGREhfUkliQ203OEpfdmFfSkExSTRYWlNR?oc=5",
+   "title": "The car ends up upside down in the ditch, trapping two occupants",
+   "content_text": "Car ends up upside down in the ditch, two occupants trapped StadIndex.nl",
+   "image": null,
+   "date_published": "2026-12-20T06:46:10+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "StadIndex.nl"
+  },
+  {
    "id": "ecf1bcb1734a2ce1",
    "url": "https://www.wn.de/muensterland/kreis-steinfurt/greven/unfall-im-kreisverkehr-vier-verletzte-an-der-airportallee-3764120?pid=true&ueg=default",
    "title": "Accident in the roundabout: Four injured on Airportallee",
@@ -2731,20 +2745,6 @@
     "trapped"
    ],
    "_source": "https://www.25newsnow.com"
-  },
-  {
-   "id": "ac2376548c37d594",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4yU2tuUXRGdENTc0NhaUg2alJYTUFVcVZDOEhhVW1iaVB2QmoybV95REtxQ0lXVlU5ampYLU1xQ281SkVGU1R4dE02WTBMazl0UFppZ184VEIxQnFVMlNTZ3hzNHZaTEFZQk1DWG90alZzY0w2bEY1QkZZUUpGelkxQTlDMUljOVM1eW9sa0E0Y0VwUHlFdzB3?oc=5",
-   "title": "Driver trapped after single-vehicle accident in a bend",
-   "content_text": "Driver trapped after single-vehicle accident in Mooischijndel.nl bend",
-   "image": null,
-   "date_published": "2026-12-12T14:29:00+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "Mooischijndel.nl"
   }
  ]
 }
