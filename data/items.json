@@ -1,5 +1,43 @@
 [
  {
+  "id": "9d394f5fc3a256ff",
+  "title": "Three-vehicle accident leaves seven injured and driver trapped in wreckage on MG-050",
+  "summary": "Accident with three vehicles leaves seven injured and driver trapped in the wreckage on MG-050 News from São José do Rio Pardo",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1RxUXFyNHExaGVrWTBQcnMyc0VyeHB4cGI5TVRBOFp2THRKellSSXZTVHdXQnNnMmJhTVE4SkVJckJockVxLTNBTGlsZkk1VjhQQS0zbW1oZ1NtVGxfV25sdVY4NzktcXVOSVVuVzN1NHdtMjVTdEQ1THJXZGc1MWNRT1VpMG1KNTAwemlTOEswOW9tTi1fSUtPblVkTzdlQ3g5NFZqYTJBNTJLbHQwYmI4aE14VjI3?oc=5",
+  "source": "Notícias de São José do Rio Pardo",
+  "region": "Brazil",
+  "published": "2026-12-20T23:20:27+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-20T23:46:22.409993+00:00",
+  "lang": "pt",
+  "original_title": "Acidente com três veículos deixa sete feridos e motorista preso às ferragens na MG-050",
+  "original_summary": "Acidente com três veículos deixa sete feridos e motorista preso às ferragens na MG-050 Notícias de São José do Rio Pardo",
+  "translated_from": "Portuguese"
+ },
+ {
+  "id": "9fe30d67ae9b2aa4",
+  "title": "Serious traffic accident near Paderborn – driver freed after 75 minutes - nachrichten-heute.net",
+  "summary": "Serious traffic accident near Paderborn – driver freed after 75 minutes nachrichten-heute.net",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2RuNXlrV3RwXzJaZGV1a0Z5cXhQekZnQVlwbGhCaXhKU25xeFBTWnpYWTVvWFE4VGJsRkdTU1Z4NjdIUzdSVWZ6UDItOHo3eGJFb2xWX1UxRDk2dGhLNzdhR05uRXgxMFBuQ0U0UVduU0pXODVMUFdueGphTWdaQVNfMlBFNDFjTVpzVnhjRWZjeWMxQTJ2ay1rRzdNNlNKZUZWQXFCeTNPWU03ZkhTTTczZ1IzOTU2?oc=5",
+  "source": "nachrichten-heute.net",
+  "region": "Germany",
+  "published": "2026-12-20T17:00:06+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "befreit"
+  ],
+  "first_seen": "2026-12-20T23:46:13.055391+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Verkehrsunfall bei Paderborn – Fahrerin nach 75 Minuten befreit - nachrichten-heute.net",
+  "original_summary": "Schwerer Verkehrsunfall bei Paderborn – Fahrerin nach 75 Minuten befreit nachrichten-heute.net",
+  "translated_from": "German"
+ },
+ {
   "id": "ebcfa1b24d19f033",
   "title": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes - tixio",
   "summary": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes tixio - News",
@@ -209,8 +247,8 @@
  },
  {
   "id": "bd0fc5b5b7b30f82",
-  "title": "Paderborn: Fahrerin nach Unfall auf Weltsöden eingeklemmt",
-  "summary": "Am 20.12.2026 wurde die Feuerwehr Paderborn gegen 13:43 Uhr alarmiert. Sie befreite die 25-Jährige nach rund 75 Minuten aus dem Ford Focus.",
+  "title": "Paderborn: Driver trapped after accident on world deserts",
+  "summary": "On December 20, 2026, the Paderborn fire department was alerted at around 1:43 p.m. She freed the 25-year-old from the Ford Focus after around 75 minutes.",
   "url": "https://newsflash24.de/blaulicht/nordrhein-westfalen/paderborn-fahrerin-nach-unfall-auf-weltsoeden-eingeklemmt/",
   "source": "Newsflash24",
   "region": "Germany",
@@ -222,7 +260,11 @@
    "eingeklemmt",
    "feuerwehr"
   ],
-  "first_seen": "2026-12-20T22:52:44.900787+00:00"
+  "first_seen": "2026-12-20T22:52:44.900787+00:00",
+  "lang": "de",
+  "original_title": "Paderborn: Fahrerin nach Unfall auf Weltsöden eingeklemmt",
+  "original_summary": "Am 20.12.2026 wurde die Feuerwehr Paderborn gegen 13:43 Uhr alarmiert. Sie befreite die 25-Jährige nach rund 75 Minuten aus dem Ford Focus.",
+  "translated_from": "German"
  },
  {
   "id": "7040f508725a1658",
@@ -451,7 +493,8 @@
   "tags": [
    "trapped"
   ],
-  "first_seen": "2026-12-20T22:52:30.670042+00:00"
+  "first_seen": "2026-12-20T22:52:30.670042+00:00",
+  "lang": "en"
  },
  {
   "id": "c835715048547ae2",
@@ -3724,42 +3767,5 @@
   "original_title": "Delbrück: Feuerwehr befreit Fahrerin aus Autowrack - Westfalen-Blatt",
   "original_summary": "Delbrück: Feuerwehr befreit Fahrerin aus Autowrack Westfalen-Blatt",
   "translated_from": "German"
- },
- {
-  "id": "cc3369b3edabd58f",
-  "title": "Driver dies after crash in Roylston leaves him trapped under car",
-  "summary": "A man died Saturday after his car crashed into an embankment in Royalston early that morning, according to police.",
-  "url": "https://www.masslive.com/centralmass/2026/12/driver-dies-after-crash-in-roylston-leaves-him-trapped-under-car.html",
-  "source": "MassLive",
-  "region": "USA",
-  "published": "2026-12-13T09:39:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-14T00:06:56.011193+00:00",
-  "lang": "en"
- },
- {
-  "id": "cd77c5c53a51aa9f",
-  "title": "Firefighters free a person trapped inside an overturned car in Carral",
-  "summary": "Firefighters free a person trapped inside an overturned car in Carral La Opinión A Coruña",
-  "url": "https://www.laopinioncoruna.es/gran-coruna/2026/12/13/bomberos-excarcelan-persona-atrapada-interior-137436952.html",
-  "source": "La Opinión A Coruña",
-  "region": "Spain",
-  "published": "2026-12-13T09:19:27+00:00",
-  "image": "",
-  "score": 12,
-  "tags": [
-   "atrapad",
-   "bomberos",
-   "excarcel"
-  ],
-  "first_seen": "2026-12-13T09:53:37.619954+00:00",
-  "lang": "es",
-  "original_title": "Los bomberos excarcelan a una persona atrapada en el interior de un coche volcado en Carral",
-  "original_summary": "Los bomberos excarcelan a una persona atrapada en el interior de un coche volcado en Carral La Opinión A Coruña",
-  "translated_from": "Spanish"
  }
 ]

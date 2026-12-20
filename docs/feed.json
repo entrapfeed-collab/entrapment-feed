@@ -6,6 +6,32 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9d394f5fc3a256ff",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1RxUXFyNHExaGVrWTBQcnMyc0VyeHB4cGI5TVRBOFp2THRKellSSXZTVHdXQnNnMmJhTVE4SkVJckJockVxLTNBTGlsZkk1VjhQQS0zbW1oZ1NtVGxfV25sdVY4NzktcXVOSVVuVzN1NHdtMjVTdEQ1THJXZGc1MWNRT1VpMG1KNTAwemlTOEswOW9tTi1fSUtPblVkTzdlQ3g5NFZqYTJBNTJLbHQwYmI4aE14VjI3?oc=5",
+   "title": "Three-vehicle accident leaves seven injured and driver trapped in wreckage on MG-050",
+   "content_text": "Accident with three vehicles leaves seven injured and driver trapped in the wreckage on MG-050 News from São José do Rio Pardo",
+   "image": null,
+   "date_published": "2026-12-20T23:20:27+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Notícias de São José do Rio Pardo"
+  },
+  {
+   "id": "9fe30d67ae9b2aa4",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2RuNXlrV3RwXzJaZGV1a0Z5cXhQekZnQVlwbGhCaXhKU25xeFBTWnpYWTVvWFE4VGJsRkdTU1Z4NjdIUzdSVWZ6UDItOHo3eGJFb2xWX1UxRDk2dGhLNzdhR05uRXgxMFBuQ0U0UVduU0pXODVMUFdueGphTWdaQVNfMlBFNDFjTVpzVnhjRWZjeWMxQTJ2ay1rRzdNNlNKZUZWQXFCeTNPWU03ZkhTTTczZ1IzOTU2?oc=5",
+   "title": "Serious traffic accident near Paderborn – driver freed after 75 minutes - nachrichten-heute.net",
+   "content_text": "Serious traffic accident near Paderborn – driver freed after 75 minutes nachrichten-heute.net",
+   "image": null,
+   "date_published": "2026-12-20T17:00:06+00:00",
+   "tags": [
+    "Germany",
+    "befreit"
+   ],
+   "_source": "nachrichten-heute.net"
+  },
+  {
    "id": "ebcfa1b24d19f033",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5ZUFOM2d5QlRXT0RFSWN2N2tDZDJsSzMtbUVrWjNqYU1Qckdwd2xWNW90UVE5b2wxSzFNem5IN1FkNnBlMWc?oc=5",
    "title": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes - tixio",
@@ -159,8 +185,8 @@
   {
    "id": "bd0fc5b5b7b30f82",
    "url": "https://newsflash24.de/blaulicht/nordrhein-westfalen/paderborn-fahrerin-nach-unfall-auf-weltsoeden-eingeklemmt/",
-   "title": "Paderborn: Fahrerin nach Unfall auf Weltsöden eingeklemmt",
-   "content_text": "Am 20.12.2026 wurde die Feuerwehr Paderborn gegen 13:43 Uhr alarmiert. Sie befreite die 25-Jährige nach rund 75 Minuten aus dem Ford Focus.",
+   "title": "Paderborn: Driver trapped after accident on world deserts",
+   "content_text": "On December 20, 2026, the Paderborn fire department was alerted at around 1:43 p.m. She freed the 25-year-old from the Ford Focus after around 75 minutes.",
    "image": null,
    "date_published": "2026-12-20T10:12:00+00:00",
    "tags": [
@@ -2712,34 +2738,6 @@
     "feuerwehr"
    ],
    "_source": "Westfalen-Blatt"
-  },
-  {
-   "id": "cc3369b3edabd58f",
-   "url": "https://www.masslive.com/centralmass/2026/12/driver-dies-after-crash-in-roylston-leaves-him-trapped-under-car.html",
-   "title": "Driver dies after crash in Roylston leaves him trapped under car",
-   "content_text": "A man died Saturday after his car crashed into an embankment in Royalston early that morning, according to police.",
-   "image": null,
-   "date_published": "2026-12-13T09:39:00+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "MassLive"
-  },
-  {
-   "id": "cd77c5c53a51aa9f",
-   "url": "https://www.laopinioncoruna.es/gran-coruna/2026/12/13/bomberos-excarcelan-persona-atrapada-interior-137436952.html",
-   "title": "Firefighters free a person trapped inside an overturned car in Carral",
-   "content_text": "Firefighters free a person trapped inside an overturned car in Carral La Opinión A Coruña",
-   "image": null,
-   "date_published": "2026-12-13T09:19:27+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "La Opinión A Coruña"
   }
  ]
 }
