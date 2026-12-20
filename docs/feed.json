@@ -47,6 +47,19 @@
    "_source": "Francês News"
   },
   {
+   "id": "fd5684565f3a70d9",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkZ0SENGX28td1BxX3RQRVk3anFmSk92T1EwM3VCUWRRRkZBd29aQnFTSlpOVnpWcm5kVzNJaUxudW9QaG0yWHhoSXM3UktJRXRvZ0lPUmN4OGdUSnJOTHY1QV93UlAzWEhCSTl1bFF0U1JyYk5oVXZyUHFORHJfSENoN2ljbm4xVzhZ?oc=5",
+   "title": "Two people trapped in vehicle after Route 18 crash - Marlboro cops",
+   "content_text": "Two people trapped in vehicle after Route 18 crash - Marlboro cops Yahoo",
+   "image": null,
+   "date_published": "2026-12-19T19:19:12+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Yahoo"
+  },
+  {
    "id": "c29d46b798236ef9",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3c1cGlpNEFJUjhSUGNGdllMSHExWEJNSGsxTmZtV3NjdDJBWS1XLXlZSm53SkR6RnlXdmhaVG5yQXU1WjRqVnZIQ0FURzFxT01wbXFXcVZqcGVLd015eXBpYTFUSEVHNWRwSThyWGhyYkxoWXVwNXhVZDV0blFGeUtCZ3BYQVBpXzFxS0hSSlkyUnRkU2NFWlQxOVJMaVMzaWxB?oc=5",
    "title": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike",
@@ -2729,20 +2742,6 @@
     "excarcel"
    ],
    "_source": "7TeleValencia"
-  },
-  {
-   "id": "ab499dfb777dfa57",
-   "url": "https://www.jornaldepomerode.com.br/motorista-fica-encarcerado-apos-capotamento-de-caminhonete-na-br-470/",
-   "title": "Driver is arrested after truck rolls over on BR-470",
-   "content_text": "An overturn involving a pickup truck mobilized the Fire Department on the afternoon of Friday, December 11, on BR-470, in Gaspar. The incident was recorded at around 4:28 pm, at the time of...",
-   "image": null,
-   "date_published": "2026-12-12T05:41:00+00:00",
-   "tags": [
-    "Brazil",
-    "bombeiros",
-    "encarcerad"
-   ],
-   "_source": "Jornal de Pomerode"
   }
  ]
 }

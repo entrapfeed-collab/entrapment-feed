@@ -59,6 +59,22 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "fd5684565f3a70d9",
+  "title": "Two people trapped in vehicle after Route 18 crash - Marlboro cops",
+  "summary": "Two people trapped in vehicle after Route 18 crash - Marlboro cops Yahoo",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkZ0SENGX28td1BxX3RQRVk3anFmSk92T1EwM3VCUWRRRkZBd29aQnFTSlpOVnpWcm5kVzNJaUxudW9QaG0yWHhoSXM3UktJRXRvZ0lPUmN4OGdUSnJOTHY1QV93UlAzWEhCSTl1bFF0U1JyYk5oVXZyUHFORHJfSENoN2ljbm4xVzhZ?oc=5",
+  "source": "Yahoo",
+  "region": "USA",
+  "published": "2026-12-19T19:19:12+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-20T00:59:43.836155+00:00",
+  "lang": "en"
+ },
+ {
   "id": "c29d46b798236ef9",
   "title": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike",
   "summary": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike Hoodline",
@@ -3740,25 +3756,5 @@
   "original_title": "Los bomberos excarcelan a una persona tras un accidente en la A-7 a la altura de Paterna",
   "original_summary": "Un turismo ha colisionado contra la mediana de la autovía A-7, en el término municipal de Paterna, en un accidente de tráfico",
   "translated_from": "Spanish"
- },
- {
-  "id": "ab499dfb777dfa57",
-  "title": "Driver is arrested after truck rolls over on BR-470",
-  "summary": "An overturn involving a pickup truck mobilized the Fire Department on the afternoon of Friday, December 11, on BR-470, in Gaspar. The incident was recorded at around 4:28 pm, at the time of...",
-  "url": "https://www.jornaldepomerode.com.br/motorista-fica-encarcerado-apos-capotamento-de-caminhonete-na-br-470/",
-  "source": "Jornal de Pomerode",
-  "region": "Brazil",
-  "published": "2026-12-12T05:41:00+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "bombeiros",
-   "encarcerad"
-  ],
-  "first_seen": "2026-12-12T14:33:09.995461+00:00",
-  "lang": "pt",
-  "original_title": "Motorista fica encarcerado após capotamento de caminhonete na BR-470",
-  "original_summary": "Um capotamento envolvendo uma caminhonete mobilizou o Corpo de Bombeiros na tarde de sexta-feira, 11 de dezembro, na BR-470, em Gaspar. A ocorrência foi registrada por volta das 16h28min, na altura do ...",
-  "translated_from": "Portuguese"
  }
 ]
