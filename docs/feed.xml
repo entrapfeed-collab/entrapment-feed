@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 01:51:59 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 02:47:37 +0000</lastBuildDate>
 <item>
 <title>Person gets trapped at PostNL parcel depot</title>
 <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVFpVFQyVHJxSGpVcDRwS0pZUkZIV0FXcGVhZEd4VzZMdFJibllpekE1N2lmdnQyRU8xWUpPRkpUUFpBTnQtM01jRUIxTlE5aDllSWZiM280QXQ4SGV2aG8telFlN21DNy1DOXZPVVVhcHA2SGotRUt1a00zbERaWEVjY3Y4VkwzbUpLdE5TU2FKUWJGSC1jQkEtdl9FMVVzTkNla1ZLY2l5Zw?oc=5</link>
@@ -90,6 +90,14 @@
 <description>[Austria] Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three men between the ages of 23 and 26 were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment. (Source: SALZBURG24)</description>
 <media:content url="https://www.salzburg24.at/storage/image/8/5/3/0/1170358_vu-in-thalgau_metadaten_1H9xOh_tLQiH5.jpg" medium="image"/>
 <enclosure url="https://www.salzburg24.at/storage/image/8/5/3/0/1170358_vu-in-thalgau_metadaten_1H9xOh_tLQiH5.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Driver rescued after truck crashes into building in Brownsburg</title>
+<link>https://www.msn.com/en-us/news/other/driver-rescued-after-truck-crashes-into-building-in-brownsburg/ar-AA2jWH0L</link>
+<guid isPermaLink="false">584fd619af91917c</guid>
+<pubDate>Sat, 19 Dec 2026 10:10:52 +0000</pubDate>
+<category>Australia</category>
+<description>[Australia] BROWNSBURG, Ind. - Firefighters freed a driver who was trapped inside a truck after it ran into a building in Brownsburg. According to a Facebook post from the Brownsburg Fire Territory, crews were ... (Source: WISH-TV on MSN)</description>
 </item>
 <item>
 <title>Rescue operation - Fire brigade freed injured people from accident wreckage</title>
@@ -1720,15 +1728,5 @@
 <pubDate>Sat, 12 Dec 2026 10:56:00 +0000</pubDate>
 <category>Austria</category>
 <description>[Austria] After horror crash - trapped by car - woman (64) died at the scene of the accident today (Source: Heute)</description>
-</item>
-<item>
-<title>Firefighters free a person after an accident on the A-7 near Paterna</title>
-<link>https://7televalencia.com/los-bomberos-excarcelan-a-una-persona-tras-un-accidente-en-la-a-7-a-la-altura-de-paterna/</link>
-<guid isPermaLink="false">a7160cfef7f42a5f</guid>
-<pubDate>Sat, 12 Dec 2026 06:53:16 +0000</pubDate>
-<category>Spain</category>
-<description>[Spain] A car has collided with the median of the A-7 highway, in the municipality of Paterna, in a traffic accident (Source: 7TeleValencia)</description>
-<media:content url="https://7televalencia.com/wp-content/uploads/2026/12/HZR4Mz0XwAA1Bqt.jpg" medium="image"/>
-<enclosure url="https://7televalencia.com/wp-content/uploads/2026/12/HZR4Mz0XwAA1Bqt.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>
