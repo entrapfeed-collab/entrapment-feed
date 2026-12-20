@@ -1,5 +1,62 @@
 [
  {
+  "id": "ffdc7a670abee79c",
+  "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
+  "summary": "Driver extricated after serious rollover crash on Route 8 in Shelton New Haven Register",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2dmVUNZX0NrNFpsS2MzZGlvQTk5empzYUkycTRPSk1HQ0pMOVlCR3pDQno1eGh5UEhxblNQMnduLVk2TEFkbHFSZmNOQnBMOHd1V1Z4QTFtR0hNbm1QSHEzQU10UTg0TlVUT0p3anlQU1dtbXA4YmV4T0UzZTk5TlB4SzJuT3JRUzBkX3g2ZkVlVmJoZXZ5Vk02LWRtS2NLVEc2SlRqb0x4OF82aUE?oc=5",
+  "source": "New Haven Register",
+  "region": "USA",
+  "published": "2026-12-20T15:27:59+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-20T15:43:40.563437+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "c3d867815e704fcd",
+  "title": "Single-vehicle accident Zevenbergseweg, woman trapped in car",
+  "summary": "Single-vehicle accident Zevenbergseweg, woman trapped in car Internet messenger",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWRqX3FrOVYwdzFTeDdSMGl6SDFnTHdEZVNLRnNuaE8xRmxza3R6YzRESWV6VlJ0TzAyd1h2a1RYUkh3T2RoaW1EQ2JkNFVJTmVDdmJpbW55MHNfdnRDT2p3WWtRRTJPR3lRUjVzNEdMNExjS2txd3FYOGJyak5iM21YbTFPRlctMnlVZmZyOW0xdmpOb21zeDd2Vk9kMENYQi1RZg?oc=5",
+  "source": "Internetbode",
+  "region": "Netherlands",
+  "published": "2026-12-20T15:17:38+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-20T15:43:59.502362+00:00",
+  "lang": "nl",
+  "original_title": "Eenzijdig ongeval Zevenbergseweg, vrouw bekneld in auto",
+  "original_summary": "Eenzijdig ongeval Zevenbergseweg, vrouw bekneld in auto Internetbode",
+  "translated_from": "Dutch"
+ },
+ {
+  "id": "9549d105d69f37dd",
+  "title": "Car crashes into tree in Zevenbergen, driver is trapped",
+  "summary": "Car crashes into tree in Zevenbergen, driver is trapped Omroep Brabant",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcVBRcjBycG5xell1MTJ3T29jV0dXbHU2ZWRNWVhpMS1VQkxiZkVnX1dJT3B3WEVhaUFMMUJaZE11V2hfendYR3R6VzREUkpZMzNlaWpNanJVdDh4LWlHLVBuNTByMHZDNURlOTcwOG8zNDVSTWxIWmh1ZXYydnAxUzRDNVB3RWNvWmNDZ1N1RERXemxjRTZEU2x6TFY3N1BOTHlOeW9qMA?oc=5",
+  "source": "Omroep Brabant",
+  "region": "Netherlands",
+  "published": "2026-12-20T15:13:39+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-20T15:43:59.501632+00:00",
+  "lang": "nl",
+  "original_title": "Auto botst tegen boom in Zevenbergen, bestuurster zit bekneld",
+  "original_summary": "Auto botst tegen boom in Zevenbergen, bestuurster zit bekneld Omroep Brabant",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "e53deda6d280513d",
   "title": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital",
   "summary": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital Il Tirreno",
@@ -3710,57 +3767,5 @@
   "original_title": "FW-BO: Schwerer Verkehrsunfall auf der A40: Pkw kollidiert mit elektrischem Betriebsgebäude, eine Person eingeklemmt",
   "original_summary": "Bochum - Am Sonntagmorgen wurde die Feuerwehr Bochum um 08:50 Uhr zu einem schweren Verkehrsunfall auf die Bundesautobahn 40 in Fahrtrichtung Essen alarmiert. Zwischen der Auf- und Abfahrt Bochum-Watt ...",
   "translated_from": "German"
- },
- {
-  "id": "4bddbc6e2468fe09",
-  "title": "Two people extricated after Brookfield rollover crash, fire crew says - News-Times",
-  "summary": "Two people extricated after Brookfield rollover crash, fire crew says News-Times",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnAxTkNUMWJkNW5Kazc4U1ZIS0xVM1hrbV9mMTBNRGo5NVQ5ME5VRnJwa2hWRllmSnpHWkxwdS1TMWdrSkdxejFQMzlvcFhFUXg2dXBiUTl2TVlyUVEyTGxnMjlqRWJ5b2VfZVVXeWR4OHg4bldCQ1ZNNjhWRTdFelowaDM0aktwOVdiNEZmTmNWdTZW?oc=5",
-  "source": "News-Times",
-  "region": "USA",
-  "published": "2026-12-13T00:18:20+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "extricate",
-   "extricated"
-  ],
-  "first_seen": "2026-12-13T01:51:51.728176+00:00",
-  "lang": "en"
- },
- {
-  "id": "234e05ba4d82971e",
-  "title": "Elderly Man Extricated After Crash At Seneca And Hesperia Roads In Victorville",
-  "summary": "Elderly Man Extricated After Crash At Seneca And Hesperia Roads In Victorville VVNG",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzlPaFJkNzFrR19nSUFhaS1EYlo3ZnpBRGptQXBMQzFKMlBicFpYblg3eWJIREFDMmFwUk1JbDVQdGtNa2hNTGZHdHRmdXhhXzdfTnh5QzlYemdDS1BMRklRNDdoeUpCNkFJZEt1VmpqMnZiblkyZDJtREJpelNWanVhVGpwOFVHdV9uY0RyU05qeHY4RUlpblplNTJOR1FWVnc?oc=5",
-  "source": "VVNG",
-  "region": "USA",
-  "published": "2026-12-13T00:02:49+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "extricate",
-   "extricated"
-  ],
-  "first_seen": "2026-12-13T00:12:34.479647+00:00",
-  "lang": "en"
- },
- {
-  "id": "1f70021afcedfa1b",
-  "title": "TRAFFIC ADVISORY - RIVER OAKS DRIVE Please avoid the area of River Oaks Drive and Village Center Boulevard, as lanes of traffic are currently blocked…",
-  "summary": "TRAFFIC ADVISORY - RIVER OAKS DRIVE Please avoid the area of River Oaks Drive and Village Center Boulevard, as lanes of traffic are currently blocked due to response to a two-vehicle crash with entrapment. Extrication operations were deployed by Horry County Fire Rescue crews to remove the entrapped. One person is being transported to the hospital with critical injuries at this time. Two people signed medical transport waivers. Horry County Fire Rescue was dispatched at 5:44 p.m. South Carolina Highway Patrol is investigating. Please avoid the area to avoid possible delays, and for the safety ",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQT2lEaVFWZVFnTWNIOXdURkJ6RXdpRHEyM3ZlaUItcEI0WXBHMDRUanNVQkVoWFB0VE9QZDVOYmtWaTBUTzdEcmoxc2xJR0Q1MTlpZVAxbmk4VVZ0cnAtS0JDVHJPbkJaTEY3V29hUTQxZG5hRUYtQ2dXbVZPWWFfeUU0UF9ZRmVsclZ2bGUtVDNtWTVkTEhvNmhCa2xGcFdqaUZGbGlxOFZxbUtHZUdKa05xUnFNSVE4bWdjaUExV2o3NDZRZkFGdExHM1VVZW5rQ0ZPRVh0dnI0RnBfS3RrNmlDR0xrek0?oc=5",
-  "source": "Facebook",
-  "region": "USA",
-  "published": "2026-12-12T23:30:59+00:00",
-  "image": "",
-  "score": 13,
-  "tags": [
-   "entrapped",
-   "fire rescue",
-   "trapped"
-  ],
-  "first_seen": "2026-12-13T00:12:34.479472+00:00",
-  "lang": "en"
  }
 ]
