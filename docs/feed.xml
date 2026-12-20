@@ -4,7 +4,17 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 06:57:13 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 07:54:45 +0000</lastBuildDate>
+<item>
+<title>Two seriously injured after accident on the B15</title>
+<link>https://www.welt.de/regionales/bayern/article6b2782f60cf392f75acb9e6b/zwei-schwerverletzte-nach-unfall-auf-der-b15.html</link>
+<guid isPermaLink="false">9510458dc1f4c40e</guid>
+<pubDate>Sat, 19 Dec 2026 23:25:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] A car skids and a second car overturns. The fire department has to free two trapped people from the wreckage. (Source: DIE WELT)</description>
+<media:content url="https://images.welt.de/6b2782f60cf392f75acb9e6b/77fd5642c5e4ad34b88385f4b1ede9f9-master/ci16x9-w1200/symbolbild-polizei" medium="image"/>
+<enclosure url="https://images.welt.de/6b2782f60cf392f75acb9e6b/77fd5642c5e4ad34b88385f4b1ede9f9-master/ci16x9-w1200/symbolbild-polizei" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>Person gets trapped at PostNL parcel depot</title>
 <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVFpVFQyVHJxSGpVcDRwS0pZUkZIV0FXcGVhZEd4VzZMdFJibllpekE1N2lmdnQyRU8xWUpPRkpUUFpBTnQtM01jRUIxTlE5aDllSWZiM280QXQ4SGV2aG8telFlN21DNy1DOXZPVVVhcHA2SGotRUt1a00zbERaWEVjY3Y4VkwzbUpLdE5TU2FKUWJGSC1jQkEtdl9FMVVzTkNla1ZLY2l5Zw?oc=5</link>
@@ -1720,13 +1730,5 @@
 <pubDate>Sat, 12 Dec 2026 12:10:55 +0000</pubDate>
 <category>Brazil</category>
 <description>[Brazil] Accident involves four vehicles on BR-280, in Mafra, and leaves driver trapped in Riomafra Mix hardware (Source: Riomafra Mix)</description>
-</item>
-<item>
-<title>Person trapped in vehicle after A259 collision in West Sussex</title>
-<link>https://www.msn.com/en-gb/news/other/person-trapped-in-vehicle-after-a259-collision-in-west-sussex/ar-AA2joT2F</link>
-<guid isPermaLink="false">3e08eec60b7f926b</guid>
-<pubDate>Sat, 12 Dec 2026 11:22:00 +0000</pubDate>
-<category>UK</category>
-<description>[UK] Person trapped in vehicle after A259 collision in West Sussex SussexWorld (Source: SussexWorld)</description>
 </item>
 </channel></rss>

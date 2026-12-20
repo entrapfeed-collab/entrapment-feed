@@ -1,5 +1,25 @@
 [
  {
+  "id": "9510458dc1f4c40e",
+  "title": "Two seriously injured after accident on the B15",
+  "summary": "A car skids and a second car overturns. The fire department has to free two trapped people from the wreckage.",
+  "url": "https://www.welt.de/regionales/bayern/article6b2782f60cf392f75acb9e6b/zwei-schwerverletzte-nach-unfall-auf-der-b15.html",
+  "source": "DIE WELT",
+  "region": "Germany",
+  "published": "2026-12-19T23:25:00+00:00",
+  "image": "https://images.welt.de/6b2782f60cf392f75acb9e6b/77fd5642c5e4ad34b88385f4b1ede9f9-master/ci16x9-w1200/symbolbild-polizei",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-20T07:54:30.642685+00:00",
+  "lang": "de",
+  "original_title": "Zwei Schwerverletzte nach Unfall auf der B15",
+  "original_summary": "Ein Wagen gerät ins Schleudern, ein zweites Auto überschlägt sich. Die Feuerwehr muss zwei Eingeklemmte aus dem Wrack befreien.",
+  "translated_from": "German"
+ },
+ {
   "id": "00b0779412ba3305",
   "title": "Person gets trapped at PostNL parcel depot",
   "summary": "Person becomes trapped at PostNL Drimble parcel depot",
@@ -3735,21 +3755,5 @@
   "original_title": "Acidente envolve quatro veículos na BR-280, em Mafra, e deixa motorista preso às ferragens",
   "original_summary": "Acidente envolve quatro veículos na BR-280, em Mafra, e deixa motorista preso às ferragens Riomafra Mix",
   "translated_from": "Portuguese"
- },
- {
-  "id": "3e08eec60b7f926b",
-  "title": "Person trapped in vehicle after A259 collision in West Sussex",
-  "summary": "Person trapped in vehicle after A259 collision in West Sussex SussexWorld",
-  "url": "https://www.msn.com/en-gb/news/other/person-trapped-in-vehicle-after-a259-collision-in-west-sussex/ar-AA2joT2F",
-  "source": "SussexWorld",
-  "region": "UK",
-  "published": "2026-12-12T11:22:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-12T14:32:46.365795+00:00",
-  "lang": "en"
  }
 ]

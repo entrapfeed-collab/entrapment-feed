@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9510458dc1f4c40e",
+   "url": "https://www.welt.de/regionales/bayern/article6b2782f60cf392f75acb9e6b/zwei-schwerverletzte-nach-unfall-auf-der-b15.html",
+   "title": "Two seriously injured after accident on the B15",
+   "content_text": "A car skids and a second car overturns. The fire department has to free two trapped people from the wreckage.",
+   "image": "https://images.welt.de/6b2782f60cf392f75acb9e6b/77fd5642c5e4ad34b88385f4b1ede9f9-master/ci16x9-w1200/symbolbild-polizei",
+   "date_published": "2026-12-19T23:25:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "DIE WELT"
+  },
+  {
    "id": "00b0779412ba3305",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVFpVFQyVHJxSGpVcDRwS0pZUkZIV0FXcGVhZEd4VzZMdFJibllpekE1N2lmdnQyRU8xWUpPRkpUUFpBTnQtM01jRUIxTlE5aDllSWZiM280QXQ4SGV2aG8telFlN21DNy1DOXZPVVVhcHA2SGotRUt1a00zbERaWEVjY3Y4VkwzbUpLdE5TU2FKUWJGSC1jQkEtdl9FMVVzTkNla1ZLY2l5Zw?oc=5",
    "title": "Person gets trapped at PostNL parcel depot",
@@ -2730,19 +2744,6 @@
     "preso às ferragens"
    ],
    "_source": "Riomafra Mix"
-  },
-  {
-   "id": "3e08eec60b7f926b",
-   "url": "https://www.msn.com/en-gb/news/other/person-trapped-in-vehicle-after-a259-collision-in-west-sussex/ar-AA2joT2F",
-   "title": "Person trapped in vehicle after A259 collision in West Sussex",
-   "content_text": "Person trapped in vehicle after A259 collision in West Sussex SussexWorld",
-   "image": null,
-   "date_published": "2026-12-12T11:22:00+00:00",
-   "tags": [
-    "UK",
-    "trapped"
-   ],
-   "_source": "SussexWorld"
   }
  ]
 }
