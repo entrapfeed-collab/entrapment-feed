@@ -154,6 +154,24 @@
   "translated_from": "Italian"
  },
  {
+  "id": "fcc8cd4922444dcf",
+  "title": "Driver extricated from overturned vehicle after early morning crash in Menifee",
+  "summary": "A driver was extricated from an overturned vehicle and hospitalized with injuries of unknown severity following a two-vehicle collision early Saturday morning. Cal Fire crews responded around 2 a.m.",
+  "url": "https://myvalleynews.com/blog/2026/12/20/driver-extricated-from-overturned-vehicle-after-early-morning-crash-in-menifee/",
+  "source": "Valley News",
+  "region": "Canada",
+  "published": "2026-12-20T11:38:00+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "extricate",
+   "extricated",
+   "fire crews"
+  ],
+  "first_seen": "2026-12-20T19:44:10.338604+00:00",
+  "lang": "en"
+ },
+ {
   "id": "7c138cf86b11d2c0",
   "title": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle",
   "summary": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle County News Service",
@@ -3747,25 +3765,5 @@
   ],
   "first_seen": "2026-12-13T09:53:18.036002+00:00",
   "lang": "en"
- },
- {
-  "id": "13fd252b13ebb478",
-  "title": "Spectacular accident this Sunday in Blegny: a car ends up on the roof, the driver extricated!",
-  "summary": "A particularly impressive road accident occurred this Sunday in Mortier, on the road to Blegny. A car ended up on its roof after hitting a power pole. THE ...",
-  "url": "https://www.sudinfo.be/id1240006/article/2026-12-13/spectaculaire-accident-ce-dimanche-blegny-une-voiture-se-retrouve-sur-le-toit-le",
-  "source": "Sudinfo.be",
-  "region": "Belgium",
-  "published": "2026-12-13T07:08:00+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "désincarcér",
-   "incarcéré"
-  ],
-  "first_seen": "2026-12-13T15:17:07.029469+00:00",
-  "lang": "fr",
-  "original_title": "Spectaculaire accident ce dimanche à Blegny : une voiture se retrouve sur le toit, le conducteur désincarcéré !",
-  "original_summary": "Un accident de la route particulièrement impressionnant s’est produit ce dimanche à Mortier, sur la route de Blegny. Une voiture s’est retrouvée sur le toit après avoir heurté un poteau électrique. Le ...",
-  "translated_from": "French"
  }
 ]
