@@ -19,6 +19,47 @@
   "translated_from": "German"
  },
  {
+  "id": "14a5fc77e53dc7fc",
+  "title": "In Camblain-Châtelain, a 57-year-old motorist extricated after a traffic accident",
+  "summary": "It was shortly before 2 p.m. this Monday, December 21, when the firefighters were alerted to a traffic accident that occurred on rue Anatole-France, in Camblain-Châtelain. For some reason...",
+  "url": "https://www.lavoixdunord.fr/1765813/article/2026-12-21/camblain-chatelain-une-automobiliste-de-57-ans-desincarceree-apres-un-accident",
+  "source": "La Voix du Nord",
+  "region": "France",
+  "published": "2026-12-21T05:50:00+00:00",
+  "image": "",
+  "score": 15,
+  "tags": [
+   "désincarcér",
+   "incarcéré",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-21T14:10:48.218346+00:00",
+  "lang": "fr",
+  "original_title": "À Camblain-Châtelain, une automobiliste de 57 ans désincarcérée après un accident de la circulation",
+  "original_summary": "Il était peu avant 14 heures, ce lundi 21 décembre, lorsque les sapeurs-pompiers ont été alertés pour un accident de la circulation survenu rue Anatole-France, à Camblain-Châtelain. Pour une raison ...",
+  "translated_from": "French"
+ },
+ {
+  "id": "15aa033093930604",
+  "title": "A truck overturns on the El Portal road in Jerez: firefighters help the driver get out of the vehicle",
+  "summary": "The accident occurred at kilometer 10 of the highway and required the intervention of health services, without the need to release the truck driver...",
+  "url": "https://www.lavozdelsur.es/ediciones/jerez/vuelca-un-camion-en-la-carretera-de-el-portal-en-jerez-los-bomberos-ayudan-al-conductor-a-salir-del-vehiculo.html",
+  "source": "lavozdelsur.es",
+  "region": "Spain",
+  "published": "2026-12-21T05:46:00+00:00",
+  "image": "https://d2mqpxndxh0mbq.cloudfront.net/articulos/articulos-213574.jpg",
+  "score": 9,
+  "tags": [
+   "bomberos",
+   "excarcel"
+  ],
+  "first_seen": "2026-12-21T14:10:50.871958+00:00",
+  "lang": "es",
+  "original_title": "Vuelca un camión en la carretera de El Portal en Jerez: los bomberos ayudan al conductor a salir del vehículo",
+  "original_summary": "El accidente se ha registrado a la altura del kilómetro 10 de la carretera y ha requerido la intervención de los servicios sanitarios, sin necesidad de excarcelar al camionero ...",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "effc535d4908a9b2",
   "title": "Two Transported to Trauma Center After Rollover Collision Leaves Both Trapped in Charlotte Hall",
   "summary": "Two Transported to Trauma Center After Rollover Collision Leaves Both Trapped in Charlotte Hall Southern Maryland News Net",
@@ -3715,41 +3756,5 @@
   ],
   "first_seen": "2026-12-15T05:52:30.931425+00:00",
   "lang": "en"
- },
- {
-  "id": "b2d7ec9e78e2f3aa",
-  "title": "Firefighters extricate occupants after head-on crash in Canton, officials say",
-  "summary": "Firefighters extricate occupants after head-on crash in Canton, officials say WFSB",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUktSX0VlSXZoaU94SzZsbURFM3pRQ1JxVXdUSC1od3N3VmtBYnVoT1piN19OR2UyOUhsX0ttOEViVEg3MlNYUjR3cm1ITW1sSjdzWHZEWTA4VWllTDRIaDZVbUYtdkdyOWdPREUxS2Jwd18yUjItMWx1YzBEWTVGYlJuYzk3NXFGVFI0VWlyUExXbVFnV2xuN2F4cHF2RUtFQ2hRZFVNU19IZ9IBvgFBVV95cUxQQVljQ2ZVTFR5UFB0MHBjWnR2b0s1cXd6MndPRjB4bko5X1hJRmFGY192bzFWdlFIWEVPYlVqLXRub2EySV8zWURhbklZOUMzUFNiNDZFZGNGZ2piTnF6c0pTNzNFekx5WGtBRV9acG1hZTY2M0dfV3ZpV3VVUXlSVk1NTU9UOGZ5aW9VcDNZcFpJWnF3WTE1WFhJM2JpcU1FNTFwT09iQmlVS1VUVm5Xa19MX1JMcGNzN1RibkR3?oc=5",
-  "source": "WFSB",
-  "region": "USA",
-  "published": "2026-12-13T15:45:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "extricate",
-   "firefighters"
-  ],
-  "first_seen": "2026-12-13T16:21:37.245416+00:00",
-  "lang": "en"
- },
- {
-  "id": "11fbc69d4ef1b6ae",
-  "title": "Car crashes into company building - driver is seriously injured and trapped",
-  "summary": "Car crashes into company building – driver is seriously injured and trapped polizei.news",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdklUV29DdlZvXzl3dVJlNkpZd1ZSaWJ0VHFmVTdpZFpBSUZzTlRnMTc1SzZZRmJFeG5SdHg1NmpZWjZfWGstelEzazJISXZPR0hrcmdfS3B4Q2NULVJyVy01VXhEVjJhcXotWXRYTjd1U0JFUWhhY3d1dmFJa2d6U1QxMnY4aDhuYm5Ud3ZjMTFleER3VlRuQTA3QVFxeWo1OElzaw?oc=5",
-  "source": "polizei.news",
-  "region": "Switzerland",
-  "published": "2026-12-13T15:16:35+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-13T22:18:06.795980+00:00",
-  "lang": "de",
-  "original_title": "Auto prallt gegen Betriebsgebäude – Fahrer schwer verletzt eingeklemmt",
-  "original_summary": "Auto prallt gegen Betriebsgebäude – Fahrer schwer verletzt eingeklemmt polizei.news",
-  "translated_from": "German"
  }
 ]
