@@ -87,6 +87,20 @@
    "_source": "NewsBreak: Local News & Alerts"
   },
   {
+   "id": "de620041499aea9e",
+   "url": "https://www.nonstopnews.de/meldung/50457",
+   "title": "Fire brigade and rescue workers in large-scale operation - expert comes on site on behalf of the police",
+   "content_text": "During tree felling work, a large tree suddenly falls uncontrollably onto the county road and buries a passing Mercedes - both occupants in the car (65 + 63) are trapped and seriously injured...",
+   "image": "https://www.nonstopnews.de/bilder/2026-12-21%20ER24_Baum_auf_Auto_Bettelhofen-b1a45b279a2a63d6/005_Foto_21.12.26_10_08_10.jpg",
+   "date_published": "2026-12-21T00:30:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "NonstopNews"
+  },
+  {
    "id": "9d394f5fc3a256ff",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1RxUXFyNHExaGVrWTBQcnMyc0VyeHB4cGI5TVRBOFp2THRKellSSXZTVHdXQnNnMmJhTVE4SkVJckJockVxLTNBTGlsZkk1VjhQQS0zbW1oZ1NtVGxfV25sdVY4NzktcXVOSVVuVzN1NHdtMjVTdEQ1THJXZGc1MWNRT1VpMG1KNTAwemlTOEswOW9tTi1fSUtPblVkTzdlQ3g5NFZqYTJBNTJLbHQwYmI4aE14VjI3?oc=5",
    "title": "Three-vehicle accident leaves seven injured and driver trapped in wreckage on MG-050",
@@ -2722,20 +2736,6 @@
     "feuerwehr"
    ],
    "_source": "Fireworld.at"
-  },
-  {
-   "id": "3d35fd91318eab52",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUVRKSEZqSk5BY2ptd25LWlpkYUp3dTg2YTI3dGItMUQ5RlJLamZiS0tNbHFKV2JaekU5bm16UjB6MmZybnU3SkU3Z3QxV1FBdjdCYS1FQjBDOUkzMzZDTGRmNHpPUjgwOWxUMlBpVGM4TWhFNGdQQlFLVndhSzl1bExRSDdVdFpsb19KZmNackJ2aFZrcVJkR0FjRWd4WkFwb1hUVGNfbnM1SGp3dlRsTGlpNA?oc=5",
-   "title": "Burton firefighters rescue driver trapped in flooded vehicle",
-   "content_text": "Burton firefighters rescue driver trapped in flooded vehicle NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-13T22:01:01+00:00",
-   "tags": [
-    "USA",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
   }
  ]
 }
