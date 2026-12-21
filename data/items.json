@@ -1,5 +1,24 @@
 [
  {
+  "id": "8978e206aff6b13f",
+  "title": "Serious accident in Bottrop - trapped driver dies in ambulance",
+  "summary": "Serious accident in Bottrop - trapped driver dies in WAZ ambulance",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUcxVkdLYWNPOVB2eWJIRTd5bE1CSFE1RHQ0VUhEZFhaS0ZtUlEwTnJCOW90Tlp0cHY1ZW1CV3RXLUVoalJvb1M5OXh5Y2NpWk56dzdwWEQ1MDVrSDhXNHozZmxla1lmSFhwSnJfVHRPMVhIcVZTS3UzRXlKQl9aWnE5bFpEY09uRW1uNUcxaW1yV1dMLWVDNktkU29QOWpWSEt3TGZVSWxnWHJLbE84NUZoZEdZcmZvMFN4UFE1SjJvdnpYclk3cUxWa1Q?oc=5",
+  "source": "WAZ",
+  "region": "Germany",
+  "published": "2026-12-21T21:04:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-21T21:47:47.931220+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall in Bottrop - eingeklemmter Autofahrer stirbt in Rettungswagen",
+  "original_summary": "Schwerer Unfall in Bottrop - eingeklemmter Autofahrer stirbt in Rettungswagen WAZ",
+  "translated_from": "German"
+ },
+ {
   "id": "6e27f0e0396f0ac6",
   "title": "Driver is trapped in wreckage after accident between car and truck",
   "summary": "Driver is trapped in wreckage after accident between car and truck Mídia Sudoeste",
@@ -99,6 +118,26 @@
   ],
   "first_seen": "2026-12-21T17:48:41.583134+00:00",
   "lang": "en"
+ },
+ {
+  "id": "a4a82fe2844c6744",
+  "title": "Driver dies after serious accident despite technical rescue",
+  "summary": "(Bottrop, North Rhine-Westphalia). An approximately 70-year-old driver died on Monday, December 21, 2026, after a serious traffic accident on Oberhausener Strasse. The fire department rescued him...",
+  "url": "https://polizei.news/2026/12/21/autofahrer-stirbt-nach-schwerem-unfall-trotz-technischer-rettung/",
+  "source": "polizei",
+  "region": "Germany",
+  "published": "2026-12-21T13:12:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-21T21:47:45.738065+00:00",
+  "lang": "de",
+  "original_title": "Autofahrer stirbt nach schwerem Unfall trotz technischer Rettung",
+  "original_summary": "(Bottrop, Nordrhein-Westfalen). Ein etwa 70-jähriger Autofahrer ist am Montag, 21. Dezember 2026, nach einem schweren Verkehrsunfall auf der Oberhausener Strasse gestorben. Die Feuerwehr befreite ihn ...",
+  "translated_from": "German"
  },
  {
   "id": "becd8b0604754dd0",
@@ -3715,42 +3754,5 @@
   "original_title": "Objetivo «prioritario» en Oia: reflotar hoy la avioneta, sumándose Bomberos con equipo de excarcelación",
   "original_summary": "Objetivo «prioritario» en Oia: reflotar hoy la avioneta, sumándose Bomberos con equipo de excarcelación VigoÉ",
   "translated_from": "Spanish"
- },
- {
-  "id": "987e235b4bab742b",
-  "title": "One hospitalized after two-vehicle crash requiring extrication in Peoria",
-  "summary": "One hospitalized after two-vehicle crash requiring extrication in Peoria 1470 & 100.3 WMBD",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWEUwTU84X2NjSVR4SmtMUzh1c0RPeVJISWluWjZ0WDI3N3o2WGJlaUZzbWVjQjRJMTVSU0s0S01fU0lBci12SXp6OTlJSTZJckRXbHdjUHFZSzFwRmhCRXNTSUI4a283VUQ0RkJBalR3YTRlZ1NQdDhnYW5xMzRIenR4RFhicmE0UlFoUXRGS0JCbnpwMm50NUZRVnIxTGhoemVyT1dtS01LZw?oc=5",
-  "source": "1470 & 100.3 WMBD",
-  "region": "USA",
-  "published": "2026-12-14T16:36:11+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "extrication"
-  ],
-  "first_seen": "2026-12-14T16:47:02.453595+00:00",
-  "lang": "en"
- },
- {
-  "id": "5bed19a09ad9e6e8",
-  "title": "Serious accident in Dresden: Fire brigade frees trapped driver from wreckage",
-  "summary": "Due to a badly damaged street lamp, the city lighting had to be switched on after the accident in Dresden. All information about use.",
-  "url": "https://www.diesachsen.de/dresden-news/schwerer-unfall-in-dresden-feuerwehr-befreit-eingeklemmten-fahrer-aus-wrack-3212318",
-  "source": "Die Sachsen News",
-  "region": "Germany",
-  "published": "2026-12-14T16:00:00+00:00",
-  "image": "https://cdn.pblzr.de/e08acf9f-4dbb-4687-ab91-95afdc6aa0ce/2026/12/verkehrsunfall-stuebelallee-dresden-feuerwehr-rettung-skoda-mazda-seevorstadt-1_W.jpg",
-  "score": 11,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-15T08:02:12.123736+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall in Dresden: Feuerwehr befreit eingeklemmten Fahrer aus Wrack",
-  "original_summary": "Wegen einer stark beschädigten Straßenlaterne musste nach dem Unfall in Dresden auch die Stadtbeleuchtung anrücken. Alle Infos zum Einsatz.",
-  "translated_from": "German"
  }
 ]
