@@ -31,7 +31,8 @@
   "tags": [
    "trapped"
   ],
-  "first_seen": "2026-12-21T02:57:46.042468+00:00"
+  "first_seen": "2026-12-21T02:57:46.042468+00:00",
+  "lang": "en"
  },
  {
   "id": "9fe30d67ae9b2aa4",
@@ -1416,8 +1417,8 @@
  },
  {
   "id": "77d92a054cdb1659",
-  "title": "Auto raakt van de weg en belandt op zijkant tegen bomen in Tegelen: bestuurder bekneld",
-  "summary": "Auto raakt van de weg en belandt op zijkant tegen bomen in Tegelen: bestuurder bekneld De Limburger",
+  "title": "Car goes off the road and lands on the side against trees in Tegelen: driver trapped",
+  "summary": "Car goes off the road and lands on the side against trees in Tegelen: driver trapped De Limburger",
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcTEyYUptbmd5VWllU2JlVlE1X3o1bkdyeE05NTRiczYyWnZrZFpIekxVMTZndTVPbXFWWDF2UGhKMlZZa2J5Z2c0b1FWc3N4MWtORDVLa1dJQjUtN1Q3S1d0TjRQTEdfc3R0M3N1aUlDT2k0UkE0VjhiZzdUMnRSOEFkS2pFeEZhSklReGRfeWRzQ29tOUFhQTROd0JyT2tTMERYR0tma2M4bG9hV2FXQ2EtTFAxNzBDTVBNVXhuUmNkMy1MMFBpMkMzT2JZRkpHUW8xRGN0UFh0ZkQ3WXc?oc=5",
   "source": "De Limburger",
   "region": "Netherlands",
@@ -1428,7 +1429,11 @@
    "beknel",
    "bekneld"
   ],
-  "first_seen": "2026-12-21T02:58:03.832868+00:00"
+  "first_seen": "2026-12-21T02:58:03.832868+00:00",
+  "lang": "nl",
+  "original_title": "Auto raakt van de weg en belandt op zijkant tegen bomen in Tegelen: bestuurder bekneld",
+  "original_summary": "Auto raakt van de weg en belandt op zijkant tegen bomen in Tegelen: bestuurder bekneld De Limburger",
+  "translated_from": "Dutch"
  },
  {
   "id": "91c89785b7a24744",
@@ -2121,7 +2126,8 @@
   "tags": [
    "entrapment"
   ],
-  "first_seen": "2026-12-21T02:57:46.667509+00:00"
+  "first_seen": "2026-12-21T02:57:46.667509+00:00",
+  "lang": "en"
  },
  {
   "id": "1c3ea314c5884d1e",
