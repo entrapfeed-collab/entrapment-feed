@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "044eb2984706ef16",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYkx3UmNGZW9SZFdlbEg1OWhiSkk3eGduUV9MQ2s0R2NxWUVOYU9iWVM1WFZVbTRXYVdBRXFpakxNTUJxNTlMektGWEl4eTlFM2p0LVRJTVFDbFJNbV95b0FkUmplUGlzNkkzZ0lJMkc3X1M4eUVuaXlSYkJrZENmNVB2c1VnZ1l5akJZaV9YcU12U2drclp4YWhwTGkyX2FZR0h5ZW12VGNjU3o1dk41ZmlSSlA5UHJOSGc?oc=5",
+   "title": "25-year-old trapped in car after accident near Wewer",
+   "content_text": "25-year-old trapped in car after accident near Wewer Radio Hochstift",
+   "image": null,
+   "date_published": "2026-12-21T08:53:19+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Radio Hochstift"
+  },
+  {
    "id": "effc535d4908a9b2",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdmVwRXB6cHM0R291NUxTNUtJTEl2LVVVWVkwSzkxTHdfaTBzT0JwTURuUGt3MlpEcm8waGR1SWIxMkRCdXVRRVFFMHI1QzByXzdna0dwcFZhcU04UU9GOThuV2hDZ1RLU3VhX1hUb2JSQjF6aUprLUNGZ25lcHVKSDJFVE01MmFESE1EWjh0aEFmdEpUdmNtNHdINzY1VmlUYjQ5MXI3ajJtUVVkZU4yZDFoeW1UM0ZVZmQtY29ORjRpWlJRRS11SHhiSF9xRVE?oc=5",
    "title": "Two Transported to Trauma Center After Rollover Collision Leaves Both Trapped in Charlotte Hall",
@@ -2722,19 +2735,6 @@
     "feuerwehr"
    ],
    "_source": "tixio - Nachrichten"
-  },
-  {
-   "id": "726bc33c7d85a892",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWWJZQXhXZDVpY1hGYkRUUnRybkk3eW9WMVZQcU5pOHBHb0h1bThOMG1LNlJYdTY3d0lkbUJPQnQxZWM1ZkJqTEd2MHpCcWlRb3o3NTByMzA5bmI1WW1Nb2VteDd2SW1MaXdwZHZyRUpsMWhfbHR2ZEp4RW4xbG80d3cycGxIc0p0NGRCRHZvRlFDUjFRM3o0Ukt3YW1hT1NQT0k0aw?oc=5",
-   "title": "Woman and 4 Children Trapped in Car Crushed by Logs That Slipped Off Truck in Washington",
-   "content_text": "Woman and 4 Children Trapped in Car Crushed by Logs That Slipped Off Truck in Washington People.com",
-   "image": null,
-   "date_published": "2026-12-13T13:39:36+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "People.com"
   }
  ]
 }
