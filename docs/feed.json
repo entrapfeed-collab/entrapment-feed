@@ -6,6 +6,45 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "298b665cf9d28c29",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxhckVYRWEtdkQ4bmZBUlg1ek53MmNvMWlEMkd3enlQTHpCdjdaTlQtVVZwZTI3b2dwdzVmOEJLQnd6S0M2R3Y0bzVtYlYxVjhxYVNjT20yM1ZENzliRmcyRGpfTFhDbUdtX3dld0JZWGQ1Wkw3MEJZNmFmd1pBaldXMlNWNGZHWXpoaExDVDV3Y2poajBhdEIzOWRFam_SAaQBQVVfeXFMTjZQWVl4REptTGF4TzhibkFhbVFRaFAxdWZ0WWxySHNtVTRUbkVSWVVhSnBva1hzYzZWWDE5dV82eWlLd2otZFl3ZkUxalhhVGQ0RVNOc1h4NzE4RV9PMzEwYUhFTUdjM1NTVXk5WWh1VFc5aFF2YUdWVnlpRFFuSlZWNFladkE0c0pQWlJzV2F4X3dTQm5JMUlDTXROQjdIWUI5bFg?oc=5",
+   "title": "Five in hospital after horror Newcastle Coast Road crash involving bus and lorry leaves people 'trapped'",
+   "content_text": "Five in hospital after horror Newcastle Coast Road crash involving bus and lorry leaves people 'trapped' Chronicle Live",
+   "image": null,
+   "date_published": "2026-12-21T15:54:00+00:00",
+   "tags": [
+    "UK",
+    "trapped"
+   ],
+   "_source": "Chronicle Live"
+  },
+  {
+   "id": "4a5384ca3bb8c258",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DaG5WbE5tOFFxUG5acHhPWkhPelFER2UtazZOUm5jYzZ0RXcydFhaUF9kZVgyenNDTEgzT0JoTGFXYkJFYjRybjZSZ2Fxek9hMVpjSk8wNVBnQXJhZm8tMXR6ZXBPTUxCQlE2MW81NXZTNjM3bHB3Y0tfOVc?oc=5",
+   "title": "Five taken to hospital as three freed from vehicles after crash with bus and lorry",
+   "content_text": "Five taken to hospital as three freed from vehicles after crash with bus and lorry Yahoo News UK",
+   "image": null,
+   "date_published": "2026-12-21T15:38:32+00:00",
+   "tags": [
+    "Australia",
+    "freed from"
+   ],
+   "_source": "Yahoo News UK"
+  },
+  {
+   "id": "d3cfeb271cb12d7e",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYS1nOVpHUW5Fc0xNTnhOVnN6eEVETlNwc0FCdUVGSXRMNE5mbEM3M04yVWFkdTljeF9YWGpkTDBnSVJfVndvd2Q5XzloOFFXdVBJY3Q0clItS1VHRVVNWnZXNTRkUG9sLUVIYkZmMl9ucjZZMHNRSVhMekpNSjN0b28xZWdQaVJ2SWZSRS1zWXFTd045anVDSkRUckFab1Z4d2xnRUhfdEMyZldSZzFsV3lHZw?oc=5",
+   "title": "Casualty freed from overturned vehicle on major Birmingham roundabout",
+   "content_text": "Casualty freed from overturned vehicle on major Birmingham roundabout Express and Star",
+   "image": null,
+   "date_published": "2026-12-21T09:58:00+00:00",
+   "tags": [
+    "Australia",
+    "freed from"
+   ],
+   "_source": "Express and Star"
+  },
+  {
    "id": "044eb2984706ef16",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYkx3UmNGZW9SZFdlbEg1OWhiSkk3eGduUV9MQ2s0R2NxWUVOYU9iWVM1WFZVbTRXYVdBRXFpakxNTUJxNTlMektGWEl4eTlFM2p0LVRJTVFDbFJNbV95b0FkUmplUGlzNkkzZ0lJMkc3X1M4eUVuaXlSYkJrZENmNVB2c1VnZ1l5akJZaV9YcU12U2drclp4YWhwTGkyX2FZR0h5ZW12VGNjU3o1dk41ZmlSSlA5UHJOSGc?oc=5",
    "title": "25-year-old trapped in car after accident near Wewer",
@@ -17,6 +56,21 @@
     "eingeklemmt"
    ],
    "_source": "Radio Hochstift"
+  },
+  {
+   "id": "a32a897a479672a3",
+   "url": "https://www.msn.com/de-at/nachrichten/other/crash-auf-a1-lenker-42-war-in-wrack-eingeklemmt/ar-AA2k3ZpJ",
+   "title": "Crash on A1: Handlebar (42) was trapped in the wreckage",
+   "content_text": "A1 accident near Neulengbach: A 42-year-old was seriously injured on Monday. The fire department freed him from the wreckage. There was a serious traffic accident on the A1 on Monday morning, December 21st.",
+   "image": null,
+   "date_published": "2026-12-21T08:02:34+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Heute on MSN"
   },
   {
    "id": "292748dc3b4b9ce0",
@@ -126,6 +180,19 @@
     "preso às ferragens"
    ],
    "_source": "Notícias de São José do Rio Pardo"
+  },
+  {
+   "id": "d88035fc0ef209c6",
+   "url": "https://www.suedkurier.de/bodenseekreis/bodenseekreis/schwerer-unfall-auf-b467-bei-tettnang-zwei-personen-eingeklemmt-115932327",
+   "title": "Serious accident on B467 near Tettnang: Two people trapped",
+   "content_text": "A 71-year-old man died in a serious traffic accident near Tettnang on Monday. The route will remain completely closed until the evening.",
+   "image": "https://images.mgpd.de/img/115932450/crop/c16_9-w1200/1581052357/705849283/img9283.jpg",
+   "date_published": "2026-12-20T23:12:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "suedkurier"
   },
   {
    "id": "d6d926f13fe388f5",
@@ -2667,75 +2734,6 @@
     "feuerwehr"
    ],
    "_source": "Ostsee Zeitung"
-  },
-  {
-   "id": "43ce8d53d11c5073",
-   "url": "https://actu.fr/normandie/orbec_14478/une-caserne-de-pompiers-cambriolee-dans-le-calvados-la-piste-du-grand-banditisme_65179015.html",
-   "title": "A fire station robbed in Calvados: the trail of organized crime?",
-   "content_text": "Extrication equipment was stolen this weekend from the Orbec rescue center, near Lisieux. The gendarmerie opened an investigation.",
-   "image": null,
-   "date_published": "2026-12-14T08:17:00+00:00",
-   "tags": [
-    "France",
-    "désincarcér",
-    "pompiers"
-   ],
-   "_source": "Actu.fr"
-  },
-  {
-   "id": "292d8130b5db8c00",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
-   "title": "Man in Papendrecht trapped under company bus while changing wheels",
-   "content_text": "Man in Papendrecht trapped under company bus during wheel change DrechtstedenVandaag",
-   "image": null,
-   "date_published": "2026-12-14T08:00:00+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "DrechtstedenVandaag"
-  },
-  {
-   "id": "7c1d753ea6bf4dba",
-   "url": "https://www.hna.de/lokales/frankenberg/nach-unfall-in-battenberg-feuerwehr-rettet-eingeklemmte-fahrerin-94638400.html",
-   "title": "After an accident in Battenberg: Fire brigade rescues trapped driver",
-   "content_text": "An unusual accident with high damage - around 17,000 euros - occurred on Monday on Marburger Strasse in Battenberg. Nobody was injured.",
-   "image": "https://www.hna.de/asset/eingeklemmt-war-die-fahrerin-dieses-toyata-nach-einem-verkehrsunfall-am-haensel-und-gretel-brunnen-in-battenberg-die-frau-wurde-von-der-feuerwehr-8p05eryrksi504osoritqrb.webp",
-   "date_published": "2026-12-14T06:45:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Hessische/Niedersächsische Allgemeine"
-  },
-  {
-   "id": "fc1e47bafe58cf56",
-   "url": "https://www.tag24.de/rheinland-pfalz/unfall-rheinland-pfalz/fahrer-nach-unfall-tot-aus-autowrack-geholt-verursacher-unter-alkohol-und-ohne-fuehrerschein-3557167",
-   "title": "Simmern: Driver (†64) recovered dead from wreckage after accident, perpetrator (36) under alcohol and without a driver's license",
-   "content_text": "A driver near Simmern was trapped in his car in an accident on Sunday afternoon and was so seriously injured that he died at the scene of the accident. | DAY24 ...",
-   "image": "https://media.tag24.de/1200x800/0/s/0sfsd0lr0irlte8hunxv5maqvug482cm.jpg",
-   "date_published": "2026-12-14T06:26:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "TAG24"
-  },
-  {
-   "id": "0ce4422951dc7c4d",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTzRqVmE0eV9nbXdpM3dtOEpwSGdJejVJUy11em5WVTdjek1DRFd4R3czTk5xRzFlR2x6Qlh4S1MyaHZIMllZTlNkRUYzWmd0NEVTZFdVMFBkYWEtV3lXRWE3UnhYdVZxZTRxT1hqS2FJN1p6V1pfM1p2TTFGS3dlYnpjX25JcVpvX2hRanpsNmx0VlMxWFBvVElPN2lqSW1z?oc=5",
-   "title": "Firefighters rescue an octogenarian trapped in an overturned car in Mogán",
-   "content_text": "Firefighters rescue an octogenarian trapped in an overturned car in Mogán Maspalomas 24h",
-   "image": null,
-   "date_published": "2026-12-14T05:46:28+00:00",
-   "tags": [
-    "UK",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "Maspalomas 24h"
   }
  ]
 }
