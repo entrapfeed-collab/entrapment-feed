@@ -99,6 +99,19 @@
    "_source": "WSMV"
   },
   {
+   "id": "dbf53b486ba44d2c",
+   "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-an-privathaus-in-teltow-junge-frau-von-auto-eingeklemmt/ar-AA2k4yaG",
+   "title": "Serious accident at a private house in Teltow: young woman trapped by car",
+   "content_text": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
+   "image": null,
+   "date_published": "2026-12-21T14:03:23+00:00",
+   "tags": [
+    "Switzerland",
+    "eingeklemmt"
+   ],
+   "_source": "Märkische Allgemeine Zeitung on MSN"
+  },
+  {
    "id": "a4a82fe2844c6744",
    "url": "https://polizei.news/2026/12/21/autofahrer-stirbt-nach-schwerem-unfall-trotz-technischer-rettung/",
    "title": "Driver dies after serious accident despite technical rescue",
@@ -2725,19 +2738,6 @@
     "feuerwehr"
    ],
    "_source": "DIE WELT"
-  },
-  {
-   "id": "6ca314f22c7ad43b",
-   "url": "https://www.augsburger-allgemeine.de/guenzburg/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt-115890465",
-   "title": "Serious traffic accident between Burtenbach and Jettingen: One person trapped",
-   "content_text": "According to the police, there was a serious accident on the state road between Burtenbach and Jettingen. The rescue workers are now on site.",
-   "image": "https://images.mgpd.de/img/115886952/crop/c16_9-w1200/589042583/939708534/cp5nk63fjg-v6-ax-s2048.jpg",
-   "date_published": "2026-12-14T18:18:33+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "augsburger-allgemeine"
   }
  ]
 }

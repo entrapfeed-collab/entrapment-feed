@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 22:47:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:42:39 +0000</lastBuildDate>
 <item>
 <title>Serious accident in Bottrop - trapped driver dies in ambulance</title>
 <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUcxVkdLYWNPOVB2eWJIRTd5bE1CSFE1RHQ0VUhEZFhaS0ZtUlEwTnJCOW90Tlp0cHY1ZW1CV3RXLUVoalJvb1M5OXh5Y2NpWk56dzdwWEQ1MDVrSDhXNHozZmxla1lmSFhwSnJfVHRPMVhIcVZTS3UzRXlKQl9aWnE5bFpEY09uRW1uNUcxaW1yV1dMLWVDNktkU29QOWpWSEt3TGZVSWxnWHJLbE84NUZoZEdZcmZvMFN4UFE1SjJvdnpYclk3cUxWa1Q?oc=5</link>
@@ -60,6 +60,14 @@
 <pubDate>Mon, 21 Dec 2026 14:52:00 +0000</pubDate>
 <category>USA</category>
 <description>[USA] Middle TN crash leaves car suspended upside down in trees, occupants trapped WSMV (Source: WSMV)</description>
+</item>
+<item>
+<title>Serious accident at a private house in Teltow: young woman trapped by car</title>
+<link>https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-an-privathaus-in-teltow-junge-frau-von-auto-eingeklemmt/ar-AA2k4yaG</link>
+<guid isPermaLink="false">dbf53b486ba44d2c</guid>
+<pubDate>Mon, 21 Dec 2026 14:03:23 +0000</pubDate>
+<category>Switzerland</category>
+<description>[Switzerland] On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to... (Source: Märkische Allgemeine Zeitung on MSN)</description>
 </item>
 <item>
 <title>Driver dies after serious accident despite technical rescue</title>
@@ -1726,15 +1734,5 @@
 <description>[Germany] Two cars collide and a man is seriously injured. What special equipment the fire department could use to help the man. (Source: DIE WELT)</description>
 <media:content url="https://images.welt.de/6b20dc3af68742fe093ef955/e4db795da4479cc1c430cf885bbfe3c7-master/ci16x9-w1200/feuerwehr-befreit-eingeklemmten-autofahrer" medium="image"/>
 <enclosure url="https://images.welt.de/6b20dc3af68742fe093ef955/e4db795da4479cc1c430cf885bbfe3c7-master/ci16x9-w1200/feuerwehr-befreit-eingeklemmten-autofahrer" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Serious traffic accident between Burtenbach and Jettingen: One person trapped</title>
-<link>https://www.augsburger-allgemeine.de/guenzburg/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt-115890465</link>
-<guid isPermaLink="false">6ca314f22c7ad43b</guid>
-<pubDate>Mon, 14 Dec 2026 18:18:33 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] According to the police, there was a serious accident on the state road between Burtenbach and Jettingen. The rescue workers are now on site. (Source: augsburger-allgemeine)</description>
-<media:content url="https://images.mgpd.de/img/115886952/crop/c16_9-w1200/589042583/939708534/cp5nk63fjg-v6-ax-s2048.jpg" medium="image"/>
-<enclosure url="https://images.mgpd.de/img/115886952/crop/c16_9-w1200/589042583/939708534/cp5nk63fjg-v6-ax-s2048.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>

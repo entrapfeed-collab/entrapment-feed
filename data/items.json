@@ -120,6 +120,25 @@
   "lang": "en"
  },
  {
+  "id": "dbf53b486ba44d2c",
+  "title": "Serious accident at a private house in Teltow: young woman trapped by car",
+  "summary": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
+  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-an-privathaus-in-teltow-junge-frau-von-auto-eingeklemmt/ar-AA2k4yaG",
+  "source": "Märkische Allgemeine Zeitung on MSN",
+  "region": "Switzerland",
+  "published": "2026-12-21T14:03:23+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-21T23:42:28.535871+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall an Privathaus in Teltow: junge Frau von Auto eingeklemmt",
+  "original_summary": "Auf einem Privatgrundstück in Teltow wurde am Montagabend eine junge Frau zwischen einem VW und einer Hauswand eingeklemmt. Sie erlitt lebensbedrohliche Verletzungen und wurde mit einem Hubschrauber i ...",
+  "translated_from": "German"
+ },
+ {
   "id": "a4a82fe2844c6744",
   "title": "Driver dies after serious accident despite technical rescue",
   "summary": "(Bottrop, North Rhine-Westphalia). An approximately 70-year-old driver died on Monday, December 21, 2026, after a serious traffic accident on Oberhausener Strasse. The fire department rescued him...",
@@ -3735,25 +3754,6 @@
   "lang": "de",
   "original_title": "Feuerwehr befreit eingeklemmten Autofahrer",
   "original_summary": "Zwei Autos stoßen zusammen und ein Mann wird schwer verletzt. Mit welchem Spezialgerät die Feuerwehr dem Mann helfen konnte.",
-  "translated_from": "German"
- },
- {
-  "id": "6ca314f22c7ad43b",
-  "title": "Serious traffic accident between Burtenbach and Jettingen: One person trapped",
-  "summary": "According to the police, there was a serious accident on the state road between Burtenbach and Jettingen. The rescue workers are now on site.",
-  "url": "https://www.augsburger-allgemeine.de/guenzburg/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt-115890465",
-  "source": "augsburger-allgemeine",
-  "region": "Germany",
-  "published": "2026-12-14T18:18:33+00:00",
-  "image": "https://images.mgpd.de/img/115886952/crop/c16_9-w1200/589042583/939708534/cp5nk63fjg-v6-ax-s2048.jpg",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-14T18:29:25.868945+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Verkehrsunfall zwischen Burtenbach und Jettingen: Eine Person eingeklemmt",
-  "original_summary": "Wie die Polizei mitteilt, kam es auf der Staatsstraße zwischen Burtenbach und Jettingen zu einem schweren Unfall. Die Rettungskräfte sind inzwischen vor Ort.",
   "translated_from": "German"
  }
 ]
