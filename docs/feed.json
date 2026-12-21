@@ -32,6 +32,19 @@
    "_source": "Southern Maryland News Net"
   },
   {
+   "id": "5d3e7daac3bf89be",
+   "url": "https://www.msn.com/en-us/news/other/man-hospitalized-after-car-pinned-under-tractor-trailer-during-upper-marlboro-crash/ar-AA2k393o",
+   "title": "Man hospitalized after car pinned under tractor-trailer during Upper Marlboro crash",
+   "content_text": "First responders rescued a man after their car became pinned under a tractor-trailer during a crash in Upper Marlboro.",
+   "image": null,
+   "date_published": "2026-12-21T04:04:00+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "DC News Now on MSN"
+  },
+  {
    "id": "1ef216a2786f76c8",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVZsblRLcTVKaHdDcnd4RGtfZG1XX21aR2drMnlvU3Q2V3l6RG55TTlnTTJVci1CNHlremdXU3hJcVlEdEthRFpSY281blhKMEwxUjd3Rmo4M1o5clREZ1d6XzNHWTRfaHNIa2JYSVU0UWhOYVc2V2xJTU9nRWpUM0ZLdXYwRTZHSVV6MW05TkJldTF2STByOHh3dkNBNWMwZmhIVnJONUhIN09uMVlkV2h5SFZqZlg0UXVXeUNsZGQ?oc=5",
    "title": "Two people trapped in vehicle after crash on Hamlin Ln, Waldorf MD",
@@ -2721,19 +2734,6 @@
     "eingeklemmt"
    ],
    "_source": "polizei.news"
-  },
-  {
-   "id": "df04e1c76ef50c01",
-   "url": "https://www.msn.com/en-us/news/news/driver-dies-after-crash-in-central-mass-leaves-him-trapped-under-car/ar-AA2jtd0H",
-   "title": "Driver dies after crash in central Mass. leaves him trapped under car",
-   "content_text": "A man died Saturday after his car crashed into an embankment off Route 68 early that morning.",
-   "image": null,
-   "date_published": "2026-12-13T14:40:02+00:00",
-   "tags": [
-    "Australia",
-    "trapped"
-   ],
-   "_source": "MassLive on MSN"
   }
  ]
 }
