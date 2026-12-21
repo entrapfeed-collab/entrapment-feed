@@ -1,5 +1,21 @@
 [
  {
+  "id": "effc535d4908a9b2",
+  "title": "Two Transported to Trauma Center After Rollover Collision Leaves Both Trapped in Charlotte Hall",
+  "summary": "Two Transported to Trauma Center After Rollover Collision Leaves Both Trapped in Charlotte Hall Southern Maryland News Net",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdmVwRXB6cHM0R291NUxTNUtJTEl2LVVVWVkwSzkxTHdfaTBzT0JwTURuUGt3MlpEcm8waGR1SWIxMkRCdXVRRVFFMHI1QzByXzdna0dwcFZhcU04UU9GOThuV2hDZ1RLU3VhX1hUb2JSQjF6aUprLUNGZ25lcHVKSDJFVE01MmFESE1EWjh0aEFmdEpUdmNtNHdINzY1VmlUYjQ5MXI3ajJtUVVkZU4yZDFoeW1UM0ZVZmQtY29ORjRpWlJRRS11SHhiSF9xRVE?oc=5",
+  "source": "Southern Maryland News Net",
+  "region": "USA",
+  "published": "2026-12-21T04:12:47+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-21T05:03:27.131815+00:00",
+  "lang": "en"
+ },
+ {
   "id": "9d394f5fc3a256ff",
   "title": "Three-vehicle accident leaves seven injured and driver trapped in wreckage on MG-050",
   "summary": "Accident with three vehicles leaves seven injured and driver trapped in the wreckage on MG-050 News from São José do Rio Pardo",
@@ -3733,25 +3749,5 @@
   ],
   "first_seen": "2026-12-13T15:16:48.269150+00:00",
   "lang": "en"
- },
- {
-  "id": "51fce602f6e5355c",
-  "title": "Serious accident on the A40: Car crashes into company building",
-  "summary": "Serious accident on the A40 in Bochum-Wattenscheid: A car crashes into a company building. The fire department frees the seriously injured driver.",
-  "url": "https://lokalklick.eu/2026/12/13/bochum-schwerer-unfall-auf-der-a40-fahrer-eingeklemmt/",
-  "source": "LokalKlick.eu",
-  "region": "Germany",
-  "published": "2026-12-13T12:51:00+00:00",
-  "image": "https://lokalklick.eu/wp-content/uploads/2026/12/5.jpg",
-  "score": 8,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-13T21:07:01.970197+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall auf der A40: Pkw prallt gegen Betriebsgebäude",
-  "original_summary": "Schwerer Unfall auf der A40 in Bochum-Wattenscheid: Ein Pkw prallt gegen ein BetriebsgebÃ¤ude. Die Feuerwehr befreit den schwer verletzten Fahrer.",
-  "translated_from": "German"
  }
 ]
