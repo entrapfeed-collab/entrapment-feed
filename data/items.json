@@ -3598,6 +3598,27 @@
   "translated_from": "German"
  },
  {
+  "id": "5bed19a09ad9e6e8",
+  "title": "Serious accident in Dresden: Fire brigade frees trapped driver from wreckage",
+  "summary": "Due to a badly damaged street lamp, the city lighting had to be switched on after the accident in Dresden. All information about use.",
+  "url": "https://www.diesachsen.de/dresden-news/schwerer-unfall-in-dresden-feuerwehr-befreit-eingeklemmten-fahrer-aus-wrack-3212318",
+  "source": "Die Sachsen News",
+  "region": "Germany",
+  "published": "2026-12-14T23:31:00+00:00",
+  "image": "https://cdn.pblzr.de/e08acf9f-4dbb-4687-ab91-95afdc6aa0ce/2026/12/verkehrsunfall-stuebelallee-dresden-feuerwehr-rettung-skoda-mazda-seevorstadt-1_W.jpg",
+  "score": 11,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-21T22:46:46.526348+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall in Dresden: Feuerwehr befreit eingeklemmten Fahrer aus Wrack",
+  "original_summary": "Wegen einer stark beschädigten Straßenlaterne musste nach dem Unfall in Dresden auch die Stadtbeleuchtung anrücken. Alle Infos zum Einsatz.",
+  "translated_from": "German"
+ },
+ {
   "id": "f814489cb048447c",
   "title": "Saxony fire brigade frees trapped driver",
   "summary": "Two cars collide and a man is seriously injured. What special equipment the fire department could use to help the man.",
@@ -3734,25 +3755,5 @@
   "original_title": "Schwerer Verkehrsunfall zwischen Burtenbach und Jettingen: Eine Person eingeklemmt",
   "original_summary": "Wie die Polizei mitteilt, kam es auf der Staatsstraße zwischen Burtenbach und Jettingen zu einem schweren Unfall. Die Rettungskräfte sind inzwischen vor Ort.",
   "translated_from": "German"
- },
- {
-  "id": "eafda2887728c483",
-  "title": "\"Priority\" objective in Oia: refloat the plane today, joining firefighters with extrication equipment",
-  "summary": "\"Priority\" objective in Oia: refloat the plane today, joining Firefighters with VigoÉ release equipment",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQWRJRm8xNDB0bnNEY3JqMmZzN2xDU1NxRU1iZEE4UHBiQjd5dWdVdy0xOUoyTlNjbVNZclAwQmJjaURrMmtzUjg3WWoySDZtcnhia0FCOC1VTVlmT3Q0STJ1TWoyUHZBcldQZlRWMFhTcTNqVXBVNnlnQUZjNXFQZ3ExdzJSc1dlV2lXeHFwOWhaSlk2UEs5ejdHUVBuckZLN1NxTzloR1ZCTnVxa25NbWI2NGs2bXAyVFc0VTZYclRucEd2VGtKWUU1MGwycXB1RXRpNy1ROEFXX2lB?oc=5",
-  "source": "VigoÉ",
-  "region": "Spain",
-  "published": "2026-12-14T16:44:05+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "bomberos",
-   "excarcel"
-  ],
-  "first_seen": "2026-12-15T05:52:51.420973+00:00",
-  "lang": "es",
-  "original_title": "Objetivo «prioritario» en Oia: reflotar hoy la avioneta, sumándose Bomberos con equipo de excarcelación",
-  "original_summary": "Objetivo «prioritario» en Oia: reflotar hoy la avioneta, sumándose Bomberos con equipo de excarcelación VigoÉ",
-  "translated_from": "Spanish"
  }
 ]

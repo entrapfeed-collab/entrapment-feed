@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 21:48:02 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:47:00 +0000</lastBuildDate>
 <item>
 <title>Serious accident in Bottrop - trapped driver dies in ambulance</title>
 <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUcxVkdLYWNPOVB2eWJIRTd5bE1CSFE1RHQ0VUhEZFhaS0ZtUlEwTnJCOW90Tlp0cHY1ZW1CV3RXLUVoalJvb1M5OXh5Y2NpWk56dzdwWEQ1MDVrSDhXNHozZmxla1lmSFhwSnJfVHRPMVhIcVZTS3UzRXlKQl9aWnE5bFpEY09uRW1uNUcxaW1yV1dMLWVDNktkU29QOWpWSEt3TGZVSWxnWHJLbE84NUZoZEdZcmZvMFN4UFE1SjJvdnpYclk3cUxWa1Q?oc=5</link>
@@ -1664,6 +1664,16 @@
 <description>[Germany] Here you will find information on the topic “After overtaking”. Now read “Fire brigade frees seriously injured man from his car”. (Source: ZEIT ONLINE)</description>
 </item>
 <item>
+<title>Serious accident in Dresden: Fire brigade frees trapped driver from wreckage</title>
+<link>https://www.diesachsen.de/dresden-news/schwerer-unfall-in-dresden-feuerwehr-befreit-eingeklemmten-fahrer-aus-wrack-3212318</link>
+<guid isPermaLink="false">5bed19a09ad9e6e8</guid>
+<pubDate>Mon, 14 Dec 2026 23:31:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Due to a badly damaged street lamp, the city lighting had to be switched on after the accident in Dresden. All information about use. (Source: Die Sachsen News)</description>
+<media:content url="https://cdn.pblzr.de/e08acf9f-4dbb-4687-ab91-95afdc6aa0ce/2026/12/verkehrsunfall-stuebelallee-dresden-feuerwehr-rettung-skoda-mazda-seevorstadt-1_W.jpg" medium="image"/>
+<enclosure url="https://cdn.pblzr.de/e08acf9f-4dbb-4687-ab91-95afdc6aa0ce/2026/12/verkehrsunfall-stuebelallee-dresden-feuerwehr-rettung-skoda-mazda-seevorstadt-1_W.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
 <title>Saxony fire brigade frees trapped driver</title>
 <link>https://www.n-tv.de/regionales/sachsen/Feuerwehr-befreit-eingeklemmten-Autofahrer-id31646268.html</link>
 <guid isPermaLink="false">f814489cb048447c</guid>
@@ -1726,13 +1736,5 @@
 <description>[Germany] According to the police, there was a serious accident on the state road between Burtenbach and Jettingen. The rescue workers are now on site. (Source: augsburger-allgemeine)</description>
 <media:content url="https://images.mgpd.de/img/115886952/crop/c16_9-w1200/589042583/939708534/cp5nk63fjg-v6-ax-s2048.jpg" medium="image"/>
 <enclosure url="https://images.mgpd.de/img/115886952/crop/c16_9-w1200/589042583/939708534/cp5nk63fjg-v6-ax-s2048.jpg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>&quot;Priority&quot; objective in Oia: refloat the plane today, joining firefighters with extrication equipment</title>
-<link>https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQWRJRm8xNDB0bnNEY3JqMmZzN2xDU1NxRU1iZEE4UHBiQjd5dWdVdy0xOUoyTlNjbVNZclAwQmJjaURrMmtzUjg3WWoySDZtcnhia0FCOC1VTVlmT3Q0STJ1TWoyUHZBcldQZlRWMFhTcTNqVXBVNnlnQUZjNXFQZ3ExdzJSc1dlV2lXeHFwOWhaSlk2UEs5ejdHUVBuckZLN1NxTzloR1ZCTnVxa25NbWI2NGs2bXAyVFc0VTZYclRucEd2VGtKWUU1MGwycXB1RXRpNy1ROEFXX2lB?oc=5</link>
-<guid isPermaLink="false">eafda2887728c483</guid>
-<pubDate>Mon, 14 Dec 2026 16:44:05 +0000</pubDate>
-<category>Spain</category>
-<description>[Spain] &quot;Priority&quot; objective in Oia: refloat the plane today, joining Firefighters with VigoÉ release equipment (Source: VigoÉ)</description>
 </item>
 </channel></rss>
