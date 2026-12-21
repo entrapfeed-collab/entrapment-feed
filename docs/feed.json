@@ -32,6 +32,19 @@
    "_source": "Yahoo News UK"
   },
   {
+   "id": "63400b72ed2e91d0",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWdRejRYaTA4Z1U1bmw5aHFxNG53UDNDc0tMNmY2U2JVczZEVmgtd1FrX1ZxQVFfM3JoN3FfTjJkbTFqNk83dGtiOU0zSWdEVTFHTzVoY1F2eXJySnFxX3FiSVMwLTNCT05NTlhSRWE1TDZHOUFZMEQtWlh0b0lVQ0s4Y0ZZQnNqWVBMcWM1ZVFULVdpZ09lLVYxYjF3NFJmMUc4ZlNIdGE?oc=5",
+   "title": "Middle TN crash leaves car suspended upside down in trees, occupants trapped",
+   "content_text": "Middle TN crash leaves car suspended upside down in trees, occupants trapped WSMV",
+   "image": null,
+   "date_published": "2026-12-21T14:52:00+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "WSMV"
+  },
+  {
    "id": "d3cfeb271cb12d7e",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYS1nOVpHUW5Fc0xNTnhOVnN6eEVETlNwc0FCdUVGSXRMNE5mbEM3M04yVWFkdTljeF9YWGpkTDBnSVJfVndvd2Q5XzloOFFXdVBJY3Q0clItS1VHRVVNWnZXNTRkUG9sLUVIYkZmMl9ucjZZMHNRSVhMekpNSjN0b28xZWdQaVJ2SWZSRS1zWXFTd045anVDSkRUckFab1Z4d2xnRUhfdEMyZldSZzFsV3lHZw?oc=5",
    "title": "Casualty freed from overturned vehicle on major Birmingham roundabout",
@@ -43,6 +56,20 @@
     "freed from"
    ],
    "_source": "Express and Star"
+  },
+  {
+   "id": "f85cc8c38b38fd5c",
+   "url": "https://www.ouest-france.fr/societe/faits-divers/accident-dans-le-finistere-quatre-vehicules-impliques-une-personne-desincarceree-et-trois-blesses-hospitalises-313959d8-fd5e-11f1-ac39-07ca3283b1bc",
+   "title": "Accident in Finistère: four vehicles involved, one person extricated and three injured hospitalized",
+   "content_text": "Monday December 21, 2026, an accident involving four vehicles occurred on the D788 in Tréflaouénan (Finistère) around 7 a.m. Three people were injured and taken to Morlaix hospital.",
+   "image": null,
+   "date_published": "2026-12-21T09:16:00+00:00",
+   "tags": [
+    "France",
+    "désincarcér",
+    "incarcéré"
+   ],
+   "_source": "Ouest-France"
   },
   {
    "id": "044eb2984706ef16",
@@ -850,6 +877,20 @@
     "incastrat"
    ],
    "_source": "BresciaToday"
+  },
+  {
+   "id": "292d8130b5db8c00",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
+   "title": "Man in Papendrecht trapped under company bus while changing wheels",
+   "content_text": "Man in Papendrecht trapped under company bus during wheel change DrechtstedenVandaag",
+   "image": null,
+   "date_published": "2026-12-19T08:00:00+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "DrechtstedenVandaag"
   },
   {
    "id": "68cc306a3db149b9",
@@ -2694,46 +2735,6 @@
     "freed from"
    ],
    "_source": "Portsmouth News"
-  },
-  {
-   "id": "5c131d3219af2fcf",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNajRxTVRTVWFaeFNMT0NQV0t5QjZscEhfTzhaeVVRV2hEc0tZbGRtb2VHTjV3NmxGS3J6eDBxYy1TTnFERlFZQXJVNXN3RU9Fb1NfQ3ZmZ25rNmhmdzJTS00zZnhUNXdaaEVRSjJwZzh6ZHo0TGxfeUlBWGJXMEIzbExfc19LT3I1Y3BjcGMtX3g2X1k1MlRZRDJwVkNSaFlpMUxqaldyVm5IMEhaNmNhOXo3T1J0OXRGSHdWUXM5bHpLU3R0UDBWdE5mMU14Mm50eW1SUUwyU1k?oc=5",
-   "title": "Serious accident on the B61 near Uchte: Two cars collided head-on - person trapped",
-   "content_text": "Serious accident on the B61 near Uchte: Two cars collided head-on - person trapped Petershäger Anzeiger",
-   "image": null,
-   "date_published": "2026-12-14T09:05:49+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Petershäger Anzeiger"
-  },
-  {
-   "id": "4327946edeb9c119",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNN0g3TGFNN0RkaU5peUVhcG5qRnEwS3QySDdZUjlHeTFnSTN5alMwYTRhM09jSU9ubzVnWG5xcGN4dnlnelEzSGlLWGpsME05YmRiZUM4cXZremp1cDVpaDNHNjVvREZLX0pTRk1FT2ItR1lCY3RxYWxyT184b1BxTmxuRVVpTU93VjUzdlZnZ1M5TC1Zam9uTURyeTdBb096aEZwdlBWLUxNa3lrYV9DWGNsU1llaVpEQnN1c1dnX09QME1rZEo1LWlVR0xmNE9PS19YRE5TUkNPR3oxNTNfSXhJeDRhR0VFMjk2d0tFQi3SAYwCQVVfeXFMTlFVeF8zVU5acWlMd21KNXlraXpEaU5PV1BZb05IbmNRQl9UYVJuWnFjTzA5MXpZYk1xVmxfYWNpVHNIbDdwdVNleWxJNTVLOE5BQVlwOGUxb25sRFhUUnNYY3ZreEhKVHlpUmVpWVpkYVE1WkNkMDJTclVlUTBtMExOaTljM0huc29GZXN5UGhSSnNla2NqUGwyN1F3Nm1hSEhRSkpmakJoY3N2SDZHOVdkNWxOU2lTQS1BYVhER3RsZDNmVkczYW5YR2ZuTjQ1RFZ3ZnRJaG9zQnJvZm9rYVRBS2w4UERrV2ZDS3FqT2wxNFNHR0wxcXJoNWpsS2c3ZTE4UHJnelBoSHFGUg?oc=5",
-   "title": "B61 closed near Uchte: Two cars collide head-on - person trapped",
-   "content_text": "B61 closed near Uchte: Two cars collide head-on - person trapped DIE RARKE",
-   "image": null,
-   "date_published": "2026-12-14T09:02:16+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "DIE HARKE"
-  },
-  {
-   "id": "da074df0779e59d6",
-   "url": "https://www.ostsee-zeitung.de/lokales/schwerin/toedlicher-unfall-mit-flixbus-bei-hagenow-feuerwehr-chef-schildert-rettung-von-schwangerer-29-5XZQ73727BBKRG2R7TWVLWEZCQ.html",
-   "title": "Fatal accident with Flixbus near Hagenow: fire chief describes rescue of pregnant woman (29)",
-   "content_text": "In the bus accident on Sunday on the A24, a 29-year-old pregnant woman was trapped under the overturned vehicle. Their rescue presented the volunteer firefighters with an enormous challenge...",
-   "image": null,
-   "date_published": "2026-12-14T08:30:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Ostsee Zeitung"
   }
  ]
 }

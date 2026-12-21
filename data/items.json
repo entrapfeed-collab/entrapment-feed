@@ -32,6 +32,22 @@
   "lang": "en"
  },
  {
+  "id": "63400b72ed2e91d0",
+  "title": "Middle TN crash leaves car suspended upside down in trees, occupants trapped",
+  "summary": "Middle TN crash leaves car suspended upside down in trees, occupants trapped WSMV",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWdRejRYaTA4Z1U1bmw5aHFxNG53UDNDc0tMNmY2U2JVczZEVmgtd1FrX1ZxQVFfM3JoN3FfTjJkbTFqNk83dGtiOU0zSWdEVTFHTzVoY1F2eXJySnFxX3FiSVMwLTNCT05NTlhSRWE1TDZHOUFZMEQtWlh0b0lVQ0s4Y0ZZQnNqWVBMcWM1ZVFULVdpZ09lLVYxYjF3NFJmMUc4ZlNIdGE?oc=5",
+  "source": "WSMV",
+  "region": "USA",
+  "published": "2026-12-21T14:52:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-21T17:48:41.583134+00:00",
+  "lang": "en"
+ },
+ {
   "id": "d3cfeb271cb12d7e",
   "title": "Casualty freed from overturned vehicle on major Birmingham roundabout",
   "summary": "Casualty freed from overturned vehicle on major Birmingham roundabout Express and Star",
@@ -46,6 +62,26 @@
   ],
   "first_seen": "2026-12-21T16:54:00.683719+00:00",
   "lang": "en"
+ },
+ {
+  "id": "f85cc8c38b38fd5c",
+  "title": "Accident in Finistère: four vehicles involved, one person extricated and three injured hospitalized",
+  "summary": "Monday December 21, 2026, an accident involving four vehicles occurred on the D788 in Tréflaouénan (Finistère) around 7 a.m. Three people were injured and taken to Morlaix hospital.",
+  "url": "https://www.ouest-france.fr/societe/faits-divers/accident-dans-le-finistere-quatre-vehicules-impliques-une-personne-desincarceree-et-trois-blesses-hospitalises-313959d8-fd5e-11f1-ac39-07ca3283b1bc",
+  "source": "Ouest-France",
+  "region": "France",
+  "published": "2026-12-21T09:16:00+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "désincarcér",
+   "incarcéré"
+  ],
+  "first_seen": "2026-12-21T17:49:01.114909+00:00",
+  "lang": "fr",
+  "original_title": "Accident dans le Finistère : quatre véhicules impliqués, une personne désincarcérée et trois blessés hospitalisés",
+  "original_summary": "Lundi 21 décembre 2026, un accident impliquant quatre véhicules s’est produit sur la D788 à Tréflaouénan (Finistère) vers 7 h. Trois personnes ont été blessées et transportées à l’hôpital de Morlaix.",
+  "translated_from": "French"
  },
  {
   "id": "044eb2984706ef16",
@@ -1162,6 +1198,26 @@
   "original_title": "Fuori strada sulla salita innevata: l'auto resta incastrata nella cunetta",
   "original_summary": "Fuori strada sulla salita innevata: l'auto resta incastrata nella cunetta BresciaToday",
   "translated_from": "Italian"
+ },
+ {
+  "id": "292d8130b5db8c00",
+  "title": "Man in Papendrecht trapped under company bus while changing wheels",
+  "summary": "Man in Papendrecht trapped under company bus during wheel change DrechtstedenVandaag",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
+  "source": "DrechtstedenVandaag",
+  "region": "Netherlands",
+  "published": "2026-12-19T08:00:00+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-21T17:49:01.783540+00:00",
+  "lang": "nl",
+  "original_title": "Man in Papendrecht bekneld onder bedrijfsbus tijdens wisselen van wiel",
+  "original_summary": "Man in Papendrecht bekneld onder bedrijfsbus tijdens wisselen van wiel DrechtstedenVandaag",
+  "translated_from": "Dutch"
  },
  {
   "id": "68cc306a3db149b9",
@@ -3693,63 +3749,5 @@
   ],
   "first_seen": "2026-12-14T10:59:59.598674+00:00",
   "lang": "en"
- },
- {
-  "id": "5c131d3219af2fcf",
-  "title": "Serious accident on the B61 near Uchte: Two cars collided head-on - person trapped",
-  "summary": "Serious accident on the B61 near Uchte: Two cars collided head-on - person trapped Petershäger Anzeiger",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNajRxTVRTVWFaeFNMT0NQV0t5QjZscEhfTzhaeVVRV2hEc0tZbGRtb2VHTjV3NmxGS3J6eDBxYy1TTnFERlFZQXJVNXN3RU9Fb1NfQ3ZmZ25rNmhmdzJTS00zZnhUNXdaaEVRSjJwZzh6ZHo0TGxfeUlBWGJXMEIzbExfc19LT3I1Y3BjcGMtX3g2X1k1MlRZRDJwVkNSaFlpMUxqaldyVm5IMEhaNmNhOXo3T1J0OXRGSHdWUXM5bHpLU3R0UDBWdE5mMU14Mm50eW1SUUwyU1k?oc=5",
-  "source": "Petershäger Anzeiger",
-  "region": "Germany",
-  "published": "2026-12-14T09:05:49+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-14T11:00:05.269033+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall auf der B61 bei Uchte: Zwei Pkw frontal zusammengestoßen – Person eingeklemmt",
-  "original_summary": "Schwerer Unfall auf der B61 bei Uchte: Zwei Pkw frontal zusammengestoßen – Person eingeklemmt Petershäger Anzeiger",
-  "translated_from": "German"
- },
- {
-  "id": "4327946edeb9c119",
-  "title": "B61 closed near Uchte: Two cars collide head-on - person trapped",
-  "summary": "B61 closed near Uchte: Two cars collide head-on - person trapped DIE RARKE",
-  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNN0g3TGFNN0RkaU5peUVhcG5qRnEwS3QySDdZUjlHeTFnSTN5alMwYTRhM09jSU9ubzVnWG5xcGN4dnlnelEzSGlLWGpsME05YmRiZUM4cXZremp1cDVpaDNHNjVvREZLX0pTRk1FT2ItR1lCY3RxYWxyT184b1BxTmxuRVVpTU93VjUzdlZnZ1M5TC1Zam9uTURyeTdBb096aEZwdlBWLUxNa3lrYV9DWGNsU1llaVpEQnN1c1dnX09QME1rZEo1LWlVR0xmNE9PS19YRE5TUkNPR3oxNTNfSXhJeDRhR0VFMjk2d0tFQi3SAYwCQVVfeXFMTlFVeF8zVU5acWlMd21KNXlraXpEaU5PV1BZb05IbmNRQl9UYVJuWnFjTzA5MXpZYk1xVmxfYWNpVHNIbDdwdVNleWxJNTVLOE5BQVlwOGUxb25sRFhUUnNYY3ZreEhKVHlpUmVpWVpkYVE1WkNkMDJTclVlUTBtMExOaTljM0huc29GZXN5UGhSSnNla2NqUGwyN1F3Nm1hSEhRSkpmakJoY3N2SDZHOVdkNWxOU2lTQS1BYVhER3RsZDNmVkczYW5YR2ZuTjQ1RFZ3ZnRJaG9zQnJvZm9rYVRBS2w4UERrV2ZDS3FqT2wxNFNHR0wxcXJoNWpsS2c3ZTE4UHJnelBoSHFGUg?oc=5",
-  "source": "DIE HARKE",
-  "region": "Germany",
-  "published": "2026-12-14T09:02:16+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-14T15:02:40.110028+00:00",
-  "lang": "de",
-  "original_title": "B61 bei Uchte gesperrt: Zwei Autos stoßen frontal zusammen – Person eingeklemmt",
-  "original_summary": "B61 bei Uchte gesperrt: Zwei Autos stoßen frontal zusammen – Person eingeklemmt DIE HARKE",
-  "translated_from": "German"
- },
- {
-  "id": "da074df0779e59d6",
-  "title": "Fatal accident with Flixbus near Hagenow: fire chief describes rescue of pregnant woman (29)",
-  "summary": "In the bus accident on Sunday on the A24, a 29-year-old pregnant woman was trapped under the overturned vehicle. Their rescue presented the volunteer firefighters with an enormous challenge...",
-  "url": "https://www.ostsee-zeitung.de/lokales/schwerin/toedlicher-unfall-mit-flixbus-bei-hagenow-feuerwehr-chef-schildert-rettung-von-schwangerer-29-5XZQ73727BBKRG2R7TWVLWEZCQ.html",
-  "source": "Ostsee Zeitung",
-  "region": "Germany",
-  "published": "2026-12-14T08:30:00+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-14T16:47:17.349282+00:00",
-  "lang": "de",
-  "original_title": "Tödlicher Unfall mit Flixbus bei Hagenow: Feuerwehr-Chef schildert Rettung von Schwangerer (29)",
-  "original_summary": "Bei dem Bus-Unfall am Sonntag auf der A24 wurde eine 29-jährige, schwangere Frau unter dem umgekippten Fahrzeug eingeklemmt. Ihre Rettung stellte die ehrenamtlichen Feuerwehrleute vor enorme Herausfor ...",
-  "translated_from": "German"
  }
 ]
