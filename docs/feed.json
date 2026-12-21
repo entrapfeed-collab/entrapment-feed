@@ -6,6 +6,33 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "6e27f0e0396f0ac6",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkxkQmlickg0SG56NUVDOXFSaFlUcFJ3LVlCQUVqckhLYWVvRkZYMklGazlJUDhMSWh2U09nR1pVZm1PTGhSM3BkRUVJdjdpbTVJc0FBYXdPR0FHR1kyRGpTaTlSbmxUaHFnb0VwbElPNXQzVUpvMjNlY1d2TVVMZGRpOHJqRXE2U05CMURPOXR0WUwwWkN2ZHQ2em11cTRwTUZ0LUkzRW9fT3gwLWc?oc=5",
+   "title": "Driver is trapped in wreckage after accident between car and truck",
+   "content_text": "Driver is trapped in wreckage after accident between car and truck Mídia Sudoeste",
+   "image": null,
+   "date_published": "2026-12-21T19:47:49+00:00",
+   "tags": [
+    "Brazil",
+    "preso às ferragens"
+   ],
+   "_source": "Mídia Sudoeste"
+  },
+  {
+   "id": "770c2f37bf651a9a",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFlWS3JwckhMcjFSanMzUHJqbGFJVkJtckY1T0xxeTk3RlQxNjNaNU5qdUE4bWpiM2hjX3drMEFrTGExZTRYOVdtdHVaeVJvNUhQMWM1M3BOTnhaUTUyNDIzcW50LTY0RS1IUDVJYWs3NnExT0VjZlBzdmpOZTNOMEpWMk02QlBnc1FjYmVUZzdabzFiTmxjc3kwY2tnWmZ1czBPcWI3NDU3dkh0ZHBkdVUwdU5HZ2pVYjJxME9UUVJJZ2N0Qm4tWWkybk9CZEFRWE1FS1hvR3BQcEdJd3F3?oc=5",
+   "title": "Hemet, CA – Adam Brown, 49, Killed in Motorcycle Crash on Sage RoadThe collision occurred at approximately 5:08 p.m. on Sage Road near Riverside…",
+   "content_text": "Hemet, CA – Adam Brown, 49, Killed in Motorcycle Crash on Sage RoadThe collision occurred at approximately 5:08 p.m. on Sage Road near Riverside County Fire Department Station 28. Hemet, CA – Authorities have identified the motorcyclist who died following a collision involving a car on Sage Road in Hemet Sunday afternoon. The Riverside County Sheriff’s Office Coroner’s Bureau identified the victim as Adam Brown, 49, of Aguanga, California. Brown died at the scene on December 20, 2026, at approximately 5:22 p.m., after being injured in the crash. The collision occurred at approximately 5:08 p.m",
+   "image": null,
+   "date_published": "2026-12-21T19:31:02+00:00",
+   "tags": [
+    "USA",
+    "fire department",
+    "trapped"
+   ],
+   "_source": "Facebook"
+  },
+  {
    "id": "cecb47791f02b1cb",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOG52WWpjaGJ2NHhzSjJaWDZWLTRXVWhQLVl2NFBvSG5jdDVnNHU2UFV6dGZPUUlvX09qTjRqZFJCdXE2ZlpjRnJqYkRvTUZWSkVoREJBck55UVkzVGxyUXY2VHJVSk9SWGcwR04zRmwxN3N0aGpLNFQxZmY5YXhjWjhKNHIzRWFCc0Fhbk9yd3RpUFBYZ2JJ0gG3AUFVX3lxTE1aZ1B2c3AtRWsxaWNhNG9TcldXNTNvNG5Fbm1QY2xjNk9LQ2ZZamh6UXFqU2w1U2ZMbVM0YXB4QlBvc0F5Umx0WGZ5bXlCWDg5Zkllb21SeHd4dm1qQnJjMm1UdEFFaWlGdHZXcFRVSFdUOTFmV1NuZkFaTWhwS0RLYzFheV85WWpDR0ZZNXF1UG9PUlJnM2NZZ0pDUjhpY213SDI2T09Ud0lJdmxWRjRlWGV4WkkzTQ?oc=5",
    "title": "Vehicle Rolls Over In Shelton, Firefighters Free Trapped Driver: FD",
@@ -57,6 +84,21 @@
     "trapped"
    ],
    "_source": "WSMV"
+  },
+  {
+   "id": "5b0e74e84e04fd8c",
+   "url": "https://www.todoalicante.es/sucesos/conductor-atrapado-chocar-talud-20261221203121-nt.html",
+   "title": "A driver is trapped after crashing head-on into a slope on the A-31 in Villena",
+   "content_text": "The firefighters have had to free the man, who has suffered multiple fractures after leaving the highway with a car with a trailer...",
+   "image": "https://s1.ppllstatics.com/todoalicante/www/multimedia/sucesos/2026/12/21/bomberos-k0WH-U40998224785lHI-1200x840@TodoAlicante-TodoAlicante.jpg",
+   "date_published": "2026-12-21T11:34:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad",
+    "bomberos",
+    "excarcel"
+   ],
+   "_source": "TodoAlicante"
   },
   {
    "id": "218386ad867ad590",
@@ -2694,49 +2736,6 @@
     "presa às ferragens"
    ],
    "_source": "JP Agora"
-  },
-  {
-   "id": "c778d887447d5288",
-   "url": "https://www.msn.com/en-us/news/news/firefighters-rescue-woman-trapped-in-sinking-car-on-flooded-beaufort-county-road/ar-AA2jxngb",
-   "title": "Firefighters rescue woman trapped in sinking car on flooded Beaufort County road",
-   "content_text": "Firefighters pulled a woman from her sinking vehicle as floodwaters left the intersection blocked for more than an hour.",
-   "image": null,
-   "date_published": "2026-12-14T13:25:00+00:00",
-   "tags": [
-    "USA",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "WJCL on MSN"
-  },
-  {
-   "id": "1df938163a04592d",
-   "url": "https://www.msn.com/de-de/nachrichten/other/bei-%C3%BCberholvorgang-29-j%C3%A4hriger-bei-unfall-in-audi-eingeklemmt-und-schwer-verletzt/ar-AA2jy5Yi",
-   "title": "During overtaking: 29-year-old trapped in Audi in accident and seriously injured",
-   "content_text": "In a serious accident on Staasstrasse 2025, a 29-year-old was trapped in his Audi and had to be freed by the fire department.",
-   "image": null,
-   "date_published": "2026-12-14T13:12:53+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Merkur.de on MSN"
-  },
-  {
-   "id": "58c40027e4774f41",
-   "url": "https://www.msn.com/de-de/auto/allgemein/fahrer-in-fahrzeug-eingeklemmt-st%C3%BCbelallee-in-dresden-nach-autounfall-zeitweise-gesperrt/ar-AA2jxVFu",
-   "title": "Driver trapped in vehicle: Stübelallee in Dresden temporarily closed after car accident",
-   "content_text": "Two cars collided in southeast Dresden on Friday evening. The fire department had to free a driver who was trapped. The lane of Stübelallee towards the city was closed.",
-   "image": null,
-   "date_published": "2026-12-14T12:41:26+00:00",
-   "tags": [
-    "Switzerland",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Sächsische.de on MSN"
   }
  ]
 }
