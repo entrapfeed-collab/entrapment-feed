@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "65c4d3b153c15b01",
+   "url": "https://www.intercomarcal.com/villena/rescatado-un-conductor-tras-quedar-atrapado-en-su-vehiculo-en-un-accidente-en-la-a-31-a-su-paso-por-villena/",
+   "title": "A driver was rescued after being trapped in his vehicle in an accident on the A-31 as it passed through Villena",
+   "content_text": "The man suffered various fractures and multiple trauma after the car he was driving, equipped with a trailer, left the road and crashed into a sand slope.",
+   "image": "https://www.intercomarcal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-20.25.35.jpeg",
+   "date_published": "2026-12-22T08:49:55+00:00",
+   "tags": [
+    "Spain",
+    "atrapad"
+   ],
+   "_source": "Actualitat de l´Alt Vinalopó, el Vinalopó Mitjà, l´Alcoià, El Comtat i l´Alacantí"
+  },
+  {
    "id": "b0df4e700153c532",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONEh0Yzh5OENVdmNNUHUtdUhhRThLUTYxYTVjNkRnSUJJdlRvRnNadXRLT3lWcHh1MUVGTVRUOW1QbGF2UWtxcl8zZnl5X3VhSEFwVTZjRUo1a3R4dGRwdy1XZTlkQjQ2SnNSNWI1WThpRDRRTll1akZmOHVCbXFpOWFIMFFuZUJ3dmcydFF3ak5RQzJpSmpVTWEtSFBQclpDSmhLYmlWNUFyQnpZNXczazU2R0dEcUZCc05WblUzNTRFSXN6clE?oc=5",
    "title": "Serious accident in Saxony: BMW crashes into tree, driver trapped in car",
@@ -2713,19 +2726,6 @@
     "feuerwehr"
    ],
    "_source": "t-online – Dresden"
-  },
-  {
-   "id": "4327946edeb9c119",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNN0g3TGFNN0RkaU5peUVhcG5qRnEwS3QySDdZUjlHeTFnSTN5alMwYTRhM09jSU9ubzVnWG5xcGN4dnlnelEzSGlLWGpsME05YmRiZUM4cXZremp1cDVpaDNHNjVvREZLX0pTRk1FT2ItR1lCY3RxYWxyT184b1BxTmxuRVVpTU93VjUzdlZnZ1M5TC1Zam9uTURyeTdBb096aEZwdlBWLUxNa3lrYV9DWGNsU1llaVpEQnN1c1dnX09QME1rZEo1LWlVR0xmNE9PS19YRE5TUkNPR3oxNTNfSXhJeDRhR0VFMjk2d0tFQi3SAYwCQVVfeXFMTlFVeF8zVU5acWlMd21KNXlraXpEaU5PV1BZb05IbmNRQl9UYVJuWnFjTzA5MXpZYk1xVmxfYWNpVHNIbDdwdVNleWxJNTVLOE5BQVlwOGUxb25sRFhUUnNYY3ZreEhKVHlpUmVpWVpkYVE1WkNkMDJTclVlUTBtMExOaTljM0huc29GZXN5UGhSSnNla2NqUGwyN1F3Nm1hSEhRSkpmakJoY3N2SDZHOVdkNWxOU2lTQS1BYVhER3RsZDNmVkczYW5YR2ZuTjQ1RFZ3ZnRJaG9zQnJvZm9rYVRBS2w4UERrV2ZDS3FqT2wxNFNHR0wxcXJoNWpsS2c3ZTE4UHJnelBoSHFGUg?oc=5",
-   "title": "B61 closed near Uchte: Two cars collide head-on - person trapped",
-   "content_text": "B61 closed near Uchte: Two cars collide head-on - person trapped DIE RARKE",
-   "image": null,
-   "date_published": "2026-12-15T07:18:09+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "DIE HARKE"
   }
  ]
 }
