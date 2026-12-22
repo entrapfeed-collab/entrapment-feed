@@ -2263,6 +2263,22 @@
   "translated_from": "Dutch"
  },
  {
+  "id": "d262b60c6f9f0d38",
+  "title": "One dead after vehicle pinned between two semis in Boone County crash",
+  "summary": "One dead after vehicle pinned between two semis in Boone County crash WHO13.com",
+  "url": "https://www.msn.com/en-us/news/other/one-dead-after-vehicle-pinned-between-two-semis-in-boone-county-crash/ar-AA2iez7m",
+  "source": "WHO13.com",
+  "region": "USA",
+  "published": "2026-12-17T17:19:39+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "pinned"
+  ],
+  "first_seen": "2026-12-22T01:06:17.172849+00:00",
+  "lang": "en"
+ },
+ {
   "id": "fb92291ebb14b0ec",
   "title": "Driver dies trapped in wreckage in accident between trailer and car | HiperNotícias - You are well informed - HiperNotícias",
   "summary": "Driver dies trapped in wreckage in accident between trailer and car | HiperNotícias - You are well informed HiperNotícias - You are well informed",
@@ -3351,6 +3367,25 @@
   "translated_from": "German"
  },
  {
+  "id": "6ca314f22c7ad43b",
+  "title": "Serious traffic accident between Burtenbach and Jettingen: One person trapped",
+  "summary": "Serious traffic accident between Burtenbach and Jettingen: One person trapped Allgäuer Zeitung",
+  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt/ar-AA2jxeHH",
+  "source": "Allgäuer Zeitung",
+  "region": "Germany",
+  "published": "2026-12-15T12:43:23+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-22T01:06:28.030611+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Verkehrsunfall zwischen Burtenbach und Jettingen: Eine Person eingeklemmt",
+  "original_summary": "Schwerer Verkehrsunfall zwischen Burtenbach und Jettingen: Eine Person eingeklemmt Allgäuer Zeitung",
+  "translated_from": "German"
+ },
+ {
   "id": "07186cf5a3cc2d50",
   "title": "Rollover crash with children trapped in vehicle, Ypsilanti MI",
   "summary": "Rollover crash with children trapped in vehicle, Ypsilanti MI NewsBreak: Local News & Alerts",
@@ -3717,43 +3752,6 @@
   "lang": "de",
   "original_title": "Feuerwehr befreit schwer verletzten Mann aus seinem Auto",
   "original_summary": "Zwei Autofahrer wollten auf der Landstraße einen Lastwagen überholen – einer von ihnen schaffte es nicht mehr, dem Gegenverkehr auszuweichen. Wie es zu dem Zusammenstoß kam.",
-  "translated_from": "German"
- },
- {
-  "id": "83006a9f8ec33f9f",
-  "title": "Man, 34, cut from car and airlifted after serious Bruce Hwy crash",
-  "summary": "Man, 34, cut from car and airlifted after serious Bruce Hwy crash The Courier Mail",
-  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNempRTXQ0SWM3MlZFdVg5WGM2anllR3RVdk8zSi1rMF9CU1ZVNXdqck13UWRmZW1NbmhLbi10c1kxTGNObDg2WTItdDByWGhSOXN2X21UV0M1dm1LUUFfMDB2RUV3TDVxSENxUWpzNThJNWJFNGZ6b21mS0JNMTdvWHNreS04eGdZamhxaHQ2NHRoOU9NbDdyRmlRa3NJd1dqWEVQdHEzZ3dPdFZjaURpZ3VCT3FHTUg2RDhZeEgta2Rka3NmUFMyek5nc21uWWVOTlpnUUMtMVJxRTBVREtUQnphNkN0WTEzRk1tMlVnWW1KZDB6dFR0R25GY0lCUWN4WlB3?oc=5",
-  "source": "The Courier Mail",
-  "region": "Australia",
-  "published": "2026-12-14T22:39:07+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "cut from"
-  ],
-  "first_seen": "2026-12-15T01:47:16.079429+00:00",
-  "lang": "en"
- },
- {
-  "id": "ec99a22a769561b5",
-  "title": "Fire brigade frees trapped driver",
-  "summary": "Two cars collide and a man is seriously injured. What special equipment the fire department could use to help the man.",
-  "url": "https://www.welt.de/regionales/sachsen/article6b20dc3af68742fe093ef955/feuerwehr-befreit-eingeklemmten-autofahrer.html",
-  "source": "DIE WELT",
-  "region": "Germany",
-  "published": "2026-12-14T22:20:00+00:00",
-  "image": "https://images.welt.de/6b20dc3af68742fe093ef955/e4db795da4479cc1c430cf885bbfe3c7-master/ci16x9-w1200/feuerwehr-befreit-eingeklemmten-autofahrer",
-  "score": 12,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-15T08:02:12.123030+00:00",
-  "lang": "de",
-  "original_title": "Feuerwehr befreit eingeklemmten Autofahrer",
-  "original_summary": "Zwei Autos stoßen zusammen und ein Mann wird schwer verletzt. Mit welchem Spezialgerät die Feuerwehr dem Mann helfen konnte.",
   "translated_from": "German"
  }
 ]

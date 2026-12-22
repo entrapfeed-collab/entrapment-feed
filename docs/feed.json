@@ -1645,6 +1645,19 @@
    "_source": "RTV NOF"
   },
   {
+   "id": "d262b60c6f9f0d38",
+   "url": "https://www.msn.com/en-us/news/other/one-dead-after-vehicle-pinned-between-two-semis-in-boone-county-crash/ar-AA2iez7m",
+   "title": "One dead after vehicle pinned between two semis in Boone County crash",
+   "content_text": "One dead after vehicle pinned between two semis in Boone County crash WHO13.com",
+   "image": null,
+   "date_published": "2026-12-17T17:19:39+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "WHO13.com"
+  },
+  {
    "id": "fb92291ebb14b0ec",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWDRrTE5Ob0xXcnVHRTZCejVRb3gwSnExa1Z4ZDJmTGwxakdickxweUpac0VoR2JDN0JlWkdKT3REeHIzVGVKNWlhS01Ba3dkOXFnMTBVc0VuU0JiN0hHcEVaLTc5bW1UWldQXzd1YmRJMFo4bVJQVi1pTVotcmdJUHRfRlNnVVkwajF5R2xCLTZTaS1YU3hJc3ktNzV0QTV4QVFhQkZUR2Zudw?oc=5",
    "title": "Driver dies trapped in wreckage in accident between trailer and car | HiperNotícias - You are well informed - HiperNotícias",
@@ -2448,6 +2461,19 @@
    "_source": "inFranken.de"
   },
   {
+   "id": "6ca314f22c7ad43b",
+   "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt/ar-AA2jxeHH",
+   "title": "Serious traffic accident between Burtenbach and Jettingen: One person trapped",
+   "content_text": "Serious traffic accident between Burtenbach and Jettingen: One person trapped Allgäuer Zeitung",
+   "image": null,
+   "date_published": "2026-12-15T12:43:23+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Allgäuer Zeitung"
+  },
+  {
    "id": "07186cf5a3cc2d50",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkRPV1FFYnJkR0w1SmNONlBVeTM1NUlhbW13VnhNN1h6ZEE0b1lWUU5mMkJhZGNxakVCQVQ3cEdTNGZWX3BZOE1uNjhpZGg3aFhseE0xaFZ1S1R4Y0FsTHZwVEQwRTZmOEF6ZUF0SW1TcFBibUxFaHdfZHZJd1hRRU1GampXclBvbnp3Z0FucmRxQ2Q0Nm5LZ1ZwSTlyVGZSdE8zSWlZMmxzd3RxdHFROEcyS2p5WHpELWRDVzZR?oc=5",
    "title": "Rollover crash with children trapped in vehicle, Ypsilanti MI",
@@ -2707,34 +2733,6 @@
    "tags": [
     "Germany",
     "befreit",
-    "feuerwehr"
-   ],
-   "_source": "DIE WELT"
-  },
-  {
-   "id": "83006a9f8ec33f9f",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNempRTXQ0SWM3MlZFdVg5WGM2anllR3RVdk8zSi1rMF9CU1ZVNXdqck13UWRmZW1NbmhLbi10c1kxTGNObDg2WTItdDByWGhSOXN2X21UV0M1dm1LUUFfMDB2RUV3TDVxSENxUWpzNThJNWJFNGZ6b21mS0JNMTdvWHNreS04eGdZamhxaHQ2NHRoOU9NbDdyRmlRa3NJd1dqWEVQdHEzZ3dPdFZjaURpZ3VCT3FHTUg2RDhZeEgta2Rka3NmUFMyek5nc21uWWVOTlpnUUMtMVJxRTBVREtUQnphNkN0WTEzRk1tMlVnWW1KZDB6dFR0R25GY0lCUWN4WlB3?oc=5",
-   "title": "Man, 34, cut from car and airlifted after serious Bruce Hwy crash",
-   "content_text": "Man, 34, cut from car and airlifted after serious Bruce Hwy crash The Courier Mail",
-   "image": null,
-   "date_published": "2026-12-14T22:39:07+00:00",
-   "tags": [
-    "Australia",
-    "cut from"
-   ],
-   "_source": "The Courier Mail"
-  },
-  {
-   "id": "ec99a22a769561b5",
-   "url": "https://www.welt.de/regionales/sachsen/article6b20dc3af68742fe093ef955/feuerwehr-befreit-eingeklemmten-autofahrer.html",
-   "title": "Fire brigade frees trapped driver",
-   "content_text": "Two cars collide and a man is seriously injured. What special equipment the fire department could use to help the man.",
-   "image": "https://images.welt.de/6b20dc3af68742fe093ef955/e4db795da4479cc1c430cf885bbfe3c7-master/ci16x9-w1200/feuerwehr-befreit-eingeklemmten-autofahrer",
-   "date_published": "2026-12-14T22:20:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
     "feuerwehr"
    ],
    "_source": "DIE WELT"
