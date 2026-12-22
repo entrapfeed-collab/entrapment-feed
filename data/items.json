@@ -1,5 +1,22 @@
 [
  {
+  "id": "39d8e51e9d458847",
+  "title": "Firefighters rescue trapped driver after two-car crash north of New Church",
+  "summary": "Firefighters rescue trapped driver after two-car crash north of New Church Shore Daily News",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3Y4VkJ2cXNvY2xSeG4wYkwxUkVzOGNJQVRhYWpwSHhTYmJPYmRmUVBMV0ljY0Rtc0cwM2dJcDNSaXR1M0Zra05KSnVYMmJFMnRDYUpxODVmLWpRdUZjMklNVW9LV2xUOXdlUW1SWmJmN0p4T0dFV0RCXzNwUzUyQXU1aGFCUktncmc1MFdIQVJ5djJsWTBKNjFpd3FYWDBidW1GUFU4a1NtLVZ4eElQOGtJY3k3dFFHNlhtSXRMaHB6UUc0ZjFqcXlaeGltbDFWU0JzYWN4NXR4cFk?oc=5",
+  "source": "Shore Daily News",
+  "region": "USA",
+  "published": "2026-12-22T10:36:14+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-22T10:52:42.340725+00:00",
+  "lang": "en"
+ },
+ {
   "id": "e9243cb05f392750",
   "title": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved?",
   "summary": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved? DAY24",
@@ -107,6 +124,25 @@
   ],
   "first_seen": "2026-12-22T08:16:01.913807+00:00",
   "lang": "en"
+ },
+ {
+  "id": "830d35a539aafe44",
+  "title": "Serious accident in Teltow: 20-year-old trapped in car against house wall",
+  "summary": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
+  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-20-j%C3%A4hrige-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
+  "source": "Märkische Allgemeine Zeitung on MSN",
+  "region": "Germany",
+  "published": "2026-12-22T02:34:14+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-22T10:52:56.507469+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall in Teltow: 20-Jährige von Auto an Hauswand eingeklemmt",
+  "original_summary": "Auf einem Privatgrundstück in Teltow wurde am Montagabend eine junge Frau zwischen einem VW und einer Hauswand eingeklemmt. Sie erlitt lebensbedrohliche Verletzungen und wurde mit einem Hubschrauber i ...",
+  "translated_from": "German"
  },
  {
   "id": "d8b6af80e274529a",
@@ -3692,44 +3728,5 @@
   ],
   "first_seen": "2026-12-16T20:49:21.762955+00:00",
   "lang": "en"
- },
- {
-  "id": "13cf8da7e9f27bd1",
-  "title": "Driver seriously injured, trapped - fire brigade uses hydraulic spreader",
-  "summary": "Driver seriously injured, trapped – fire brigade uses hydraulic spreader polizei.news",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2o4X3B5YnRNNUJ2ZFhRRW9ZMUJ1NkpNMG9LeVZyZnlLWlRKX2FQZHNEY05ucEcyMEFaaDJLT0x3MmV5TnhBQ3Jjc3Qya05WMHI2dmVTcm1IOXMtTDk2T05TdzctemNuZXRabEotcW8tSlhoT2N4Mk92Z2Z4cUViR1kxY2FYUjVobWxNSVcxaVhUUWN3b0RjWDB5aEhRNFdacUVqVllLV0dUWDh2M1pURDRyY0M?oc=5",
-  "source": "polizei.news",
-  "region": "Austria",
-  "published": "2026-12-15T10:21:09+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-17T15:47:02.818708+00:00",
-  "lang": "de",
-  "original_title": "Autofahrer schwer verletzt eingeklemmt – Feuerwehr setzt hydraulischen Spreizer ein",
-  "original_summary": "Autofahrer schwer verletzt eingeklemmt – Feuerwehr setzt hydraulischen Spreizer ein polizei.news",
-  "translated_from": "German"
- },
- {
-  "id": "f73e87fcb3177a8e",
-  "title": "Dresden: Seriously injured man trapped in vehicle in car accident on Stübelallee - DNN",
-  "summary": "Dresden: Seriously injured man trapped in vehicle in car accident on Stübelallee DNN - Dresden Latest News",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeVl5U2R1c2h6NmZTSFFHek4teU4wbVFURFBkT3MteVB3OHppQnl6RTZIeEgwemdkMW9rWGRsMFdSUVllM3RUeVVuMDQzanh3eHo3QWZFdWFZbTdFa1o5YmNrcXVqaU5uNTlGa01lcDRBdUgtTTBmMG5JVkJVZURxT0tUMDFXUTkzVWs4UlVhc2RLeFNmR2FpQURWZkhtbnhNWlFzN0JKYUNKWkhOQ1NxbHFXSk4xU2xOWERtWVdfRWNhd25abkkwbTM3MndaVG8zZzE5S0U1UXJTUHV3QWdjVNIB_AFBVV95cUxQeXpUOUVrUTFDSS1TYlhVVmJCaHZNOHZQRkhTbDFLRVBNNm45eEpYWEowSDA0V1h3MlJfT1EtbWdkcTE1dVNtZmdKb2NkV3R4UDFRRVNKOFdYNEVISE5ucFNkclE4dDRlTXVQbTExSkZHeTEyTHdTbFI2eU5IQmdvc3poQWl2SVBqNm84R0t3aS1lQk5iNlJ4aUlMcGxVQUtQSmxhX0c0a2NvWTJPQVU1UTc2NDlfUURUeHhvbHJJOFpRRXVqQjhudXJEWUZ1TmxjUlAyLUMtRGFIS3VuTmotcjJNYVZkOEVEYXhZbW93SVFpR3lMUWNrakc0WWM?oc=5",
-  "source": "DNN - Dresdner Neueste Nachrichten",
-  "region": "Germany",
-  "published": "2026-12-15T08:56:26+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-15T13:48:38.434247+00:00",
-  "lang": "de",
-  "original_title": "Dresden: Schwerverletzter bei Autounfall auf Stübelallee in Fahrzeug eingeklemmt - DNN",
-  "original_summary": "Dresden: Schwerverletzter bei Autounfall auf Stübelallee in Fahrzeug eingeklemmt DNN - Dresdner Neueste Nachrichten",
-  "translated_from": "German"
  }
 ]
