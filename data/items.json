@@ -1,5 +1,43 @@
 [
  {
+  "id": "f7e891478275bc03",
+  "title": "Serious accident of an MZK bus in Opole. The driver was trapped in the vehicle, five people were injured",
+  "summary": "Serious accident of an MZK bus in Opole. Driver trapped in the vehicle, five people injured. Tygodnik Ziemi Opolskiej",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHVkZG81ZVpOV2lmSWNwS1FieUNMakJmLXhRMjNacnFCcW5LOVhWSm1RN2ZCMVNhUzllR0xfX19EbEpYNVUwOG14MGpnNkNCaDdhMkpNdWpqZzEzRjdLNHBIRzZJZXNjTGhaSDBvVkhoZE51ak9NVy04SEFTUlpHMlc4Q3Rrb0s0eWlQT3pISF9sRUtFTWlzU3JXTHk2cUlsUWwzcWk1dlJyOEp1d0JMZDJBajV6dDh3Y1ZQc0lGbHFEVXpyRlYyOW1aRmN0UXpFMFJPMURCRHI4NjBWaWFHVg?oc=5",
+  "source": "Tygodnik Ziemi Opolskiej",
+  "region": "Poland",
+  "published": "2026-12-22T13:15:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "zakleszcz"
+  ],
+  "first_seen": "2026-12-22T14:08:08.727235+00:00",
+  "lang": "pl",
+  "original_title": "Groźny wypadek autobusu MZK w Opolu. Kierowca zakleszczony w pojeździe, pięć osób poszkodowanych",
+  "original_summary": "Groźny wypadek autobusu MZK w Opolu. Kierowca zakleszczony w pojeździe, pięć osób poszkodowanych Tygodnik Ziemi Opolskiej",
+  "translated_from": "Polish"
+ },
+ {
+  "id": "fe7a68874f9d1e30",
+  "title": "Car comes off the road in Cottbus-Döbbrick, driver freed",
+  "summary": "Car comes off the road in Cottbus-Döbbrick, driver frees NIEDERLAUSITZ currently",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1JPcjZ3ODNkaHR2eklaM2hIWUI4ZENMdm14WEZ3Q3lpQXdKenpyV19lNzB3NmVCVzJWU0FBQWQ4RHYwckdEQVNHanpYbjBzQ2NsR0NObkVrQWFILWVaSGtWN25YSGZnNm1kOWJwRzJ5S1VweklvcGhOb1AyU09YZTZDdmdYZjc3ZDZ1Vy1rVjB6TTZWcFpjMGYwb0tTdEJWOWxrWnlBVDhkQjNnUlZfOFpvZzhXRGFUQWNfdl9TYVBSVGxjcmRMQjBLZEdJblZXaWM4Vw?oc=5",
+  "source": "NIEDERLAUSITZ aktuell",
+  "region": "Germany",
+  "published": "2026-12-22T13:00:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "befreit"
+  ],
+  "first_seen": "2026-12-22T14:07:59.059381+00:00",
+  "lang": "de",
+  "original_title": "Auto kommt in Cottbus-Döbbrick von der Straße ab, Fahrerin befreit",
+  "original_summary": "Auto kommt in Cottbus-Döbbrick von der Straße ab, Fahrerin befreit NIEDERLAUSITZ aktuell",
+  "translated_from": "German"
+ },
+ {
   "id": "b10c11774642150b",
   "title": "Serious accident of an MZK bus in Opole. Driver stuck in the vehicle",
   "summary": "Serious accident of an MZK bus in Opole. Driver stuck in the vehicle Straight from Opolskie",
@@ -3623,6 +3661,26 @@
   "translated_from": "German"
  },
  {
+  "id": "2b900dcae98239f8",
+  "title": "Bamberg district: Accident on A70",
+  "summary": "A driver loses control of her car on the A70 in the Bamberg district and causes an accident. She and her passenger had to be cut out of the vehicle by the fire department.",
+  "url": "https://www.infranken.de/lk/bamberg/blaulicht/kreis-bamberg-unfall-auf-a70-schwerverletzte-bmw-fahrerin-eingeklemmt-video-art-6418863",
+  "source": "inFranken.de",
+  "region": "Germany",
+  "published": "2026-12-16T03:08:00+00:00",
+  "image": "https://www.infranken.de/storage/image/1/4/1/7/4627141_27-jaehrige-schleudert-bei-unfall-im-kreis-bamberg-mit-auto-ueber-a70_ogimage_1H8A65_9mm1pR.png",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-22T14:07:58.355077+00:00",
+  "lang": "de",
+  "original_title": "Kreis Bamberg: Unfall auf A70",
+  "original_summary": "Eine Autofahrerin verliert auf der A70 im Kreis Bamberg die Kontrolle über ihren Wagen und baut einen Unfall. Sie und ihr Beifahrer müssen von der Feuerwehr aus dem Fahrzeug geschnitten werden.",
+  "translated_from": "German"
+ },
+ {
   "id": "a6446bd3eca16797",
   "title": "Man Suffers Minor Injuries Being Trapped in in Sun Valley Car Collision",
   "summary": "Man Suffers Minor Injuries Being Trapped in in Sun Valley Car Collision MyNewsLA.com",
@@ -3677,64 +3735,5 @@
   "original_title": "Bestuurder bekneld na crash in Bosschenhoofd, traumahelikopter landt in de buurt",
   "original_summary": "Op de Bredasebaan in Bosschenhoofd, de parallelweg langs de A58 bij Breda International Airport, is dinsdagavond een auto hard tegen een boom gereden.",
   "translated_from": "Dutch"
- },
- {
-  "id": "5e13fc122c701fab",
-  "title": "Firefighters rescue a person trapped in a car on the CV-401 between Alfafar and El Saler",
-  "summary": "Firefighters rescue a person trapped in a car on the CV-401 between Alfafar and El Saler Valencia News",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdlp4Y01LUXRORmZpajlBbHd0R2V0N0d1NU1QNjl5U09FSjZ1ekNJVi1XMXdETUZUdjZheTU0UmNHNVk3YmhqYWthYk9Jb3phTndTTWJUNE9oM0ZtZHcyVDdodFNjb0JUbjhlSFo3ZVZhQy1XMXh1aV9MWmhPQzBUSzFONGI5UWNydlRlRWtLVDB2czBNaTFMcFhQbEJyUHE2ZmczdmhaOEJXU0E2WGRDMzJxcXdyTlJhenZlenVsOW1Ydw?oc=5",
-  "source": "Valencia Noticias",
-  "region": "Spain",
-  "published": "2026-12-15T18:35:54+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "atrapad",
-   "bomberos"
-  ],
-  "first_seen": "2026-12-15T19:32:52.356109+00:00",
-  "lang": "es",
-  "original_title": "Los bomberos rescatan a una persona atrapada en un coche en la CV-401 entre Alfafar y El Saler",
-  "original_summary": "Los bomberos rescatan a una persona atrapada en un coche en la CV-401 entre Alfafar y El Saler Valencia Noticias",
-  "translated_from": "Spanish"
- },
- {
-  "id": "724f0d5cb3a2d880",
-  "title": "Fire stations broken into: why thieves target extrication pliers",
-  "summary": "Fire stations burglarized: why thieves target extrication pliers France 3 Regions",
-  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMjlsNzVIZ095SGVvS294RlVIeXdkRGhDUmk0S1dsTm1PLVM1bmdDa1lsNjh0Z3F6UW1IQ2JyWlJ0S2FrTmt5UUp3SWNGNldfdXpJWHJ6Q21FSmVJVFduVnlITVFyUVlLT2lxU2pSRmRTUVlncVo0dEpjTDViRFJKemtmUXZIVko5ajR1dTRTMUxHTUVqdHVobTlGYmlsUXV3NjVlVks0RzZFbTk5alJONW1ZRFhNa0dad1JHcm1WYmllSUtleVBONWs3MlkxQ01rdkphUkFzekZheW5ubm1VX0oxdHZCR1VQUmQ2bUlCdS1uNkplYWg3OWhB?oc=5",
-  "source": "France 3 Régions",
-  "region": "France",
-  "published": "2026-12-15T17:26:33+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "désincarcér",
-   "pompiers"
-  ],
-  "first_seen": "2026-12-21T15:54:49.422817+00:00",
-  "lang": "fr",
-  "original_title": "Des casernes de pompiers cambriolées : pourquoi les voleurs ciblent les pinces de désincarcération",
-  "original_summary": "Des casernes de pompiers cambriolées : pourquoi les voleurs ciblent les pinces de désincarcération France 3 Régions",
-  "translated_from": "French"
- },
- {
-  "id": "4ef9f6656e5cc2e0",
-  "title": "Authorities immediately rescued scores of people who were involved in an accident on a passenger bus on the Bac Giang - Lang Son highway…",
-  "summary": "Authorities immediately rescued scores of people trapped in a passenger bus that was involved in an accident on the Bac Giang-Lang Son highway. Vietnam.vn",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTUh5RFpBSkJCeGR1c3o5VlNvMzFOd09LalFUSUxNN1NDZUM4M05oZ2E3R1Z0bDJ6cUtrRFhPUHRMZTc5RHFKcW12SlA3Rkh4ZWNXbHpoLXdIZFF1U2NVT3pPc0tsMExqeWJROG1zX1NfSkFXdnNwM2pTNDVqbDNnRTlJbGhHVjhtZEhYUHBxendqNFFaaVBXTjYyZ1VEZXJCOGpQS2stbHpOQ1RZZUt5akY3UFhWQ00wOHhIRk5Cb2RfU3M?oc=5",
-  "source": "Vietnam.vn",
-  "region": "Germany",
-  "published": "2026-12-15T17:10:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-17T08:04:33.127801+00:00",
-  "lang": "de",
-  "original_title": "Die Behörden retteten umgehend zahlreiche Menschen, die in einem auf der Autobahn Bac Giang - Lang Son in einen Unfall verwickelten Passagierbus…",
-  "original_summary": "Die Behörden retteten umgehend zahlreiche Menschen, die in einem auf der Autobahn Bac Giang - Lang Son in einen Unfall verwickelten Passagierbus eingeklemmt waren. Vietnam.vn",
-  "translated_from": "German"
  }
 ]

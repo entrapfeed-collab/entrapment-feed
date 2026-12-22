@@ -6,6 +6,32 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "f7e891478275bc03",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHVkZG81ZVpOV2lmSWNwS1FieUNMakJmLXhRMjNacnFCcW5LOVhWSm1RN2ZCMVNhUzllR0xfX19EbEpYNVUwOG14MGpnNkNCaDdhMkpNdWpqZzEzRjdLNHBIRzZJZXNjTGhaSDBvVkhoZE51ak9NVy04SEFTUlpHMlc4Q3Rrb0s0eWlQT3pISF9sRUtFTWlzU3JXTHk2cUlsUWwzcWk1dlJyOEp1d0JMZDJBajV6dDh3Y1ZQc0lGbHFEVXpyRlYyOW1aRmN0UXpFMFJPMURCRHI4NjBWaWFHVg?oc=5",
+   "title": "Serious accident of an MZK bus in Opole. The driver was trapped in the vehicle, five people were injured",
+   "content_text": "Serious accident of an MZK bus in Opole. Driver trapped in the vehicle, five people injured. Tygodnik Ziemi Opolskiej",
+   "image": null,
+   "date_published": "2026-12-22T13:15:00+00:00",
+   "tags": [
+    "Poland",
+    "zakleszcz"
+   ],
+   "_source": "Tygodnik Ziemi Opolskiej"
+  },
+  {
+   "id": "fe7a68874f9d1e30",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1JPcjZ3ODNkaHR2eklaM2hIWUI4ZENMdm14WEZ3Q3lpQXdKenpyV19lNzB3NmVCVzJWU0FBQWQ4RHYwckdEQVNHanpYbjBzQ2NsR0NObkVrQWFILWVaSGtWN25YSGZnNm1kOWJwRzJ5S1VweklvcGhOb1AyU09YZTZDdmdYZjc3ZDZ1Vy1rVjB6TTZWcFpjMGYwb0tTdEJWOWxrWnlBVDhkQjNnUlZfOFpvZzhXRGFUQWNfdl9TYVBSVGxjcmRMQjBLZEdJblZXaWM4Vw?oc=5",
+   "title": "Car comes off the road in Cottbus-Döbbrick, driver freed",
+   "content_text": "Car comes off the road in Cottbus-Döbbrick, driver frees NIEDERLAUSITZ currently",
+   "image": null,
+   "date_published": "2026-12-22T13:00:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit"
+   ],
+   "_source": "NIEDERLAUSITZ aktuell"
+  },
+  {
    "id": "b10c11774642150b",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3J0OS1qS3hrZW5VSjMxUGIwcnlHc1BBbmRHQmF0WnpSOUduVHRlS1c0ZG5DT0doNTh6OUhHNkVsZWFFX09kRFhPYVNjV1lySkx0VEcyekZCZkt3RFk0aElHYm5CQ0IzWl9pMGxtT21jSElrZW9PRWtnc1R1TGN2a29VdHVFZjNvZGZqZG9MeGRudG9ZVGJ4U1NRSnVyY3JXeVVIeGJR?oc=5",
    "title": "Serious accident of an MZK bus in Opole. Driver stuck in the vehicle",
@@ -2648,6 +2674,20 @@
    "_source": "nachrichten-heute.net"
   },
   {
+   "id": "2b900dcae98239f8",
+   "url": "https://www.infranken.de/lk/bamberg/blaulicht/kreis-bamberg-unfall-auf-a70-schwerverletzte-bmw-fahrerin-eingeklemmt-video-art-6418863",
+   "title": "Bamberg district: Accident on A70",
+   "content_text": "A driver loses control of her car on the A70 in the Bamberg district and causes an accident. She and her passenger had to be cut out of the vehicle by the fire department.",
+   "image": "https://www.infranken.de/storage/image/1/4/1/7/4627141_27-jaehrige-schleudert-bei-unfall-im-kreis-bamberg-mit-auto-ueber-a70_ogimage_1H8A65_9mm1pR.png",
+   "date_published": "2026-12-16T03:08:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "inFranken.de"
+  },
+  {
    "id": "a6446bd3eca16797",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSEpGRmsxRDNlbV9LQVNlRnBkRnlEVXEtbXdMQXpNU1JOTmRRSjhib0x0aEhjcExZX2JNSDExNkloMXNnWmIxTUw4ZUE4c19FakJzcDlfbVY2cFdodXVTTjNsSml2RUlkQWJHMEhkeFJYUURLMVYzZ1Z2c1ZtZFNfS0twLURtVUwtMnRyTnBuaHVLYlVtdnpqOFdZUmJFOHVjVkQxWFl0ZFY?oc=5",
    "title": "Man Suffers Minor Injuries Being Trapped in in Sun Valley Car Collision",
@@ -2687,47 +2727,6 @@
     "bekneld"
    ],
    "_source": "bndestem.nl"
-  },
-  {
-   "id": "5e13fc122c701fab",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdlp4Y01LUXRORmZpajlBbHd0R2V0N0d1NU1QNjl5U09FSjZ1ekNJVi1XMXdETUZUdjZheTU0UmNHNVk3YmhqYWthYk9Jb3phTndTTWJUNE9oM0ZtZHcyVDdodFNjb0JUbjhlSFo3ZVZhQy1XMXh1aV9MWmhPQzBUSzFONGI5UWNydlRlRWtLVDB2czBNaTFMcFhQbEJyUHE2ZmczdmhaOEJXU0E2WGRDMzJxcXdyTlJhenZlenVsOW1Ydw?oc=5",
-   "title": "Firefighters rescue a person trapped in a car on the CV-401 between Alfafar and El Saler",
-   "content_text": "Firefighters rescue a person trapped in a car on the CV-401 between Alfafar and El Saler Valencia News",
-   "image": null,
-   "date_published": "2026-12-15T18:35:54+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos"
-   ],
-   "_source": "Valencia Noticias"
-  },
-  {
-   "id": "724f0d5cb3a2d880",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMjlsNzVIZ095SGVvS294RlVIeXdkRGhDUmk0S1dsTm1PLVM1bmdDa1lsNjh0Z3F6UW1IQ2JyWlJ0S2FrTmt5UUp3SWNGNldfdXpJWHJ6Q21FSmVJVFduVnlITVFyUVlLT2lxU2pSRmRTUVlncVo0dEpjTDViRFJKemtmUXZIVko5ajR1dTRTMUxHTUVqdHVobTlGYmlsUXV3NjVlVks0RzZFbTk5alJONW1ZRFhNa0dad1JHcm1WYmllSUtleVBONWs3MlkxQ01rdkphUkFzekZheW5ubm1VX0oxdHZCR1VQUmQ2bUlCdS1uNkplYWg3OWhB?oc=5",
-   "title": "Fire stations broken into: why thieves target extrication pliers",
-   "content_text": "Fire stations burglarized: why thieves target extrication pliers France 3 Regions",
-   "image": null,
-   "date_published": "2026-12-15T17:26:33+00:00",
-   "tags": [
-    "France",
-    "désincarcér",
-    "pompiers"
-   ],
-   "_source": "France 3 Régions"
-  },
-  {
-   "id": "4ef9f6656e5cc2e0",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTUh5RFpBSkJCeGR1c3o5VlNvMzFOd09LalFUSUxNN1NDZUM4M05oZ2E3R1Z0bDJ6cUtrRFhPUHRMZTc5RHFKcW12SlA3Rkh4ZWNXbHpoLXdIZFF1U2NVT3pPc0tsMExqeWJROG1zX1NfSkFXdnNwM2pTNDVqbDNnRTlJbGhHVjhtZEhYUHBxendqNFFaaVBXTjYyZ1VEZXJCOGpQS2stbHpOQ1RZZUt5akY3UFhWQ00wOHhIRk5Cb2RfU3M?oc=5",
-   "title": "Authorities immediately rescued scores of people who were involved in an accident on a passenger bus on the Bac Giang - Lang Son highway…",
-   "content_text": "Authorities immediately rescued scores of people trapped in a passenger bus that was involved in an accident on the Bac Giang-Lang Son highway. Vietnam.vn",
-   "image": null,
-   "date_published": "2026-12-15T17:10:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Vietnam.vn"
   }
  ]
 }
