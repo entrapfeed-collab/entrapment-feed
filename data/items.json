@@ -1,5 +1,38 @@
 [
  {
+  "id": "154935f4d9188b57",
+  "title": "Driver extricated after vehicle crashes into Brownsburg building",
+  "summary": "Driver extricated after vehicle crashes into Brownsburg building Current Publishing",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTZubXdvS0JKSGtJXzllMkRSTUE5THVGNVdVV0U3TjNRdGg2X0lEc01Lei1vTVZUS3lsLWF6MXc0OWFxQTdYTl9saGpYMnhmSDFsRE1MUDBFOWYzSUk0QkJSYW8zandWMGFKenRMNGQ0WjVleXctVzFPMnJTY0xWdGwwNmUwUDBSeGUxYVhHczVmLWFqVjNWX01PTlNhbkFkZW5NLQ?oc=5",
+  "source": "Current Publishing",
+  "region": "Canada",
+  "published": "2026-12-22T15:53:49+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-22T16:56:20.091298+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "41e4dcdf359cac91",
+  "title": "Penghu County car crash leaves driver trapped inside wrecked vehicle",
+  "summary": "Penghu County car crash leaves driver trapped inside wrecked vehicle The Taiwan Times",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc09lTmFOOG5ZMDYyNnFJZzNQb2pRUUZlY19kWElLdk5ZSGRsVVpVei03Wk00VWsxLXJvaWh4NzIxYXRlQTh0RHlGNnJoNzV4VFIyOFZ2d0dZbEdzNXMtbEp6Q2tpcFZWcWJfdS1UYUpuTkZ5Yi1mRXRqTkh1SHVoV1R3OHVSdmY0NFpmWE9tRENEcV9Ec3VQeGJOeG9ub0phNDZ2V3RJOFY?oc=5",
+  "source": "The Taiwan Times",
+  "region": "USA",
+  "published": "2026-12-22T15:52:08+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-22T16:56:10.472444+00:00",
+  "lang": "en"
+ },
+ {
   "id": "f5310a72987e4037",
   "title": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO)",
   "summary": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO) Straight from Opole Province",
@@ -191,6 +224,26 @@
   "translated_from": "Spanish"
  },
  {
+  "id": "fcfa3991dee685a5",
+  "title": "The Valencia Provincial Firefighters Consortium invests 1.1 million euros in extrication tools for traffic accidents",
+  "summary": "The Provincial Firefighters Consortium of Valencia, an organization dependent on the Provincial Council of Valencia, continues to strengthen its material resources with an investment of 1,120,715 euros destined to the acquisition ...",
+  "url": "https://www.elperiodic.com/pvalencia/consorcio-provincial-bomberos-valencia-invierte-millones-euros-herramientas-excarcelacion-para-accidentes-trafico_1108643",
+  "source": "El Periódico de Alicante",
+  "region": "Spain",
+  "published": "2026-12-22T08:41:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "bomberos",
+   "excarcel"
+  ],
+  "first_seen": "2026-12-22T16:56:31.924968+00:00",
+  "lang": "es",
+  "original_title": "El Consorcio Provincial de Bomberos de Valencia invierte 1,1 millones de euros en herramientas de excarcelación para accidentes de tráfico",
+  "original_summary": "El Consorcio Provincial de Bomberos de Valencia, organismo dependiente de la Diputació de València, continúa reforzando sus recursos materiales con una inversión de 1.120.715 euros destinada a la adqu ...",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "d0e2abbcf01dacf0",
   "title": "Valencia firefighters invest 1.1 million in new equipment to rescue people trapped in accidents",
   "summary": "The Provincial Firefighters Consortium of Valencia has allocated 1,120,715 euros to the purchase of 22 complete sets of tools...",
@@ -208,6 +261,26 @@
   "lang": "es",
   "original_title": "Los bomberos de Valencia invierten 1,1 millones en nuevos equipos para rescatar a personas atrapadas en accidentes",
   "original_summary": "El Consorcio Provincial de Bomberos de Valencia ha destinado 1.120.715 euros a la compra de 22 equipos completos de herramientas ...",
+  "translated_from": "Spanish"
+ },
+ {
+  "id": "910b2d0c6b1b0122",
+  "title": "Ferrol Firefighters free a person trapped in their vehicle",
+  "summary": "The Ferrol Firefighters released an injured person after his car overturned at kilometer 2 of the FE-15.",
+  "url": "https://ferrol360.es/los-bomberos-de-ferrol-liberan-a-una-persona-atrapada-en-su-vehiculo/",
+  "source": "Ferrol 360",
+  "region": "Spain",
+  "published": "2026-12-22T07:05:26+00:00",
+  "image": "https://ferrol360.es/wp-content/uploads/2020/06/bomberos-ferrol-camion.jpg",
+  "score": 7,
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "first_seen": "2026-12-22T16:56:31.287238+00:00",
+  "lang": "es",
+  "original_title": "Los Bomberos de Ferrol liberan a una persona atrapada en su vehículo",
+  "original_summary": "Los Bomberos de Ferrol excarcelaron a una persona herida tras volcar con su coche en el kilómetro 2 de la FE-15.",
   "translated_from": "Spanish"
  },
  {
@@ -3662,85 +3735,6 @@
   "lang": "de",
   "original_title": "Unfall auf L54 in Sögel: Fünf Menschen verletzt",
   "original_summary": "Bei einem Frontalcrash auf der L54 in Sögel wurden fünf Menschen verletzt. Zwei Insassen mussten aus ihrem Opel befreit werden.",
-  "translated_from": "German"
- },
- {
-  "id": "c1fcada6f5a7f019",
-  "title": "Federal highway completely closed: When the fire department arrived, the woman was trapped in her car",
-  "summary": "In the evening a driver drove off the road. The fire department finds an overturned car and the federal highway is closed for hours.",
-  "url": "https://www.msn.com/de-ch/nachrichten/other/bundesstra%C3%9Fe-voll-gesperrt-als-die-feuerwehr-eintrifft-ist-die-frau-in-ihrem-auto-eingeklemmt/ar-AA2jHTDU",
-  "source": "Schwäbische Zeitung on MSN",
-  "region": "Germany",
-  "published": "2026-12-16T12:39:41+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-16T20:49:26.556553+00:00",
-  "lang": "de",
-  "original_title": "Bundesstraße voll gesperrt: Als die Feuerwehr eintrifft, ist die Frau in ihrem Auto eingeklemmt",
-  "original_summary": "Am Abend kommt eine Fahrerin von der Fahrbahn ab. Die Feuerwehr findet ein umgekipptes Auto, die Bundesstraße ist stundenlang gesperrt.",
-  "translated_from": "German"
- },
- {
-  "id": "1f738b3f10dab941",
-  "title": "Serious accident: Two people trapped, rescue helicopter landed",
-  "summary": "Alarm on Wednesday evening in Vogelsberg: At 7:36 p.m. the control center reported an operation on the B276 between Schotten and Eschenrod. According to police, a car left the road and crashed into a tree. At ...",
-  "url": "https://osthessen-news.de/n11805106/schwerer-unfall-zwei-personen-eingeklemmt-rettungshubschrauber-gelandet.html",
-  "source": "Osthessen|News",
-  "region": "Germany",
-  "published": "2026-12-16T10:47:00+00:00",
-  "image": "https://oshessen-news.b-cdn.net/images/26/12/xl/11805106-whatsapp-image-2026-12-16-at-20.58.13-1-.jpeg?crop=1280,721,0,159&width=1080",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-16T20:49:26.556089+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall: Zwei Personen eingeklemmt, Rettungshubschrauber gelandet",
-  "original_summary": "Alarm am Mittwochabend im Vogelsberg: Um 19:36 Uhr meldete die Leitstelle einen Einsatz auf der B276 zwischen Schotten und Eschenrod. Nach Informationen der Polizei kam ein Auto von der Fahrbahn ab und prallte gegen einen Baum. Bei ...",
-  "translated_from": "German"
- },
- {
-  "id": "602d5ea788b462ec",
-  "title": "A driver is released after a collision between a car and a truck in Oleiros (A Coruña)",
-  "summary": "The motorist was trapped inside the vehicle after the impact, recorded this Wednesday in the N-VI You may be interested in: A Coruña adds new vaporizing machines to reinforce the service ...",
-  "url": "https://www.elespanol.com/quincemil/a-coruna/20261216/excarcelan-conductor-colision-turismo-camion-oleiros-coruna/1003744497493_0.html",
-  "source": "El Español",
-  "region": "Spain",
-  "published": "2026-12-16T08:51:00+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "atrapad",
-   "excarcel"
-  ],
-  "first_seen": "2026-12-16T17:43:31.486735+00:00",
-  "lang": "es",
-  "original_title": "Excarcelan a un conductor tras una colisión entre un turismo y un camión en Oleiros (A Coruña)",
-  "original_summary": "El automovilista quedó atrapado en el interior del vehículo tras el impacto, registrado este miércoles en la N-VI Te puede interesar: A Coruña suma nuevas máquinas vaporizadoras para reforzar el servi ...",
-  "translated_from": "Spanish"
- },
- {
-  "id": "cee419b6da391841",
-  "title": "Head-on collision on B54: handlebar trapped and seriously injured",
-  "summary": "Three people were injured in a head-on collision between two cars on the B54 near Grafendorf in the Hartberg-Fürstenfeld district on Wednesday. A 34-year-old had to be freed from his vehicle...",
-  "url": "https://www.5min.at/steiermark/5202612170608/frontalkollision-auf-b54-lenker-eingeklemmt-und-schwer-verletzt/",
-  "source": "5 Minuten",
-  "region": "Austria",
-  "published": "2026-12-16T08:08:00+00:00",
-  "image": "https://www.5min.at/wp-content/uploads/ogimages/766129.jpg?v=e086140a554a957913947ab7352165a2",
-  "score": 10,
-  "tags": [
-   "befreit",
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-17T05:49:44.592123+00:00",
-  "lang": "de",
-  "original_title": "Frontalkollision auf B54: Lenker eingeklemmt und schwer verletzt",
-  "original_summary": "Bei einem Frontalzusammenstoß zweier Autos auf der B54 bei Grafendorf im Bezirk Hartberg-Fürstenfeld wurden am Mittwoch drei Menschen verletzt. Ein 34-Jähriger musste aus seinem Fahrzeug befreit werde ...",
   "translated_from": "German"
  }
 ]
