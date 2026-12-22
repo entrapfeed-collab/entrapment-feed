@@ -49,6 +49,19 @@
    "_source": "Honolulu Fire Department (.gov)"
   },
   {
+   "id": "ed6a331b04a25cb4",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3B4Z1lFOWNxb2FCeC1hc3RocHJEaHI2eDlOVlItY3FpY3FRVmxrNmVKUHEwUHRrYTVmdUpWMHFkRVNlbnhabXptUDBDeDB5eG1XcXNSUmZVMWVhOXB5N3c0RjVzcENJZ2kwZzNYSmdIQUl2RkJ4bFMyTHVkc3JIXzVaaWI0YjJOblc3bGNjOUpJTmRyOVVPR1N3M05rVjRrWjZlRk1XMVZBby1PMHE5Nm9OTlJIRDFRcFdnWV95X0RIX2dMdkVvSlRtU2RmOHd3SVNZWmJIUWpvb1loeGc?oc=5",
+   "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
+   "content_text": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene WKOW",
+   "image": null,
+   "date_published": "2026-12-22T03:09:00+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "WKOW"
+  },
+  {
    "id": "b9e88c7fe9cb6452",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXF3S0JkQTV0VTE4d281OThvVzlCYV9wcm96dmNCbFMwZURjN2I3S3RNd0h6RlNVSkRac1E4SlVVY1RnQlY3T0F4N2lPbU5VRDdCc3E1bmhudEZWZjJGSnI1alNfZmt3a1VZczZoZVRpLVpsbUtUVUM0V3J2eGlNNl9mOFUwR3B3WDltcWhwY3ctSWt4UWNneVJzUFlwVXhuX1ZLU2Q5S294V0JuaG1rbzJRSmVDampr?oc=5",
    "title": "Traffic crash with person trapped in vehicle, Concord NC",
@@ -60,6 +73,32 @@
     "trapped"
    ],
    "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
+   "id": "a7e7d42281a954d0",
+   "url": "https://www.zeit.de/news/2026-12/22/zwischen-auto-und-hauswand-eingeklemmt-junge-frau-verletzt",
+   "title": "Accident: trapped between car and house wall",
+   "content_text": "Here you will find information on the subject of “accidents”. Now read “Pinched between car and house wall – young woman injured”.",
+   "image": null,
+   "date_published": "2026-12-21T23:24:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "ZEIT ONLINE"
+  },
+  {
+   "id": "758d529798a25c90",
+   "url": "https://www.msn.com/de-de/nachrichten/other/unfall-in-teltow-frau-zwischen-auto-und-hauswand-eingeklemmt/ar-AA2k6tmN",
+   "title": "Accident in Teltow: Woman trapped between car and house wall",
+   "content_text": "A young woman was injured in an accident on Monday evening (December 21st) in Teltow. She was trapped between a car and a house wall on private property, police said.",
+   "image": null,
+   "date_published": "2026-12-21T22:36:08+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Märkische Onlinezeitung on MSN"
   },
   {
    "id": "b3b2b3fd1fd30597",
@@ -2635,6 +2674,19 @@
    "_source": "DNN - Dresdner Neueste Nachrichten"
   },
   {
+   "id": "f241c9f02d18595f",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWTQzNUkwdnRBejY5LU5mVWZSTUVNdUxfZGoteUUtd0wwVmxDWDdNZzBjNmtaUDM2N1RxZktua0g5NWVkejA5N25rT3Z0Uk9JWWpkTUpWSzJhc0EtLTJJSGFZeDZzZllqUmFxWFFza2k4a0Z3bnI5TGYyNG5uNjNvMGpVaW1zWWc4VjhLWlRwUGQyN0d6aXlfUkpOTHI0elRHR3BRTTlEQWJsZ1ZxMnZVUHFyc2pGZV83ZVBZaTcwYTh6QnZUZXF2czVvODVvQm15dVZWSg?oc=5",
+   "title": "Serious traffic accident between Burtenbach and Jettingen: 29-year-old trapped",
+   "content_text": "Serious traffic accident between Burtenbach and Jettingen: 29-year-old trapped Augsburger Allgemeine",
+   "image": null,
+   "date_published": "2026-12-15T08:46:56+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Augsburger Allgemeine"
+  },
+  {
    "id": "3e6a82726f743a2f",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVVlGWnpsNHVSS3lkeFdZWnNFaW9GOG9WQTRvRkdjVFExbWprclFGdGU3b3BCYUpLZ3RFU2hRTEZZbFlrNDBuQVVMRE15N0pwRS1hYWNBbVIxTExOSWFNc3hCWHZaVkxPZmpDdkMxY3JaTlhTVVAwcnBMS2VndXNmNGpVb0VYdHdzT0NUb1pub3RXeWM1eGxXM0dveXpSb2JqcC1qanh5eVBRZktqREZ1QnJyZHNubzhOV28tdzdJa2k5bEV4dl8zN3ZQTmViZlU?oc=5",
    "title": "Accident in Dresden: Fire brigade has to free trapped driver from wreckage - t-online",
@@ -2674,64 +2726,6 @@
     "eingeklemmt"
    ],
    "_source": "DIE HARKE"
-  },
-  {
-   "id": "9c5793f5bdd41e2d",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaV9oZlpNSnBfb3BVdFB5QmEwUXhxekVMVVRiVlJNMTFPV2lURUt5aGRwOG9tRmE0TDliS1o0QzFOaWgzU0ZKd0VuLVBRc2dhaHUwdTBUMFpLczk4dTMtZ2c0ZE43RzRSS1hrMjVuMWgyTmRxVTFrY04zbGZWdXBIZXdYcHFSWFJtaDJMZHhmWTl4cnRNY3VBR1N0THRDa1l4UFViTlo4NWRNMXhHUFpFdl9CS2ZVR3FuVXBSUEdSdHU3NFJ2X01DMUF4bXVZUWZ2Q2Y4Rm1VNWZRYXhpZGtLNE5WLTJDbXNEN1VuT2pkTGJRcVgz?oc=5",
-   "title": "After overtaking - fire brigade frees seriously injured man from his car - Bavaria - SZ.de",
-   "content_text": "After overtaking - Fire brigade frees seriously injured man from his car - Bavaria - SZ.de SZ.de",
-   "image": null,
-   "date_published": "2026-12-15T06:42:58+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "SZ.de"
-  },
-  {
-   "id": "5405e9b9dc9ded42",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdllIWkdDTFc0ZG9PZTZCc0VzMlJycFZjSXNVd0M2UVNfQ1NXM3MxcHF3ek9CQzd6OW4xYkl6WEJJdVdyTnVEa2FPWXlwSEFvNFV4RldNcnd4SnJtSzhjYUF4OFZpSFdFV1NPOGUxM2tJOC1zbFlyX1EyWS0weGJieUNaRkhTYjRrOTNMN1dyTS0zXzk4VkdKSEZ1blVOWEhJQmwzaW5CS2txUnY0aEg4Z1psd01BZW5ZQVpCb2RCTQ?oc=5",
-   "title": "Stübelallee completely closed after accident: Fire brigade frees driver from wreck in Dresden",
-   "content_text": "Stübelallee completely closed after accident: Fire brigade frees driver from wreck in Dresden The Sachsen News",
-   "image": null,
-   "date_published": "2026-12-15T06:36:42+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "Die Sachsen News"
-  },
-  {
-   "id": "ec99a22a769561b5",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckVJcjNxc2hkYUlvcExWelpKNTRLbS0xM2ttNUZCbkR5T1QtNUVaVUVzdGROeTFKSTZqcW1peDdoX21TLWJLakZkMjlpeVJUbkk0VHFNLXdZUFF6OWVwQjY0Y3V1S3g3dDc0TTRMMEw0VDE0OVB6dzVVeDJyU2pCM241eFFOWlpNcmN2ZVp6eDlhVVdLX054VXcyVQ?oc=5",
-   "title": "Fire brigade frees trapped driver",
-   "content_text": "Fire brigade frees trapped driver The Sachsen News",
-   "image": null,
-   "date_published": "2026-12-15T06:20:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Die Sachsen News"
-  },
-  {
-   "id": "b0ca9c594075f78b",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oQzBpX1pKRndSMWt0RTU5YVN6WXVVS1FTVW9NVkFBRi00SUFkWlZScVFqNkQyN2wzTEVOc1ZKeDNFZlIyU0oxUU9aUV9zcXJlbUQ4em5jb1ExbWhLdl9kZTY2U0UzUQ?oc=5",
-   "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
-   "content_text": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver Press portal",
-   "image": null,
-   "date_published": "2026-12-15T05:25:59+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Presseportal"
   }
  ]
 }
