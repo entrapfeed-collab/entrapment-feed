@@ -6,6 +6,49 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "b0df4e700153c532",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONEh0Yzh5OENVdmNNUHUtdUhhRThLUTYxYTVjNkRnSUJJdlRvRnNadXRLT3lWcHh1MUVGTVRUOW1QbGF2UWtxcl8zZnl5X3VhSEFwVTZjRUo1a3R4dGRwdy1XZTlkQjQ2SnNSNWI1WThpRDRRTll1akZmOHVCbXFpOWFIMFFuZUJ3dmcydFF3ak5RQzJpSmpVTWEtSFBQclpDSmhLYmlWNUFyQnpZNXczazU2R0dEcUZCc05WblUzNTRFSXN6clE?oc=5",
+   "title": "Serious accident in Saxony: BMW crashes into tree, driver trapped in car",
+   "content_text": "Violent accident in Saxony: BMW crashes into tree, driver trapped in car DAY24",
+   "image": null,
+   "date_published": "2026-12-22T06:19:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "TAG24"
+  },
+  {
+   "id": "35158eaac3a14629",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTVV4cTU4VDYzdFBpcndKM1NOSUVOVUowcmRkYXlJTHVIb2h3Y0t5dHpzNTRjbDduSWphVWs0aXRtMzB5aFJUVVNCVkExeEFjMmJURDRjdlQzT2ZfUEV6MmVkanpIUl9xbGg5REdsYXU2TnlKU1FmNEJ2TlY4ZkRmNl82aE1SVzE2eGp5U1NjbnBsRlB4ZDUzWXc3SlZBOWRxNk1OOVNDNDFMMGRvOWlzWVFlaWYzckdVYmdaRnE1QVFrWWhpZXVfaTNxalItNXkzVkI2bWdjZERBVkJZdnhz?oc=5",
+   "title": "Los Angeles, CA – 2 People Injured in Crash with Extrication at Burbank and Balboa BoulevardsAccording to the Los Angeles Fire Department, the wreck…",
+   "content_text": "Los Angeles, CA – 2 People Injured in Crash with Extrication at Burbank and Balboa BoulevardsAccording to the Los Angeles Fire Department, the wreck was reported around 1:49 p.m. on December 21, 2026, in the 16900 block of West Burbank Boulevard near Balboa Boulevard. Los Angeles, CA – Two people were injured in a traffic collision that happened Monday afternoon in the Encino neighborhood of Los Angeles. According to the Los Angeles Fire Department, the wreck was reported around 1:49 p.m. on December 21, 2026, in the 16900 block of West Burbank Boulevard near Balboa Boulevard. Two vehicles wer",
+   "image": null,
+   "date_published": "2026-12-22T06:17:17+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "extricated",
+    "fire department"
+   ],
+   "_source": "Facebook"
+  },
+  {
+   "id": "aa2797138b129ccc",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMV94eTlxVVlPbnEtV3BVU2gxSUppblB1aVBtS041ZF9SU1lsVHRUVWlHQ2lyT1VBMVZzUko4U3FPTVhFMVFiY1RYaVNENmh3c3BmakFJcjRNdjNrVkR1emplbGZ4R0lvcjdlU2VILVNBdlVBVk1kaEJHVkdDamRjdnRFTUxHcFliQ2RCZGhQU0FjalJ6UV9iVWZTeFY0MXlw?oc=5",
+   "title": "OCCUPANT EXTRICATED FROM A MOTOR VEHICLE COLLISION IN KAPOLEI",
+   "content_text": "OCCUPANT EXTRICATED FROM A MOTOR VEHICLE COLLISION IN KAPOLEI Honolulu Fire Department (.gov)",
+   "image": null,
+   "date_published": "2026-12-22T05:06:46+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "extricated",
+    "fire department"
+   ],
+   "_source": "Honolulu Fire Department (.gov)"
+  },
+  {
    "id": "b9e88c7fe9cb6452",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXF3S0JkQTV0VTE4d281OThvVzlCYV9wcm96dmNCbFMwZURjN2I3S3RNd0h6RlNVSkRac1E4SlVVY1RnQlY3T0F4N2lPbU5VRDdCc3E1bmhudEZWZjJGSnI1alNfZmt3a1VZczZoZVRpLVpsbUtUVUM0V3J2eGlNNl9mOFUwR3B3WDltcWhwY3ctSWt4UWNneVJzUFlwVXhuX1ZLU2Q5S294V0JuaG1rbzJRSmVDampr?oc=5",
    "title": "Traffic crash with person trapped in vehicle, Concord NC",
@@ -17,6 +60,19 @@
     "trapped"
    ],
    "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
+   "id": "b3b2b3fd1fd30597",
+   "url": "https://www.welt.de/regionales/berlin/article6b2a185e369371d2290f146e/zwischen-auto-und-hauswand-eingeklemmt-junge-frau-verletzt.html",
+   "title": "Caught between the car and the wall of the house",
+   "content_text": "A woman is trapped between a car and a house wall and is injured. She is taken to a clinic by rescue helicopter.",
+   "image": "https://images.welt.de/6b2a185e369371d2290f146e/0920fb08c0910934c1c9e0effe9e5adc-master/ci16x9-w1200/rettungsdienst",
+   "date_published": "2026-12-21T22:27:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "DIE WELT"
   },
   {
    "id": "8978e206aff6b13f",
@@ -193,6 +249,19 @@
     "freed from"
    ],
    "_source": "Express and Star"
+  },
+  {
+   "id": "7f187414ef18c63d",
+   "url": "https://www.tag24.de/sachsen/unfall-sachsen/heftiger-unfall-in-sachsen-bmw-kracht-gegen-baum-fahrer-im-auto-eingeklemmt-3559319",
+   "title": "Serious accident near Grimma: BMW crashes into tree, driver trapped in car",
+   "content_text": "Serious accident on Monday evening near Grimma: A young driver lost control of his BMW and crashed into a tree. | DAY24 ...",
+   "image": "https://media.tag24.de/1200x800/w/7/w78ww5wqgvzv5onmqn9p6lnbua50xd5h.jpg",
+   "date_published": "2026-12-21T09:18:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "TAG24"
   },
   {
    "id": "f85cc8c38b38fd5c",
@@ -2663,77 +2732,6 @@
     "feuerwehr"
    ],
    "_source": "Presseportal"
-  },
-  {
-   "id": "f241c9f02d18595f",
-   "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-29-j%C3%A4hriger-eingeklemmt/ar-AA2jx3vD",
-   "title": "Serious traffic accident between Burtenbach and Jettingen: 29-year-old trapped",
-   "content_text": "There was a serious collision on the road near the Eberstall junction. A witness is urgently sought. This is what the police know about the accident.",
-   "image": null,
-   "date_published": "2026-12-15T00:47:33+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Augsburger Allgemeine on MSN"
-  },
-  {
-   "id": "3b77baf04066197d",
-   "url": "https://dresden.t-online.de/region/dresden/id_101577248/unfall-in-dresden-feuerwehr-schneidet-eingeklemmten-fahrer-aus-wrack-frei.html",
-   "title": "Firefighters cut the trapped driver out of the wreckage",
-   "content_text": "Two cars collide in the Saxon state capital on Monday evening. A man has to be rescued with heavy equipment.",
-   "image": "https://images.t-online.de/2026/12/L8NvCJB4DZkp/0x122:2048x1152/fit-in/1200x0/mit-einem-hydraulischen-spreizer-hat-die-feuerwehr-den-im-auto-eingeklemmten-schwerverletzten-befreit-symbolbild.jpg",
-   "date_published": "2026-12-15T00:29:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "t-online – Dresden"
-  },
-  {
-   "id": "293b6279f0e26f60",
-   "url": "https://www.zeit.de/news/2026-12/15/feuerwehr-befreit-schwer-verletzten-mann-aus-seinem-auto",
-   "title": "After overtaking: Fire brigade frees seriously injured man from his car",
-   "content_text": "Here you will find information on the topic “After overtaking”. Now read “Fire brigade frees seriously injured man from his car”.",
-   "image": null,
-   "date_published": "2026-12-14T23:42:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "ZEIT ONLINE"
-  },
-  {
-   "id": "5bed19a09ad9e6e8",
-   "url": "https://www.diesachsen.de/dresden-news/schwerer-unfall-in-dresden-feuerwehr-befreit-eingeklemmten-fahrer-aus-wrack-3212318",
-   "title": "Serious accident in Dresden: Fire brigade frees trapped driver from wreckage",
-   "content_text": "Due to a badly damaged street lamp, the city lighting had to be switched on after the accident in Dresden. All information about use.",
-   "image": "https://cdn.pblzr.de/e08acf9f-4dbb-4687-ab91-95afdc6aa0ce/2026/12/verkehrsunfall-stuebelallee-dresden-feuerwehr-rettung-skoda-mazda-seevorstadt-1_W.jpg",
-   "date_published": "2026-12-14T23:31:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Die Sachsen News"
-  },
-  {
-   "id": "f814489cb048447c",
-   "url": "https://www.n-tv.de/regionales/sachsen/Feuerwehr-befreit-eingeklemmten-Autofahrer-id31646268.html",
-   "title": "Saxony fire brigade frees trapped driver",
-   "content_text": "Two cars collide and a man is seriously injured. What special equipment the fire department could use to help the man.",
-   "image": "https://www.n-tv.de/img/31646267/1797319230/Img_16_9/1200/image.jpg",
-   "date_published": "2026-12-14T23:20:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "n-tv.de"
   }
  ]
 }
