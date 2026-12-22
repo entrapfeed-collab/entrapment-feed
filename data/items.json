@@ -1,5 +1,25 @@
 [
  {
+  "id": "b2cd3f85958691bc",
+  "title": "Scooter rider trapped under car after collision with Rijswijkse Waterweg The Hague",
+  "summary": "Scooter rider trapped under car after collision with Rijswijkse Waterweg The Hague District8.net",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdC0zUTRhd3V5UGZYYlZoMXR3eGlYd2sxWjNnc1R0Mi1LaUk2eGxsVm9WcFo4eDh5Q2dsTFlSSkt4RHVsTmhuMFFqbVNXcVBRZjZrOXJLMktiWWJoTXRrLW9VQUpZM3g3aHZacE9fVlM3TXYybmhqWUh0dUl6MkpFTlUtaUcwRVFqWVE2TWU4OGphNGJJOHJwNmhWejRKMVNIUXRSQw?oc=5",
+  "source": "District8.net",
+  "region": "Netherlands",
+  "published": "2026-12-22T17:45:53+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-22T17:50:09.941457+00:00",
+  "lang": "nl",
+  "original_title": "Scooterrijder bekneld onder auto na aanrijding Rijswijkse Waterweg Den Haag",
+  "original_summary": "Scooterrijder bekneld onder auto na aanrijding Rijswijkse Waterweg Den Haag District8.net",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "154935f4d9188b57",
   "title": "Driver extricated after vehicle crashes into Brownsburg building",
   "summary": "Driver extricated after vehicle crashes into Brownsburg building Current Publishing",
@@ -203,6 +223,23 @@
   "original_title": "Heftiger Unfall bei Grimma: BMW kracht gegen Baum, Fahrer im Auto eingeklemmt - war Alkohol im Spiel?",
   "original_summary": "Heftiger Unfall bei Grimma: BMW kracht gegen Baum, Fahrer im Auto eingeklemmt - war Alkohol im Spiel? TAG24",
   "translated_from": "German"
+ },
+ {
+  "id": "5fef92a2f2ac7c57",
+  "title": "Firefighters and police attend Chalfont St Giles crash",
+  "summary": "Firefighters and police attended a crash in Chalfont St Giles after an adult became trapped and needed assistance from emergency services.",
+  "url": "https://www.bucksfreepress.co.uk/news/26841236.firefighters-police-attend-chalfont-st-giles-crash/",
+  "source": "Bucks Free Press",
+  "region": "UK",
+  "published": "2026-12-22T09:34:00+00:00",
+  "image": "https://www.bucksfreepress.co.uk/resources/images/21342886.jpg?type=og-image&xType=0&yType=109",
+  "score": 7,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-22T17:49:57.160924+00:00",
+  "lang": "en"
  },
  {
   "id": "65c4d3b153c15b01",
@@ -3701,40 +3738,5 @@
   ],
   "first_seen": "2026-12-18T13:57:49.700262+00:00",
   "lang": "en"
- },
- {
-  "id": "8b79af8d3806aa18",
-  "title": "Crash with people trapped and car on fire, Marlboro Township NJ",
-  "summary": "Crash with people trapped and car on fire, Marlboro Township NJ NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYkNKeXl5VHN2dGwyUXFkWkQwTDVneXFTSjljbkVEWGhrMlc3OThLcDhYQzVpYnB0cnp2WjEzX2dCeHdfbTJoV1pta2ZhbUh3MmktTWlDanhOanVyX1pYRU16NkR4WXlscm1SQ0pZTWhIcTNvTzd2NXd3eVQtSmdJanlyTU9IeFYzSEZBVTRlTjJyaEZrc0ZGemNxV0xTZ3F3eV8yOS1QYjJpRVloU0Q2OEZuWHNrcDZfVG5QWVZNS3k4MlE?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "Canada",
-  "published": "2026-12-16T14:32:20+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-21T01:34:13.119491+00:00",
-  "lang": "en"
- },
- {
-  "id": "8925be0ebfffe8e6",
-  "title": "Accident on L54 in Sögel: Five people injured",
-  "summary": "Five people were injured in a head-on crash on the L54 in Sögel. Two occupants had to be freed from their Opel.",
-  "url": "https://www.noz.de/lokales/polizeimeldungen-emsland/artikel/unfall-auf-l54-in-soegel-fuenf-menschen-verletzt-51912900",
-  "source": "noz",
-  "region": "Germany",
-  "published": "2026-12-16T14:28:00+00:00",
-  "image": "https://images.noz-mhn.de/img/51913029/crop/cbase_16_9-w1200/1984478574/1690822001/2026-12-17-23661-1-ni-soegel-frontalzusammenstoss-nwm-tv-01.jpg",
-  "score": 6,
-  "tags": [
-   "befreit"
-  ],
-  "first_seen": "2026-12-17T11:46:33.193413+00:00",
-  "lang": "de",
-  "original_title": "Unfall auf L54 in Sögel: Fünf Menschen verletzt",
-  "original_summary": "Bei einem Frontalcrash auf der L54 in Sögel wurden fünf Menschen verletzt. Zwei Insassen mussten aus ihrem Opel befreit werden.",
-  "translated_from": "German"
  }
 ]
