@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 01:06:45 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 02:08:49 +0000</lastBuildDate>
 <item>
 <title>Serious accident in Bottrop - trapped driver dies in ambulance</title>
 <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUcxVkdLYWNPOVB2eWJIRTd5bE1CSFE1RHQ0VUhEZFhaS0ZtUlEwTnJCOW90Tlp0cHY1ZW1CV3RXLUVoalJvb1M5OXh5Y2NpWk56dzdwWEQ1MDVrSDhXNHozZmxla1lmSFhwSnJfVHRPMVhIcVZTS3UzRXlKQl9aWnE5bFpEY09uRW1uNUcxaW1yV1dMLWVDNktkU29QOWpWSEt3TGZVSWxnWHJLbE84NUZoZEdZcmZvMFN4UFE1SjJvdnpYclk3cUxWa1Q?oc=5</link>
@@ -1654,6 +1654,14 @@
 <description>[Germany] Stübelallee completely closed after accident: Fire brigade frees driver from wreck in Dresden The Sachsen News (Source: Die Sachsen News)</description>
 </item>
 <item>
+<title>Fire brigade frees trapped driver</title>
+<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxQckVJcjNxc2hkYUlvcExWelpKNTRLbS0xM2ttNUZCbkR5T1QtNUVaVUVzdGROeTFKSTZqcW1peDdoX21TLWJLakZkMjlpeVJUbkk0VHFNLXdZUFF6OWVwQjY0Y3V1S3g3dDc0TTRMMEw0VDE0OVB6dzVVeDJyU2pCM241eFFOWlpNcmN2ZVp6eDlhVVdLX054VXcyVQ?oc=5</link>
+<guid isPermaLink="false">ec99a22a769561b5</guid>
+<pubDate>Tue, 15 Dec 2026 06:20:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Fire brigade frees trapped driver The Sachsen News (Source: Die Sachsen News)</description>
+</item>
+<item>
 <title>FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver</title>
 <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oQzBpX1pKRndSMWt0RTU5YVN6WXVVS1FTVW9NVkFBRi00SUFkWlZScVFqNkQyN2wzTEVOc1ZKeDNFZlIyU0oxUU9aUV9zcXJlbUQ4em5jb1ExbWhLdl9kZTY2U0UzUQ?oc=5</link>
 <guid isPermaLink="false">b0ca9c594075f78b</guid>
@@ -1722,15 +1730,5 @@
 <pubDate>Mon, 14 Dec 2026 22:51:32 +0000</pubDate>
 <category>Austria</category>
 <description>[Austria] Two cars collided in southeast Dresden on Monday evening. The fire department had to free a driver who was trapped. This was seriously injured. (Source: Sächsische.de on MSN)</description>
-</item>
-<item>
-<title>Firefighters free a seriously injured man from his car</title>
-<link>https://www.welt.de/regionales/bayern/article6b20e1daf68742fe093ef9da/feuerwehr-befreit-schwer-verletzten-mann-aus-seinem-auto.html</link>
-<guid isPermaLink="false">b6ba507915df449c</guid>
-<pubDate>Mon, 14 Dec 2026 22:44:00 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] Two drivers wanted to overtake a truck on the country road - one of them was no longer able to avoid oncoming traffic. How the collision happened. (Source: DIE WELT)</description>
-<media:content url="https://images.welt.de/6b20e1daf68742fe093ef9da/cd2d3d784e7b50f591f18b1726cf89d1-master/ci16x9-w1200/feuerwehr" medium="image"/>
-<enclosure url="https://images.welt.de/6b20e1daf68742fe093ef9da/cd2d3d784e7b50f591f18b1726cf89d1-master/ci16x9-w1200/feuerwehr" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>

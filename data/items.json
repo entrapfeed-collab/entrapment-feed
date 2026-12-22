@@ -3572,6 +3572,27 @@
   "translated_from": "German"
  },
  {
+  "id": "ec99a22a769561b5",
+  "title": "Fire brigade frees trapped driver",
+  "summary": "Fire brigade frees trapped driver The Sachsen News",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckVJcjNxc2hkYUlvcExWelpKNTRLbS0xM2ttNUZCbkR5T1QtNUVaVUVzdGROeTFKSTZqcW1peDdoX21TLWJLakZkMjlpeVJUbkk0VHFNLXdZUFF6OWVwQjY0Y3V1S3g3dDc0TTRMMEw0VDE0OVB6dzVVeDJyU2pCM241eFFOWlpNcmN2ZVp6eDlhVVdLX054VXcyVQ?oc=5",
+  "source": "Die Sachsen News",
+  "region": "Germany",
+  "published": "2026-12-15T06:20:00+00:00",
+  "image": "",
+  "score": 12,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-22T02:08:34.979283+00:00",
+  "lang": "de",
+  "original_title": "Feuerwehr befreit eingeklemmten Autofahrer",
+  "original_summary": "Feuerwehr befreit eingeklemmten Autofahrer Die Sachsen News",
+  "translated_from": "German"
+ },
+ {
   "id": "b0ca9c594075f78b",
   "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
   "summary": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver Press portal",
@@ -3732,26 +3753,6 @@
   "lang": "de",
   "original_title": "Unfall auf Stübelallee in Dresden: Zwei Verletzte, Fahrer eingeklemmt",
   "original_summary": "Zwei Autos sind am Montagabend im Dresdner Südosten zusammengestoßen. Die Feuerwehr musste einen eingeklemmten Fahrer befreien. Dieser wurde schwer verletzt.",
-  "translated_from": "German"
- },
- {
-  "id": "b6ba507915df449c",
-  "title": "Firefighters free a seriously injured man from his car",
-  "summary": "Two drivers wanted to overtake a truck on the country road - one of them was no longer able to avoid oncoming traffic. How the collision happened.",
-  "url": "https://www.welt.de/regionales/bayern/article6b20e1daf68742fe093ef9da/feuerwehr-befreit-schwer-verletzten-mann-aus-seinem-auto.html",
-  "source": "DIE WELT",
-  "region": "Germany",
-  "published": "2026-12-14T22:44:00+00:00",
-  "image": "https://images.welt.de/6b20e1daf68742fe093ef9da/cd2d3d784e7b50f591f18b1726cf89d1-master/ci16x9-w1200/feuerwehr",
-  "score": 8,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-15T08:02:12.124185+00:00",
-  "lang": "de",
-  "original_title": "Feuerwehr befreit schwer verletzten Mann aus seinem Auto",
-  "original_summary": "Zwei Autofahrer wollten auf der Landstraße einen Lastwagen überholen – einer von ihnen schaffte es nicht mehr, dem Gegenverkehr auszuweichen. Wie es zu dem Zusammenstoß kam.",
   "translated_from": "German"
  }
 ]

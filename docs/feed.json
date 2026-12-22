@@ -2609,6 +2609,21 @@
    "_source": "Die Sachsen News"
   },
   {
+   "id": "ec99a22a769561b5",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckVJcjNxc2hkYUlvcExWelpKNTRLbS0xM2ttNUZCbkR5T1QtNUVaVUVzdGROeTFKSTZqcW1peDdoX21TLWJLakZkMjlpeVJUbkk0VHFNLXdZUFF6OWVwQjY0Y3V1S3g3dDc0TTRMMEw0VDE0OVB6dzVVeDJyU2pCM241eFFOWlpNcmN2ZVp6eDlhVVdLX054VXcyVQ?oc=5",
+   "title": "Fire brigade frees trapped driver",
+   "content_text": "Fire brigade frees trapped driver The Sachsen News",
+   "image": null,
+   "date_published": "2026-12-15T06:20:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Die Sachsen News"
+  },
+  {
    "id": "b0ca9c594075f78b",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oQzBpX1pKRndSMWt0RTU5YVN6WXVVS1FTVW9NVkFBRi00SUFkWlZScVFqNkQyN2wzTEVOc1ZKeDNFZlIyU0oxUU9aUV9zcXJlbUQ4em5jb1ExbWhLdl9kZTY2U0UzUQ?oc=5",
    "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
@@ -2722,20 +2737,6 @@
     "feuerwehr"
    ],
    "_source": "Sächsische.de on MSN"
-  },
-  {
-   "id": "b6ba507915df449c",
-   "url": "https://www.welt.de/regionales/bayern/article6b20e1daf68742fe093ef9da/feuerwehr-befreit-schwer-verletzten-mann-aus-seinem-auto.html",
-   "title": "Firefighters free a seriously injured man from his car",
-   "content_text": "Two drivers wanted to overtake a truck on the country road - one of them was no longer able to avoid oncoming traffic. How the collision happened.",
-   "image": "https://images.welt.de/6b20e1daf68742fe093ef9da/cd2d3d784e7b50f591f18b1726cf89d1-master/ci16x9-w1200/feuerwehr",
-   "date_published": "2026-12-14T22:44:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "DIE WELT"
   }
  ]
 }
