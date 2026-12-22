@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "f5310a72987e4037",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3J0OS1qS3hrZW5VSjMxUGIwcnlHc1BBbmRHQmF0WnpSOUduVHRlS1c0ZG5DT0doNTh6OUhHNkVsZWFFX09kRFhPYVNjV1lySkx0VEcyekZCZkt3RFk0aElHYm5CQ0IzWl9pMGxtT21jSElrZW9PRWtnc1R1TGN2a29VdHVFZjNvZGZqZG9MeGRudG9ZVGJ4U1NRSnVyY3JXeVVIeGJR?oc=5",
+   "title": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO)",
+   "content_text": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO) Straight from Opole Province",
+   "image": null,
+   "date_published": "2026-12-22T15:45:00+00:00",
+   "tags": [
+    "Poland",
+    "zakleszcz"
+   ],
+   "_source": "Prosto z Opolskiego"
+  },
+  {
    "id": "f7e891478275bc03",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHVkZG81ZVpOV2lmSWNwS1FieUNMakJmLXhRMjNacnFCcW5LOVhWSm1RN2ZCMVNhUzllR0xfX19EbEpYNVUwOG14MGpnNkNCaDdhMkpNdWpqZzEzRjdLNHBIRzZJZXNjTGhaSDBvVkhoZE51ak9NVy04SEFTUlpHMlc4Q3Rrb0s0eWlQT3pISF9sRUtFTWlzU3JXTHk2cUlsUWwzcWk1dlJyOEp1d0JMZDJBajV6dDh3Y1ZQc0lGbHFEVXpyRlYyOW1aRmN0UXpFMFJPMURCRHI4NjBWaWFHVg?oc=5",
    "title": "Serious accident of an MZK bus in Opole. The driver was trapped in the vehicle, five people were injured",
@@ -127,6 +140,20 @@
    "_source": "Actualitat de l´Alt Vinalopó, el Vinalopó Mitjà, l´Alcoià, El Comtat i l´Alacantí"
   },
   {
+   "id": "d0e2abbcf01dacf0",
+   "url": "https://valencianews.es/comunidad-valenciana/bomberos-valencia-equipos-excarcelacion-rescate-accidentes/",
+   "title": "Valencia firefighters invest 1.1 million in new equipment to rescue people trapped in accidents",
+   "content_text": "The Provincial Firefighters Consortium of Valencia has allocated 1,120,715 euros to the purchase of 22 complete sets of tools...",
+   "image": "https://valencianews.es/wp-content/uploads/2026/12/excarc1.jpg",
+   "date_published": "2026-12-22T07:31:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad",
+    "bomberos"
+   ],
+   "_source": "Valencia News: Últimas noticias de Valencia"
+  },
+  {
    "id": "b0df4e700153c532",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONEh0Yzh5OENVdmNNUHUtdUhhRThLUTYxYTVjNkRnSUJJdlRvRnNadXRLT3lWcHh1MUVGTVRUOW1QbGF2UWtxcl8zZnl5X3VhSEFwVTZjRUo1a3R4dGRwdy1XZTlkQjQ2SnNSNWI1WThpRDRRTll1akZmOHVCbXFpOWFIMFFuZUJ3dmcydFF3ak5RQzJpSmpVTWEtSFBQclpDSmhLYmlWNUFyQnpZNXczazU2R0dEcUZCc05WblUzNTRFSXN6clE?oc=5",
    "title": "Serious accident in Saxony: BMW crashes into tree, driver trapped in car",
@@ -167,6 +194,21 @@
     "feuerwehr"
    ],
    "_source": "deister-echo"
+  },
+  {
+   "id": "964e7b8248b45a5e",
+   "url": "https://actualidadvalencia.com/valencia-equipos-excarcelacion-bomberos/",
+   "title": "Valencia firefighters incorporate 22 release teams for 1.1 million",
+   "content_text": "The Provincial Fire Consortium has already received four battery-powered rescue teams and will add another ten in 2027 to improve care for people trapped in traffic accidents...",
+   "image": "https://actualidadvalencia.com/wp-content/uploads/2026/12/excarc.webp",
+   "date_published": "2026-12-22T05:09:00+00:00",
+   "tags": [
+    "Spain",
+    "atrapad",
+    "bomberos",
+    "excarcel"
+   ],
+   "_source": "Actualidad Valencia"
   },
   {
    "id": "aa2797138b129ccc",
@@ -382,6 +424,20 @@
     "trapped"
    ],
    "_source": "Patch"
+  },
+  {
+   "id": "206a82b01644f2c8",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261222/diputacion-valencia-invierte-11-millones-euros-herramientas-excarcelacion-accidentes-trafico_494543.html",
+   "title": "The Provincial Council of Valencia invests 1.1 million euros in release tools for traffic accidents",
+   "content_text": "The Provincial Firefighters Consortium acquires 22 pieces of equipment, of which four have already been received and another ten will be incorporated during 2027...",
+   "image": "https://www.eldebate.com/files/article_social/files/fp/uploads/2026/12/22/6b2a9431ab222.r_d.1965-936-2930.jpeg",
+   "date_published": "2026-12-21T18:16:00+00:00",
+   "tags": [
+    "Spain",
+    "bomberos",
+    "excarcel"
+   ],
+   "_source": "El Debate"
   },
   {
    "id": "b435cf41a3d36348",
@@ -2470,6 +2526,20 @@
    "_source": "Targatocn.it"
   },
   {
+   "id": "202e4dc0de4200e6",
+   "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/auto-si-ribalta-sulla-provinciale-5-tra-mondovi-e-villanova-conducente-estratto-dalle-lamiere-dai-1.html",
+   "title": "Car overturns on Provincial Road 5 between Mondovì and Villanova: driver pulled from the wreckage by firefighters",
+   "content_text": "Independent accident on the afternoon of Wednesday 16 December near the chapel of San Giovanni: the man, who remained conscious, was entrusted to the care of the 118 health workers.",
+   "image": "https://www.targatocn.it/fileadmin/archivio/targatocn/2025/09/ambulanza.jpeg",
+   "date_published": "2026-12-16T18:04:00+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "vigili del fuoco"
+   ],
+   "_source": "Targatocn.it"
+  },
+  {
    "id": "fccd43db1cc4d615",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGZjSVBrTGsyTDBPSFU2MjhxR3F5Uk9pczN6R0FEb0hYdjlRMTN5MnpUanJ2amw1cWpicTJKZmZxYWRYXzdhTnNMUTFCWXlVVWpiaTl1MjVLRkVkcFgwbWpkYm1CUVhrLXRiZmoxOVk1MFdWZEpVRU5uQUpoSkRabWFfazlldlBTR3h3SUZmUURtcmVpWGpVaTNWNmlGT09RcjJQT2o4azA2QWdxZjJ0MUxob9IBywFBVV95cUxOZkZIZy11T0Zja0R5MmFpY2pRVFdLbmdGLVBOb0prSUdjMkRxLUh2TS1JcmRFNFJGd1FZbHFna2NzcEJFMzE5WG5HcFVRZGxwaXhlRHhhX2J5dzA1ZzMwbTJnaEhNbm9hemZrMUVqOXVPZXBITnZLT29XNlI0aFJzWEFZMDJNUEdpNmQ5bzZqXzFQd2JqUlF1QVE0N083bTVSci0xcWlSWHNQMDZ1SmxvR3hNTEpSRnhEUE9mb2JTNlh2c1h5cENEc3c1MA?oc=5",
    "title": "Woman, 88, Trapped Under Pickup Truck After It Plows Into Contra Costa Business",
@@ -2658,75 +2728,6 @@
     "eingeklemmt"
    ],
    "_source": "5 Minuten"
-  },
-  {
-   "id": "442f19389bea5d71",
-   "url": "https://www.diariodesantiago.es/sucesos/un-conductor-queda-atrapado-tras-chocar-contra-un-camion-en-oleiros/",
-   "title": "A driver is trapped after crashing into a truck in Oleiros",
-   "content_text": "A driver had to be released this Wednesday after being trapped inside his vehicle after colliding sideways with a tub truck in […] ...",
-   "image": null,
-   "date_published": "2026-12-16T07:59:00+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "excarcel"
-   ],
-   "_source": "diariodesantiago"
-  },
-  {
-   "id": "931fd3de172a21b3",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb3IzOEJLckVmZEF1dzAtOUJRTEptR0xWU2FoWU1oMUxrU0FCZlV1VlZnNjNFQldVcklmcGwwX3V4cEFtbmhGd2g5U1dtckp4VnNLU01OU0VpTzV2NGJfNHExYm5DbnlXaWJERktmY2tBUjRxc1VLRDVEQ1dTQlI0RzVkYTR1NkRLRER0OXd6cUVfNE1yX2RKRXd3TmxNRHY1aFV2Q1RkUnF4WFl4LXdydXN1MTdWcF9YaW5SLWhIeXNpU251TGVJaXhYRU83MmhOYjRtTlBxcC1aeTBIekZN?oc=5",
-   "title": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15,…",
-   "content_text": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15, 2026, in the 7300 block of North Laurel Canyon Boulevard near Valerio Street. Los Angeles, CA – A man was hospitalized after a two-vehicle collision that happened Tuesday afternoon in the Sun Valley neighborhood of Los Angeles, the Los Angeles Fire Department reported. The incident took place around 2:15 p.m. on December 15, 2026, in the 7300 block of North Laurel Canyon Boulevard near Valerio Street. Two vehicles were involved in the accident. A ",
-   "image": null,
-   "date_published": "2026-12-16T07:53:32+00:00",
-   "tags": [
-    "Australia",
-    "fire department",
-    "trapped"
-   ],
-   "_source": "Facebook"
-  },
-  {
-   "id": "e3a39c227cf810db",
-   "url": "https://www.malagahoy.es/malaga/coche-precipita-desnivel-20-metros_0_2008755092.html",
-   "title": "A car falls down a slope of about 20 meters in Cártama: firefighters free the driver",
-   "content_text": "The traffic accident took place in the El Lagar area, next to the Virgen de los Remedios hermitage in the town...",
-   "image": "https://static.grupojoly.com/clip/1298694f-5619-482a-bfa2-f9bd0145b52c_facebook-aspect-ratio_default_0.jpg",
-   "date_published": "2026-12-16T06:49:00+00:00",
-   "tags": [
-    "Spain",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "Málaga Hoy"
-  },
-  {
-   "id": "9189ff3ab6668254",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTFNRDdjOUlCVUFRV01oRzJ2OGU1emlZcjZYNk1UN0JsUHFmTlJ1QVFocmhHQUd5QnMtaENpQ0FUUjF0aDQzWmJfZzJkdWlEaF96UkhYdkxmaVlpOEhzdEJjcnZQZnVLcVJSSUYzYlc5NC1VQXdCRGl3ZGFPYkQxbkgzWXMyWlFfcEtjR1p3YWFqYjA5c0xFdTlqRW4yNlZ1b1lOM3MyVTFHZTVyVUp5cWY2U28?oc=5",
-   "title": "Two-car crash with auto extrication on parkway, Queens NY",
-   "content_text": "Two-car crash with auto extrication on parkway, Queens NY NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-16T05:25:57+00:00",
-   "tags": [
-    "USA",
-    "extrication"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "da4388692886a82c",
-   "url": "https://www.nachrichten-heute.net/1809690-feuerwehr-befreit-eingeschlossenen-fahrer-nach-unfall-auf-der-a45-bei-dortmund.html",
-   "title": "Fire brigade frees trapped driver after accident on the A45 near Dortmund",
-   "content_text": "Dortmund () – On the morning of December 16th there was a traffic accident on the A45 in the direction of Frankfurt...",
-   "image": "https://www.nachrichten-heute.net/wp-content/uploads/2026/12/Feuerwehr-befreit-eingeschlossenen-Fahrer-nach-Unfall-auf-der-A45-bei.jpg",
-   "date_published": "2026-12-16T03:19:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "nachrichten-heute.net"
   }
  ]
 }
