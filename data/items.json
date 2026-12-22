@@ -1,5 +1,24 @@
 [
  {
+  "id": "3702f728059f528f",
+  "title": "MZK bus accident on ul. Sosnkowski in Opole. Four people injured, the driver stuck",
+  "summary": "MZK bus accident on ul. Sosnkowski in Opole. Four people injured, driver stuck 24Opole",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQajh1b2V1S0MxRklxTlVqOEYtZDQ2OHZNbVdTS1djSGFoNDZLcVU4U3N3bnVsbmJTcDVMT1VHZThMZjdXUUJnbDRzOG8yc25NekxZWm4yZlRLTWYydEU4NTc3eVNQanJnTGlsLU1uRnNzVF9VWUFwTUlqaFMydmJlZU8wSGNPREdxUDB5enFGNWFiQVNpamdhVjdhaVJNM3JYbEVDZlQ2WnNRamN3M1lfdFlaVzVESms5UXN4cjQwc3ZlbFhCaUxOUjRSc0lULXNC?oc=5",
+  "source": "24Opole",
+  "region": "Poland",
+  "published": "2026-12-22T11:17:56+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "zakleszcz"
+  ],
+  "first_seen": "2026-12-22T11:50:41.958152+00:00",
+  "lang": "pl",
+  "original_title": "Wypadek autobusu MZK na ul. Sosnkowskiego w Opolu. Cztery osoby ranne, kierowca zakleszczony",
+  "original_summary": "Wypadek autobusu MZK na ul. Sosnkowskiego w Opolu. Cztery osoby ranne, kierowca zakleszczony 24Opole",
+  "translated_from": "Polish"
+ },
+ {
   "id": "39d8e51e9d458847",
   "title": "Firefighters rescue trapped driver after two-car crash north of New Church",
   "summary": "Firefighters rescue trapped driver after two-car crash north of New Church Shore Daily News",
@@ -124,6 +143,27 @@
   ],
   "first_seen": "2026-12-22T08:16:01.913807+00:00",
   "lang": "en"
+ },
+ {
+  "id": "674166f75b453c94",
+  "title": "Serious accident near Nerchau: Fire brigade frees trapped man",
+  "summary": "On Monday evening, a man crashed his BMW into a tree on the connecting road between Nerchau and Neichen. He was rescued from the wreck seriously injured. Why he got off the road...",
+  "url": "https://www.msn.com/de-de/auto/allgemein/schwerer-unfall-bei-nerchau-feuerwehr-befreit-eingeklemmten-mann/ar-AA2k7sZw",
+  "source": "Leipziger Volkszeitung on MSN",
+  "region": "Germany",
+  "published": "2026-12-22T02:58:04+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-22T11:50:31.597681+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall bei Nerchau: Feuerwehr befreit eingeklemmten Mann",
+  "original_summary": "Auf der Verbindungsstraße zwischen Nerchau und Neichen ist am Montagabend ein Mann mit seinem BMW gegen einen Baum geprallt. Er wurde schwer verletzt aus dem Wrack gerettet. Warum er von der Fahrbahn ...",
+  "translated_from": "German"
  },
  {
   "id": "830d35a539aafe44",
@@ -3695,38 +3735,6 @@
    "trapped"
   ],
   "first_seen": "2026-12-15T17:36:41.590152+00:00",
-  "lang": "en"
- },
- {
-  "id": "315c4bb454748095",
-  "title": "Rollover crash with family trapped in vehicle, Ypsilanti MI",
-  "summary": "Rollover crash with family trapped in vehicle, Ypsilanti MI NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUpaODZ5WHZTbk9jc0NSTDJWbGxVTmJDMlNqeVJQOHVBNkthRy1uY1FFY0ZDbkFEdlBVSko1RWR6dzRKTGFYOEFnV1hYTzhMRHFyOEJlNlJWZ3ZIeXNpclVzUWE2eXBoaTdxclI4ZDlHdi1wSG1scFVLZnI2bi1jazI5MzdOaFJwRXRmUno3VnNES1RkWnJPbGFOVDFQZGlEaHpxTTY3RVg2MUZuaThacWtRUVR3OEU?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "USA",
-  "published": "2026-12-15T11:32:13+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-15T15:47:02.249427+00:00",
-  "lang": "en"
- },
- {
-  "id": "32bba6a8dad3850e",
-  "title": "Woman critically injured in rollover crash on Route 51 in Elizabeth Township",
-  "summary": "A driver was critically injured and trapped following a two-vehicle crash Tuesday morning on Route 51 in Elizabeth Township.",
-  "url": "https://www.msn.com/en-us/news/news/woman-critically-injured-in-rollover-crash-on-route-51-in-elizabeth-township/ar-AA2jCGgQ",
-  "source": "WPXI on MSN",
-  "region": "Canada",
-  "published": "2026-12-15T11:28:24+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-16T20:49:21.762955+00:00",
   "lang": "en"
  }
 ]
