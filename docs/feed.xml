@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 02:08:49 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 02:57:57 +0000</lastBuildDate>
 <item>
 <title>Serious accident in Bottrop - trapped driver dies in ambulance</title>
 <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUcxVkdLYWNPOVB2eWJIRTd5bE1CSFE1RHQ0VUhEZFhaS0ZtUlEwTnJCOW90Tlp0cHY1ZW1CV3RXLUVoalJvb1M5OXh5Y2NpWk56dzdwWEQ1MDVrSDhXNHozZmxla1lmSFhwSnJfVHRPMVhIcVZTS3UzRXlKQl9aWnE5bFpEY09uRW1uNUcxaW1yV1dMLWVDNktkU29QOWpWSEt3TGZVSWxnWHJLbE84NUZoZEdZcmZvMFN4UFE1SjJvdnpYclk3cUxWa1Q?oc=5</link>
@@ -404,6 +404,16 @@
 <description>[Poland] The Sunday morning before Christmas begins anxiously on the roads of our region. In Rakowice, on national road number 15, an accident occurred (Source: Info Iława)</description>
 <media:content url="http://www.infoilawa.pl/img/artykuly/83920_rozbite-auto-i-zakleszczony-kierowca-wypad_1.jpg" medium="image"/>
 <enclosure url="http://www.infoilawa.pl/img/artykuly/83920_rozbite-auto-i-zakleszczony-kierowca-wypad_1.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Crash in Aradas causes one minor injury</title>
+<link>https://www.diarioaveiro.pt/2026/12/20/despiste-em-aradas-provoca-um-ferido-ligeiro/</link>
+<guid isPermaLink="false">2b8517d2acb7ae42</guid>
+<pubDate>Sun, 20 Dec 2026 07:22:00 +0000</pubDate>
+<category>Portugal</category>
+<description>[Portugal] A 26-year-old man was injured following a car crash that occurred late yesterday afternoon, in the parish of Aradas, in Aveiro, next to the Mercadona supermarket. The victim was trapped... (Source: Diário de Aveiro: O seu jornal de notícias de Aveiro)</description>
+<media:content url="https://www.diarioaveiro.pt/wp-content/uploads/sites/6/2026/12/Despiste-bombeiros-velhos.webp" medium="image"/>
+<enclosure url="https://www.diarioaveiro.pt/wp-content/uploads/sites/6/2026/12/Despiste-bombeiros-velhos.webp" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>The car ends up upside down in the ditch, trapping two occupants</title>
@@ -1722,13 +1732,5 @@
 <pubDate>Mon, 14 Dec 2026 23:19:00 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Here you will find information on the topic of “accidents”. Now read “Fire brigade frees trapped driver”. (Source: ZEIT ONLINE)</description>
-</item>
-<item>
-<title>Accident on Stübelallee in Dresden: Two injured, driver trapped</title>
-<link>https://www.msn.com/de-de/auto/allgemein/unfall-auf-st%C3%BCbelallee-in-dresden-zwei-verletzte-fahrer-eingeklemmt/ar-AA2jxVFu</link>
-<guid isPermaLink="false">92f9bb4a53efce6f</guid>
-<pubDate>Mon, 14 Dec 2026 22:51:32 +0000</pubDate>
-<category>Austria</category>
-<description>[Austria] Two cars collided in southeast Dresden on Monday evening. The fire department had to free a driver who was trapped. This was seriously injured. (Source: Sächsische.de on MSN)</description>
 </item>
 </channel></rss>
