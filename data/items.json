@@ -1,5 +1,24 @@
 [
  {
+  "id": "e9243cb05f392750",
+  "title": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved?",
+  "summary": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved? DAY24",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUFpUWhiYUNTYWVnY2N5T2FJWmtmUHRpMEEyQkpacHhvU0Utb2VCdm1nalo5N3JsS2Vwb0JHanNjbkJJQ2tubElrWVdaeTluNkU5LU1uZTFTNnk1UGNfWWZjcXI4SzdubmhKcE9tbmkwb2F4UnNSMEFRYmNXcXlOaTRVT2N1Wm1WMXlBckNfLVVtcGdjYTRreUdWMTY5ckxNSHZWY2JxWWZKRERCUDlqQWl4M2QySm9KSmt2QXlR?oc=5",
+  "source": "TAG24",
+  "region": "Germany",
+  "published": "2026-12-22T09:45:05+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-22T09:55:03.023910+00:00",
+  "lang": "de",
+  "original_title": "Heftiger Unfall bei Grimma: BMW kracht gegen Baum, Fahrer im Auto eingeklemmt - war Alkohol im Spiel?",
+  "original_summary": "Heftiger Unfall bei Grimma: BMW kracht gegen Baum, Fahrer im Auto eingeklemmt - war Alkohol im Spiel? TAG24",
+  "translated_from": "German"
+ },
+ {
   "id": "65c4d3b153c15b01",
   "title": "A driver was rescued after being trapped in his vehicle in an accident on the A-31 as it passed through Villena",
   "summary": "The man suffered various fractures and multiple trauma after the car he was driving, equipped with a trailer, left the road and crashed into a sand slope.",
@@ -88,6 +107,25 @@
   ],
   "first_seen": "2026-12-22T08:16:01.913807+00:00",
   "lang": "en"
+ },
+ {
+  "id": "d8b6af80e274529a",
+  "title": "Serious accident in Teltow: Woman trapped by car against house wall",
+  "summary": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
+  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-frau-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
+  "source": "Märkische Allgemeine Zeitung on MSN",
+  "region": "Switzerland",
+  "published": "2026-12-22T01:37:25+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-22T09:55:03.634916+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall in Teltow: Frau von Auto an Hauswand eingeklemmt",
+  "original_summary": "Auf einem Privatgrundstück in Teltow wurde am Montagabend eine junge Frau zwischen einem VW und einer Hauswand eingeklemmt. Sie erlitt lebensbedrohliche Verletzungen und wurde mit einem Hubschrauber i ...",
+  "translated_from": "German"
  },
  {
   "id": "b9e88c7fe9cb6452",
@@ -3587,6 +3625,27 @@
   "translated_from": "German"
  },
  {
+  "id": "b0ca9c594075f78b",
+  "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
+  "summary": "For unknown reasons, a Mazda car and a Skoda car collided with each other. The driver of the Skoda was seriously injured and trapped in his vehicle. The passenger of the Mazda...",
+  "url": "https://www.ad-hoc-news.de/polizeimeldungen/fw-dresden-verkehrsunfall-mit-zwei-verletzten-feuerwehr-befreit-eingeklemmten-fahrer/70673416",
+  "source": "FW Dresden: Verkehrsunfall mit zwei Verletzten, Feuerwehr befreit eingeklemmten Fahrer",
+  "region": "Germany",
+  "published": "2026-12-15T12:14:00+00:00",
+  "image": "https://mdb.ad-hoc-news.de/bild/bild-2933991_1200_675.webp",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-22T09:55:02.214622+00:00",
+  "lang": "de",
+  "original_title": "FW Dresden: Verkehrsunfall mit zwei Verletzten, Feuerwehr befreit eingeklemmten Fahrer",
+  "original_summary": "Aus bislang unbekannter Ursache kollidierten ein Pkw Mazda und ein Pkw Skoda miteinander. Dabei wurde der Fahrer des Skoda schwer verletzt und in seinem Fahrzeug eingeklemmt. Die Beifahrerin des Mazda ...",
+  "translated_from": "German"
+ },
+ {
   "id": "07186cf5a3cc2d50",
   "title": "Rollover crash with children trapped in vehicle, Ypsilanti MI",
   "summary": "Rollover crash with children trapped in vehicle, Ypsilanti MI NewsBreak: Local News & Alerts",
@@ -3671,65 +3730,6 @@
   "lang": "de",
   "original_title": "Dresden: Schwerverletzter bei Autounfall auf Stübelallee in Fahrzeug eingeklemmt - DNN",
   "original_summary": "Dresden: Schwerverletzter bei Autounfall auf Stübelallee in Fahrzeug eingeklemmt DNN - Dresdner Neueste Nachrichten",
-  "translated_from": "German"
- },
- {
-  "id": "f241c9f02d18595f",
-  "title": "Serious traffic accident between Burtenbach and Jettingen: 29-year-old trapped",
-  "summary": "Serious traffic accident between Burtenbach and Jettingen: 29-year-old trapped Augsburger Allgemeine",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWTQzNUkwdnRBejY5LU5mVWZSTUVNdUxfZGoteUUtd0wwVmxDWDdNZzBjNmtaUDM2N1RxZktua0g5NWVkejA5N25rT3Z0Uk9JWWpkTUpWSzJhc0EtLTJJSGFZeDZzZllqUmFxWFFza2k4a0Z3bnI5TGYyNG5uNjNvMGpVaW1zWWc4VjhLWlRwUGQyN0d6aXlfUkpOTHI0elRHR3BRTTlEQWJsZ1ZxMnZVUHFyc2pGZV83ZVBZaTcwYTh6QnZUZXF2czVvODVvQm15dVZWSg?oc=5",
-  "source": "Augsburger Allgemeine",
-  "region": "Germany",
-  "published": "2026-12-15T08:46:56+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-22T08:16:12.475231+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Verkehrsunfall zwischen Burtenbach und Jettingen: 29-Jähriger eingeklemmt",
-  "original_summary": "Schwerer Verkehrsunfall zwischen Burtenbach und Jettingen: 29-Jähriger eingeklemmt Augsburger Allgemeine",
-  "translated_from": "German"
- },
- {
-  "id": "3e6a82726f743a2f",
-  "title": "Accident in Dresden: Fire brigade has to free trapped driver from wreckage - t-online",
-  "summary": "Accident in Dresden: Fire brigade has to free trapped driver from wreckage t-online – Dresden",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVVlGWnpsNHVSS3lkeFdZWnNFaW9GOG9WQTRvRkdjVFExbWprclFGdGU3b3BCYUpLZ3RFU2hRTEZZbFlrNDBuQVVMRE15N0pwRS1hYWNBbVIxTExOSWFNc3hCWHZaVkxPZmpDdkMxY3JaTlhTVVAwcnBMS2VndXNmNGpVb0VYdHdzT0NUb1pub3RXeWM1eGxXM0dveXpSb2JqcC1qanh5eVBRZktqREZ1QnJyZHNubzhOV28tdzdJa2k5bEV4dl8zN3ZQTmViZlU?oc=5",
-  "source": "t-online – Dresden",
-  "region": "Germany",
-  "published": "2026-12-15T07:28:29+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-15T08:02:12.904216+00:00",
-  "lang": "de",
-  "original_title": "Unfall in Dresden: Feuerwehr muss eingeklemmten Fahrer aus Wrack befreien - t-online",
-  "original_summary": "Unfall in Dresden: Feuerwehr muss eingeklemmten Fahrer aus Wrack befreien t-online – Dresden",
-  "translated_from": "German"
- },
- {
-  "id": "68f30dc1b9c74ace",
-  "title": "Accident in Dresden: Fire brigade cuts trapped driver out of wreckage - t-online",
-  "summary": "Accident in Dresden: Fire brigade cuts trapped driver out of wreckage t-online – Dresden",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVVlGWnpsNHVSS3lkeFdZWnNFaW9GOG9WQTRvRkdjVFExbWprclFGdGU3b3BCYUpLZ3RFU2hRTEZZbFlrNDBuQVVMRE15N0pwRS1hYWNBbVIxTExOSWFNc3hCWHZaVkxPZmpDdkMxY3JaTlhTVVAwcnBMS2VndXNmNGpVb0VYdHdzT0NUb1pub3RXeWM1eGxXM0dveXpSb2JqcC1qanh5eVBRZktqREZ1QnJyZHNubzhOV28tdzdJa2k5bEV4dl8zN3ZQTmViZlU?oc=5",
-  "source": "t-online – Dresden",
-  "region": "Germany",
-  "published": "2026-12-15T07:28:29+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-15T10:07:15.809860+00:00",
-  "lang": "de",
-  "original_title": "Unfall in Dresden: Feuerwehr schneidet eingeklemmten Fahrer aus Wrack frei - t-online",
-  "original_summary": "Unfall in Dresden: Feuerwehr schneidet eingeklemmten Fahrer aus Wrack frei t-online – Dresden",
   "translated_from": "German"
  }
 ]
