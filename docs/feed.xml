@@ -4,7 +4,17 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 18:58:21 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:55:24 +0000</lastBuildDate>
+<item>
+<title>Scooter rider trapped under car after serious collision in The Hague</title>
+<link>https://www.rodi.nl/denhaag/112-nieuws/125234/scooterrijdster-bekneld-onder-auto-na-ernstige-aanrijding-in-den-haag</link>
+<guid isPermaLink="false">2c73526a7cd15dc7</guid>
+<pubDate>Tue, 22 Dec 2026 19:17:19 +0000</pubDate>
+<category>Netherlands</category>
+<description>[Netherlands] A serious traffic accident occurred between a passenger car and a scooter on Tuesday evening, December 22, at the intersection of the Rijswijkse Waterweg and the Van Essendijk. (Source: Den Haag)</description>
+<media:content url="https://images.pubble.cloud/worker/jpg/quick/1920/153371/47c4eadf/content/2026/12/13d15737-ae9f-4b9a-b09e-47c1fcf70b55" medium="image"/>
+<enclosure url="https://images.pubble.cloud/worker/jpg/quick/1920/153371/47c4eadf/content/2026/12/13d15737-ae9f-4b9a-b09e-47c1fcf70b55" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>Scooter rider trapped under car after serious accident in The Hague</title>
 <link>https://www.ad.nl/112-nieuws-den-haag/scooterrijdster-bekneld-onder-auto-na-ernstig-ongeval-in-den-haag-met-spoed-naar-ziekenhuis~a5853147/</link>
@@ -404,6 +414,14 @@
 <pubDate>Mon, 21 Dec 2026 13:12:00 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] (Bottrop, North Rhine-Westphalia). An approximately 70-year-old driver died on Monday, December 21, 2026, after a serious traffic accident on Oberhausener Strasse. The fire department rescued him... (Source: polizei)</description>
+</item>
+<item>
+<title>Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Culpeper Star-Exponent</title>
+<link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFowR0d5djVac01lOS1NMUZnT21WRFVhc2JoR2FDVzVNTE93SklPUVZuSTBERGxqMnk1VkpjUGFnTFBxN2lRVldKWDgzRHdfU2d4dmFUS1h3ZmloeVBLbXFjcEdoQXVlb3R1TUpiek84VGlEdWlPZW5IV1RpcUtGemRPWFgzQXlTNnY3R0FDOWFnV2RhY0tmM2h3cmZQcVVUVFMwbG1wQTVMd2c?oc=5</link>
+<guid isPermaLink="false">cbc48376a225a9cb</guid>
+<pubDate>Mon, 21 Dec 2026 12:15:00 +0000</pubDate>
+<category>USA</category>
+<description>[USA] Speedometer of car in fatal Charlottesville crash pinned at 100 mph Culpeper Star-Exponent (Source: Culpeper Star-Exponent)</description>
 </item>
 <item>
 <title>Driver trapped after crashing head-on into embankment on A-31 in Villena</title>
@@ -1718,21 +1736,5 @@
 <pubDate>Wed, 16 Dec 2026 17:08:00 +0000</pubDate>
 <category>Belgium</category>
 <description>[Belgium] A violent traffic accident occurred this Thursday morning on the Mons-Maubeuge road, in Quévy, not far from the Vanheede company. Only one car is involved. The driver had to be... (Source: Sudinfo.be)</description>
-</item>
-<item>
-<title>Man Freed From Car in Sun Valley Crash on Laurel Canyon Blvd</title>
-<link>https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUUxLS1PdTdmZU9uM0hncy1EZDBWU00tWWlMZ3VvSTc0cTZ4cjBseGtyVEtFeXhmZ1g0Y1p0dVNaR3hzUEkteGVrLXhEb2tVVDhoT2k3d3hWaWdGUFlYNXNhYjFMVjd3bWdQUGg5UGRjd3NneXRUVi1VQUo3SW9GQ3JtN3ZRU3owSlB6bmFJVUtSUzdiMVF0Z0E4REZXeHp5UWc?oc=5</link>
-<guid isPermaLink="false">ea5a01fa5d4e8397</guid>
-<pubDate>Wed, 16 Dec 2026 16:03:25 +0000</pubDate>
-<category>USA</category>
-<description>[USA] Man Freed From Car in Sun Valley Crash on Laurel Canyon Blvd Hoodline (Source: Hoodline)</description>
-</item>
-<item>
-<title>Five vehicles involved in A2 accident: Fire brigade frees trapped driver</title>
-<link>https://polizei.news/2026/12/17/fuenf-fahrzeuge-in-a2-unfall-verwickelt-feuerwehr-befreit-eingeklemmte-lenkerin/</link>
-<guid isPermaLink="false">1fc228ecd2129ee1</guid>
-<pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] (Lamone TI). On Wednesday evening, December 16, 2026, there was an accident involving five vehicles on the A2 motorway shortly before 7:30 p.m. Two people were moderately injured. The fire department rescued... (Source: polizei)</description>
 </item>
 </channel></rss>

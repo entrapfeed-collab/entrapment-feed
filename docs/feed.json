@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "2c73526a7cd15dc7",
+   "url": "https://www.rodi.nl/denhaag/112-nieuws/125234/scooterrijdster-bekneld-onder-auto-na-ernstige-aanrijding-in-den-haag",
+   "title": "Scooter rider trapped under car after serious collision in The Hague",
+   "content_text": "A serious traffic accident occurred between a passenger car and a scooter on Tuesday evening, December 22, at the intersection of the Rijswijkse Waterweg and the Van Essendijk.",
+   "image": "https://images.pubble.cloud/worker/jpg/quick/1920/153371/47c4eadf/content/2026/12/13d15737-ae9f-4b9a-b09e-47c1fcf70b55",
+   "date_published": "2026-12-22T19:17:19+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "Den Haag"
+  },
+  {
    "id": "9222459cef68dead",
    "url": "https://www.ad.nl/112-nieuws-den-haag/scooterrijdster-bekneld-onder-auto-na-ernstig-ongeval-in-den-haag-met-spoed-naar-ziekenhuis~a5853147/",
    "title": "Scooter rider trapped under car after serious accident in The Hague",
@@ -644,6 +658,19 @@
     "feuerwehr"
    ],
    "_source": "polizei"
+  },
+  {
+   "id": "cbc48376a225a9cb",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFowR0d5djVac01lOS1NMUZnT21WRFVhc2JoR2FDVzVNTE93SklPUVZuSTBERGxqMnk1VkpjUGFnTFBxN2lRVldKWDgzRHdfU2d4dmFUS1h3ZmloeVBLbXFjcEdoQXVlb3R1TUpiek84VGlEdWlPZW5IV1RpcUtGemRPWFgzQXlTNnY3R0FDOWFnV2RhY0tmM2h3cmZQcVVUVFMwbG1wQTVMd2c?oc=5",
+   "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Culpeper Star-Exponent",
+   "content_text": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph Culpeper Star-Exponent",
+   "image": null,
+   "date_published": "2026-12-21T12:15:00+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Culpeper Star-Exponent"
   },
   {
    "id": "becd8b0604754dd0",
@@ -2703,34 +2730,6 @@
     "pompiers"
    ],
    "_source": "Sudinfo.be"
-  },
-  {
-   "id": "ea5a01fa5d4e8397",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUUxLS1PdTdmZU9uM0hncy1EZDBWU00tWWlMZ3VvSTc0cTZ4cjBseGtyVEtFeXhmZ1g0Y1p0dVNaR3hzUEkteGVrLXhEb2tVVDhoT2k3d3hWaWdGUFlYNXNhYjFMVjd3bWdQUGg5UGRjd3NneXRUVi1VQUo3SW9GQ3JtN3ZRU3owSlB6bmFJVUtSUzdiMVF0Z0E4REZXeHp5UWc?oc=5",
-   "title": "Man Freed From Car in Sun Valley Crash on Laurel Canyon Blvd",
-   "content_text": "Man Freed From Car in Sun Valley Crash on Laurel Canyon Blvd Hoodline",
-   "image": null,
-   "date_published": "2026-12-16T16:03:25+00:00",
-   "tags": [
-    "USA",
-    "freed from"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "1fc228ecd2129ee1",
-   "url": "https://polizei.news/2026/12/17/fuenf-fahrzeuge-in-a2-unfall-verwickelt-feuerwehr-befreit-eingeklemmte-lenkerin/",
-   "title": "Five vehicles involved in A2 accident: Fire brigade frees trapped driver",
-   "content_text": "(Lamone TI). On Wednesday evening, December 16, 2026, there was an accident involving five vehicles on the A2 motorway shortly before 7:30 p.m. Two people were moderately injured. The fire department rescued...",
-   "image": null,
-   "date_published": "2026-12-16T16:00:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "polizei"
   }
  ]
 }
