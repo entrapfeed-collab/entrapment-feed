@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "b9e88c7fe9cb6452",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXF3S0JkQTV0VTE4d281OThvVzlCYV9wcm96dmNCbFMwZURjN2I3S3RNd0h6RlNVSkRac1E4SlVVY1RnQlY3T0F4N2lPbU5VRDdCc3E1bmhudEZWZjJGSnI1alNfZmt3a1VZczZoZVRpLVpsbUtUVUM0V3J2eGlNNl9mOFUwR3B3WDltcWhwY3ctSWt4UWNneVJzUFlwVXhuX1ZLU2Q5S294V0JuaG1rbzJRSmVDampr?oc=5",
+   "title": "Traffic crash with person trapped in vehicle, Concord NC",
+   "content_text": "Traffic crash with person trapped in vehicle, Concord NC NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-22T00:24:15+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
    "id": "8978e206aff6b13f",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUcxVkdLYWNPOVB2eWJIRTd5bE1CSFE1RHQ0VUhEZFhaS0ZtUlEwTnJCOW90Tlp0cHY1ZW1CV3RXLUVoalJvb1M5OXh5Y2NpWk56dzdwWEQ1MDVrSDhXNHozZmxla1lmSFhwSnJfVHRPMVhIcVZTS3UzRXlKQl9aWnE5bFpEY09uRW1uNUcxaW1yV1dMLWVDNktkU29QOWpWSEt3TGZVSWxnWHJLbE84NUZoZEdZcmZvMFN4UFE1SjJvdnpYclk3cUxWa1Q?oc=5",
    "title": "Serious accident in Bottrop - trapped driver dies in ambulance",
@@ -2721,21 +2734,6 @@
     "feuerwehr"
    ],
    "_source": "n-tv.de"
-  },
-  {
-   "id": "feed8b335f708116",
-   "url": "https://www.zeit.de/news/2026-12/15/feuerwehr-befreit-eingeklemmten-autofahrer",
-   "title": "Accidents: Fire brigade frees trapped driver",
-   "content_text": "Here you will find information on the topic of “accidents”. Now read “Fire brigade frees trapped driver”.",
-   "image": null,
-   "date_published": "2026-12-14T23:19:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "ZEIT ONLINE"
   }
  ]
 }

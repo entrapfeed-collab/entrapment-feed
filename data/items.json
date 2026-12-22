@@ -1,5 +1,21 @@
 [
  {
+  "id": "b9e88c7fe9cb6452",
+  "title": "Traffic crash with person trapped in vehicle, Concord NC",
+  "summary": "Traffic crash with person trapped in vehicle, Concord NC NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXF3S0JkQTV0VTE4d281OThvVzlCYV9wcm96dmNCbFMwZURjN2I3S3RNd0h6RlNVSkRac1E4SlVVY1RnQlY3T0F4N2lPbU5VRDdCc3E1bmhudEZWZjJGSnI1alNfZmt3a1VZczZoZVRpLVpsbUtUVUM0V3J2eGlNNl9mOFUwR3B3WDltcWhwY3ctSWt4UWNneVJzUFlwVXhuX1ZLU2Q5S294V0JuaG1rbzJRSmVDampr?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-22T00:24:15+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-22T03:56:04.717865+00:00",
+  "lang": "en"
+ },
+ {
   "id": "8978e206aff6b13f",
   "title": "Serious accident in Bottrop - trapped driver dies in ambulance",
   "summary": "Serious accident in Bottrop - trapped driver dies in WAZ ambulance",
@@ -3731,27 +3747,6 @@
   "lang": "de",
   "original_title": "SachsenFeuerwehr befreit eingeklemmten Autofahrer",
   "original_summary": "Zwei Autos stoßen zusammen und ein Mann wird schwer verletzt. Mit welchem Spezialgerät die Feuerwehr dem Mann helfen konnte.",
-  "translated_from": "German"
- },
- {
-  "id": "feed8b335f708116",
-  "title": "Accidents: Fire brigade frees trapped driver",
-  "summary": "Here you will find information on the topic of “accidents”. Now read “Fire brigade frees trapped driver”.",
-  "url": "https://www.zeit.de/news/2026-12/15/feuerwehr-befreit-eingeklemmten-autofahrer",
-  "source": "ZEIT ONLINE",
-  "region": "Germany",
-  "published": "2026-12-14T23:19:00+00:00",
-  "image": "",
-  "score": 12,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-15T08:02:12.123272+00:00",
-  "lang": "de",
-  "original_title": "Unfälle: Feuerwehr befreit eingeklemmten Autofahrer",
-  "original_summary": "Hier finden Sie Informationen zu dem Thema „Unfälle“. Lesen Sie jetzt „Feuerwehr befreit eingeklemmten Autofahrer“.",
   "translated_from": "German"
  }
 ]
