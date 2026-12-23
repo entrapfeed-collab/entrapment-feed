@@ -1,8 +1,8 @@
 [
  {
   "id": "dd9cbea072e8154c",
-  "title": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag",
-  "summary": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag District8.net",
+  "title": "Motorist trapped after collision with tram Loevesteinlaan The Hague",
+  "summary": "Motorist trapped after collision with tram Loevesteinlaan The Hague District8.net",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzE0eDhaZHRwSzVWTk1YWXVuc1RqTXdUZHpfWEJXXzNQZnZxd2RaZVZYVUloelVVWGFMbElTRVBWekhqakpHb2ZuejNSSVJIU0JMdTNYUG1lazlHcFlpeDZSVkpqQmItbTVXQUdSZzh4SmpXb3JhLTcwUnhyT0hHYlJLRDU4Q0N5MndrSFlVeHJ2MDBkY2c?oc=5",
   "source": "District8.net",
   "region": "Netherlands",
@@ -13,7 +13,11 @@
    "beknel",
    "bekneld"
   ],
-  "first_seen": "2026-12-23T02:55:39.440489+00:00"
+  "first_seen": "2026-12-23T02:55:39.440489+00:00",
+  "lang": "nl",
+  "original_title": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag",
+  "original_summary": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag District8.net",
+  "translated_from": "Dutch"
  },
  {
   "id": "4987ea354f927d26",
@@ -3462,8 +3466,8 @@
  },
  {
   "id": "4e5fab80a24c88e3",
-  "title": "Auto begint te rollen, vrouw raakt met voet bekneld",
-  "summary": "Auto begint te rollen, vrouw raakt met voet bekneld 112 Nederland",
+  "title": "Car starts rolling, woman's foot gets trapped",
+  "summary": "Car starts to roll, woman's foot becomes trapped 112 Netherlands",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtKQWZjNnlUanFnOHIxTFFSenBlVTgzMWxvRWx2WlFtXzJHSFNnUlVqMnRDdV8xeVprR3VoSjQtMXVMSmEtVXFiMksyS3BXYldJZUpwUWVSZzJPN21EMUFvSnhLc09OQW9DOThpT3B0aU9RcjZxWUNDZ3BFNTU0dk1qWHV3NHFZay1FdnFvNkV1MG5vWWNB?oc=5",
   "source": "112 Nederland",
   "region": "Netherlands",
@@ -3474,7 +3478,11 @@
    "beknel",
    "bekneld"
   ],
-  "first_seen": "2026-12-23T02:07:14.181911+00:00"
+  "first_seen": "2026-12-23T02:07:14.181911+00:00",
+  "lang": "nl",
+  "original_title": "Auto begint te rollen, vrouw raakt met voet bekneld",
+  "original_summary": "Auto begint te rollen, vrouw raakt met voet bekneld 112 Nederland",
+  "translated_from": "Dutch"
  },
  {
   "id": "65757bfc095ba680",
@@ -3673,8 +3681,8 @@
  },
  {
   "id": "06b7b2f2b25f6778",
-  "title": "Auto si ribalta a Molassana, anziano incastrato salvato dai vigili del fuoco. Strada chiusa per un'ora",
-  "summary": "Momenti di apprensione a Molassana, a Genova dove intorno alle 12 un'auto si è ribaltata. Alla guida c'era un uomo anziano, rimasto incastrato nell'abitacolo.",
+  "title": "Car overturns in Molassana, trapped elderly man saved by firefighters. Road closed for an hour",
+  "summary": "Moments of apprehension in Molassana, Genoa where around 12 a car overturned. An elderly man was driving and was stuck in the passenger compartment.",
   "url": "https://www.primocanale.it/cronaca/74859-genova-molassana-auto-ribaltata-anziano-incastrato-vigili-del-fuoco.html",
   "source": "Primocanale",
   "region": "Italy",
@@ -3685,7 +3693,11 @@
    "incastrat",
    "vigili del fuoco"
   ],
-  "first_seen": "2026-12-23T02:07:17.642835+00:00"
+  "first_seen": "2026-12-23T02:07:17.642835+00:00",
+  "lang": "it",
+  "original_title": "Auto si ribalta a Molassana, anziano incastrato salvato dai vigili del fuoco. Strada chiusa per un'ora",
+  "original_summary": "Momenti di apprensione a Molassana, a Genova dove intorno alle 12 un'auto si è ribaltata. Alla guida c'era un uomo anziano, rimasto incastrato nell'abitacolo.",
+  "translated_from": "Italian"
  },
  {
   "id": "1c81c5f143a6ae1b",
