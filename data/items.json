@@ -549,6 +549,25 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "62f5faa9aa1d41b5",
+  "title": "The bus collided with a truck. The driver was stuck and there were injured",
+  "summary": "In Opole, a city bus collided with a truck. Four passengers were injured, most likely the most seriously injured was the bus driver, who was stuck in the vehicle.",
+  "url": "https://tvn24.pl/opole/opole-zderzenie-ciezarowki-z-autobusem-sa-ranni-st9400737",
+  "source": "TVN24",
+  "region": "Poland",
+  "published": "2026-12-22T11:10:42+00:00",
+  "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-wypadek-w-opolu-ph9400742/alternates/WEBP_LANDSCAPE_1620",
+  "score": 7,
+  "tags": [
+   "zakleszcz"
+  ],
+  "first_seen": "2026-12-23T13:03:30.486952+00:00",
+  "lang": "pl",
+  "original_title": "Autobus zderzył się z ciężarówką. Kierowca był zakleszczony, są ranni",
+  "original_summary": "W Opolu miejski autobus zderzyÅ siÄ z samochodem ciÄÅ¼arowym. Poszkodowanych jest czworo pasaÅ¼erÃ³w, najprawdopodobniej najpowaÅ¼niej ranny zostaÅ kierowca autobusu, ktÃ³ry byÅ zakleszczony w pojeÅºdzie.",
+  "translated_from": "Polish"
+ },
+ {
   "id": "c5797e0aefdfa497",
   "title": "Serious accident near Nerchau: Fire brigade frees trapped man - LVZ",
   "summary": "Serious accident near Nerchau: Fire brigade frees trapped man LVZ - Leipziger Volkszeitung",
@@ -669,7 +688,7 @@
   "region": "Spain",
   "published": "2026-12-22T08:41:00+00:00",
   "image": "",
-  "score": 9,
+  "score": 13,
   "tags": [
    "bomberos",
    "excarcel"
@@ -3718,25 +3737,5 @@
   "original_title": "Homem morre após ficar preso às ferragens em acidente de carro em Mossoró",
   "original_summary": "Homem morre após ficar preso às ferragens em acidente de carro em Mossoró G1",
   "translated_from": "Portuguese"
- },
- {
-  "id": "4e5fab80a24c88e3",
-  "title": "Car starts rolling, woman's foot gets trapped",
-  "summary": "Car starts to roll, woman's foot becomes trapped 112 Netherlands",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtKQWZjNnlUanFnOHIxTFFSenBlVTgzMWxvRWx2WlFtXzJHSFNnUlVqMnRDdV8xeVprR3VoSjQtMXVMSmEtVXFiMksyS3BXYldJZUpwUWVSZzJPN21EMUFvSnhLc09OQW9DOThpT3B0aU9RcjZxWUNDZ3BFNTU0dk1qWHV3NHFZay1FdnFvNkV1MG5vWWNB?oc=5",
-  "source": "112 Nederland",
-  "region": "Netherlands",
-  "published": "2026-12-17T11:23:46+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-23T02:07:14.181911+00:00",
-  "lang": "nl",
-  "original_title": "Auto begint te rollen, vrouw raakt met voet bekneld",
-  "original_summary": "Auto begint te rollen, vrouw raakt met voet bekneld 112 Nederland",
-  "translated_from": "Dutch"
  }
 ]
