@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 05:55:19 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 07:11:12 +0000</lastBuildDate>
 <item>
 <title>Motorist trapped after collision with tram Loevesteinlaan The Hague</title>
 <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzE0eDhaZHRwSzVWTk1YWXVuc1RqTXdUZHpfWEJXXzNQZnZxd2RaZVZYVUloelVVWGFMbElTRVBWekhqakpHb2ZuejNSSVJIU0JMdTNYUG1lazlHcFlpeDZSVkpqQmItbTVXQUdSZzh4SmpXb3JhLTcwUnhyT0hHYlJLRDU4Q0N5MndrSFlVeHJ2MDBkY2c?oc=5</link>
@@ -92,6 +92,26 @@
 <pubDate>Tue, 22 Dec 2026 16:31:52 +0000</pubDate>
 <category>Brazil</category>
 <description>[Brazil] Car leaves the road and crashes into a tree. The injured person had to be extricated contato.lu (Source: contacto.lu)</description>
+</item>
+<item>
+<title>These are the new tools of the Valencia firefighters to free people trapped after an accident</title>
+<link>https://www.elperiodicodeaqui.com/valencia/son-nuevas-herramientas-bomberos-valencia-liberar-personas-atrapadas-accidente_100126126_102.html</link>
+<guid isPermaLink="false">3930f22538918a8a</guid>
+<pubDate>Tue, 22 Dec 2026 16:01:00 +0000</pubDate>
+<category>Spain</category>
+<description>[Spain] The devices run on batteries and are part of an investment of more than 1.1 million euros to modernize emergency resources... (Source: El Periodico de Aquí)</description>
+<media:content url="https://www.elperiodicodeaqui.com/uploads/s1/21/26/79/1/excarc_23_1200x630.jpeg" medium="image"/>
+<enclosure url="https://www.elperiodicodeaqui.com/uploads/s1/21/26/79/1/excarc_23_1200x630.jpeg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene</title>
+<link>https://www.tvprato.it/incidente-sulla11-autista-rimane-incastrato-nellabitacolo-del-camion-intervengono-i-vigili-del-fuoco/</link>
+<guid isPermaLink="false">87cba91bf594450b</guid>
+<pubDate>Tue, 22 Dec 2026 16:01:00 +0000</pubDate>
+<category>Italy</category>
+<description>[Italy] Accident late yesterday afternoon on the A11 Firenze-Mare motorway, where a rear-end collision occurred in the stretch between Prato Ovest and Prato Est. The accident occurred around 6.30pm ... (Source: TV Prato)</description>
+<media:content url="https://www.tvprato.it/wp-content/uploads/2026/12/IMG-20261222-WA0012.webp" medium="image"/>
+<enclosure url="https://www.tvprato.it/wp-content/uploads/2026/12/IMG-20261222-WA0012.webp" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Driver extricated after vehicle crashes into Brownsburg building</title>
@@ -1720,23 +1740,5 @@
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR (Source: SWR)</description>
-</item>
-<item>
-<title>A delivery van collided with a truck. The driver was trapped in the crashed car</title>
-<link>https://www.portalbraniewo.pl/artykul/8587,dostawczak-zderzyl-sie-z-ciezarowka-kierowca-byl-uwieziony-w-rozbitym-aucie</link>
-<guid isPermaLink="false">3965b5b2551903d3</guid>
-<pubDate>Thu, 17 Dec 2026 04:46:00 +0000</pubDate>
-<category>Poland</category>
-<description>[Poland] A serious accident near Sawymi in the Pieniężno commune. A delivery van collided with a truck. Firefighters freed the stuck driver. (Source: portalbraniewo)</description>
-</item>
-<item>
-<title>Accident in Sögel: Five people injured, woman in danger of death</title>
-<link>https://www.noz.de/lokales/polizeimeldungen-emsland/artikel/unfall-auf-l54-in-soegel-fuenf-menschen-verletzt-51912900</link>
-<guid isPermaLink="false">690bc19b8f9c1d2f</guid>
-<pubDate>Thu, 17 Dec 2026 04:27:00 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] Five people were injured in a head-on crash on the L54 in Sögel. Two occupants had to be freed from their Opel. (Source: noz)</description>
-<media:content url="https://images.noz-mhn.de/img/51913537/crop/cbase_16_9-w1200/678891651/797459246/2026-12-17-13-03-anonymisieren.jpg" medium="image"/>
-<enclosure url="https://images.noz-mhn.de/img/51913537/crop/cbase_16_9-w1200/678891651/797459246/2026-12-17-13-03-anonymisieren.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>

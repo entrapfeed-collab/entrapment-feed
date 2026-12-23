@@ -197,6 +197,46 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "3930f22538918a8a",
+  "title": "These are the new tools of the Valencia firefighters to free people trapped after an accident",
+  "summary": "The devices run on batteries and are part of an investment of more than 1.1 million euros to modernize emergency resources...",
+  "url": "https://www.elperiodicodeaqui.com/valencia/son-nuevas-herramientas-bomberos-valencia-liberar-personas-atrapadas-accidente_100126126_102.html",
+  "source": "El Periodico de Aquí",
+  "region": "Spain",
+  "published": "2026-12-22T16:01:00+00:00",
+  "image": "https://www.elperiodicodeaqui.com/uploads/s1/21/26/79/1/excarc_23_1200x630.jpeg",
+  "score": 8,
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "first_seen": "2026-12-23T07:10:55.889041+00:00",
+  "lang": "es",
+  "original_title": "Así son las nuevas herramientas de los bomberos de Valencia para liberar a personas atrapadas tras un accidente",
+  "original_summary": "Los dispositivos funcionan con batería y forman parte de una inversión de más de 1,1 millones de euros para modernizar los recursos de emergencias ...",
+  "translated_from": "Spanish"
+ },
+ {
+  "id": "87cba91bf594450b",
+  "title": "Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene",
+  "summary": "Accident late yesterday afternoon on the A11 Firenze-Mare motorway, where a rear-end collision occurred in the stretch between Prato Ovest and Prato Est. The accident occurred around 6.30pm ...",
+  "url": "https://www.tvprato.it/incidente-sulla11-autista-rimane-incastrato-nellabitacolo-del-camion-intervengono-i-vigili-del-fuoco/",
+  "source": "TV Prato",
+  "region": "Italy",
+  "published": "2026-12-22T16:01:00+00:00",
+  "image": "https://www.tvprato.it/wp-content/uploads/2026/12/IMG-20261222-WA0012.webp",
+  "score": 9,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-23T07:10:57.227000+00:00",
+  "lang": "it",
+  "original_title": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco",
+  "original_summary": "Incidente nel tardo pomeriggio di ieri sull’autostrada A11 Firenze-Mare, dove si è verificato un tamponamento nel tratto compreso tra Prato Ovest e Prato Est. Il sinistro è avvenuto intorno alle 18.30 ...",
+  "translated_from": "Italian"
+ },
+ {
   "id": "154935f4d9188b57",
   "title": "Driver extricated after vehicle crashes into Brownsburg building",
   "summary": "Driver extricated after vehicle crashes into Brownsburg building Current Publishing",
@@ -3717,46 +3757,6 @@
   "lang": "de",
   "original_title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
   "original_summary": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR",
-  "translated_from": "German"
- },
- {
-  "id": "3965b5b2551903d3",
-  "title": "A delivery van collided with a truck. The driver was trapped in the crashed car",
-  "summary": "A serious accident near Sawymi in the Pieniężno commune. A delivery van collided with a truck. Firefighters freed the stuck driver.",
-  "url": "https://www.portalbraniewo.pl/artykul/8587,dostawczak-zderzyl-sie-z-ciezarowka-kierowca-byl-uwieziony-w-rozbitym-aucie",
-  "source": "portalbraniewo",
-  "region": "Poland",
-  "published": "2026-12-17T04:46:00+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "strażacy",
-   "uwięzion",
-   "zakleszcz"
-  ],
-  "first_seen": "2026-12-19T17:36:54.023555+00:00",
-  "lang": "pl",
-  "original_title": "Dostawczak zderzył się z ciężarówką. Kierowca był uwięziony w rozbitym aucie",
-  "original_summary": "Groźny wypadek pod Sawitami w gminie Pieniężno. Dostawczak zderzył się z ciężarówką. Strażacy uwalniali zakleszczonego kierowcę.",
-  "translated_from": "Polish"
- },
- {
-  "id": "690bc19b8f9c1d2f",
-  "title": "Accident in Sögel: Five people injured, woman in danger of death",
-  "summary": "Five people were injured in a head-on crash on the L54 in Sögel. Two occupants had to be freed from their Opel.",
-  "url": "https://www.noz.de/lokales/polizeimeldungen-emsland/artikel/unfall-auf-l54-in-soegel-fuenf-menschen-verletzt-51912900",
-  "source": "noz",
-  "region": "Germany",
-  "published": "2026-12-17T04:27:00+00:00",
-  "image": "https://images.noz-mhn.de/img/51913537/crop/cbase_16_9-w1200/678891651/797459246/2026-12-17-13-03-anonymisieren.jpg",
-  "score": 6,
-  "tags": [
-   "befreit"
-  ],
-  "first_seen": "2026-12-17T16:49:53.652635+00:00",
-  "lang": "de",
-  "original_title": "Unfall in Sögel: Fünf Menschen verletzt, Frau in Lebensgefahr",
-  "original_summary": "Bei einem Frontalcrash auf der L54 in Sögel wurden fünf Menschen verletzt. Zwei Insassen mussten aus ihrem Opel befreit werden.",
   "translated_from": "German"
  }
 ]
