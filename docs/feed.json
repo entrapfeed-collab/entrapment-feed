@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "62b421028deaf5d0",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0tsemJ2TWpLWnBWYlRQV2g2VGN4YWlPUGFrR2VFRUFKSVE0NGVjQzJ6Y0poRi15LWR4WnMza3hHdDc3aTYwdjJESUcwMHBLdENfNzY0anlSUU9jWmQ3WDJqaTJDeUwwbWpGdUJnM2UzeU8ySGNPdVJHY3VXb182VEF6SjFyWmxZRGlsRndZYWZKMXVGUUs4RzlKNWU?oc=5",
+   "title": "Casualty cut free after crash on Carlyon Road in St Austell",
+   "content_text": "Casualty cut free after crash on Carlyon Road in St Austell CornishStuff",
+   "image": null,
+   "date_published": "2026-12-23T19:34:33+00:00",
+   "tags": [
+    "UK",
+    "cut free"
+   ],
+   "_source": "CornishStuff"
+  },
+  {
    "id": "0e683f68f61e5454",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFRaVS1fRjRZa09kNGwyUkNPT0pUekhzbVVvTTBRNU4zQm4tanR3SmhsRUZIZDhqOHJDYWhyeURUcGE5cDJRUEFrcjExWUN4V3V0WDh0cTY5TUQ1bHB4VUtLc2dyWkxScmVjcEliamQyeGZ3RFl6X0JqQlBvdjgxTW5TWFVOYVpuYmtJYktoWDVRWjRqOWFYWA?oc=5",
    "title": "Crash between cars in Valsugana, driver stuck between the sheets of metal",
@@ -164,6 +177,19 @@
     "feuerwehr"
    ],
    "_source": "Schwarzwälder Bote"
+  },
+  {
+   "id": "ce5f0af6519c3158",
+   "url": "https://www.lakemchenryscanner.com/2026/12/23/driver-trapped-after-car-leaves-roadway-hits-embankment-goes-airborne-and-rolls-over-in-wooded-area-near-woodstock/",
+   "title": "Driver trapped after car leaves roadway, hits embankment, goes airborne and rolls over in wooded area near Woodstock",
+   "content_text": "A man was hospitalized after his vehicle went off the roadway into a wooded area, struck an embankment, went airborne and rolled over, leaving him trapped inside near Woodstock Tuesday evening, fire officials said.",
+   "image": "https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/WFRD-Lily-Pond-Rollover-12_22_26-0004-scaled.jpg",
+   "date_published": "2026-12-23T05:34:00+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "Lake and McHenry County Scanner"
   },
   {
    "id": "04323fb833b6a85c",
@@ -2698,33 +2724,6 @@
     "extricated"
    ],
    "_source": "Hoodline"
-  },
-  {
-   "id": "a368c7d3ad972ab4",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZnNTZ2xmX3FBQmpRdVJXZjlERUJ5V3NSQmhQVjJaMjNhWTFQNGMzamJWVHN6RGJ5SHR3NWc2TXBWOVpZalhSaG1kZ3dBX3ZQNF9sS0wzLWFCdXk1RXpmRkh1bVJ5YWRRMVhDRnNNd1FFVXhvV3lrTjFCNVdiSExvZ1NlU0VoRi0yMjRkRnZzalNrLXp4TzdlcWRJMFZaS1ZoTldmR1BBT1hFdnR3cjV5d241TXhwYk92clN4Uk11NnV0MkpRdGhFQUhKRUlUR25BSEc5Z2ZnQQ?oc=5",
-   "title": "Serious accident on L3025 near Weilmünster: Fire brigade frees drivers from Audi",
-   "content_text": "Serious accident on L3025 near Weilmünster: Fire brigade frees drivers from Audi Central Hesse",
-   "image": null,
-   "date_published": "2026-12-17T22:00:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "Mittelhessen"
-  },
-  {
-   "id": "05292fe2705954ae",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemIyZkFjZWN5cXFLNmxFanltdFdzNHM4SUNsRF9mSmlyZU93MEFMOWh6ZVFnZTlRWnh4SHNIUTdlTkpaT3RJWEpTSnhGSmkzbjJ2MUQwRXJJZzRaQlZIXzMwVWNBM0o1dlVhNHNpUTM5alNjVzNuVVR6M2ZqbVdnQ1BOd2ZjNDRfNEo0akVGWmhsOFRMc3FBT1hR?oc=5",
-   "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Richmond Times-Dispatch",
-   "content_text": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph Richmond Times-Dispatch",
-   "image": null,
-   "date_published": "2026-12-17T19:30:00+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "Richmond Times-Dispatch"
   }
  ]
 }
