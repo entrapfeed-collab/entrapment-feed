@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 01:10:07 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 02:07:34 +0000</lastBuildDate>
 <item>
 <title>A11 motorway: accident with a lorry between east and west Prato. Driver stuck. Traffic at a standstill</title>
 <link>https://www.firenzepost.it/2026/12/22/autostrada-a11-incidente-con-un-tir-fra-prato-est-e-ovest-autista-incastrato-traffico-in-tilt/</link>
@@ -1606,6 +1606,14 @@
 <description>[Brazil] Man dies after being stuck to hardware in car accident in Mossoró G1 (Source: G1)</description>
 </item>
 <item>
+<title>Auto begint te rollen, vrouw raakt met voet bekneld</title>
+<link>https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtKQWZjNnlUanFnOHIxTFFSenBlVTgzMWxvRWx2WlFtXzJHSFNnUlVqMnRDdV8xeVprR3VoSjQtMXVMSmEtVXFiMksyS3BXYldJZUpwUWVSZzJPN21EMUFvSnhLc09OQW9DOThpT3B0aU9RcjZxWUNDZ3BFNTU0dk1qWHV3NHFZay1FdnFvNkV1MG5vWWNB?oc=5</link>
+<guid isPermaLink="false">4e5fab80a24c88e3</guid>
+<pubDate>Thu, 17 Dec 2026 11:23:46 +0000</pubDate>
+<category>Netherlands</category>
+<description>[Netherlands] Auto begint te rollen, vrouw raakt met voet bekneld 112 Nederland (Source: 112 Nederland)</description>
+</item>
+<item>
 <title>Woman trapped between cars in Lieshout, fire brigade frees her</title>
 <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnFTcHoxcU5aRlY4eEkwQUt2MDJQX1ZkNE1fdWJqR1lsV2lBZnVtbVhWUGxnZnh0anlaVFM0QkVFc0w4bzRJcWRHdE0xX0pxOWw1RXk2NElPMHIydmNGN0tsMTNjdW45QXJ6aUIyUG1iTzRfRmpnZE5pWDV3dmw4OF9PNURPQmIwV3V0elVxc3NlM3J2Z0M0?oc=5</link>
 <guid isPermaLink="false">65757bfc095ba680</guid>
@@ -1688,6 +1696,16 @@
 <description>[Germany] Authorities rescued over 30 passengers who were trapped after an accident on the Bac Giang - Lang Son highway. Vietnam.vn (Source: Vietnam.vn)</description>
 </item>
 <item>
+<title>Auto si ribalta a Molassana, anziano incastrato salvato dai vigili del fuoco. Strada chiusa per un&#x27;ora</title>
+<link>https://www.primocanale.it/cronaca/74859-genova-molassana-auto-ribaltata-anziano-incastrato-vigili-del-fuoco.html</link>
+<guid isPermaLink="false">06b7b2f2b25f6778</guid>
+<pubDate>Thu, 17 Dec 2026 05:50:00 +0000</pubDate>
+<category>Italy</category>
+<description>[Italy] Momenti di apprensione a Molassana, a Genova dove intorno alle 12 un&#x27;auto si è ribaltata. Alla guida c&#x27;era un uomo anziano, rimasto incastrato nell&#x27;abitacolo. (Source: Primocanale)</description>
+<media:content url="https://www.primocanale.it/images/effettopioggiasufoto35p52331.png" medium="image"/>
+<enclosure url="https://www.primocanale.it/images/effettopioggiasufoto35p52331.png" type="image/jpeg" length="0"/>
+</item>
+<item>
 <title>Trapped under truck tires: 22-year-old woman has to be freed with special tools</title>
 <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5</link>
 <guid isPermaLink="false">1c81c5f143a6ae1b</guid>
@@ -1720,21 +1738,5 @@
 <pubDate>Thu, 17 Dec 2026 01:19:47 +0000</pubDate>
 <category>Canada</category>
 <description>[Canada] Vehicle crash with person trapped on Oak Street, Queens NY NewsBreak: Local News &amp; Alerts (Source: NewsBreak: Local News &amp; Alerts)</description>
-</item>
-<item>
-<title>Crash with possible entrapment at Cleveland &amp; Dublin Granville, Columbus OH</title>
-<link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnFNZ0VkN1NWVk15Rm4xd1p5Y1lXVnc1Y2QzOVBLQ2NmZTRmQ1J2TmpOckwzem96bWtvak9XQ0hMbVRQdTdSNHpFa2JPcDZqZy1NeHhOcWFHM0xDR3prRmNqb3J4WnZWakNTX0V5cTBjMUIyZkJiZ2FaM05vZ184c2c3VC1ORXZPZkE4V3RydUtLYW42czZSdWIzWVFyZEhxQmd0ZXI2TXVFbWVXSDV4Uzc2YnMzU0RIMXJvYWI2bFpCRVk?oc=5</link>
-<guid isPermaLink="false">503913bf3b1c494a</guid>
-<pubDate>Thu, 17 Dec 2026 00:47:16 +0000</pubDate>
-<category>USA</category>
-<description>[USA] Crash with possible entrapment at Cleveland &amp; Dublin Granville, Columbus OH NewsBreak: Local News &amp; Alerts (Source: NewsBreak: Local News &amp; Alerts)</description>
-</item>
-<item>
-<title>Frontal crash massively jams the handlebars</title>
-<link>https://polizei.news/2026/12/17/frontalcrash-klemmt-lenker-massiv-ein-feuerwehr-befreit-ihn-mit-hydraulischem-geraet/</link>
-<guid isPermaLink="false">1c3ea314c5884d1e</guid>
-<pubDate>Thu, 17 Dec 2026 00:10:00 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] (Seibersdorf, municipality of Grafendorf near Hartberg, Styria). On Wednesday, December 16, 2026, the Grafendorf and Penzendorf volunteer fire departments were involved in a serious traffic accident at 2:27 p.m. (Source: polizei)</description>
 </item>
 </channel></rss>

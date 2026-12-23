@@ -2509,6 +2509,20 @@
    "_source": "G1"
   },
   {
+   "id": "4e5fab80a24c88e3",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtKQWZjNnlUanFnOHIxTFFSenBlVTgzMWxvRWx2WlFtXzJHSFNnUlVqMnRDdV8xeVprR3VoSjQtMXVMSmEtVXFiMksyS3BXYldJZUpwUWVSZzJPN21EMUFvSnhLc09OQW9DOThpT3B0aU9RcjZxWUNDZ3BFNTU0dk1qWHV3NHFZay1FdnFvNkV1MG5vWWNB?oc=5",
+   "title": "Auto begint te rollen, vrouw raakt met voet bekneld",
+   "content_text": "Auto begint te rollen, vrouw raakt met voet bekneld 112 Nederland",
+   "image": null,
+   "date_published": "2026-12-17T11:23:46+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "112 Nederland"
+  },
+  {
    "id": "65757bfc095ba680",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnFTcHoxcU5aRlY4eEkwQUt2MDJQX1ZkNE1fdWJqR1lsV2lBZnVtbVhWUGxnZnh0anlaVFM0QkVFc0w4bzRJcWRHdE0xX0pxOWw1RXk2NElPMHIydmNGN0tsMTNjdW45QXJ6aUIyUG1iTzRfRmpnZE5pWDV3dmw4OF9PNURPQmIwV3V0elVxc3NlM3J2Z0M0?oc=5",
    "title": "Woman trapped between cars in Lieshout, fire brigade frees her",
@@ -2647,6 +2661,20 @@
    "_source": "Vietnam.vn"
   },
   {
+   "id": "06b7b2f2b25f6778",
+   "url": "https://www.primocanale.it/cronaca/74859-genova-molassana-auto-ribaltata-anziano-incastrato-vigili-del-fuoco.html",
+   "title": "Auto si ribalta a Molassana, anziano incastrato salvato dai vigili del fuoco. Strada chiusa per un'ora",
+   "content_text": "Momenti di apprensione a Molassana, a Genova dove intorno alle 12 un'auto si è ribaltata. Alla guida c'era un uomo anziano, rimasto incastrato nell'abitacolo.",
+   "image": "https://www.primocanale.it/images/effettopioggiasufoto35p52331.png",
+   "date_published": "2026-12-17T05:50:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Primocanale"
+  },
+  {
    "id": "1c81c5f143a6ae1b",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
    "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
@@ -2700,33 +2728,6 @@
     "trapped"
    ],
    "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "503913bf3b1c494a",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnFNZ0VkN1NWVk15Rm4xd1p5Y1lXVnc1Y2QzOVBLQ2NmZTRmQ1J2TmpOckwzem96bWtvak9XQ0hMbVRQdTdSNHpFa2JPcDZqZy1NeHhOcWFHM0xDR3prRmNqb3J4WnZWakNTX0V5cTBjMUIyZkJiZ2FaM05vZ184c2c3VC1ORXZPZkE4V3RydUtLYW42czZSdWIzWVFyZEhxQmd0ZXI2TXVFbWVXSDV4Uzc2YnMzU0RIMXJvYWI2bFpCRVk?oc=5",
-   "title": "Crash with possible entrapment at Cleveland & Dublin Granville, Columbus OH",
-   "content_text": "Crash with possible entrapment at Cleveland & Dublin Granville, Columbus OH NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-17T00:47:16+00:00",
-   "tags": [
-    "USA",
-    "entrapment"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "1c3ea314c5884d1e",
-   "url": "https://polizei.news/2026/12/17/frontalcrash-klemmt-lenker-massiv-ein-feuerwehr-befreit-ihn-mit-hydraulischem-geraet/",
-   "title": "Frontal crash massively jams the handlebars",
-   "content_text": "(Seibersdorf, municipality of Grafendorf near Hartberg, Styria). On Wednesday, December 16, 2026, the Grafendorf and Penzendorf volunteer fire departments were involved in a serious traffic accident at 2:27 p.m.",
-   "image": null,
-   "date_published": "2026-12-17T00:10:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "feuerwehr"
-   ],
-   "_source": "polizei"
   }
  ]
 }
