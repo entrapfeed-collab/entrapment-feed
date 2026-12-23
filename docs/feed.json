@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "046864eb62a5e775",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOFRxS3JORm0yZ0FfR1gtU1dHMXpRN2ROVTlibnpWWVBLNVQ5dEVWNS1ZbHc2R2QyMXVNelN6Nms4bEM3Mm5zVVJuenhTQmJxak1QMW5EalBPdzhKNzVpSmlpTnNERVZLTVcwcm1vOUF5MUVQYWJyQV9GaFl1Rml4VDhzZk1ReWVHMDBjWUFJNVNYUHU5b0tlWklCUkxFWU9Fc053VG5zUm9kUVNTT3dUWXNaSllNOHVITmFXVmNjcFNoNkVFckVTSTBMQmxHc0lqdkV4TWNR?oc=5",
+   "title": "Emergency services at scene of crash as person trapped in vehicle",
+   "content_text": "Emergency services at scene of crash as person trapped in vehicle Belfast Telegraph",
+   "image": null,
+   "date_published": "2026-12-23T14:45:00+00:00",
+   "tags": [
+    "UK",
+    "trapped"
+   ],
+   "_source": "Belfast Telegraph"
+  },
+  {
    "id": "94798338f742a03d",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
    "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
@@ -44,6 +57,21 @@
     "trapped"
    ],
    "_source": "DayakDaily"
+  },
+  {
+   "id": "ac552159982b8f3b",
+   "url": "https://www.schwarzwaelder-bote.de/lokales/freiburg/lob-von-der-feuerwehr-badenova-mitarbeiter-befreien-eingeklemmten-radfahrer-in-freiburg-79892632.html",
+   "title": ": Badenova employees free a trapped cyclist in Freiburg",
+   "content_text": "Didn't hesitate for a second: Badenova employees freed a cyclist trapped under a car in Freiburg on Tuesday morning - even before the fire department arrived. The police are currently looking for the person who caused the accident.",
+   "image": "https://cdn.schwarzwaelder-bote.de/2026/12/23/23f258ab-4747-48b3-9e3c-3c233dea47dc.jpg?width=1200&crop=4284%2C2410%2C0%2C1651&format=webp&token=93dba8d1845dc0344daf98190a4b836b345c1eaa8d29c5991baf5b69eb4075a0",
+   "date_published": "2026-12-23T06:46:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Schwarzwälder Bote"
   },
   {
    "id": "04323fb833b6a85c",
@@ -2700,32 +2728,6 @@
     "bekneld"
    ],
    "_source": "WÃ¢ldNet"
-  },
-  {
-   "id": "5996469b9124c784",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUIzNklBSURfSjlCeGlfdjItelpnY2RINE93cGhObXhxcHVING9pYTctTXA4THg3bWtRZkwwYkZiZWJWZmswaGxCZmxBWVQ4aWlRRVlIbDBHWFhNM0VMeUhHVnY3OGNmNFV4WDRnN3RMNkdObktBWC1Ba003RjViNFVFQVM4WGdnTFdQWE52Wnk3aUZRYnN0NW1tRzJBOFdyS1I5M2VCQU1fZw?oc=5",
-   "title": "Woman cut free from car after collision with parked van in Luton",
-   "content_text": "Woman cut free from car after collision with parked van in Luton Luton Today",
-   "image": null,
-   "date_published": "2026-12-17T12:11:00+00:00",
-   "tags": [
-    "UK",
-    "cut free"
-   ],
-   "_source": "Luton Today"
-  },
-  {
-   "id": "7a4bbafb86dc4d5c",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcF9fRTRsenlDdmU4VDR2bTl2SU5zbHpPUWxvbUlHdXFXaEwxSG85TDlQNE1TWjU4ZXR5UFZMUVdQY3h6dG96UC1DYnB3RTM4X0RVRmgyMkU3d3dWaU1rMUgtTFJMakQ1RFRjY2NuWHViWThUN2o5OXBTeThRQVFPdnVUanAwUTFXQzFBc2JfemUzcXRnR0ZEdTI4T1BGZ9IBrAFBVV95cUxPN3Z5Ukp5VFRIYUFWRElzQ3Jkb3ZtMTJPdnZlZ0U0eTlEX3RvSlpvSFY5eWRLUjdSOGFXM3RhampVLXFBZUhUR2w2SlE1d3dDM2RJSHhqaDl2NUE0VVRyRVlHUWxKQ2cxbV9feElGSlZuc0o4V2hQeXlSMmhieHVMMjVsM19BNkVPaWMyLWJ5WE1rODc1Y1NrQzgxWGNJaGJHbG5GOEhoaUNZc3JS?oc=5",
-   "title": "Man dies after being trapped in car accident in Mossoró",
-   "content_text": "Man dies after being stuck to hardware in car accident in Mossoró G1",
-   "image": null,
-   "date_published": "2026-12-17T11:27:43+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "G1"
   }
  ]
 }
