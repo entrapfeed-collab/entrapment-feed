@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "dd9cbea072e8154c",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzE0eDhaZHRwSzVWTk1YWXVuc1RqTXdUZHpfWEJXXzNQZnZxd2RaZVZYVUloelVVWGFMbElTRVBWekhqakpHb2ZuejNSSVJIU0JMdTNYUG1lazlHcFlpeDZSVkpqQmItbTVXQUdSZzh4SmpXb3JhLTcwUnhyT0hHYlJLRDU4Q0N5MndrSFlVeHJ2MDBkY2c?oc=5",
+   "title": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag",
+   "content_text": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag District8.net",
+   "image": null,
+   "date_published": "2026-12-22T23:57:58+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "District8.net"
+  },
+  {
    "id": "4987ea354f927d26",
    "url": "https://www.firenzepost.it/2026/12/22/autostrada-a11-incidente-con-un-tir-fra-prato-est-e-ovest-autista-incastrato-traffico-in-tilt/",
    "title": "A11 motorway: accident with a lorry between east and west Prato. Driver stuck. Traffic at a standstill",
@@ -2715,19 +2729,6 @@
     "befreit"
    ],
    "_source": "noz"
-  },
-  {
-   "id": "81be0c7cabeb45bc",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3JTc0pEU1E0YmFFRnZEOGpGU2FFc09sSGd4MlhzZi1WdUxqQVdoQnZyTWdfMEpHeDR1dV91X1RGUlFPcFBzV0dSQTBIY3NNZnpWaW9yWXJLZWw5TjVobDJ1MnVKSXZEa2t6QURod3Z3Mm91REhuUW5aNFMzZWtiMkFQaElvTWZqcmo4ekVfSkVOaHBRclc4UHVsREplQkxneDZHd2hCbmxxclh0Nm5Eb2RiTXd4dw?oc=5",
-   "title": "Vehicle crash with person trapped on Oak Street, Queens NY",
-   "content_text": "Vehicle crash with person trapped on Oak Street, Queens NY NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-17T01:19:47+00:00",
-   "tags": [
-    "Canada",
-    "trapped"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
   }
  ]
 }
