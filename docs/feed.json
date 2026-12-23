@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "1efa375a1a420d88",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDBDRlNfYWo5SEVaTFRRTnNvTi1zWjZVNmV2UldNcE9WWUtjQlpUc0l2c1VreWxhaEd4a3BuNzVSR2JvWkc1V0JvcVpHZENqNEV4cFdMUzNPbGxVOEVWamJOcEJSUDd0UGdpanJ0N3pSWmRhZUd3ZGN1dUh0eEV6WkNiV1ZhWVlEQktxdnRINEhOUG5WcFI5V1dCVEYwTGZsNXRUaTR5YnZ6bVBjV1VkQ1pMaE13dw?oc=5",
+   "title": "Verkehrsunfall in Hückelhoven: Auto überschlägt sich nach Zusammenstoß – eine Person eingeklemmt",
+   "content_text": "Verkehrsunfall in Hückelhoven: Auto überschlägt sich nach Zusammenstoß – eine Person eingeklemmt RP Online",
+   "image": null,
+   "date_published": "2026-12-23T17:00:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "RP Online"
+  },
+  {
    "id": "4c952fd3e52edf72",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNTZ0OHQ5cVR6Sm93U2tsTWkxYzh6ekxmc0RzUWZKcFpWc0ctSlZfVEJ2RGp6bFUwZDdfd3FGajFTa29OU29Uc1JBY2ItcWRLY1ZTd3JibEtySXdtYkFqejdydXIwbHdiTTA1d0dlb0NPU1BwUXFKLWNpUnhtaVFuM2dlTjl1bDNMS011eXdsMndZQTFqUm8waEVnY3hCSFVkYWZLVVJDemhKN0ItUEhJOUR4OE1DQTh6dzJEVGV2bjNGRFQ4ZjdhV0xfWXItbEd2V3VEQjVWQjhPc3U1a2Z0Mw?oc=5",
    "title": "The fire brigade has been alerted: Serious accident on the L424 near Sulz – person trapped",
@@ -44,6 +57,19 @@
     "entrapment"
    ],
    "_source": "WPDE"
+  },
+  {
+   "id": "77d03f0ff702eee0",
+   "url": "https://www.msn.com/de-de/nachrichten/other/auto-%C3%BCberschl%C3%A4gt-sich-nach-zusammensto%C3%9F-eine-person-eingeklemmt/ar-AA2kd9HY",
+   "title": "Auto überschlägt sich nach Zusammenstoß",
+   "content_text": "Hückelhoven. Auf der Jülicher Straße in Hückelhoven sind am Dienstagnachmittag drei Fahrzeuge in einen Unfall verwickelt worden. Ein Auto blieb auf dem Dach liegen. Eine Person wurde schwer, aber nich ...",
+   "image": null,
+   "date_published": "2026-12-23T09:00:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "RP ONLINE on MSN"
   },
   {
    "id": "aa7a0aac0ba7aa43",
@@ -641,6 +667,19 @@
     "bomberos"
    ],
    "_source": "Ferrol 360"
+  },
+  {
+   "id": "181e3b0859bfa0f2",
+   "url": "https://www.tagesspiegel.de/berlin/dpa-unfall-zwischen-auto-und-hauswand-eingeklemmt-junge-frau-verletzt-16442826.html",
+   "title": "Unfall: Zwischen Auto und Hauswand eingeklemmt - junge Frau verletzt",
+   "content_text": "Eine Frau wird zwischen einem Auto und einer Hauswand eingeklemmt und dabei verletzt. Sie wird per Rettungshubschrauber in eine Klinik gebracht.",
+   "image": "https://www.tagesspiegel.de/images/16442825/alternates/BASE_16_9_W1400/1797920817000/rettungsdienst.jpeg",
+   "date_published": "2026-12-22T06:26:27+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Tagesspiegel"
   },
   {
    "id": "b0df4e700153c532",
@@ -2687,46 +2726,6 @@
     "extricated"
    ],
    "_source": "WAVY.com"
-  },
-  {
-   "id": "d262b60c6f9f0d38",
-   "url": "https://www.msn.com/en-us/news/other/one-dead-after-vehicle-pinned-between-two-semis-in-boone-county-crash/ar-AA2iez7m",
-   "title": "One dead after vehicle pinned between two semis in Boone County crash",
-   "content_text": "One dead after vehicle pinned between two semis in Boone County crash WHO13.com",
-   "image": null,
-   "date_published": "2026-12-17T17:19:39+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "WHO13.com"
-  },
-  {
-   "id": "fb92291ebb14b0ec",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWDRrTE5Ob0xXcnVHRTZCejVRb3gwSnExa1Z4ZDJmTGwxakdickxweUpac0VoR2JDN0JlWkdKT3REeHIzVGVKNWlhS01Ba3dkOXFnMTBVc0VuU0JiN0hHcEVaLTc5bW1UWldQXzd1YmRJMFo4bVJQVi1pTVotcmdJUHRfRlNnVVkwajF5R2xCLTZTaS1YU3hJc3ktNzV0QTV4QVFhQkZUR2Zudw?oc=5",
-   "title": "Driver dies trapped in wreckage in accident between trailer and car | HiperNotícias - You are well informed - HiperNotícias",
-   "content_text": "Driver dies trapped in wreckage in accident between trailer and car | HiperNotícias - You are well informed HiperNotícias - You are well informed",
-   "image": null,
-   "date_published": "2026-12-17T16:27:00+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "HiperNotícias - Você bem informado"
-  },
-  {
-   "id": "eb76bf64d15ce58a",
-   "url": "https://en.philenews.com/local/kato-polemidia-limassol-driver-freed-car-ditch-fire-service-live/",
-   "title": "Driver freed after car ends up in Limassol ditch",
-   "content_text": "Firefighters freed a woman who was trapped in her car after it ended up in a ditch in Kato Polemidia in the Limassol district, on Thursday afternoon. She was freed using rescue equipment and handed ...",
-   "image": "https://en.philenews.com/wp-content/uploads/2026/12/Driver-freed-after-car-ends-up-in-Limassol-ditch.jpg",
-   "date_published": "2026-12-17T16:00:00+00:00",
-   "tags": [
-    "Australia",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "en.philenews"
   }
  ]
 }
