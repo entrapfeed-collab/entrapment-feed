@@ -56,6 +56,22 @@
   "translated_from": "Dutch"
  },
  {
+  "id": "4b59c7adfaff55ce",
+  "title": "Upstate man dies after being extricated from vehicle following head-on crash",
+  "summary": "Upstate man dies after being extricated from vehicle following head-on crash WYFF",
+  "url": "https://www.msn.com/en-us/news/other/upstate-man-dies-after-being-extricated-from-vehicle-following-head-on-crash/ar-AA2k85so",
+  "source": "WYFF",
+  "region": "USA",
+  "published": "2026-12-23T00:02:00+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-23T09:02:02.387970+00:00"
+ },
+ {
   "id": "dd9cbea072e8154c",
   "title": "Motorist trapped after collision with tram Loevesteinlaan The Hague",
   "summary": "Motorist trapped after collision with tram Loevesteinlaan The Hague District8.net",
@@ -2259,6 +2275,22 @@
   "translated_from": "Dutch"
  },
  {
+  "id": "ddbeccf4d46ef7ed",
+  "title": "Driver extricated after medical emergency causes crash: CSFD",
+  "summary": "Driver extricated after medical emergency causes crash: CSFD Yahoo",
+  "url": "https://www.msn.com/en-us/news/other/driver-extricated-after-medical-emergency-causes-crash-csfd/ar-AA2jWZgw",
+  "source": "Yahoo",
+  "region": "USA",
+  "published": "2026-12-19T21:07:44+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-23T09:02:02.388407+00:00"
+ },
+ {
   "id": "64d824955fb0cf50",
   "title": "Man is trapped in wreckage after collision between car and trailer in Coruripe",
   "summary": "A 50-year-old victim was rescued by Samu with serious injuries in the village of Poxim and transferred by helicopter to HGE, in Maceió.",
@@ -2818,6 +2850,37 @@
   ],
   "first_seen": "2026-12-20T08:49:02.603927+00:00",
   "lang": "en"
+ },
+ {
+  "id": "41fa62e3a0a5dfda",
+  "title": "Vehicle crash with trapped person on West Case Road, Columbus OH",
+  "summary": "Vehicle crash with trapped person on West Case Road, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1ZzelBnMkJXd3pFTkNFWF9TVHVmQUZLMDVuVWFwUUwxNGw5NXVIMEk3S2hNQkJ2X1VCVHZuQjhHZDB6cVUtVmJlT3hBdldNOE5WeW96anJiX3p4WUZGd3J4ZV9DY3I0ZU15Q3NwYThwOHV4YTZPSUtDT004Sm1vbDc3Q1FYZ1B0bnJNVWljajBuTUNteDBUdEQyNmR5eEsxbGswcjU4WGRFQUZTa2ZnVXZsbkNyVTZZLUdoRk94YV9zQng1?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-18T23:40:23+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-23T09:02:02.390257+00:00"
+ },
+ {
+  "id": "61472a29a5886744",
+  "title": "83-year-old woman extricated from Lexus after suffering critical injuries in crash - Villages-News.com",
+  "summary": "83-year-old woman extricated from Lexus after suffering critical injuries in crash Villages-News.com",
+  "url": "https://www.villages-news.com/2026/12/18/83-year-old-woman-extricated-from-lexus-after-suffering-critical-injuries-in-crash/",
+  "source": "Villages-News.com",
+  "region": "USA",
+  "published": "2026-12-18T23:30:54+00:00",
+  "image": "https://www.villages-news.com/wp-content/uploads/2026/12/This-Lexus-was-involved-in-the-crash-Friday-on-U.S.-Hwy.-441-1.jpg",
+  "score": 9,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-23T09:02:02.390506+00:00"
  },
  {
   "id": "e91bb85d18eab952",
@@ -3405,6 +3468,22 @@
   "translated_from": "Dutch"
  },
  {
+  "id": "a4dc4855e3cb21b1",
+  "title": "VBPD: Driver extricated following crash on N. Lynnhaven Road",
+  "summary": "VBPD: Driver extricated following crash on N. Lynnhaven Road WAVY.com",
+  "url": "https://www.msn.com/en-us/news/other/vbpd-driver-extricated-following-crash-on-n-lynnhaven-road/ar-AA2jNqzI",
+  "source": "WAVY.com",
+  "region": "USA",
+  "published": "2026-12-17T17:31:10+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-23T09:02:02.387440+00:00"
+ },
+ {
   "id": "d262b60c6f9f0d38",
   "title": "One dead after vehicle pinned between two semis in Boone County crash",
   "summary": "One dead after vehicle pinned between two semis in Boone County crash WHO13.com",
@@ -3659,100 +3738,5 @@
   "original_title": "Automobiliste raakt bekneld na botsing met tractor",
   "original_summary": "Automobiliste raakt bekneld na botsing met tractor GelreNieuws",
   "translated_from": "Dutch"
- },
- {
-  "id": "4d0d779fd576d4d3",
-  "title": "Fire brigade operation: Person trapped in a traffic accident - but things turned out differently",
-  "summary": "Fire brigade operation: Person trapped in a traffic accident - but things turned out differently Seevetal Volunteer Fire Department",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQk9zc3U3clF6dzlDaDltd1NtdDVlWExoTXprSmNIZUd6aUc1aTc2Y3ByTkhDdEhRdFdqeldvWDRqX1Y5WWxsR1lLckFTOXFLOE1KUktLN0wyWmVpYl9sMEF2ZGgwRnZ6c25PY2JGSloyTEtlMzlOYVNYRlJpM3JkVE9GVGxnQnZwY0dFYTctMkE3MHAyQkY0TngzMXF3OWdGVDNPQVJFZHVnWlJ2Ymk4UkNzQlIyR004SzI0UGdubHp5aGl0MW1RWWFFUjJNcmw5U3JWZG1vbFZSUVdpU0FF?oc=5",
-  "source": "Freiwillige Feuerwehr Seevetal",
-  "region": "Germany",
-  "published": "2026-12-17T11:03:53+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-17T11:46:32.578750+00:00",
-  "lang": "de",
-  "original_title": "Feuerwehreinsatz: Eingeklemmt Person bei Verkehrsunfall – doch es kam anders",
-  "original_summary": "Feuerwehreinsatz: Eingeklemmt Person bei Verkehrsunfall – doch es kam anders Freiwillige Feuerwehr Seevetal",
-  "translated_from": "German"
- },
- {
-  "id": "6f5cbdee053be652",
-  "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph",
-  "summary": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph Roanoke Times",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY29TVU9VTGFmbXdVSnNXeENFa3F2dlVJaTZnMjhVdUxOZ08ycXRtd3JXcnVDOV9SanptZHNjT3pObkV6WmJWRHhCRFgtV0lXRFNaNVJiQ2d1TkJHNGJzbnBQRmFDOWtyVkZacGc1MXhSYXBLcUxRbFBWSFVzZE1ObFY4T2xpWm45R3Q5R3JDOElWdkYwMzhpQm1DY0lsY1JfZ01RZQ?oc=5",
-  "source": "Roanoke Times",
-  "region": "USA",
-  "published": "2026-12-17T11:00:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-18T07:05:01.606698+00:00",
-  "lang": "en"
- },
- {
-  "id": "83c16811cf681816",
-  "title": "Woman becomes trapped in car due to collision with tractor in Velddriel, had to brake for crossing dog",
-  "summary": "Woman becomes trapped in car due to collision with tractor in Velddriel, had to brake for crossing dog Brabants Dagblad",
-  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRjRfWVpkRE5iSl9HQzQ4ZnpqY0dMZFF5WXRjYy1nRV9LbUVrUm1nd0duZkx6WDU2UXZrNjVYWmI4X2NQVGdwbENDNDRMQlItS2dZam9HOWtadGNuR3RZSUZ0enQ5NVR5Z3JocVZ3OVpRelNmZXNkTkcxQnpGcTVqcWxqUUgwNkZBZ1VqVXJuQlBINkVhSTI3S3RTOFZIRUYxSjhFeXFTdUp0UGlLWEJBM1FCZUVmM0E2WEwxOW56bWNrZUxTazJxbDF6elZNNXk2c2c0QWVuVl81VUNFUTJpRGFJS1M?oc=5",
-  "source": "Brabants Dagblad",
-  "region": "Netherlands",
-  "published": "2026-12-17T10:40:00+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-17T10:50:11.718659+00:00",
-  "lang": "nl",
-  "original_title": "Vrouw raakt bekneld in auto door botsing met tractor in Velddriel, moest remmen voor overstekende hond",
-  "original_summary": "Vrouw raakt bekneld in auto door botsing met tractor in Velddriel, moest remmen voor overstekende hond Brabants Dagblad",
-  "translated_from": "Dutch"
- },
- {
-  "id": "f2fd6b32efbde4c2",
-  "title": "Driver is trapped in wreckage after car crashes into two buses on RJ-155",
-  "summary": "Driver is trapped in wreckage after car crashes into two buses on RJ-155 G1",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYUNnNFJOUlVPU0hhRjNkSDN6SlMwTzlxRjFlSlhPRll5OU9iUWV4RkV6WFZRY21WQmNlWTRNYjU2RWV4QWwtcm1HVE5CeFZISVlqNnhOYVhsd09KbUhIVUZTU1E4LTNaRUZoeU9YUVZxX1hrU25STEtFaDJnTEJLajhCRlg4TlJKT1daSDdNemlNRGlYb0R3aC1iRi1HR2hGOElGSVgyWkt5bW1fUzhBeU96RjFwNHA0dnF0QV9fS0J3bV9fNElqX1Z3UmlrTEdoVWY1ZnVvOEZDYzFTcHU1ctIB7wFBVV95cUxNOWtSUW1KVVdvVm03eGNfaW4tdGNQMlBYemNlSzJIdm1KSDhOM3BmbW1OVHplOTFldWZCYUJKeDduSnJHemNRNmlyY19KcnlDbmFSZVBiVG1jZV90czJGd0NOX01Sa0twWW1wWDZLQThqVkRhSkQ2Sno5RG55ZGI0OFBfOThncmFfNk9SMUdIMXpFczJDbTlfT3dxUkI0QVR5ajRmT01Ba1NhdDM3clBvSmcxUThoaWlXcGdoRUpjM251dTIxN0dsUk1rNEJ2TS1aMHVUdG9ILV9vNm9zVFdaeHZHVTlkWnVhcVBUNnc4SQ?oc=5",
-  "source": "G1",
-  "region": "Brazil",
-  "published": "2026-12-17T10:12:03+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-17T19:45:42.897344+00:00",
-  "lang": "pt",
-  "original_title": "Motorista fica preso às ferragens após carro bater em dois ônibus na RJ-155",
-  "original_summary": "Motorista fica preso às ferragens após carro bater em dois ônibus na RJ-155 G1",
-  "translated_from": "Portuguese"
- },
- {
-  "id": "bcb6a96a00f73f6b",
-  "title": "Accident in Alincthun: after several rollovers, a woman extricated and a man taken to hospital",
-  "summary": "An accident between two cars occurred around 5:15 p.m. this Thursday on the D206 in Alincthun. Traffic was completely blocked in both directions.",
-  "url": "https://www.deltafm.fr/accident-a-alincthun-apres-plusieurs-tonneaux-une-femme-desincarceree-et-un-homme-conduit-a-l-hopital",
-  "source": "Delta FM",
-  "region": "France",
-  "published": "2026-12-17T09:38:00+00:00",
-  "image": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/filters:format(jpeg)/medias/ZXlfPmROz9/image/bocid-t-425f0184945b-format16by9.jpg",
-  "score": 11,
-  "tags": [
-   "désincarcér",
-   "incarcéré"
-  ],
-  "first_seen": "2026-12-17T18:51:47.436901+00:00",
-  "lang": "fr",
-  "original_title": "Accident à Alincthun : après plusieurs tonneaux, une femme désincarcérée et un homme conduit à l'hôpital",
-  "original_summary": "Un accident entre deux voitures s'est produit vers 17h15 ce jeudi sur la D206 à Alincthun. La circulation a été complètement bloquée dans les deux sens.",
-  "translated_from": "French"
  }
 ]
