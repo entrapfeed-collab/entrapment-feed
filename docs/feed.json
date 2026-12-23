@@ -6,6 +6,47 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "aa7a0aac0ba7aa43",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVJjVWhvMUF0TzdGQUZEYkxmczJsbTlJX0NCRFMwZFc3NS1uSFNLZnZhUlhIZndYUXk2clJOU2NmeGR6enRXVWVJa0ZBZmJRU1NMSjVncnJhS3M2Q2dJNDZJUXdEYXVWcVFxZFFFRU4xcUh4aVRZU3UwU2RRRnducXJ1WnBmREl0WEw5NXJVRC1JOEdxZjRycFJvdlhYdlU2cDJQSw?oc=5",
+   "title": "Truck driver gets stuck after an accident: saved by firefighters on the A11",
+   "content_text": "Truck driver gets stuck after an accident: saved by firefighters on the A11 VTrend",
+   "image": null,
+   "date_published": "2026-12-23T08:07:05+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "VTrend"
+  },
+  {
+   "id": "2f7db2dd3e834c36",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjlrQlJHSVRxeUx6T1ZackRCMDI1dGdxMl8zeWtaWnNwVXhYbjQ4LWZOTzM3cEFENFRPQS1wMEx2ZjlHNkFpcUdvRl9wRFVGaEhQZUJnVDdoVVRrS2lfdG9jZWFWSUZnVE13UjBDVkFjSENhQlJDd3VST3FXMVVnR3dfWFcteXBiUDlNQlRNZFB3SEdKUjlUNkJEQQ?oc=5",
+   "title": "Elderly motorcyclist killed after being trapped under car in Daro crash",
+   "content_text": "Elderly motorcyclist killed after being trapped under car in Daro crash DayakDaily",
+   "image": null,
+   "date_published": "2026-12-23T07:22:34+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "DayakDaily"
+  },
+  {
+   "id": "04323fb833b6a85c",
+   "url": "https://www.ad.nl/112-nieuws-utrecht/auto-belandt-op-zijkant-en-inzittenden-raakten-bekneld-op-a27-in-utrecht-traumahelikopter-geland~af89cfc0/",
+   "title": "Car lands on its side and occupants become trapped on A27 in Utrecht, air ambulance landed",
+   "content_text": "A car left the road on the A27 exit near Utrecht during the night from Tuesday to Wednesday. The car came to a stop on its side. This caused the occupants to become trapped. An air ambulance has landed on the highway.",
+   "image": "https://images.ad.nl/NmFjNWRiZjY2ZjUxYjM5ZjA4NmQvZGlvLzI4MTU3OTY0Ny9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-brandweer-heeft-de-auto-opengeknipt-om-de-inzittenden-te-bevrijden",
+   "date_published": "2026-12-23T03:29:09+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "AD.nl"
+  },
+  {
    "id": "dd9cbea072e8154c",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzE0eDhaZHRwSzVWTk1YWXVuc1RqTXdUZHpfWEJXXzNQZnZxd2RaZVZYVUloelVVWGFMbElTRVBWekhqakpHb2ZuejNSSVJIU0JMdTNYUG1lazlHcFlpeDZSVkpqQmItbTVXQUdSZzh4SmpXb3JhLTcwUnhyT0hHYlJLRDU4Q0N5MndrSFlVeHJ2MDBkY2c?oc=5",
    "title": "Motorist trapped after collision with tram Loevesteinlaan The Hague",
@@ -344,6 +385,19 @@
     "trapped"
    ],
    "_source": "Shore Daily News"
+  },
+  {
+   "id": "4808797709eaed52",
+   "url": "https://www.oggitreviso.it/auto-e-camion-si-scontrano-sulla-a31-23-12-2026",
+   "title": "Accident between car and truck: two people stuck between the sheets of metal",
+   "content_text": "Collision between a car and a truck on the A31, between Longare and Albettone, towards Rovigo: two occupants were stuck in the passenger compartment ...",
+   "image": null,
+   "date_published": "2026-12-22T10:21:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Oggi Treviso"
   },
   {
    "id": "e9243cb05f392750",
@@ -2674,61 +2728,6 @@
     "incarcéré"
    ],
    "_source": "Delta FM"
-  },
-  {
-   "id": "70722ddee5865b01",
-   "url": "https://www.sudinfo.be/id1242105/article/2026-12-17/violent-accident-quevy-ce-jeudi-matin-les-pompiers-ont-du-desincarcerer-le",
-   "title": "Violent accident in Quévy this Thursday morning: firefighters had to extricate the driver",
-   "content_text": "A violent traffic accident occurred this Thursday morning on the Mons-Maubeuge road, in Quévy, not far from the Vanheede company. Only one car is involved. The driver had to be...",
-   "image": null,
-   "date_published": "2026-12-17T07:07:00+00:00",
-   "tags": [
-    "Belgium",
-    "désincarcér",
-    "pompiers"
-   ],
-   "_source": "Sudinfo.be"
-  },
-  {
-   "id": "b086ac1c9d1f427d",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3RYR1BiWkVjWXFJR2hNbjUzTmdfZDhydEVJNjU2eWkydWNLazJacE14UXA0TEc1WUxKLW1hS3pJd1c4ZDNGalQ4MXJZQzk3d3pZVl9yanpfX3QzVi1SSHlrTWRRVzhGbHh5WlFlVmVQUzBJSnktcjMwdmNlazVRVlF2MTVxbzlyd3dMc2xPWHRXNTZoUnEyeHp0RUlHU3ZZZS01VVRyRQ?oc=5",
-   "title": "Authorities rescued over 30 passengers who were trapped after an accident on the Bac Giang - Lang Son highway.",
-   "content_text": "Authorities rescued over 30 passengers who were trapped after an accident on the Bac Giang - Lang Son highway. Vietnam.vn",
-   "image": null,
-   "date_published": "2026-12-17T06:18:53+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Vietnam.vn"
-  },
-  {
-   "id": "06b7b2f2b25f6778",
-   "url": "https://www.primocanale.it/cronaca/74859-genova-molassana-auto-ribaltata-anziano-incastrato-vigili-del-fuoco.html",
-   "title": "Car overturns in Molassana, trapped elderly man saved by firefighters. Road closed for an hour",
-   "content_text": "Moments of apprehension in Molassana, Genoa where around 12 a car overturned. An elderly man was driving and was stuck in the passenger compartment.",
-   "image": "https://www.primocanale.it/images/effettopioggiasufoto35p52331.png",
-   "date_published": "2026-12-17T05:50:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Primocanale"
-  },
-  {
-   "id": "1c81c5f143a6ae1b",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
-   "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
-   "content_text": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
-   "image": null,
-   "date_published": "2026-12-17T05:00:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt"
-   ],
-   "_source": "SWR"
   }
  ]
 }
