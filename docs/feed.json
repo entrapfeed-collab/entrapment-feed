@@ -1241,6 +1241,20 @@
    "_source": "Westfalen-Blatt"
   },
   {
+   "id": "fbc21e3c168ce371",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVZsLTlYaHREQkZ0UTZhWHY3UUoxRDJZV1Znc3ZYVkItVjBWVG41MlNmeXE0RWEtRlJ3RzQ2TlVsQ2l2T1p6MnVLMmNObi1Gd3IwdUlJeGQ0OTB3TTJDX1JBU1lwd180S3dxZzZwaFFmTnFDR3p6SWdXek9SQnN0WF91TW9vS0tKcy14aUdIUWNmMXdqbXFzS1FKVExZX19kUXVyNWNiMmxZZ3BRTG5lLWVudklxWmJGVGY2el9RTVc?oc=5",
+   "title": "Paderborn fire department pulls car with trapped driver from tree - Westfalen-Blatt",
+   "content_text": "Paderborn fire department pulls car with trapped driver from Westfalen-Blatt tree",
+   "image": null,
+   "date_published": "2026-12-20T16:14:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Westfalen-Blatt"
+  },
+  {
    "id": "33ce33f58928d031",
    "url": "https://informacje.wp.pl/wiadomosci/volkswagen-uderzyl-w-drzewo-i-wpadl-do-rowu-zakleszczonego-kierowce-uwalniali-strazacy-7363805459536288a",
    "title": "The Volkswagen hit a tree and fell into a ditch. Firefighters freed the stuck driver",
@@ -2715,20 +2729,6 @@
     "bekneld"
    ],
    "_source": "112Meldkamer.nl"
-  },
-  {
-   "id": "3457c6ed09ac0280",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTERsVUQzRnlwbFRPTGNFZ1Fyb21vRlhhYjF5ZGxkTFZPUjZpZHdkVUtrS05mbUF0NlZyc09CM2Ezb21wdmNEVU56LURzaklxY0JpMDl5cEIyQmhpYjNYVlc0MEdjSW9FRmZac0tvV0dXbDgyZHhld2E4MVNFakVsbnpoNkU1NV8zcjNmcXRaTE90b0ZSbEx1UUtuN0c?oc=5",
-   "title": "Motorist is trapped after collision with tractor",
-   "content_text": "Motorist becomes trapped after collision with tractor GelreNieuws",
-   "image": null,
-   "date_published": "2026-12-17T11:04:54+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "GelreNieuws"
   }
  ]
 }

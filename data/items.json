@@ -69,7 +69,8 @@
    "extricate",
    "extricated"
   ],
-  "first_seen": "2026-12-23T09:02:02.387970+00:00"
+  "first_seen": "2026-12-23T09:02:02.387970+00:00",
+  "lang": "en"
  },
  {
   "id": "dd9cbea072e8154c",
@@ -1693,6 +1694,26 @@
   "translated_from": "German"
  },
  {
+  "id": "fbc21e3c168ce371",
+  "title": "Paderborn fire department pulls car with trapped driver from tree - Westfalen-Blatt",
+  "summary": "Paderborn fire department pulls car with trapped driver from Westfalen-Blatt tree",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVZsLTlYaHREQkZ0UTZhWHY3UUoxRDJZV1Znc3ZYVkItVjBWVG41MlNmeXE0RWEtRlJ3RzQ2TlVsQ2l2T1p6MnVLMmNObi1Gd3IwdUlJeGQ0OTB3TTJDX1JBU1lwd180S3dxZzZwaFFmTnFDR3p6SWdXek9SQnN0WF91TW9vS0tKcy14aUdIUWNmMXdqbXFzS1FKVExZX19kUXVyNWNiMmxZZ3BRTG5lLWVudklxWmJGVGY2el9RTVc?oc=5",
+  "source": "Westfalen-Blatt",
+  "region": "Germany",
+  "published": "2026-12-20T16:14:00+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-23T09:55:40.402840+00:00",
+  "lang": "de",
+  "original_title": "Feuerwehr Paderborn zieht Auto mit eingeklemmter Fahrerin vom Baum - Westfalen-Blatt",
+  "original_summary": "Feuerwehr Paderborn zieht Auto mit eingeklemmter Fahrerin vom Baum Westfalen-Blatt",
+  "translated_from": "German"
+ },
+ {
   "id": "33ce33f58928d031",
   "title": "The Volkswagen hit a tree and fell into a ditch. Firefighters freed the stuck driver",
   "summary": "On Sunday, December 20, at 12:31, a serious road accident occurred in Nowe Trzepowo in the Stara Biała commune (Płock poviat). The passenger car hit a tree and then went off the road.",
@@ -2288,7 +2309,8 @@
    "extricate",
    "extricated"
   ],
-  "first_seen": "2026-12-23T09:02:02.388407+00:00"
+  "first_seen": "2026-12-23T09:02:02.388407+00:00",
+  "lang": "en"
  },
  {
   "id": "64d824955fb0cf50",
@@ -2864,7 +2886,8 @@
   "tags": [
    "trapped"
   ],
-  "first_seen": "2026-12-23T09:02:02.390257+00:00"
+  "first_seen": "2026-12-23T09:02:02.390257+00:00",
+  "lang": "en"
  },
  {
   "id": "61472a29a5886744",
@@ -2880,7 +2903,8 @@
    "extricate",
    "extricated"
   ],
-  "first_seen": "2026-12-23T09:02:02.390506+00:00"
+  "first_seen": "2026-12-23T09:02:02.390506+00:00",
+  "lang": "en"
  },
  {
   "id": "e91bb85d18eab952",
@@ -3481,7 +3505,8 @@
    "extricate",
    "extricated"
   ],
-  "first_seen": "2026-12-23T09:02:02.387440+00:00"
+  "first_seen": "2026-12-23T09:02:02.387440+00:00",
+  "lang": "en"
  },
  {
   "id": "d262b60c6f9f0d38",
@@ -3717,26 +3742,6 @@
   "lang": "nl",
   "original_title": "Automobiliste bekneld na botsing met tractor in Velddriel",
   "original_summary": "Automobiliste bekneld na botsing met tractor in Velddriel 112Meldkamer.nl",
-  "translated_from": "Dutch"
- },
- {
-  "id": "3457c6ed09ac0280",
-  "title": "Motorist is trapped after collision with tractor",
-  "summary": "Motorist becomes trapped after collision with tractor GelreNieuws",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTERsVUQzRnlwbFRPTGNFZ1Fyb21vRlhhYjF5ZGxkTFZPUjZpZHdkVUtrS05mbUF0NlZyc09CM2Ezb21wdmNEVU56LURzaklxY0JpMDl5cEIyQmhpYjNYVlc0MEdjSW9FRmZac0tvV0dXbDgyZHhld2E4MVNFakVsbnpoNkU1NV8zcjNmcXRaTE90b0ZSbEx1UUtuN0c?oc=5",
-  "source": "GelreNieuws",
-  "region": "Netherlands",
-  "published": "2026-12-17T11:04:54+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-17T11:46:37.710598+00:00",
-  "lang": "nl",
-  "original_title": "Automobiliste raakt bekneld na botsing met tractor",
-  "original_summary": "Automobiliste raakt bekneld na botsing met tractor GelreNieuws",
   "translated_from": "Dutch"
  }
 ]
