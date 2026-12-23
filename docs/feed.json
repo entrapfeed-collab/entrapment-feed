@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "94798338f742a03d",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
+   "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
+   "content_text": "All lanes of Pee Dee Highway blocked after crash with entrapment WPDE",
+   "image": null,
+   "date_published": "2026-12-23T11:10:26+00:00",
+   "tags": [
+    "USA",
+    "entrapment"
+   ],
+   "_source": "WPDE"
+  },
+  {
    "id": "aa7a0aac0ba7aa43",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVJjVWhvMUF0TzdGQUZEYkxmczJsbTlJX0NCRFMwZFc3NS1uSFNLZnZhUlhIZndYUXk2clJOU2NmeGR6enRXVWVJa0ZBZmJRU1NMSjVncnJhS3M2Q2dJNDZJUXdEYXVWcVFxZFFFRU4xcUh4aVRZU3UwU2RRRnducXJ1WnBmREl0WEw5NXJVRC1JOEdxZjRycFJvdlhYdlU2cDJQSw?oc=5",
    "title": "Truck driver gets stuck after an accident: saved by firefighters on the A11",
@@ -2714,21 +2727,6 @@
     "bekneld"
    ],
    "_source": "112 Nederland"
-  },
-  {
-   "id": "65757bfc095ba680",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnFTcHoxcU5aRlY4eEkwQUt2MDJQX1ZkNE1fdWJqR1lsV2lBZnVtbVhWUGxnZnh0anlaVFM0QkVFc0w4bzRJcWRHdE0xX0pxOWw1RXk2NElPMHIydmNGN0tsMTNjdW45QXJ6aUIyUG1iTzRfRmpnZE5pWDV3dmw4OF9PNURPQmIwV3V0elVxc3NlM3J2Z0M0?oc=5",
-   "title": "Woman trapped between cars in Lieshout, fire brigade frees her",
-   "content_text": "Woman trapped between cars in Lieshout, fire brigade frees her 112Meldkamer.nl",
-   "image": null,
-   "date_published": "2026-12-17T11:14:36+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld",
-    "brandweer"
-   ],
-   "_source": "112Meldkamer.nl"
   }
  ]
 }
