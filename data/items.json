@@ -1,5 +1,24 @@
 [
  {
+  "id": "7fa848b7188bbf38",
+  "title": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment",
+  "summary": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment TViWeb",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW9YRVJMbGlIc2xDS2JsSVdpV2lNNVFaLVZjVG9waUhvMjZ4Umt3NVBxOEVvMWwzRDBmYXVWSk5iZjZyWndYeVZ4a2EzZnExS3A5ZE91M09fUnlyajQ4Q2dDOHo1VjQ1U2k2YmJPdkhSOGRraEthYzdaMmgxYkVWMXU5OThYN1RaZDJoYmFXVkZtREgwSUxwa0xRVHAtQkt0d2c3WTFVSm1zRnF2TTFYTENNc3lWaGlNMy1EUTRHU04?oc=5",
+  "source": "TViWeb",
+  "region": "Italy",
+  "published": "2026-12-24T11:41:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-24T11:51:32.369161+00:00",
+  "lang": "it",
+  "original_title": "Veneto – Scontro tra auto e furgone, entrambi finiscono nel fossato: conducente incastrato nell’abitacolo",
+  "original_summary": "Veneto – Scontro tra auto e furgone, entrambi finiscono nel fossato: conducente incastrato nell’abitacolo TViWeb",
+  "translated_from": "Italian"
+ },
+ {
   "id": "d397f95228cb4a33",
   "title": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment",
   "summary": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment La Piazza Web",
@@ -8,7 +27,7 @@
   "region": "Italy",
   "published": "2026-12-24T10:50:13+00:00",
   "image": "",
-  "score": 6,
+  "score": 9,
   "tags": [
    "incastrat"
   ],
@@ -3601,6 +3620,25 @@
   "lang": "en"
  },
  {
+  "id": "1b473fc858881109",
+  "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
+  "summary": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer East Hesse|News",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5",
+  "source": "Osthessen|News",
+  "region": "Germany",
+  "published": "2026-12-18T13:18:45+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-24T11:51:27.327051+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf A7 bei Uttrichshausen: Auto unter Sattelzug eingeklemmt - Osthessen|News",
+  "original_summary": "Schwerer Unfall auf A7 bei Uttrichshausen: Auto unter Sattelzug eingeklemmt Osthessen|News",
+  "translated_from": "German"
+ },
+ {
   "id": "043e3524b66e533d",
   "title": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized",
   "summary": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized The BayNet",
@@ -3672,41 +3710,6 @@
   "lang": "de",
   "original_title": "Schwerer Unfall auf der A661 bei Offenbach: Drei Autos kollidierten",
   "original_summary": "Auf der A661 bei Offenbach sind am Freitagabend drei Autos zusammengestoßen. Eine Person wurde eingeklemmt und die Autobahn musste in Richtung Egelsbach komplett gesperrt werden. Offenbach – Am Freita ...",
-  "translated_from": "German"
- },
- {
-  "id": "65483c754f6210ee",
-  "title": "Person cut free from vehicle in Lyme Regis crash",
-  "summary": "Person cut free from vehicle in Lyme Regis crash Howl.link",
-  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYeUVJYi05SkNxdEd5T1dKUkJaRkJmOFI0bUpSSTRwRm0wU3FMM0tTVi1yYklYanRENUNN?oc=5",
-  "source": "Howl.link",
-  "region": "Colombia",
-  "published": "2026-12-18T11:28:16+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "cut free"
-  ],
-  "first_seen": "2026-12-18T11:47:02.706632+00:00",
-  "lang": "en"
- },
- {
-  "id": "895c2a3f0bd8edfc",
-  "title": "Serious accident on the A661: three cars collided, person trapped",
-  "summary": "Three cars collided on the A661 near Offenbach on Friday evening. One person was trapped and the motorway had to be completely closed in the direction of Egelsbach.",
-  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-auf-der-a661-drei-autos-kollidiert-person-eingeklemmt-vollsperrung/ar-AA2jSNA9",
-  "source": "Frankfurter Rundschau on MSN",
-  "region": "Germany",
-  "published": "2026-12-18T11:23:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-18T19:50:02.577289+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall auf der A661: Drei Autos kollidiert, Person eingeklemmt",
-  "original_summary": "Auf der A661 bei Offenbach sind am Freitagabend drei Pkw kollidiert. Eine Person wurde eingeklemmt, die Autobahn musste in Richtung Egelsbach voll gesperrt werden.",
   "translated_from": "German"
  }
 ]
