@@ -1,5 +1,21 @@
 [
  {
+  "id": "1c753afb051f897a",
+  "title": "Overturned car crash with occupant trapped in Southington, Southington CT",
+  "summary": "Overturned car crash with occupant trapped in Southington, Southington CT NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdER1TUlJNUNEeFZ5VTgyZzBDdjlvY0xyWExtT1FoLWh3QnJmTWROcG5yQkY0YlAtZ0VFa0xWWTAyS3VIU0VmRGJhMVBfblBhSlpFRmFQS1Y3QXZPd0pEZUxZR0R2SzVCRHBISXgtclpqS0x3Q0ZYd2UxYnhSbm1rWnRkVXRMMGhEYUZzX0QtMXN4TUNEYzJvUTBROGhZVG92MndaMEJWRnJkWUh5cU5vYWkzM1JfOFJ6bFJPbEg1eTZDXy1GTzllbnp3?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-24T05:51:47+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-24T08:16:30.105061+00:00",
+  "lang": "en"
+ },
+ {
   "id": "d44f080c10c29639",
   "title": "Trapped driver rescued after 2-vehicle crash sends truck off road in Tulare, officials say",
   "summary": "Trapped driver rescued after 2-vehicle crash sends truck off road in Tulare, officials say YourCentralValley.com",
@@ -44,7 +60,8 @@
   "tags": [
    "trapped"
   ],
-  "first_seen": "2026-12-24T07:10:57.516743+00:00"
+  "first_seen": "2026-12-24T07:10:57.516743+00:00",
+  "lang": "en"
  },
  {
   "id": "833c933f1cb15726",
@@ -3700,25 +3717,5 @@
   "original_title": "Tödlicher Unfall auf A 7 bei Uttrichshausen: Drei Personen in Pkw eingeklemmt",
   "original_summary": "Ein Mensch stirbt, vier weitere werden schwer verletzt – 120 Einsatzkräfte vor Ort – Bundeswehrsoldaten leisten Erste Hilfe ...",
   "translated_from": "German"
- },
- {
-  "id": "77d92a054cdb1659",
-  "title": "Car goes off the road and lands on the side against trees in Tegelen: driver trapped",
-  "summary": "Car goes off the road and lands on the side against trees in Tegelen: driver trapped De Limburger",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcTEyYUptbmd5VWllU2JlVlE1X3o1bkdyeE05NTRiczYyWnZrZFpIekxVMTZndTVPbXFWWDF2UGhKMlZZa2J5Z2c0b1FWc3N4MWtORDVLa1dJQjUtN1Q3S1d0TjRQTEdfc3R0M3N1aUlDT2k0UkE0VjhiZzdUMnRSOEFkS2pFeEZhSklReGRfeWRzQ29tOUFhQTROd0JyT2tTMERYR0tma2M4bG9hV2FXQ2EtTFAxNzBDTVBNVXhuUmNkMy1MMFBpMkMzT2JZRkpHUW8xRGN0UFh0ZkQ3WXc?oc=5",
-  "source": "De Limburger",
-  "region": "Netherlands",
-  "published": "2026-12-18T06:35:23+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-21T02:58:03.832868+00:00",
-  "lang": "nl",
-  "original_title": "Auto raakt van de weg en belandt op zijkant tegen bomen in Tegelen: bestuurder bekneld",
-  "original_summary": "Auto raakt van de weg en belandt op zijkant tegen bomen in Tegelen: bestuurder bekneld De Limburger",
-  "translated_from": "Dutch"
  }
 ]
