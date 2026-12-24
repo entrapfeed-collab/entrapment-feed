@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "d397f95228cb4a33",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVEs0LXR0ZGJienc0ajZBNW8wdGp6SnhNc3lRU040VXJGWXhYN05teG1sTlg5VzkzZDNsbGVtMkpvMHRjS3I3RFFndjQxVXVMMUhoNEE2LWxJWTZWaUFlbHdsSG54X3RWMW1qZEN4dGpMVHVweVNEQkMtcHlDWVc3NXdTVkpad0lQU1RXZkVPNFdRVW5hV2lQc3NqcDZKWjZWQWdGcEhsbUIxU0hob1J3WEtyWjlKMzVneTdfUnpMR3J1OHM2QnFwc2QtMmQ?oc=5",
+   "title": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment",
+   "content_text": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment La Piazza Web",
+   "image": null,
+   "date_published": "2026-12-24T10:50:13+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "La Piazza Web"
+  },
+  {
    "id": "f227c234fc7b97a0",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbkVTTm9pQ1ctSWlsODZtNDY0M053R2dqbVdYbkk0RDBET05VSUFiZ19ldnN5c1pWM3U3UHRac3ZVQ2cwMlJMSk9ZZXIyd05WQUR3VmtOTnBLaW5iV05mRHNKSFdxNHJlNjFjWktxN1k2aFdBbDRKU25tZ1VIZWZUVWU1WkZNd0ZBNW44dVhyZzZUUlZKZU9XczVISzFJTVUySlRNMTJ6UGtOVGNhazJFUEVZUWdLTFVqSWlHU0t3QlY3Ym9HR0w2RE8xVDRiLTVnN19zc05kR2RyN1dEUXc?oc=5",
    "title": "Tulare County, CA – Injuries Reported in 2-Vehicle Collision on Highway 190The two-vehicle collision occurred on December 23 on Highway 190 near…",
@@ -40,6 +53,19 @@
    "content_text": "Overturned car crash with occupant trapped in Southington, Southington CT NewsBreak: Local News & Alerts",
    "image": null,
    "date_published": "2026-12-24T05:51:47+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
+   "id": "b651cdf094c03d41",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1dHLXAwYkg1LTVrNDkxQ2ZjaWRXcWZIaWdlUlI3eFFZR25KSkVYR3NsQklGdEdSQlZXUk5xOGhETDA1RGJIUXJ5RF9iXzBYaDZpTmhrd1M0ZnlHUzFrX2IzbElnRzU0XzE2cndwaUo2UUFlQWdHTFJ3ZUNhcGlxZnY3RlJZeFBZV0oyZkJ5MlFOLVJxZ283TkdoZHhUU1pyYWs2VzFPdDRCUGRGSHMtUzE4Q0JZZnM?oc=5",
+   "title": "Vehicle crash with person trapped at Lexi Lane, Columbus OH",
+   "content_text": "Vehicle crash with person trapped at Lexi Lane, Columbus OH NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-24T04:41:19+00:00",
    "tags": [
     "USA",
     "trapped"
@@ -123,6 +149,19 @@
     "incastrat"
    ],
    "_source": "VicenzaToday"
+  },
+  {
+   "id": "56fe517c518c24f8",
+   "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
+   "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
+   "content_text": "Road accident this morning, December 24, in via Callunga, in Cessalto, in the Treviso area. To collide...",
+   "image": "https://cdnimage.telenuovo.it/images/2026/12/24/3af29d40-5a03-48a0-8089-ed1050ccc6d9/1200x620.png",
+   "date_published": "2026-12-23T18:07:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "tgpadova.telenuovo"
   },
   {
    "id": "d63d404a8a7614da",
@@ -624,6 +663,20 @@
    "_source": "Tygodnik Ziemi Opolskiej"
   },
   {
+   "id": "854bfac0034cdbbb",
+   "url": "https://www.piananotizie.it/tamponamento-sullautostrada-autista-di-un-camion-incastrato-nellabitacolo/",
+   "title": "Collision on the motorway: driver of a truck stuck in the passenger compartment",
+   "content_text": "PRATO - The firefighters of the Prato Command intervened this afternoon around 6.30 pm on the A11 Firenze Mare motorway, in the stretch that goes from ...",
+   "image": null,
+   "date_published": "2026-12-22T13:02:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Piana Notizie"
+  },
+  {
    "id": "fe7a68874f9d1e30",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1JPcjZ3ODNkaHR2eklaM2hIWUI4ZENMdm14WEZ3Q3lpQXdKenpyV19lNzB3NmVCVzJWU0FBQWQ4RHYwckdEQVNHanpYbjBzQ2NsR0NObkVrQWFILWVaSGtWN25YSGZnNm1kOWJwRzJ5S1VweklvcGhOb1AyU09YZTZDdmdYZjc3ZDZ1Vy1rVjB6TTZWcFpjMGYwb0tTdEJWOWxrWnlBVDhkQjNnUlZfOFpvZzhXRGFUQWNfdl9TYVBSVGxjcmRMQjBLZEdJblZXaWM4Vw?oc=5",
    "title": "Car comes off the road in Cottbus-Döbbrick, driver freed",
@@ -715,6 +768,20 @@
     "zakleszcz"
    ],
    "_source": "TVN24"
+  },
+  {
+   "id": "1c81c5f143a6ae1b",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+   "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
+   "content_text": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
+   "image": null,
+   "date_published": "2026-12-22T11:00:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt"
+   ],
+   "_source": "SWR"
   },
   {
    "id": "c5797e0aefdfa497",
@@ -2648,75 +2715,6 @@
     "eingeklemmt"
    ],
    "_source": "Frankfurter Rundschau on MSN"
-  },
-  {
-   "id": "1b473fc858881109",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5",
-   "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
-   "content_text": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer East Hesse|News",
-   "image": null,
-   "date_published": "2026-12-18T11:14:17+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Osthessen|News"
-  },
-  {
-   "id": "e50af31913ff7891",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aNWxacUFLcTctSWFhMkMzdWhza2pvMGFvLWtlNVAyZVpvTkpwS204X2RPcTliRVczRnhVRGkxNWhKcHFBVDFCdkFJRDdvZUh0OTE1RjRDWnNPRkNfblZEelZIX2ZMQzdZc2pmRDdMUQ?oc=5",
-   "title": "Firefighters free a person trapped after an accident with two vehicles on the A-7",
-   "content_text": "Firefighters free a person trapped after an accident with two vehicles on the A-7 Citizen News",
-   "image": null,
-   "date_published": "2026-12-18T10:56:45+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "Noticias Ciudadanas"
-  },
-  {
-   "id": "c01963547cda2826",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGZlQU9lN1YzOEd1LUFQZ0l0OUl0bE5aZ1QxNXkwTVEyYVFCaW5JbF90SVF0SjhUU1pKcHNiOU9zYXBGNTRQSU5NbFJaXzBRV1RWeUNmS3RPY2RoLWdzZHZOcU5QZ2RKUTZfNDI2dThwY1Z4RVJQV2FBSDVnUGJkZnl0SGtXUElyUlN2aHZJaW0tWXpvYWJvRlRmZHRoNlhTZjliZ2Z6c005VDQ?oc=5",
-   "title": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent",
-   "content_text": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent elperiodic.com",
-   "image": null,
-   "date_published": "2026-12-18T09:42:21+00:00",
-   "tags": [
-    "Spain",
-    "atrapad"
-   ],
-   "_source": "elperiodic.com"
-  },
-  {
-   "id": "e3488e1559e0adc1",
-   "url": "https://www.quotidianocanavese.it/cronaca/castellamonte-incidente-auto-elettrica-ribaltata-strada-per-filia-due-feriti-63497",
-   "title": "Terrible accident between Castellamonte and Filia: electric car overturns in the ditch",
-   "content_text": "There were two people on board the car, who were stuck between the crumpled sheets of the vehicle. They were extracted from the vehicle by firefighters and entrusted to the care of 118 operators...",
-   "image": "https://image.trecentodieci.it/serve/image/castellamonte-incidente-auto-elettrica-ribaltata-strada-per-filia-due-feriti-18DIC2026-QUGBEB.jpg?res=og",
-   "date_published": "2026-12-18T09:10:00+00:00",
-   "tags": [
-    "Italy",
-    "estratt",
-    "incastrat"
-   ],
-   "_source": "QC Quotidiano del Canavese"
-  },
-  {
-   "id": "07058b83911d614c",
-   "url": "https://www.salzburg24.at/news/salzburg/flachgau/schwerer-unfall-auf-der-l227-eingeklemmter-pkw-insasse-musste-von-feuerwehr-befreit-werden-art-348401",
-   "title": "Car occupant trapped in crash in Thalgau, three injured, some seriously",
-   "content_text": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three people were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
-   "image": "https://www.salzburg24.at/storage/image/7/5/3/0/1170357_vu-in-thalgau_metadaten_1H9xOg_J45XoQ.jpg",
-   "date_published": "2026-12-18T08:56:00+00:00",
-   "tags": [
-    "Austria",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "SALZBURG24"
   }
  ]
 }
