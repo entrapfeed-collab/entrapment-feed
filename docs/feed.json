@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "d44f080c10c29639",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWRyX1VSQ2RmMEVIazFMVzMwVG92ajJyRERwUndvdTd4VlFadVI1UjVsUUpBTWFoOWIzMDRjdDc0V0hrMV9hVlUyLXdWeFNvSlNZVGhMYk9wRkxfMndNaUw5NDlzXy1JNkd5M1ZxSXdUcEFsbm9lMHFDTjZTQXhQWkFSZm5jN0JyUG9na1lkMXDSAZYBQVVfeXFMTUI1UkpLcWc2RXpMNG1mTVEwN3RiTTVqQnlrbWQ3TXA2bVhBVGt4YTlncHNFSXczd1loeFZaWW1nRUIyYy1fWHZWNGp2U2czVTliTEVUZ3pOMFpFUWVaUGwta002aXd2NmJxaFREN1NIekpIUUR3WDZwUEV3VWxQZHpIZFk2NU5ibDVYN0ZTU2lDWmNFcGdn?oc=5",
+   "title": "Trapped driver rescued after 2-vehicle crash sends truck off road in Tulare, officials say",
+   "content_text": "Trapped driver rescued after 2-vehicle crash sends truck off road in Tulare, officials say YourCentralValley.com",
+   "image": null,
+   "date_published": "2026-12-24T02:34:48+00:00",
+   "tags": [
+    "Australia",
+    "trapped"
+   ],
+   "_source": "YourCentralValley.com"
+  },
+  {
    "id": "9188cd413143e30a",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YUmNVWXMtNzlYQ0VUMEcyc21tQWN6M0k2QjdXWWF0ODdNYXJsSzdxTHFMZmV3elY4dkc0T2dtclFud2hqdXl1V3hSekNRZU9WN1Rwci1VNTB1S2lGb3VYU1lhQ1lmQ3k4OTVQYzFkdlM1cEpzek5CNnZKNWdBUQ?oc=5",
    "title": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash",
@@ -2705,19 +2718,6 @@
     "feuerwehr"
    ],
    "_source": "regionalHeute.de"
-  },
-  {
-   "id": "04f1f820b3c5f193",
-   "url": "https://osthessen-news.de/n11805226/schwerer-unfall-auf-a7-bei-uttrichshausen-auto-unter-sattelzug-eingeklemmt.html",
-   "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer",
-   "content_text": "There was a serious accident on the A7 near Kalbach-Uttrichshausen on Friday around 11:15 a.m. with several people trapped. The motorway is completely closed in both directions and a large number of emergency services are deployed...",
-   "image": "https://oshessen-news.b-cdn.net/images/26/12/xl/11805226-whatsapp-image-2026-12-18-at-12.39.00.jpeg?crop=1280,721,0,124&width=1080",
-   "date_published": "2026-12-18T03:15:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Osthessen|News"
   }
  ]
 }
