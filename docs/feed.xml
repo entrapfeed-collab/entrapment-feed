@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 19:49:46 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 20:47:56 +0000</lastBuildDate>
 <item>
 <title>Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley</title>
 <link>https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSGQxajg3c09jQTNKamx6RWNCXzlCUTJ5UnVwd3dGQ1U1bEVEbEJqcDB3N0o1alFWUHVGU2ZnNDBsY1JiaTJVeW9QWF9KMFROeFdVRVFZdFUtVGZtVVZZX1h1aVd1Z3FBTFptRWxwRzhTUi15THlYemtYRkVSYk5XbWlOcF9XaEtibGZWTnliRXZnWEpieDl6eUxtN1BzTGFjcUhidnp6TWducThUT01RYVZqRnZqUGRGV1llLWR5RHFwTENnN2t4T3E4cW1kUWNHdWgtQmhBRnBmdExqMEJSc2xaSjhub2dfZllkcWwtemU?oc=5</link>
@@ -1712,6 +1712,14 @@
 <description>[USA] Driver ejected, pinned under own car after crashing into NH gas station NewsBreak: Local News &amp; Alerts (Source: NewsBreak: Local News &amp; Alerts)</description>
 </item>
 <item>
+<title>Worker hurt after being pinned between SUV, trash truck in Queen Village</title>
+<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUVrQkFfMmVadDhrLWFiQ29yZG00Q0F0ay1lT3A4T1NjVm5uY2hBc21qR2dWRGtKTlgyaURhR0lvbTc5ZkZreTBKeG9VeS1uS25wYXhpbGtqcEJhdC1jdkZxT25hTTRUTFhzUi16Q0FvdTNTaDN1cl80WWREZkhuTElkaThDVHJkWWdmVE9JV19aNnlKTS00Y1QwZDUtNWJR0gGoAUFVX3lxTE56ZWNUbnlST0steUtoWDBpVk82dTZzSGdqdFd0WlBHUUd1NHg3VEtQeTMwZE50dFp1Nm5KZmxRamRVMHZYd2RSM3VjaHlGMVhmb1lYVmxrbU5TYWpoQlg4WEttckFkV1U5TlM5TW9iOXhMNVRHRzJ3Q0E5YjFPekpBUVAzSm9nRXFQRTJMYmtLaHJYU2xCbmdobkZiblBPZmhoQ2JNY1g1ag?oc=5</link>
+<guid isPermaLink="false">5f3b4f789f76d05c</guid>
+<pubDate>Fri, 18 Dec 2026 17:06:38 +0000</pubDate>
+<category>USA</category>
+<description>[USA] Worker hurt after being pinned between SUV, trash truck in Queen Village NBC10 Philadelphia (Source: NBC10 Philadelphia)</description>
+</item>
+<item>
 <title>Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News</title>
 <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5</link>
 <guid isPermaLink="false">1b473fc858881109</guid>
@@ -1726,15 +1734,5 @@
 <pubDate>Fri, 18 Dec 2026 13:06:29 +0000</pubDate>
 <category>USA</category>
 <description>[USA] Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized The BayNet (Source: The BayNet)</description>
-</item>
-<item>
-<title>Serious accident in Flachgau: 3 injured, person trapped</title>
-<link>https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf</link>
-<guid isPermaLink="false">375d20159eeb916f</guid>
-<pubDate>Fri, 18 Dec 2026 12:22:00 +0000</pubDate>
-<category>Austria</category>
-<description>[Austria] Three people were injured in a traffic accident in Thalgau on Friday evening, two of them seriously. The fire department had to free one person from the car. (Source: weekend.at)</description>
-<media:content url="https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg" medium="image"/>
-<enclosure url="https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>

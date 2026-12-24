@@ -3654,6 +3654,22 @@
   "lang": "en"
  },
  {
+  "id": "5f3b4f789f76d05c",
+  "title": "Worker hurt after being pinned between SUV, trash truck in Queen Village",
+  "summary": "Worker hurt after being pinned between SUV, trash truck in Queen Village NBC10 Philadelphia",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUVrQkFfMmVadDhrLWFiQ29yZG00Q0F0ay1lT3A4T1NjVm5uY2hBc21qR2dWRGtKTlgyaURhR0lvbTc5ZkZreTBKeG9VeS1uS25wYXhpbGtqcEJhdC1jdkZxT25hTTRUTFhzUi16Q0FvdTNTaDN1cl80WWREZkhuTElkaThDVHJkWWdmVE9JV19aNnlKTS00Y1QwZDUtNWJR0gGoAUFVX3lxTE56ZWNUbnlST0steUtoWDBpVk82dTZzSGdqdFd0WlBHUUd1NHg3VEtQeTMwZE50dFp1Nm5KZmxRamRVMHZYd2RSM3VjaHlGMVhmb1lYVmxrbU5TYWpoQlg4WEttckFkV1U5TlM5TW9iOXhMNVRHRzJ3Q0E5YjFPekpBUVAzSm9nRXFQRTJMYmtLaHJYU2xCbmdobkZiblBPZmhoQ2JNY1g1ag?oc=5",
+  "source": "NBC10 Philadelphia",
+  "region": "USA",
+  "published": "2026-12-18T17:06:38+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "pinned"
+  ],
+  "first_seen": "2026-12-24T20:47:26.179058+00:00",
+  "lang": "en"
+ },
+ {
   "id": "1b473fc858881109",
   "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
   "summary": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer East Hesse|News",
@@ -3687,25 +3703,5 @@
   ],
   "first_seen": "2026-12-18T13:57:48.817875+00:00",
   "lang": "en"
- },
- {
-  "id": "375d20159eeb916f",
-  "title": "Serious accident in Flachgau: 3 injured, person trapped",
-  "summary": "Three people were injured in a traffic accident in Thalgau on Friday evening, two of them seriously. The fire department had to free one person from the car.",
-  "url": "https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf",
-  "source": "weekend.at",
-  "region": "Austria",
-  "published": "2026-12-18T12:22:00+00:00",
-  "image": "https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg",
-  "score": 9,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-19T09:42:53.076423+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall im Flachgau: 3 Verletzte, Person eingeklemmt",
-  "original_summary": "Bei einem Verkehrsunfall in Thalgau wurden am Freitagabend drei Personen verletzt, zwei davon schwer. Die Feuerwehr musste eine Person aus dem Pkw befreien.",
-  "translated_from": "German"
  }
 ]
