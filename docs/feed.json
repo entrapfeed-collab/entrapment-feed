@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9cf937b5cca7cf64",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSGQxajg3c09jQTNKamx6RWNCXzlCUTJ5UnVwd3dGQ1U1bEVEbEJqcDB3N0o1alFWUHVGU2ZnNDBsY1JiaTJVeW9QWF9KMFROeFdVRVFZdFUtVGZtVVZZX1h1aVd1Z3FBTFptRWxwRzhTUi15THlYemtYRkVSYk5XbWlOcF9XaEtibGZWTnliRXZnWEpieDl6eUxtN1BzTGFjcUhidnp6TWducThUT01RYVZqRnZqUGRGV1llLWR5RHFwTENnN2t4T3E4cW1kUWNHdWgtQmhBRnBmdExqMEJSc2xaSjhub2dfZllkcWwtemU?oc=5",
+   "title": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley",
+   "content_text": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley Lake and McHenry County Scanner",
+   "image": null,
+   "date_published": "2026-12-24T17:37:47+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "firefighters"
+   ],
+   "_source": "Lake and McHenry County Scanner"
+  },
+  {
    "id": "7fa848b7188bbf38",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW9YRVJMbGlIc2xDS2JsSVdpV2lNNVFaLVZjVG9waUhvMjZ4Umt3NVBxOEVvMWwzRDBmYXVWSk5iZjZyWndYeVZ4a2EzZnExS3A5ZE91M09fUnlyajQ4Q2dDOHo1VjQ1U2k2YmJPdkhSOGRraEthYzdaMmgxYkVWMXU5OThYN1RaZDJoYmFXVkZtREgwSUxwa0xRVHAtQkt0d2c3WTFVSm1zRnF2TTFYTENNc3lWaGlNMy1EUTRHU04?oc=5",
    "title": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment",
@@ -44,6 +58,20 @@
     "trapped"
    ],
    "_source": "Facebook"
+  },
+  {
+   "id": "b57b5464933faf10",
+   "url": "https://hoodline.com/2026/12/huntley-car-plunges-into-creek-near-rail-tracks-trapping-two-inside/",
+   "title": "Huntley Car Plunges Into Creek Near Rail Tracks, Trapping Two Inside",
+   "content_text": "Two people were trapped inside a vehicle Wednesday night after it went down an embankment and landed in a creek near Kreutzer Road and the railroad tracks in Huntley. Firefighters freed both occupants ...",
+   "image": "https://img.hoodline.com/2026/12/huntley-car-plunges-into-creek-near-rail-tracks-trapping-two-inside.webp",
+   "date_published": "2026-12-24T08:10:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Hoodline"
   },
   {
    "id": "41bf77f8a4ec4a43",
@@ -2689,32 +2717,6 @@
     "feuerwehr"
    ],
    "_source": "weekend.at"
-  },
-  {
-   "id": "cba3de1e4e9b9cae",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3VTTXBWc1NtcG80eUtCT1BTaEU2LVRWRzh0RGtUdS1raVhzb3U4b0ZiOFRuTzFxaFMtbVhJNFlhS2tQZFZwVGJudWd5RkdfM2QyUC16b3JWZnliQnJITnIwem91UnQ3eXlaaEFWaDJ4bG5hUWxmS1R0TUwxMEg0TnRxeVhWNjZqWkJlNDduUlBqV3BCMmVUTVFtQUVlYmpXYUU3ei1rSWM?oc=5",
-   "title": "A person is trapped in his car after a nighttime accident on the A-7",
-   "content_text": "A person is trapped in his car after a nighttime accident on the A-7 Valencia News",
-   "image": null,
-   "date_published": "2026-12-18T12:00:06+00:00",
-   "tags": [
-    "Spain",
-    "atrapad"
-   ],
-   "_source": "Valencia Noticias"
-  },
-  {
-   "id": "bea560922bd1d113",
-   "url": "https://lomazoma.com/schwerer-unfall-auf-der-a661-bei-offenbach-drei-autos-kollidierten/",
-   "title": "Serious accident on the A661 near Offenbach: three cars collided",
-   "content_text": "Three cars collided on the A661 near Offenbach on Friday evening. One person was trapped and the motorway had to be completely closed in the direction of Egelsbach. Offenbach – Am Freita...",
-   "image": "https://lomazoma.com/wp-content/uploads/2026/12/auf-der-a661-ereignete-sich-ein-schwerer-unfall-h2jkuyx0r82pa3qv8wf9r1t.webp",
-   "date_published": "2026-12-18T11:39:00+00:00",
-   "tags": [
-    "Switzerland",
-    "eingeklemmt"
-   ],
-   "_source": "Die heutigen Nachrichten"
   }
  ]
 }
