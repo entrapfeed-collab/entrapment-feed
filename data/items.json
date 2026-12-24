@@ -17,6 +17,26 @@
   "lang": "en"
  },
  {
+  "id": "0990eb844de07dc5",
+  "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
+  "summary": "Collision occurred on Rodovia ES 341 this Thursday and mobilized rescue teams from the Fire Department in the Northwest of Espírito Santo.",
+  "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
+  "source": "Pérola Capixaba",
+  "region": "Brazil",
+  "published": "2026-12-24T12:13:00+00:00",
+  "image": "https://perolacapixaba.com.br/wp-content/uploads/2026/12/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas-1798153769-1000x600.jpg",
+  "score": 9,
+  "tags": [
+   "bombeiros",
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-24T23:44:44.582669+00:00",
+  "lang": "pt",
+  "original_title": "Acidente entre dois carros deixa motorista preso às ferragens em Pancas",
+  "original_summary": "Colisão ocorreu na Rodovia ES 341 nesta quinta-feira e mobilizou equipes de resgate do Corpo de Bombeiros no Noroeste capixaba.",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "7fa848b7188bbf38",
   "title": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment",
   "summary": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment TViWeb",
@@ -3688,24 +3708,5 @@
   ],
   "first_seen": "2026-12-24T20:47:26.179058+00:00",
   "lang": "en"
- },
- {
-  "id": "1b473fc858881109",
-  "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
-  "summary": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer East Hesse|News",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5",
-  "source": "Osthessen|News",
-  "region": "Germany",
-  "published": "2026-12-18T13:18:45+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-24T11:51:27.327051+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall auf A7 bei Uttrichshausen: Auto unter Sattelzug eingeklemmt - Osthessen|News",
-  "original_summary": "Schwerer Unfall auf A7 bei Uttrichshausen: Auto unter Sattelzug eingeklemmt Osthessen|News",
-  "translated_from": "German"
  }
 ]
