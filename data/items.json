@@ -3439,6 +3439,26 @@
   "translated_from": "German"
  },
  {
+  "id": "375d20159eeb916f",
+  "title": "Serious accident in Flachgau: 3 injured, person trapped",
+  "summary": "Three people were injured in a traffic accident in Thalgau on Friday evening, two of them seriously. The fire department had to free one person from the car.",
+  "url": "https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf",
+  "source": "weekend.at",
+  "region": "Austria",
+  "published": "2026-12-19T02:23:00+00:00",
+  "image": "https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-24T21:44:49.069013+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall im Flachgau: 3 Verletzte, Person eingeklemmt",
+  "original_summary": "Bei einem Verkehrsunfall in Thalgau wurden am Freitagabend drei Personen verletzt, zwei davon schwer. Die Feuerwehr musste eine Person aus dem Pkw befreien.",
+  "translated_from": "German"
+ },
+ {
   "id": "c8ada7c3db4d8f4e",
   "title": "Hampstead Driver Pinned Under Own Car After Gas Station Crash, Airlifted to Boston",
   "summary": "Hampstead Driver Pinned Under Own Car After Gas Station Crash, Airlifted to Boston Hoodline",
@@ -3687,21 +3707,5 @@
   "original_title": "Schwerer Unfall auf A7 bei Uttrichshausen: Auto unter Sattelzug eingeklemmt - Osthessen|News",
   "original_summary": "Schwerer Unfall auf A7 bei Uttrichshausen: Auto unter Sattelzug eingeklemmt Osthessen|News",
   "translated_from": "German"
- },
- {
-  "id": "043e3524b66e533d",
-  "title": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized",
-  "summary": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized The BayNet",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1M2cUJfdmVjbFQwNnl5endwblpPVzZuUlRRNkowdVExZmU2bm54aHpUZkFuZ0xua0U5SXFpbzgzaUlleDRfRUI1MVY5N3VFd0ZWbFBCNFM1dzRpdDJzYVF4QWhLcWFjUWFzVGoySjRSdDFqcENhakNqVmU2Rm9SLU9ieDhTZG5RMXE3MEZybm01UQ?oc=5",
-  "source": "The BayNet",
-  "region": "USA",
-  "published": "2026-12-18T13:06:29+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-18T13:57:48.817875+00:00",
-  "lang": "en"
  }
 ]

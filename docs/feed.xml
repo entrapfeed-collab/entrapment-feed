@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 20:47:56 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:45:07 +0000</lastBuildDate>
 <item>
 <title>Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley</title>
 <link>https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSGQxajg3c09jQTNKamx6RWNCXzlCUTJ5UnVwd3dGQ1U1bEVEbEJqcDB3N0o1alFWUHVGU2ZnNDBsY1JiaTJVeW9QWF9KMFROeFdVRVFZdFUtVGZtVVZZX1h1aVd1Z3FBTFptRWxwRzhTUi15THlYemtYRkVSYk5XbWlOcF9XaEtibGZWTnliRXZnWEpieDl6eUxtN1BzTGFjcUhidnp6TWducThUT01RYVZqRnZqUGRGV1llLWR5RHFwTENnN2t4T3E4cW1kUWNHdWgtQmhBRnBmdExqMEJSc2xaSjhub2dfZllkcWwtemU?oc=5</link>
@@ -1604,6 +1604,16 @@
 <description>[Austria] A serious traffic accident occurred on Friday evening on Fuschler Straße (L227) in Thalgau (Salzburg): three occupants suffered injuries. One person had to be taken by the Floriani disciples with... (Source: Kronen Zeitung on MSN)</description>
 </item>
 <item>
+<title>Serious accident in Flachgau: 3 injured, person trapped</title>
+<link>https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf</link>
+<guid isPermaLink="false">375d20159eeb916f</guid>
+<pubDate>Sat, 19 Dec 2026 02:23:00 +0000</pubDate>
+<category>Austria</category>
+<description>[Austria] Three people were injured in a traffic accident in Thalgau on Friday evening, two of them seriously. The fire department had to free one person from the car. (Source: weekend.at)</description>
+<media:content url="https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg" medium="image"/>
+<enclosure url="https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg" type="image/jpeg" length="0"/>
+</item>
+<item>
 <title>Hampstead Driver Pinned Under Own Car After Gas Station Crash, Airlifted to Boston</title>
 <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxNVDBHUC1WN0hTQjNobDlHYjdhVldDdlpVRkhWbXlDQUo0bWFUZXZNWkhFVXAxNm9iSGhIb29VNnhqMV9kblU4R1lrMzhTR3UzUDJ3WERJa1E4MlpjTW9xUW9uakIyLWc0cTlDVlZ6bVdON0RYN1NzaHhnRTkxRjZMQ0NQUGhFY3AxWkNUTTJRMXc1Q05Md3RlNmlNbU5MYkdJd1JrMTJOWWFNUFZ6cnQtZA?oc=5</link>
 <guid isPermaLink="false">c8ada7c3db4d8f4e</guid>
@@ -1726,13 +1736,5 @@
 <pubDate>Fri, 18 Dec 2026 13:18:45 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer East Hesse|News (Source: Osthessen|News)</description>
-</item>
-<item>
-<title>Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized</title>
-<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1M2cUJfdmVjbFQwNnl5endwblpPVzZuUlRRNkowdVExZmU2bm54aHpUZkFuZ0xua0U5SXFpbzgzaUlleDRfRUI1MVY5N3VFd0ZWbFBCNFM1dzRpdDJzYVF4QWhLcWFjUWFzVGoySjRSdDFqcENhakNqVmU2Rm9SLU9ieDhTZG5RMXE3MEZybm01UQ?oc=5</link>
-<guid isPermaLink="false">043e3524b66e533d</guid>
-<pubDate>Fri, 18 Dec 2026 13:06:29 +0000</pubDate>
-<category>USA</category>
-<description>[USA] Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized The BayNet (Source: The BayNet)</description>
 </item>
 </channel></rss>
