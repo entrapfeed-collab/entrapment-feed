@@ -13,7 +13,25 @@
    "fire department",
    "trapped"
   ],
-  "first_seen": "2026-12-24T09:02:11.560261+00:00"
+  "first_seen": "2026-12-24T09:02:11.560261+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "41bf77f8a4ec4a43",
+  "title": "Head-on collision between two vehicles in Livadia – Fire Service called to free trapped occupants",
+  "summary": "Head-on collision between two vehicles in Livadia – Fire Service called to free trapped occupants Ink.com",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONS1FUTk3a2p2Tl9kWE5kQTdMelItd2dZSzRTUFhCMEpBMnBVcXdKN0hfRGw0TXRaLXQ4WVZlbEZNd1ZjZTBDYnJLXzFuci1HUmk0SURmMnlGdElkY2hBTk9JTXBfVkJKV3QySFhoRHUzV0ZWbVBMRnQ3RkRLY1JGcGRySFE3OHdGS1dTYk9iZW1PeVJuQUVOa1JaUWM4VGtQb3NWNk1JdmhSR0dxRW5YcHo0ZklpbFd6T0pWLVRB?oc=5",
+  "source": "Ink.com",
+  "region": "Canada",
+  "published": "2026-12-24T07:31:15+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "fire service",
+   "trapped"
+  ],
+  "first_seen": "2026-12-24T09:55:58.650536+00:00",
+  "lang": "en"
  },
  {
   "id": "1c753afb051f897a",
@@ -3695,24 +3713,5 @@
   "original_title": "Pkw-Insasse bei Crash in Thalgau eingeklemmt, drei teils Schwerverletzte",
   "original_summary": "Schwerer Verkehrsunfall am Freitagabend auf der Fuschler Straße (L227) in Thalgau: Drei Menschen wurden verletzt, zwei davon schwer. Eine Person musste von der Feuerwehr mit hydraulischem Rettungsgerät aus dem Wrack befreit werden.",
   "translated_from": "German"
- },
- {
-  "id": "2ba54383403e7999",
-  "title": "Accident in Charente-Maritime: two dead after a head-on collision between two vehicles in Boutenac-Touvent",
-  "summary": "A terrible accident took place this Friday, December 18, 2026 on departmental road 730 involving two vehicles. The toll is heavy with two victims and a third in the process of being extricated...",
-  "url": "https://www.sudouest.fr/charente-maritime/boutenac-touvent/charente-maritime-deux-personnes-decedees-dans-un-accident-de-la-route-a-boutenac-touvent-31969196.php",
-  "source": "SudOuest.fr",
-  "region": "France",
-  "published": "2026-12-18T08:23:00+00:00",
-  "image": "https://media.sudouest.fr/31969196/1200x600/sudouest-photo-1-35500904.jpg",
-  "score": 7,
-  "tags": [
-   "désincarcér"
-  ],
-  "first_seen": "2026-12-18T18:54:02.679317+00:00",
-  "lang": "fr",
-  "original_title": "Accident en Charente-Maritime : deux morts après un choc frontal entre deux véhicules à Boutenac-Touvent",
-  "original_summary": "Un terrible accident a eu lieu ce vendredi 18 décembre 2026 sur la route départementale 730 impliquant deux véhicules. Le bilan est lourd avec deux victimes et une troisième en cours de désincarcérati ...",
-  "translated_from": "French"
  }
 ]
