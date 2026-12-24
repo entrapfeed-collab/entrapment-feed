@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "f227c234fc7b97a0",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbkVTTm9pQ1ctSWlsODZtNDY0M053R2dqbVdYbkk0RDBET05VSUFiZ19ldnN5c1pWM3U3UHRac3ZVQ2cwMlJMSk9ZZXIyd05WQUR3VmtOTnBLaW5iV05mRHNKSFdxNHJlNjFjWktxN1k2aFdBbDRKU25tZ1VIZWZUVWU1WkZNd0ZBNW44dVhyZzZUUlZKZU9XczVISzFJTVUySlRNMTJ6UGtOVGNhazJFUEVZUWdLTFVqSWlHU0t3QlY3Ym9HR0w2RE8xVDRiLTVnN19zc05kR2RyN1dEUXc?oc=5",
+   "title": "Tulare County, CA – Injuries Reported in 2-Vehicle Collision on Highway 190The two-vehicle collision occurred on December 23 on Highway 190 near…",
+   "content_text": "Tulare County, CA – Injuries Reported in 2-Vehicle Collision on Highway 190The two-vehicle collision occurred on December 23 on Highway 190 near Pierpoint Springs. Tulare County, CA – Injuries were reported in a traffic collision that happened Wednesday in Tulare County, authorities reported. The two-vehicle collision occurred on December 23 on Highway 190 near Pierpoint Springs. According to the Tulare County Fire Department (https://tularecounty.ca.gov/fire), a Ford truck and a Chevrolet Equinox were involved in the crash. Responding firefighters found the truck off the roadway and over an e",
+   "image": null,
+   "date_published": "2026-12-24T08:49:52+00:00",
+   "tags": [
+    "USA",
+    "fire department",
+    "trapped"
+   ],
+   "_source": "Facebook"
+  },
+  {
    "id": "1c753afb051f897a",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdER1TUlJNUNEeFZ5VTgyZzBDdjlvY0xyWExtT1FoLWh3QnJmTWROcG5yQkY0YlAtZ0VFa0xWWTAyS3VIU0VmRGJhMVBfblBhSlpFRmFQS1Y3QXZPd0pEZUxZR0R2SzVCRHBISXgtclpqS0x3Q0ZYd2UxYnhSbm1rWnRkVXRMMGhEYUZzX0QtMXN4TUNEYzJvUTBROGhZVG92MndaMEJWRnJkWUh5cU5vYWkzM1JfOFJ6bFJPbEg1eTZDXy1GTzllbnp3?oc=5",
    "title": "Overturned car crash with occupant trapped in Southington, Southington CT",
@@ -2702,19 +2716,6 @@
     "désincarcér"
    ],
    "_source": "SudOuest.fr"
-  },
-  {
-   "id": "8c4c963eee0e9f09",
-   "url": "https://www.vogelsberger-zeitung.de/2026/12/18/toedlicher-unfall-auf-a-7-bei-uttrichshausen-drei-personen-in-pkw-eingeklemmt/",
-   "title": "Fatal accident on the A7 near Uttrichshausen: three people trapped in a car",
-   "content_text": "One person dies, four others are seriously injured - 120 emergency services on site - Bundeswehr soldiers provide first aid...",
-   "image": "https://www.vogelsberger-zeitung.de/wp-content/uploads/2026/12/2026-12-18-A7-Unfall-Uttrichshausen_FDM_001.jpg",
-   "date_published": "2026-12-18T08:12:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Vogelsberger Zeitung"
   }
  ]
 }
