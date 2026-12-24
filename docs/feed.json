@@ -71,6 +71,19 @@
    "_source": "VicenzaToday"
   },
   {
+   "id": "d63d404a8a7614da",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOXdKbVlYTExqcThVYzA3OXNLcXFxcF94VlA0d0p2dEJqOTFRWno2Z3pNdGhiLUdQNTR0cUlHV3dDdkhia0FtblI5amhSQ05kZjk0d1NOX25rSFZNbmFETnFOZEZEX0Q4bEdIenE5dmgtSU1QQmJ6aEZycUhBR19uUGFSLXUtSlhacDNUbkRXOEhZT3cxcm1OSlNuRTlYa1B3cXdIZFkzQXlpS3BOUzMybXVfWGRKTG5MUFVHd2NfcGhUdw?oc=5",
+   "title": "Vehicle crash with extrication on I-71 northbound, Columbus OH",
+   "content_text": "Vehicle crash with extrication on I-71 northbound, Columbus OH NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-23T17:59:39+00:00",
+   "tags": [
+    "USA",
+    "extrication"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
    "id": "1efa375a1a420d88",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDBDRlNfYWo5SEVaTFRRTnNvTi1zWjZVNmV2UldNcE9WWUtjQlpUc0l2c1VreWxhaEd4a3BuNzVSR2JvWkc1V0JvcVpHZENqNEV4cFdMUzNPbGxVOEVWamJOcEJSUDd0UGdpanJ0N3pSWmRhZUd3ZGN1dUh0eEV6WkNiV1ZhWVlEQktxdnRINEhOUG5WcFI5V1dCVEYwTGZsNXRUaTR5YnZ6bVBjV1VkQ1pMaE13dw?oc=5",
    "title": "Traffic accident in Hückelhoven: Car overturns after collision - one person is trapped",
@@ -1976,6 +1989,20 @@
    "_source": "Numeppel"
   },
   {
+   "id": "76014e8b82030960",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSEdOZjV4elI1T2ZpTUR3dWpfbEFoTXdHbXpVV0ZnOTRJQmhNbS0wWGptS3VzWmVJOHNlSnhYVHN2bzJxM2o1aGlWYmdfVGdIV2thWEZkeUNZN1g1YmxKQi1HSzIxZFU4cWlFYWhJT2ZrcTRLbnNOMS1mbXhiMTN4em44RVZsU1hRR0RWTE9KMG8yOUk?oc=5",
+   "title": "Blackboard, child stuck in the chair in the auditorium. The firefighters arrive",
+   "content_text": "Blackboard, child stuck in the chair in the auditorium. The firefighters arrive Il Secolo XIX",
+   "image": null,
+   "date_published": "2026-12-19T21:47:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Il Secolo XIX"
+  },
+  {
    "id": "ddbeccf4d46ef7ed",
    "url": "https://www.msn.com/en-us/news/other/driver-extricated-after-medical-emergency-causes-crash-csfd/ar-AA2jWZgw",
    "title": "Driver extricated after medical emergency causes crash: CSFD",
@@ -2690,34 +2717,6 @@
     "feuerwehr"
    ],
    "_source": "Meine Onlinezeitung"
-  },
-  {
-   "id": "5614c04585806761",
-   "url": "https://polizei.news/2026/12/19/bewusstlos-im-unfallauto-eingeklemmt-feuerwehr-klappt-dach-fuer-schnelle-rettung-auf/",
-   "title": "Unconscious trapped in the accident car: Fire brigade opens the roof for a quick rescue",
-   "content_text": "(Emmerthal-Grohnde, Lower Saxony). On Friday, December 18th, 2026, emergency services from the Emmerthal municipal fire department were called to the Federal ...",
-   "image": null,
-   "date_published": "2026-12-18T03:41:00+00:00",
-   "tags": [
-    "Switzerland",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "polizei"
-  },
-  {
-   "id": "16a0b2663598780e",
-   "url": "https://regionalheute.de/helmstedt/unfall-bei-der-ruebenernte-person-mit-dem-arm-im-foerderband-eingeklemmt-helmstedt-1797589520/",
-   "title": "Accident during beet harvest in the Helmstedt district: arm caught in the conveyor belt",
-   "content_text": "The fire department responds to a beet harvesting accident. The emergency services have to use a saw.",
-   "image": "https://cdn.regionalheute.de/img/1200x675/2026/12/f3e0926431bb4001beefe26efc88c57a.jpg",
-   "date_published": "2026-12-18T03:24:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "regionalHeute.de"
   }
  ]
 }
