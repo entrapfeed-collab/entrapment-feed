@@ -198,6 +198,25 @@
   "translated_from": "German"
  },
  {
+  "id": "2f7bed383cadf059",
+  "title": "Alarm in the middle of Christmas night: accident on the Pyhrnautobahn",
+  "summary": "A traffic accident on the Pyhrnautobahn (A9) kept emergency services busy on the night of Christmas Day. Initially there was suspicion that people could be trapped in a vehicle.",
+  "url": "https://www.5min.at/steiermark/5202612251737/alarm-mitten-in-der-weihnachtsnacht-unfall-auf-der-pyhrnautobahn/",
+  "source": "5 Minuten",
+  "region": "Austria",
+  "published": "2026-12-24T19:37:00+00:00",
+  "image": "https://www.5min.at/wp-content/uploads/ogimages/771431.jpg?v=ea8eef7a00a18bfbc6f6b566dea9dedf",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-25T16:48:49.599404+00:00",
+  "lang": "de",
+  "original_title": "Alarm mitten in der Weihnachtsnacht: Unfall auf der Pyhrnautobahn",
+  "original_summary": "Ein Verkehrsunfall auf der Pyhrnautobahn (A9) beschäftigte in der Nacht auf den Christtag die Einsatzkräfte. Zunächst bestand der Verdacht, dass Personen in einem Fahrzeug eingeklemmt sein könnten.",
+  "translated_from": "German"
+ },
+ {
   "id": "9cf937b5cca7cf64",
   "title": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley",
   "summary": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley Lake and McHenry County Scanner",
@@ -3487,6 +3506,25 @@
   "translated_from": "German"
  },
  {
+  "id": "119de74e2301e8f4",
+  "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
+  "summary": "Car hits a pole in Paluzza. Trapped driver freed by RaiNews police",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWGktdkxhdzNNNGp3SlVxbklFMmU3bXp4X0hXTFFDR2YxLXhiV0ZpWmVmUHh1NEJfNEJpTEZQb1BuSGJxbjF6cXBhM241SVJldmdsRVNFSU02UGtYWjBvU2JseDdIREJjb3VHZDFqTWplY1E1NFBmU0VNa3Z2Y0N0VVZXWHRrbVNPMXp1a2dDbG01U0ZFNkhNdWF0MDFuZnBoUllKcjRZUVRqanFNajNDbWZPZ2JhVDhZbkloTlZVbFlxVXFETmlraUFLNnIzeDhJWUlwRHQtLWpVNHhZa29tOEdNNFlDNDB2M1kwLVA1ZERRMXNt0gH6AUFVX3lxTE1oc3NJajJjc1hpYVNsVi1UQWdGcTEzQWZVQlJyY0ZUaTgwVGRUQm9VYTVZZVhvVlZvQTNBMUNZNG85M2R3eEdLTHkzZTN5TTJWSTB1czJscHJRMlg4RXUyU3FTbmNNQnlValQybjh6YVZpaVNhRk9OOEhtQWFPZEVWSVU4LUtESzY5cWxOeTNLOU9sbTJ2dm5tNHM2b1hvWDZaanhWU0ZjMHlRNXVTUC1xV3o0RDctTTNFaHBzOVU4ZVVxNlpsLW1QTzNZTXJ6RVY0UXN6Q3YweFJ0SGZVVzdMR0hrbmREZGxoRGkwa1hySnVzV1B0Wmdkc2c?oc=5",
+  "source": "RaiNews",
+  "region": "Italy",
+  "published": "2026-12-19T11:08:40+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-25T16:48:56.704704+00:00",
+  "lang": "it",
+  "original_title": "Auto contro un palo a Paluzza. Conducente incastrato liberato dai Vigili",
+  "original_summary": "Auto contro un palo a Paluzza. Conducente incastrato liberato dai Vigili RaiNews",
+  "translated_from": "Italian"
+ },
+ {
   "id": "e9b565e463c85a26",
   "title": "Man trapped in car crash in Thalgau, three injured, some seriously",
   "summary": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three men between the ages of 23 and 26 were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
@@ -3672,41 +3710,5 @@
   "original_title": "Auto si ribalta sulle colline. Marito e moglie feriti gravi e incastrati tra le lamiere",
   "original_summary": "Auto si ribalta sulle colline. Marito e moglie feriti gravi e incastrati tra le lamiere Il Resto del Carlino",
   "translated_from": "Italian"
- },
- {
-  "id": "4e0b8dfd98acec88",
-  "title": "Serious traffic accident as a practice scenario",
-  "summary": "Fortunately, what initially looked like a serious traffic accident was just a realistic practice scenario. During the exercise we were confronted with a demanding operational situation...",
-  "url": "https://www.kfv-ab.de/index.php/news/nachrichten/nachrichten/schwerer-verkehrsunfall-als-uebungsszenario-mehrere-personen-eingeklemmt",
-  "source": "kfv-ab",
-  "region": "Germany",
-  "published": "2026-12-19T04:49:00+00:00",
-  "image": "https://www.kfv-ab.de/images/image9.jpeg",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-19T13:45:00.540458+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Verkehrsunfall als Übungsszenario",
-  "original_summary": "Was im ersten Moment wie ein schwerer Verkehrsunfall aussah, war glücklicherweise nur ein realitätsnahes Übungsszenario. Bei der Übung wurden wir mit einer anspruchsvollen Einsatzlage konfrontiert, ...",
-  "translated_from": "German"
- },
- {
-  "id": "bb9a89c71e5c5edf",
-  "title": "Driver extricated from car after crashing into Brownsburg building",
-  "summary": "Driver extricated from car after crashing into Brownsburg building WTHR",
-  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQclMtSHpfbk1wVmRtTm9VOWFtclZqUWdTMmVtRmtUZ2JyWng3TmJ2UHcyUmY5eko4UWpmek52UUdqel85bDF2QnVta2VDdDlfMy1PMlBpb3RmVXkwb21iMWQzTldrY2l5Q0JNekpGQk9ManRaNW84bElnVFo5aFFGbVc5M2hSR0lLb1NvMzVDekU3dzZGYzQwNklxS0lPbnppU1hyNVRrSTBId3RXX0tDS2xYQlRsbjVMVlBOSlVRMUwxOEFBQnhlQmhuNjVwb1h6dmpYMUFZQlFCZEYydnpYVVU1UzAtOGFUY0lYLUFOQW5BTE8yUmdjclJVMTE0bVJJOWc?oc=5",
-  "source": "WTHR",
-  "region": "USA",
-  "published": "2026-12-19T03:29:00+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "extricate",
-   "extricated"
-  ],
-  "first_seen": "2026-12-19T03:47:02.104060+00:00",
-  "lang": "en"
  }
 ]
