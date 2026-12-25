@@ -539,6 +539,20 @@
    "_source": "RP ONLINE on MSN"
   },
   {
+   "id": "ed07afb7b40771be",
+   "url": "https://www.swp.de/lokales/horb/feuerwehr-ist-alarmiert-schwerer-unfall-auf-der-l424-bei-sulz-person-eingeklemmt-79893235.html",
+   "title": ": Serious accident on the L424 near Sulz",
+   "content_text": "The rescue workers were alerted to an accident between Sulz and Aistaig on Wednesday around 4:20 p.m. According to initial reports, one person was trapped: police and fire brigade were on duty.",
+   "image": "https://cdn.swp.de/2026/12/23/1ecee961-1771-4d1b-9c7f-4c33498cd1fc.jpg?width=1200&crop=3000%2C1687%2C0%2C158&format=webp&token=89d1f19cf76f3981dd14be46c19cfd6b6207581b6c14ffa2b59686ff9c753776",
+   "date_published": "2026-12-23T08:48:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Südwest Presse"
+  },
+  {
    "id": "aa7a0aac0ba7aa43",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVJjVWhvMUF0TzdGQUZEYkxmczJsbTlJX0NCRFMwZFc3NS1uSFNLZnZhUlhIZndYUXk2clJOU2NmeGR6enRXVWVJa0ZBZmJRU1NMSjVncnJhS3M2Q2dJNDZJUXdEYXVWcVFxZFFFRU4xcUh4aVRZU3UwU2RRRnducXJ1WnBmREl0WEw5NXJVRC1JOEdxZjRycFJvdlhYdlU2cDJQSw?oc=5",
    "title": "Truck driver gets stuck after an accident: saved by firefighters on the A11",
@@ -2701,21 +2715,6 @@
     "extricated"
    ],
    "_source": "WTHR"
-  },
-  {
-   "id": "119de74e2301e8f4",
-   "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/auto-contro-un-palo-a-paluzza-conducente-incastrato-liberato-dai-vigili--b1060aa7-102b-4414-ad07-e012b6d1f612.html",
-   "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
-   "content_text": "The accident during the night on the SS52 bis. The Fire Brigade used shears and a spreader and extracted the injured person with the medical staff...",
-   "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2023/12/28/1703791207482_Intervento_vigili_del_fuoco.PNG",
-   "date_published": "2026-12-19T03:19:00+00:00",
-   "tags": [
-    "Italy",
-    "estratt",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "RaiNews"
   }
  ]
 }

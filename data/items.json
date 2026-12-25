@@ -710,6 +710,26 @@
   "translated_from": "German"
  },
  {
+  "id": "ed07afb7b40771be",
+  "title": ": Serious accident on the L424 near Sulz",
+  "summary": "The rescue workers were alerted to an accident between Sulz and Aistaig on Wednesday around 4:20 p.m. According to initial reports, one person was trapped: police and fire brigade were on duty.",
+  "url": "https://www.swp.de/lokales/horb/feuerwehr-ist-alarmiert-schwerer-unfall-auf-der-l424-bei-sulz-person-eingeklemmt-79893235.html",
+  "source": "Südwest Presse",
+  "region": "Germany",
+  "published": "2026-12-23T08:48:00+00:00",
+  "image": "https://cdn.swp.de/2026/12/23/1ecee961-1771-4d1b-9c7f-4c33498cd1fc.jpg?width=1200&crop=3000%2C1687%2C0%2C158&format=webp&token=89d1f19cf76f3981dd14be46c19cfd6b6207581b6c14ffa2b59686ff9c753776",
+  "score": 7,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-25T15:49:34.684878+00:00",
+  "lang": "de",
+  "original_title": ": Schwerer Unfall auf der L424 bei Sulz",
+  "original_summary": "Zu einem Unfall zwischen Sulz und Aistaig sind die Rettungskräfte am Mittwoch gegen 16.20 Uhr alarmiert worden. Nach ersten Meldungen wurde eine Person eingeklemmt: Polizei und Feuerwehr im Einsatz.",
+  "translated_from": "German"
+ },
+ {
   "id": "aa7a0aac0ba7aa43",
   "title": "Truck driver gets stuck after an accident: saved by firefighters on the A11",
   "summary": "Truck driver gets stuck after an accident: saved by firefighters on the A11 VTrend",
@@ -3688,26 +3708,5 @@
   ],
   "first_seen": "2026-12-19T03:47:02.104060+00:00",
   "lang": "en"
- },
- {
-  "id": "119de74e2301e8f4",
-  "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
-  "summary": "The accident during the night on the SS52 bis. The Fire Brigade used shears and a spreader and extracted the injured person with the medical staff...",
-  "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/auto-contro-un-palo-a-paluzza-conducente-incastrato-liberato-dai-vigili--b1060aa7-102b-4414-ad07-e012b6d1f612.html",
-  "source": "RaiNews",
-  "region": "Italy",
-  "published": "2026-12-19T03:19:00+00:00",
-  "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2023/12/28/1703791207482_Intervento_vigili_del_fuoco.PNG",
-  "score": 13,
-  "tags": [
-   "estratt",
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-19T11:39:57.386712+00:00",
-  "lang": "it",
-  "original_title": "Auto contro un palo a Paluzza. Conducente incastrato liberato dai Vigili",
-  "original_summary": "L'incidente nella notte sul SS52 bis. I Vigili del Fuoco hanno utilizzato cesoie e divaricatore e estratto il ferito con il personale sanitario ...",
-  "translated_from": "Italian"
  }
 ]
