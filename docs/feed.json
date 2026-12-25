@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "fd7a131e6fc25762",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHBKQV9MRHRseDBTVW41MHJ0YUFhc0s0MUNoWWYxVmJRWE82akY3c2l2Y0FILS1LN094akZBdWpIOWtDdlF1dXRqWGd3RW9pVGNqU0pSemZRZjBiZk9jdnhtenhFTU45U0lxUXNDR1k0a1A2V2RuckF3dzA1VTRWaHpiRTNWRVlLZVMwenBOZw?oc=5",
+   "title": "Woman Extricated Following Christmas Morning Crash in St. Petersburg",
+   "content_text": "Woman Extricated Following Christmas Morning Crash in St. Petersburg IONTB",
+   "image": null,
+   "date_published": "2026-12-25T15:41:32+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "IONTB"
+  },
+  {
    "id": "38fde31ac2ace9ce",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QMElqb29CWGFTTVRiZVV4NVZHNUZBcHVzc281WDVyRm80X1ZnZXJGR1J5Y0s5bDJiYVVWU2ZWSURwa3JvNnU4R0x3V0o0VjdkeFRWWEg2d09JYVRYam93X2N3c3VWWGFqdFRERkhoMlhIYXg0N1JJNy12T1VJZw?oc=5",
    "title": "Irvine: Woman Cut From Car Following Rollover Crash",
@@ -151,6 +165,20 @@
     "eingeklemmt"
    ],
    "_source": "Main-Post"
+  },
+  {
+   "id": "c8f76fd6281abb34",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMkJoNlBmS0h0QUJjRlY0QVhJTEdybG92cUdzMmRSNnI2dDR4U0M5X08xak5ENnJMeHVlY0dxNXBNbnRxMVVuS3Y3MVZfQ0Y5UGdyNWFtaEFwd0tYaEpocWR0djBienNCVVFWcVBWSGFDOU1VdVZidXRVOC1mTl80QWk4djJOalRhR3Ffdk9Gdld5ajh5WHdCclByd3QzLUFvVEJmZ1JiOUxzUHJOalJqYmIya21scE92WHNHTHBuM25iMzVoQkJEdmRIajZlTDNpbEdSNk9sWldlT1nSAeABQVVfeXFMTkhLMF80WDV1OHVLM3o2aXVNNG5qR3lFYWpXQWlhNWVKQVhiY3RWMTJqOE90eUdZRENDZlVGMjFOZWtmc040NnBLcERhMDZyQTJpWm5pZDJuNHZOY2thd1VYMGlkLXp1c1QydDhBLXdFU1ZHRVlCRFQycXJlT2drMEUxaFdaLWx0Rl9OMVczcFd5Q1VidEFMRFNlbUJUazBkUHQwbklOOWpCOGdVbWFBZ2EzOEpPTWR6NEpnZjIwUUQ5NE5kdzZhTWpCNXpQM0FMQ2Mwc3ZJeGZscjNhZzBkVEE?oc=5",
+   "title": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says",
+   "content_text": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says WBTW",
+   "image": null,
+   "date_published": "2026-12-24T21:53:08+00:00",
+   "tags": [
+    "USA",
+    "fire rescue",
+    "trapped"
+   ],
+   "_source": "WBTW"
   },
   {
    "id": "2f7bed383cadf059",
@@ -672,6 +700,20 @@
     "bekneld"
    ],
    "_source": "AD.nl"
+  },
+  {
+   "id": "cccfbd16ce556dab",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb2lzREhtVjhOTm9jMjFHaXZKWVlGVWtucGQ0aDdhWkJwckJ2NGNEblJjaWc1Rm5ibTRfV0czX3hhbzVIemJGTnQwc1ZlWWFZUFJsZUt3T21sZzYwYWZzZThSWUZMU1d6d3cwR0dMVG9yNXdjbWlERE9ueVUzUmxKRXJXT3ZCN3p4MXBDUVdkb0REa21BUk5JdWUyRDN4Z2haRm45VWF3c3pUVXlJOFRKQnhrNzF1SGVXdlpBMTJQQTgxT2E4OTljN19uTWJoQm92N0V5SFBOMHdyREl4a3hVUFNDb2k?oc=5",
+   "title": "27-year-old driver extricated, hospitalized after SUV veers left, rolls onto its side on bridge in Gurnee",
+   "content_text": "27-year-old driver extricated, hospitalized after SUV veers left, rolls onto its side on bridge in Gurnee Lake and McHenry County Scanner",
+   "image": null,
+   "date_published": "2026-12-23T00:30:00+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "Lake and McHenry County Scanner"
   },
   {
    "id": "4b59c7adfaff55ce",
@@ -2672,48 +2714,6 @@
     "incastrat"
    ],
    "_source": "BresciaToday"
-  },
-  {
-   "id": "292d8130b5db8c00",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
-   "title": "Man in Papendrecht trapped under company bus while changing wheels",
-   "content_text": "Man in Papendrecht trapped under company bus during wheel change DrechtstedenVandaag",
-   "image": null,
-   "date_published": "2026-12-19T08:00:00+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "DrechtstedenVandaag"
-  },
-  {
-   "id": "68cc306a3db149b9",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTWRSblpkeW4yOVdEam9fS0hIQ2hEU29Lb0Vqb3hGVUdRdklORGk5akhzOUMxeHNBRHRxZWc2cThSczF3ZS1KeWZvZ3dVdHA5TWRpSkl3UGM2cTBBT2pNTzI1c2dIR3BYM0laWkFlX1M0ZGNhbWVkMUM4czktYmVZdjNBMzlWbkFBNjZicUJqRmxTTGNtT3FJdENsZHl0TV9Wb3NQQ3FZTGRBQWxhU2lBVmVlTDd0RGpTLTItZTFZajJSSXZmN3NZdThVcHVob0Y5WWFTVWNkM3JHMnRweDFtU3FieGw?oc=5",
-   "title": "Serious accident on the L227: A trapped passenger had to be freed by the fire department",
-   "content_text": "Serious accident on the L227: A trapped passenger had to be freed by the fire department salzburg24",
-   "image": null,
-   "date_published": "2026-12-19T05:56:27+00:00",
-   "tags": [
-    "Austria",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "salzburg24"
-  },
-  {
-   "id": "33ba2151bdbfad96",
-   "url": "https://www.msn.com/it-it/notizie/other/auto-si-ribalta-sulle-colline-marito-e-moglie-feriti-gravi-e-incastrati-tra-le-lamiere/ar-AA2jU1RV",
-   "title": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal",
-   "content_text": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal Il Resto del Carlino",
-   "image": null,
-   "date_published": "2026-12-19T05:14:27+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "Il Resto del Carlino"
   }
  ]
 }
