@@ -6,6 +6,21 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "10880dd45e3d7b14",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbGZ4OFlINE1zWjdyY08wWlV5MDhvN1dlVjl1S3dsc3RlLTVUbC1UT3BHLUlRZERLd3dxQVRkMm9qaXhJWnlUdmNra0ZyaTA3dS1WRkQ2TzloYmJSLW1NVzBlTXlzLTM3dWVNTnREUGJHNnE0SzdOcmF6M2FsRVFXUWhiRkk5Mmpxdkk5ZjhYbnB1X3lITWdkTi13ZjJxRGM0UUJhVFpiLTAzQ19TS19YbXY1VmZRcmF0c0hVZHZ5dGFNZm5yUjN0bXJtYlVySG5ZX09qWm1KcDBCVVhB?oc=5",
+   "title": "Apple Valley, CA- 2 Critical after Crash on Cahulla Road and Joshua RoadThe wreck happened on Cahulla Road and Joshua Road at around 4:47 p.m.…",
+   "content_text": "Apple Valley, CA- 2 Critical after Crash on Cahulla Road and Joshua RoadThe wreck happened on Cahulla Road and Joshua Road at around 4:47 p.m. December 23. Apple Valley, CA – Two people sustained major injuries in a traffic collision that took place in Apple Valley on Wednesday afternoon, according to the authorities. The wreck happened on Cahulla Road and Joshua Road at around 4:47 p.m. December 23. According to investigators, a black 2022 Kia Telluride and a silver four-door sedan were involved in the accident. The impact of the crash caused the Kia to overturn. Firefighters responded to the",
+   "image": null,
+   "date_published": "2026-12-25T07:12:45+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Facebook"
+  },
+  {
    "id": "60d138e06833ac9b",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEZDdWxhSFNDYkc3YUZPMDllNEtrVFA0cGZEMTZfQnRFTTltWHdTRHgxNFE5bDFLUkZUUDI0eG96cXpnTDFod0VocTkzeUdZYVhjMDhxbzFCRkMxYXZKQkIxWmlQaHBsYWU1SHl6RFlEODVLMElKSVlkNzlwbEEwaGRueFduQVhZRXhCc1ZESDgtX04xVzRYRGVKZmN4S3pTd1hCN0tBOEpWUDNpOFp5R2RJUlFqclRGVVFHaFd4SXRLckthVXVnQmN3?oc=5",
    "title": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the car",
@@ -2705,19 +2720,6 @@
     "vigili del fuoco"
    ],
    "_source": "Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli"
-  },
-  {
-   "id": "d1a628f04aa9b58b",
-   "url": "https://www.diariodesevilla.es/provincia/muere-hombre-accidente-trafico-isla_0_2008776443.html",
-   "title": "A 56-year-old man dies in a traffic accident on Isla Mayor",
-   "content_text": "The accident occurred after leaving the road and the subsequent overturning of the car, which was severely deformed and with the driver trapped inside, according to sources from the Consortium. The victim...",
-   "image": "https://static.grupojoly.com/clip/cb97a41c-dceb-438d-adf6-7b8d8074509d_facebook-aspect-ratio_default_0.jpg",
-   "date_published": "2026-12-19T00:12:00+00:00",
-   "tags": [
-    "Spain",
-    "atrapad"
-   ],
-   "_source": "Diario de Sevilla"
   }
  ]
 }
