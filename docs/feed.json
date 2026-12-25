@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9b0a92d466289242",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQlVlNGhRWEh1eUI1blEzYmpTNjBpcDZLZndtVHRzcmJqeThORWFoS29kRkVrYlhzdDlRdzc2SFUtS0pPUlE3RlI5c0g3WWdDTC0wajdLYWJSeWNtN01ZMnBZMnFxNWVqTGNCR2xQeXZVVXV2YUNUY0ZDZGVicXZva2EwZE5Kem1UcnRJQjJkS0tFUGdfeER5QWhhY3RkbU5KVjNjckNFVWNYWWZwM3JyeVJqQVZfS090UE1sTllpcUxkRHliMkIxc3Nn?oc=5",
+   "title": "Two people trapped: Serious traffic accident between Ulfen and Breitau",
+   "content_text": "Two people trapped: Serious traffic accident between Ulfen and Breitau HNA",
+   "image": null,
+   "date_published": "2026-12-25T20:49:03+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "HNA"
+  },
+  {
    "id": "fd7a131e6fc25762",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHBKQV9MRHRseDBTVW41MHJ0YUFhc0s0MUNoWWYxVmJRWE82akY3c2l2Y0FILS1LN094akZBdWpIOWtDdlF1dXRqWGd3RW9pVGNqU0pSemZRZjBiZk9jdnhtenhFTU45U0lxUXNDR1k0a1A2V2RuckF3dzA1VTRWaHpiRTNWRVlLZVMwenBOZw?oc=5",
    "title": "Woman Extricated Following Christmas Morning Crash in St. Petersburg",
@@ -2702,20 +2715,6 @@
     "eingeklemmt"
    ],
    "_source": "SALZBURG24"
-  },
-  {
-   "id": "f4cce67e503a7a1a",
-   "url": "https://www.msn.com/en-us/news/other/driver-rescued-after-vehicle-hits-brownsburg-building/ar-AA2jWQWW",
-   "title": "Driver rescued after vehicle hits Brownsburg building",
-   "content_text": "BROWNSBURG, Ind. — Firefighters freed a driver who was trapped inside a truck after it ran into a building in Brownsburg. According to a Facebook post from the Brownsburg Fire Territory, crews were ...",
-   "image": null,
-   "date_published": "2026-12-19T10:13:00+00:00",
-   "tags": [
-    "Australia",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "WRTV on MSN"
   }
  ]
 }
