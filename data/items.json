@@ -1,5 +1,43 @@
 [
  {
+  "id": "60d138e06833ac9b",
+  "title": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the car",
+  "summary": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the Libertà car",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEZDdWxhSFNDYkc3YUZPMDllNEtrVFA0cGZEMTZfQnRFTTltWHdTRHgxNFE5bDFLUkZUUDI0eG96cXpnTDFod0VocTkzeUdZYVhjMDhxbzFCRkMxYXZKQkIxWmlQaHBsYWU1SHl6RFlEODVLMElKSVlkNzlwbEEwaGRueFduQVhZRXhCc1ZESDgtX04xVzRYRGVKZmN4S3pTd1hCN0tBOEpWUDNpOFp5R2RJUlFqclRGVVFHaFd4SXRLckthVXVnQmN3?oc=5",
+  "source": "Libertà",
+  "region": "Italy",
+  "published": "2026-12-25T01:00:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-25T01:08:10.593428+00:00",
+  "lang": "it",
+  "original_title": "Scontro frontale a Ponte dell'Olio: due feriti, uno incastrato nell'auto",
+  "original_summary": "Scontro frontale a Ponte dell'Olio: due feriti, uno incastrato nell'auto Libertà",
+  "translated_from": "Italian"
+ },
+ {
+  "id": "9c23c2d2178d6475",
+  "title": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire",
+  "summary": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire STERN.de",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamxZaVRINkJmcXJNNVpLYTRYYVJxR2kxUkYtTTlXN1ZTT1dJLTVNbnc1c1lWYnBQdGFKaS1tNkQ2c18yUVNuUnljNWxWQ3ZvclhaV3FTTjFNZmtwYVZQYXA1WUtKcm5aMkpSUmd1eGEyeGRIOGI5RDhGd1pHLTdua1ZaQkg5OTUzVTN2QnBoTWE4X1EtblNlZ2xEZXhYQklTdW10OTdMMzBGdThnOGJPZzJrY2EwN2trb3J6a1hXenV0Y015NmJyVHZ6T1hiV2hWVFE0anQ4WQ?oc=5",
+  "source": "STERN.de",
+  "region": "Germany",
+  "published": "2026-12-25T00:53:13+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-25T01:08:05.225946+00:00",
+  "lang": "de",
+  "original_title": "Unfall bei Bad Nauheim: Nach Crash: Beifahrer eingeklemmt, Auto fängt Feuer",
+  "original_summary": "Unfall bei Bad Nauheim: Nach Crash: Beifahrer eingeklemmt, Auto fängt Feuer STERN.de",
+  "translated_from": "German"
+ },
+ {
   "id": "9cf937b5cca7cf64",
   "title": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley",
   "summary": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley Lake and McHenry County Scanner",
@@ -15,6 +53,25 @@
   ],
   "first_seen": "2026-12-24T17:47:33.059590+00:00",
   "lang": "en"
+ },
+ {
+  "id": "e65497e53096cb8f",
+  "title": "After crash: passenger trapped, car catches fire",
+  "summary": "Two cars collide on the B3, a passenger is trapped - then the car catches fire. The police and fire department are able to free the young man.",
+  "url": "https://www.welt.de/regionales/hessen/article6b2dbf0ea11b8fcd31848467/nach-crash-beifahrer-eingeklemmt-auto-faengt-feuer.html",
+  "source": "DIE WELT",
+  "region": "Germany",
+  "published": "2026-12-24T16:55:00+00:00",
+  "image": "https://images.welt.de/6b2dbf0ea11b8fcd31848467/e33e6d78944e0f0ca5fb8768346777f1-master/ci16x9-w1200/feuerwehr",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-25T01:08:03.112895+00:00",
+  "lang": "de",
+  "original_title": "Nach Crash: Beifahrer eingeklemmt, Auto fängt Feuer",
+  "original_summary": "Auf der B3 kollidieren zwei Autos, ein Beifahrer wird eingeklemmt – dann fängt der Wagen auch noch Feuer. Polizei und Feuerwehr können den jungen Mann befreien.",
+  "translated_from": "German"
  },
  {
   "id": "0990eb844de07dc5",
@@ -156,6 +213,25 @@
   ],
   "first_seen": "2026-12-24T10:57:16.661214+00:00",
   "lang": "en"
+ },
+ {
+  "id": "dde2c828b620c728",
+  "title": "Accident near Bad Nauheim",
+  "summary": "Bad Nauheim/Friedberg (dpa/lhe) - Two men were seriously injured in a collision between two cars on the B3 between Bad Nauheim and Friedberg. According to police, the 44-year-old and the...",
+  "url": "https://www.sueddeutsche.de/panorama/unfall-bei-bad-nauheim-nach-crash-beifahrer-eingeklemmt-auto-faengt-feuer-dpa.urn-newsml-dpa-com-20090101-261225-930-198355",
+  "source": "Süddeutsche.de",
+  "region": "Germany",
+  "published": "2026-12-24T03:53:00+00:00",
+  "image": "https://www.sueddeutsche.de/2026/12/25/4b041130-5f85-4ed1-a841-033ab456a8d9.jpg?q=60&fm=webp&width=1200&rect=undefined%2Cundefined%2Cundefined%2Cundefined",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-25T01:08:03.112709+00:00",
+  "lang": "de",
+  "original_title": "Unfall bei Bad Nauheim",
+  "original_summary": "Bad Nauheim/Friedberg (dpa/lhe) - Beim Zusammenstoß zweier Autos auf der B3 zwischen Bad Nauheim und Friedberg sind zwei Männer schwer verletzt worden. Laut Polizei besteht bei dem 44-Jährigen und dem ...",
+  "translated_from": "German"
  },
  {
   "id": "d44f080c10c29639",
@@ -3640,73 +3716,6 @@
    "extricated"
   ],
   "first_seen": "2026-12-23T09:02:02.390506+00:00",
-  "lang": "en"
- },
- {
-  "id": "e91bb85d18eab952",
-  "title": "City sanitation worker injured, pinned against truck after crash in South Philly",
-  "summary": "City sanitation worker injured, pinned against truck after crash in South Philly PHL17.com",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzJwa2FuelVxNXh1c0ltdi1OYl9yeVlhbHJ6cVk5Y3dReVNtUXV3dnRaNFV5VFpNUXZCSV9WUHR5TWtXd1ZCWElCNkk4RWZqRDUxTjZ6RGF0YWRmOG5ETko0YmdQZ1JKaWFLLTVEUW4xZ29RcF9zNUlwY3V6QTRpTkd1MHZKSnFpQ0wzd240X1FYWGRBSk40Tnh2cnl0Zk1mVHQ5MGNQVHZBWHdWdnc?oc=5",
-  "source": "PHL17.com",
-  "region": "USA",
-  "published": "2026-12-18T21:08:26+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-22T14:56:59.517960+00:00",
-  "lang": "en"
- },
- {
-  "id": "cbb611a33a4e0f36",
-  "title": "Serious accident on the A661: Three cars collided, person trapped - full closure",
-  "summary": "Serious accident on the A661: Three cars collided, person trapped - complete closure of the Frankfurter Rundschau",
-  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-auf-der-a661-drei-autos-kollidiert-person-eingeklemmt-vollsperrung/ar-AA2jSNA9",
-  "source": "Frankfurter Rundschau",
-  "region": "Germany",
-  "published": "2026-12-18T19:23:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-18T19:50:04.739318+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall auf der A661: Drei Autos kollidiert, Person eingeklemmt – Vollsperrung",
-  "original_summary": "Schwerer Unfall auf der A661: Drei Autos kollidiert, Person eingeklemmt – Vollsperrung Frankfurter Rundschau",
-  "translated_from": "German"
- },
- {
-  "id": "356db356b7517f45",
-  "title": "Driver ejected, pinned under own car after crashing into NH gas station",
-  "summary": "Driver ejected, pinned under own car after crashing into NH gas station NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3laWVlHWm9EWkViUHZpbFJVZnlra2laSXBZWTlIdnVidWR0WGRGQWRHQ0RKb3VJb2xYZFZxQ3E4RVFkQkJIMU5SNnhyS0dOcUl3bVJLdFhpLVdvZGdqV2RKV2pITTdTbTQ0dF90N09VM3V3di1MeDRQeVNiU1BFT3Bvd0FuMXJRQVBoWWRWekl0VkNmNlNqZmhCUkxuSExEdHdZVllwM01ZV2ZqcnRsdnNQTGNUZw?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "USA",
-  "published": "2026-12-18T18:29:41+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-18T19:49:50.851583+00:00",
-  "lang": "en"
- },
- {
-  "id": "5f3b4f789f76d05c",
-  "title": "Worker hurt after being pinned between SUV, trash truck in Queen Village",
-  "summary": "Worker hurt after being pinned between SUV, trash truck in Queen Village NBC10 Philadelphia",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUVrQkFfMmVadDhrLWFiQ29yZG00Q0F0ay1lT3A4T1NjVm5uY2hBc21qR2dWRGtKTlgyaURhR0lvbTc5ZkZreTBKeG9VeS1uS25wYXhpbGtqcEJhdC1jdkZxT25hTTRUTFhzUi16Q0FvdTNTaDN1cl80WWREZkhuTElkaThDVHJkWWdmVE9JV19aNnlKTS00Y1QwZDUtNWJR0gGoAUFVX3lxTE56ZWNUbnlST0steUtoWDBpVk82dTZzSGdqdFd0WlBHUUd1NHg3VEtQeTMwZE50dFp1Nm5KZmxRamRVMHZYd2RSM3VjaHlGMVhmb1lYVmxrbU5TYWpoQlg4WEttckFkV1U5TlM5TW9iOXhMNVRHRzJ3Q0E5YjFPekpBUVAzSm9nRXFQRTJMYmtLaHJYU2xCbmdobkZiblBPZmhoQ2JNY1g1ag?oc=5",
-  "source": "NBC10 Philadelphia",
-  "region": "USA",
-  "published": "2026-12-18T17:06:38+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-24T20:47:26.179058+00:00",
   "lang": "en"
  }
 ]
