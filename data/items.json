@@ -18,6 +18,25 @@
   "lang": "en"
  },
  {
+  "id": "421ce93a3dd2eaa0",
+  "title": "Serious accident on A 72: driver trapped",
+  "summary": "Serious accident on A 72: driver trapped Radio Zwickau",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUxrUXcxQVNLNjE0RUFWV2dTbklvdWpNdndfMXgtcGdHUjVOMVFoRnV4LWN2elpUYzd1ZzI4NXQ3eXo0WW44Z2VFb0JOc21xMDVkV0taVjhtejVQUnp6ZXhyUnpMTTFXMW84QmxHcHpVYkg1ZExMYWNqTWVBYVBCenhlZ0VzSjMtVERoM1BOWloyRWlSVGJEMUZreFlqZGM?oc=5",
+  "source": "Radio Zwickau",
+  "region": "Germany",
+  "published": "2026-12-25T07:11:53+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-25T10:51:34.799720+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall auf A 72: Autofahrer eingeklemmt",
+  "original_summary": "Schwerer Unfall auf A 72: Autofahrer eingeklemmt Radio Zwickau",
+  "translated_from": "German"
+ },
+ {
   "id": "6645228cdd64ea92",
   "title": "Stolen extrication pliers: a Tarn-et-Garonne fire station burglarized for loot of 40,000 euros",
   "summary": "Stolen extrication pliers: a Tarn-et-Garonne fire station burglarized for loot of 40,000 euros ladepeche.fr",
@@ -159,6 +178,26 @@
   ],
   "first_seen": "2026-12-24T17:47:33.059590+00:00",
   "lang": "en"
+ },
+ {
+  "id": "0116a008be1f8ec3",
+  "title": "Van overturns on the road to Barco: a person taken by helicopter to S. Chiara",
+  "summary": "Accident on Christmas Eve. The driver, who was stuck in the passenger compartment, was freed by the firefighters with the help of lifting cushions. He arrived conscious at Santa Chiara.",
+  "url": "https://www.ladige.it/territori/valsugana-primiero/furgone-si-rovescia-sulla-strada-per-barco-una-persona-trasportata-in-elicottero-al-santa-chiara-xqw3czvi",
+  "source": "l'Adige",
+  "region": "Italy",
+  "published": "2026-12-24T17:17:00+00:00",
+  "image": "https://images.ladige.it/view/acePublic/alias/contentid/1w008pszcyu8g82rkjy/0/photo-2026-12-25-10-05-46-jpg.jpeg?f=3%3A2",
+  "score": 7,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-25T10:51:41.791084+00:00",
+  "lang": "it",
+  "original_title": "Furgone si rovescia sulla strada per Barco: una persona portata in elicottero al S.Chiara",
+  "original_summary": "Incidente la sera della vigilia di Natale. Il conducente, rimasto incastrato nell’abitacolo, è stato liberato dai vigili del fuoco con l’ausilio di cuscini sollevatori. È arrivato cosciente al Santa Chiara.",
+  "translated_from": "Italian"
  },
  {
   "id": "e65497e53096cb8f",
@@ -3672,41 +3711,5 @@
   "original_title": "Feuerwehr befreite Verletzten aus Unfallwrack",
   "original_summary": "Ein schwerer Verkehrsunfall hat sich am Freitagabend auf der Fuschler Straße (L227) in Thalgau (Salzburg) ereignet: Drei Insassen erlitten Verletzungen. Eine Person musste von den Floriani-Jüngern mit ...",
   "translated_from": "German"
- },
- {
-  "id": "375d20159eeb916f",
-  "title": "Serious accident in Flachgau: 3 injured, person trapped",
-  "summary": "Three people were injured in a traffic accident in Thalgau on Friday evening, two of them seriously. The fire department had to free one person from the car.",
-  "url": "https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf",
-  "source": "weekend.at",
-  "region": "Austria",
-  "published": "2026-12-19T02:23:00+00:00",
-  "image": "https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg",
-  "score": 9,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-24T21:44:49.069013+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall im Flachgau: 3 Verletzte, Person eingeklemmt",
-  "original_summary": "Bei einem Verkehrsunfall in Thalgau wurden am Freitagabend drei Personen verletzt, zwei davon schwer. Die Feuerwehr musste eine Person aus dem Pkw befreien.",
-  "translated_from": "German"
- },
- {
-  "id": "c8ada7c3db4d8f4e",
-  "title": "Hampstead Driver Pinned Under Own Car After Gas Station Crash, Airlifted to Boston",
-  "summary": "Hampstead Driver Pinned Under Own Car After Gas Station Crash, Airlifted to Boston Hoodline",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVDBHUC1WN0hTQjNobDlHYjdhVldDdlpVRkhWbXlDQUo0bWFUZXZNWkhFVXAxNm9iSGhIb29VNnhqMV9kblU4R1lrMzhTR3UzUDJ3WERJa1E4MlpjTW9xUW9uakIyLWc0cTlDVlZ6bVdON0RYN1NzaHhnRTkxRjZMQ0NQUGhFY3AxWkNUTTJRMXc1Q05Md3RlNmlNbU5MYkdJd1JrMTJOWWFNUFZ6cnQtZA?oc=5",
-  "source": "Hoodline",
-  "region": "USA",
-  "published": "2026-12-19T01:36:54+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-19T01:57:44.362960+00:00",
-  "lang": "en"
  }
 ]
