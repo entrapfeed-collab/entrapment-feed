@@ -1413,6 +1413,19 @@
    "_source": "Leipziger Volkszeitung on MSN"
   },
   {
+   "id": "db5c2b18e404147b",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVU9IU1J6d2RqSThjS1p5UUIyUW9Pek1hckNTbTNiMFkzMmxyYTVDTHYwRnRudnRmVXd4N3h4SVlIUDNnc3hrSEhOc1E0LWEweDFNMVZnT3ZMazVkYVlmNmRVR3p5RkpsRklxMTdCYWplc2ZNMjhXRVE2UVFzUkV3Y3ZNdE83eHdrNDE1VDh3RkJ4UGczbG5TRHZuYnVHNmVtNFI0VWk0SXN0Uk1PRTBtQUM1eEkxUmdFV0xlbVZhTWI?oc=5",
+   "title": "Driver pinned in serious 2-car crash on Outville Road SW, Pataskala OH",
+   "content_text": "Driver pinned in serious 2-car crash on Outville Road SW, Pataskala OH NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-22T02:44:08+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
    "id": "830d35a539aafe44",
    "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-20-j%C3%A4hrige-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
    "title": "Serious accident in Teltow: 20-year-old trapped in car against house wall",
@@ -2701,19 +2714,6 @@
     "incastrat"
    ],
    "_source": "Messaggero Veneto"
-  },
-  {
-   "id": "fea72cfdb0dfec54",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGJyb0dUb0JkMGdBbndySjlZTFQ5ZkdlWmNCVnBrY0lHdTlQQXdIUnZSRlRTSkUwUnZrM0xlTlJTXzUtTGk1bkNPQnBPSzV3VTZWYXNMMXhTUnNENUhWTXdHSVJNbEhWVVBJLWdSQ0tiYWRncEVGM2kxWkZ5TmNlZzVJWG5xajJwNFItNW1qZ2FPSDlpR0FpdQ?oc=5",
-   "title": "Off the road on the snowy slope: the car gets stuck in the ditch",
-   "content_text": "Off the road on the snowy climb: the car gets stuck in the ditch BresciaToday",
-   "image": null,
-   "date_published": "2026-12-19T08:01:53+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "BresciaToday"
   }
  ]
 }

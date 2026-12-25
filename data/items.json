@@ -1920,6 +1920,22 @@
   "translated_from": "German"
  },
  {
+  "id": "db5c2b18e404147b",
+  "title": "Driver pinned in serious 2-car crash on Outville Road SW, Pataskala OH",
+  "summary": "Driver pinned in serious 2-car crash on Outville Road SW, Pataskala OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVU9IU1J6d2RqSThjS1p5UUIyUW9Pek1hckNTbTNiMFkzMmxyYTVDTHYwRnRudnRmVXd4N3h4SVlIUDNnc3hrSEhOc1E0LWEweDFNMVZnT3ZMazVkYVlmNmRVR3p5RkpsRklxMTdCYWplc2ZNMjhXRVE2UVFzUkV3Y3ZNdE83eHdrNDE1VDh3RkJ4UGczbG5TRHZuYnVHNmVtNFI0VWk0SXN0Uk1PRTBtQUM1eEkxUmdFV0xlbVZhTWI?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-22T02:44:08+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "pinned"
+  ],
+  "first_seen": "2026-12-25T20:44:06.172355+00:00",
+  "lang": "en"
+ },
+ {
   "id": "830d35a539aafe44",
   "title": "Serious accident in Teltow: 20-year-old trapped in car against house wall",
   "summary": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
@@ -3565,7 +3581,7 @@
   "region": "Italy",
   "published": "2026-12-19T11:08:40+00:00",
   "image": "",
-  "score": 6,
+  "score": 13,
   "tags": [
    "incastrat"
   ],
@@ -3681,25 +3697,6 @@
   "lang": "it",
   "original_title": "Paluzza, auto si schianta contro un palo: ragazzo di 21 anni incastrato tra le lamiere",
   "original_summary": "Paluzza, auto si schianta contro un palo: ragazzo di 21 anni incastrato tra le lamiere Messaggero Veneto",
-  "translated_from": "Italian"
- },
- {
-  "id": "fea72cfdb0dfec54",
-  "title": "Off the road on the snowy slope: the car gets stuck in the ditch",
-  "summary": "Off the road on the snowy climb: the car gets stuck in the ditch BresciaToday",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGJyb0dUb0JkMGdBbndySjlZTFQ5ZkdlWmNCVnBrY0lHdTlQQXdIUnZSRlRTSkUwUnZrM0xlTlJTXzUtTGk1bkNPQnBPSzV3VTZWYXNMMXhTUnNENUhWTXdHSVJNbEhWVVBJLWdSQ0tiYWRncEVGM2kxWkZ5TmNlZzVJWG5xajJwNFItNW1qZ2FPSDlpR0FpdQ?oc=5",
-  "source": "BresciaToday",
-  "region": "Italy",
-  "published": "2026-12-19T08:01:53+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-19T08:46:13.167614+00:00",
-  "lang": "it",
-  "original_title": "Fuori strada sulla salita innevata: l'auto resta incastrata nella cunetta",
-  "original_summary": "Fuori strada sulla salita innevata: l'auto resta incastrata nella cunetta BresciaToday",
   "translated_from": "Italian"
  }
 ]
