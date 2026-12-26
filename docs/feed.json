@@ -6,6 +6,33 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "04ef1c0a512b9d86",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yeE1aUWZtVHFGNVFrV1AzUnNESzNfWmI0T1AxLWphX0x4c1B2dWlJcnZpSXNYb0wxUHA0WXRGMV9FeEZSbi03dnJBSGR5VXlCSXVDcw?oc=5",
+   "title": "Santo Stefano, he loses control of the car and overturns: driver stuck in the passenger compartment",
+   "content_text": "Santo Stefano, loses control of the car and overturns: driver stuck in the cockpit Città della Spezia",
+   "image": null,
+   "date_published": "2026-12-26T17:12:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Città della Spezia"
+  },
+  {
+   "id": "b28952d0be9d0e1b",
+   "url": "https://www.heraldo.es/noticias/aragon/teruel/2026/12/26/los-bomberos-rescatan-dos-heridos-atrapados-un-coche-sarrion-2080063.html",
+   "title": "Firefighters rescue two injured people trapped in a car after an accident in Sarrión",
+   "content_text": "Firefighters rescue two injured people trapped in a car after an accident in Sarrión Heraldo de Aragón",
+   "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/26/6b2ff08b932743-43229322.jpeg",
+   "date_published": "2026-12-26T16:57:19+00:00",
+   "tags": [
+    "Spain",
+    "atrapad",
+    "bomberos"
+   ],
+   "_source": "heraldo.es"
+  },
+  {
    "id": "2d4e82b98c396833",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDR6ZnVJUnpxRGx5bzlzcVdPM0MtMm9pNVBKX0diS3NWaUdpQTRzSEdNYUpOTWwyR1ZGejBFQlhyaTVGXzctcFZhSGlpdkJON2twMXdBZ0R0ZzFBZjVVVmhOTFFnTzRHZHdwRGNoZTRlS19Mcy1DbXRmVzd6QXNmSUFMd0pITVNxVG1KSF9OUDVYVWp2WEk2YnNZV1I4NUp1TmNqcXQ2NTg?oc=5",
    "title": "Car crashes head-on into house wall in Bavaria – man is trapped and dies",
@@ -57,6 +84,21 @@
     "incastrat"
    ],
    "_source": "Quotidiano Di Puglia"
+  },
+  {
+   "id": "800b753c7cd10192",
+   "url": "https://blaulichtreport-saarland.de/2026/12/schwerer-unfall-auf-der-a8-bei-saarwellingen-feuerwehr-befreit-eingeklemmten-24-jaehrigen/",
+   "title": "Serious accident on the A8 near Saarwellingen – fire brigade frees trapped 24-year-old",
+   "content_text": "Saarwellingen. On Boxing Day today (December 26th) a serious traffic accident occurred on the A8 near the Saarwellingen exit at around 1.30 p.m. A 24-year-old driver veered off the road to the right for reasons that are still unclear. His Toyota drove across the grass verge, rolled over and ended up crashing between trees and bushes...",
+   "image": "https://blaulichtreport-saarland.de/wp-content/uploads/2026/12/20261226_135720.jpg",
+   "date_published": "2026-12-26T08:53:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Blaulichtreport-Saarland.de"
   },
   {
    "id": "7a1b1589ab4b73ba",
@@ -192,6 +234,20 @@
     "eingeklemmt"
    ],
    "_source": "HNA"
+  },
+  {
+   "id": "d71f771f8c28f894",
+   "url": "https://www.lessentiel.lu/de/story/luxemburg-auto-prallt-gegen-baum-rettungsdienst-muss-person-befreien-103691992",
+   "title": "Accident on N17B: Car hits a tree",
+   "content_text": "A car crashed into a tree between Fouhren and Bettel. One person was injured and had to be freed by rescue workers.",
+   "image": "https://media.lessentiel.lu/19/image/2026/06/04/011ec914-bd44-4cba-973b-95bf11f549ed.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C4000%2C2667&s=8a0b2bcf6d09d9db1e7e2e9a0f482d91",
+   "date_published": "2026-12-25T19:53:00+00:00",
+   "tags": [
+    "Switzerland",
+    "befreit",
+    "eingeklemmt"
+   ],
+   "_source": "L'essentiel"
   },
   {
    "id": "22bd3455246fa4b7",
@@ -2660,60 +2716,6 @@
     "brandweer"
    ],
    "_source": "Westlanders.nu"
-  },
-  {
-   "id": "f9b56acfc901fc55",
-   "url": "https://polizei.news/2026/12/20/fahrerin-25-nach-baumkollision-eingeklemmt-rettung-dauert-75-minuten/",
-   "title": "Driver (25) trapped after collision with tree",
-   "content_text": "(Paderborn, North Rhine-Westphalia). On Sunday, December 20, 2026, a 25-year-old driver drove her Ford Focus off the road on the Weltsöden road (L 752) and crashed into several ...",
-   "image": null,
-   "date_published": "2026-12-20T05:43:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "polizei"
-  },
-  {
-   "id": "5e77757638289b5c",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnNYUmpVZWFXOTBzV3UyLW9IdXFTY3Q1ZjdwcS1YaFA2YXJacFFhc0NwVXpab1l4SzF3WDkzQVl1SnNYcVc5UlNENWxXc2F6b1VGZkFkb3QwcEVIUE5ybzN4SUdSRUJtaVptSG5QMUtmUWF6d2ZkRU1oMWNxNjZPM2dmT2plS0J2WjA4LUJlNm4ybTdIM3hxTmZSYkVKVk9lNTRMcFU2VHpkX1Q1eGtXZGYzSC1QVXUyLVEyMjRycldwUQ?oc=5",
-   "title": "Vehicle crash with trapped person at intersection, Columbus OH",
-   "content_text": "Vehicle crash with trapped person at intersection, Columbus OH NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-20T04:36:32+00:00",
-   "tags": [
-    "Canada",
-    "trapped"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "c0bea4e37d6f9603",
-   "url": "https://ms-aktuell.de/region/unfall-greven-kreisverkehr-airportallee/",
-   "title": "Four injured in an accident at the roundabout in Greven",
-   "content_text": "Four people were injured in an accident in Greven on Saturday evening. The fire department had to free a trapped passenger.",
-   "image": "https://ms-aktuell.de/wp-content/uploads/2026/12/Feuerwehr-Geraet-MarIna-Zvada-28495265.jpg",
-   "date_published": "2026-12-20T03:30:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Münster Aktuell"
-  },
-  {
-   "id": "0cd610f6df8d75a5",
-   "url": "https://rco.com.br/noticias/transito/bombeiros-desencarceram-quatro-vitimas-de-acidente-na-sc-283",
-   "title": "Firefighters extricate four victims of accident on SC-283",
-   "content_text": "A traffic accident recorded this Sunday morning (20) mobilized rescue teams on SC-283, in Caibi, in the west of Santa Catarina. The incident drew attention due to the need for a...",
-   "image": "https://portal-rco-api.rco.com.br/public/share-image/uploads/img/0b87251ccf445fe1d05ad7c17c302c500e06a020.jpg",
-   "date_published": "2026-12-20T01:35:00+00:00",
-   "tags": [
-    "Brazil",
-    "bombeiros",
-    "desencarcer"
-   ],
-   "_source": "RCO 100.9 FM"
   }
  ]
 }
