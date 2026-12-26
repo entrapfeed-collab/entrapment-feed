@@ -8,8 +8,8 @@
   {
    "id": "7a1b1589ab4b73ba",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNW1UT2NaQmEtdDNRWWNseUlYTjhkMjVGd0E1aFVONzBVSkczRndKMnVReW9xV0tXLVR1bGxwbWpZZ01ZSlZISFRPNjBtNHh1Wk9Na2NMcGdUc1FWdVhmNnppVXhWeWxwdU9qWEczanhiYkY1bkdLdkt6WVg4NjRrcGZVV2ZwNWhSVzNoNGItY2N2SmVRbmlfRGp0RDF2d9IBmAFBVV95cUxOTDFPLXFYM01RakFXTHlYajNVYkh3a2dabF82V2RBSkZRZ1pWSUtWbXFuclliVWRaREY0SGR5ODE5SVNvNEhiUGxlT3JPazRTeGdmdWg0dVpkaXp2bEhPV2V0UFVVZ3BBQkI0akFFQ1VYVE5aaGt1WnpqRDJ1SHdNb0tVZHRBWG1yZXp3NFJuYnNNcTY0NGNpdQ?oc=5",
-   "title": "Maser, auto finisce fuori strada e termina in un campo: conducente estratto dalle lamiere in gravi condizioni",
-   "content_text": "Maser, auto finisce fuori strada e termina in un campo: conducente estratto dalle lamiere in gravi condizioni Il Gazzettino",
+   "title": "Maser, car goes off the road and ends up in a field: driver pulled from the wreckage in serious condition",
+   "content_text": "Maser, car goes off the road and ends up in a field: driver pulled from the wreckage in serious condition Il Gazzettino",
    "image": null,
    "date_published": "2026-12-26T08:04:53+00:00",
    "tags": [
@@ -21,8 +21,8 @@
   {
    "id": "6414040a65c5098e",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUEhLdjJSUFpkOThQMDFuc093YnFtbzhSN3dhWE9wLXJtZFFSdVFuSmdjYmphY2lxZVhlamw4VW1vQXIySnpsZU92a3Z4TXlUOS1lc0dzLUlaeWpXbnhsOWI2VVhsU0JkdFVCakhtbzFIMXEtanlra3dSU1pySW03d1M1Z0xBcC14MmJBejRUd1RPb0p4VllsclJJSjc1Rk1HLTZBaWRRRU52YTEzbW9DSXFILVBZSUltQVZSTg?oc=5",
-   "title": "Gossolengo, auto contro camion dei rifiuti: incastrato e ferito un giovane",
-   "content_text": "Gossolengo, auto contro camion dei rifiuti: incastrato e ferito un giovane Libertà",
+   "title": "Gossolengo, car against waste truck: a young man trapped and injured",
+   "content_text": "Gossolengo, car against waste truck: a young Libertà man trapped and injured",
    "image": null,
    "date_published": "2026-12-26T07:52:00+00:00",
    "tags": [
@@ -43,6 +43,20 @@
     "incastrat"
    ],
    "_source": "TrevisoToday"
+  },
+  {
+   "id": "b1b775eb9f1da188",
+   "url": "https://www.piacenza24.eu/incastrato-nellauto-dopo-lo-schianto-frontale-con-un-camion/",
+   "title": "Stuck in the car after the head-on crash with a truck, freed by the firefighters: a young man injured",
+   "content_text": "Stuck in the car after the head-on crash with a truck, freed by the firefighters: a young man injured - PHOTO ...",
+   "image": "https://www.piacenza24.eu/wp-content/uploads/2026/12/Incastrato-nellauto-dopo-lo-schianto-frontale-con-un-camion-liberato-dai-vigili-del-fuoco-ferito-un-giovane-FOTO-1.jpg",
+   "date_published": "2026-12-26T02:08:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Piacenza24"
   },
   {
    "id": "87c567f246eae7f7",
@@ -2702,19 +2716,6 @@
     "trapped"
    ],
    "_source": "Yahoo"
-  },
-  {
-   "id": "e85865f99a407b7a",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQblV2bHZxNEgzM1lIWTNTYWhnQ19pVkFieU9JUGFjdmk3UGdMSHAwa1RMU1R6UjA5UkxiX2dIdVY0V0VibnhCODZ2S1RiMU5RY08tMGZ2N2NLb0FVcDhMR01OcHNVbkUtOVRIcnpkRlVPa21RUTU2bGRLeFVnV2d1Rm9xS1N0N0VfX1VaUkR2ak96S0M0anBEQ0preF84NzBWWVZ4TlNLSmhnWWJMMU5QZnd2dDY?oc=5",
-   "title": "Vehicle crash with possible extrication, Columbus OH",
-   "content_text": "Vehicle crash with possible extrication, Columbus OH NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-19T18:36:06+00:00",
-   "tags": [
-    "Canada",
-    "extrication"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
   }
  ]
 }

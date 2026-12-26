@@ -1,8 +1,8 @@
 [
  {
   "id": "7a1b1589ab4b73ba",
-  "title": "Maser, auto finisce fuori strada e termina in un campo: conducente estratto dalle lamiere in gravi condizioni",
-  "summary": "Maser, auto finisce fuori strada e termina in un campo: conducente estratto dalle lamiere in gravi condizioni Il Gazzettino",
+  "title": "Maser, car goes off the road and ends up in a field: driver pulled from the wreckage in serious condition",
+  "summary": "Maser, car goes off the road and ends up in a field: driver pulled from the wreckage in serious condition Il Gazzettino",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNW1UT2NaQmEtdDNRWWNseUlYTjhkMjVGd0E1aFVONzBVSkczRndKMnVReW9xV0tXLVR1bGxwbWpZZ01ZSlZISFRPNjBtNHh1Wk9Na2NMcGdUc1FWdVhmNnppVXhWeWxwdU9qWEczanhiYkY1bkdLdkt6WVg4NjRrcGZVV2ZwNWhSVzNoNGItY2N2SmVRbmlfRGp0RDF2d9IBmAFBVV95cUxOTDFPLXFYM01RakFXTHlYajNVYkh3a2dabF82V2RBSkZRZ1pWSUtWbXFuclliVWRaREY0SGR5ODE5SVNvNEhiUGxlT3JPazRTeGdmdWg0dVpkaXp2bEhPV2V0UFVVZ3BBQkI0akFFQ1VYVE5aaGt1WnpqRDJ1SHdNb0tVZHRBWG1yZXp3NFJuYnNNcTY0NGNpdQ?oc=5",
   "source": "Il Gazzettino",
   "region": "Italy",
@@ -12,12 +12,16 @@
   "tags": [
    "estratt"
   ],
-  "first_seen": "2026-12-26T09:44:23.435351+00:00"
+  "first_seen": "2026-12-26T09:44:23.435351+00:00",
+  "lang": "it",
+  "original_title": "Maser, auto finisce fuori strada e termina in un campo: conducente estratto dalle lamiere in gravi condizioni",
+  "original_summary": "Maser, auto finisce fuori strada e termina in un campo: conducente estratto dalle lamiere in gravi condizioni Il Gazzettino",
+  "translated_from": "Italian"
  },
  {
   "id": "6414040a65c5098e",
-  "title": "Gossolengo, auto contro camion dei rifiuti: incastrato e ferito un giovane",
-  "summary": "Gossolengo, auto contro camion dei rifiuti: incastrato e ferito un giovane Libertà",
+  "title": "Gossolengo, car against waste truck: a young man trapped and injured",
+  "summary": "Gossolengo, car against waste truck: a young Libertà man trapped and injured",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUEhLdjJSUFpkOThQMDFuc093YnFtbzhSN3dhWE9wLXJtZFFSdVFuSmdjYmphY2lxZVhlamw4VW1vQXIySnpsZU92a3Z4TXlUOS1lc0dzLUlaeWpXbnhsOWI2VVhsU0JkdFVCakhtbzFIMXEtanlra3dSU1pySW03d1M1Z0xBcC14MmJBejRUd1RPb0p4VllsclJJSjc1Rk1HLTZBaWRRRU52YTEzbW9DSXFILVBZSUltQVZSTg?oc=5",
   "source": "Libertà",
   "region": "Italy",
@@ -27,7 +31,11 @@
   "tags": [
    "incastrat"
   ],
-  "first_seen": "2026-12-26T09:44:23.435647+00:00"
+  "first_seen": "2026-12-26T09:44:23.435647+00:00",
+  "lang": "it",
+  "original_title": "Gossolengo, auto contro camion dei rifiuti: incastrato e ferito un giovane",
+  "original_summary": "Gossolengo, auto contro camion dei rifiuti: incastrato e ferito un giovane Libertà",
+  "translated_from": "Italian"
  },
  {
   "id": "7512828298e7f4b1",
@@ -49,6 +57,26 @@
   "translated_from": "Italian"
  },
  {
+  "id": "b1b775eb9f1da188",
+  "title": "Stuck in the car after the head-on crash with a truck, freed by the firefighters: a young man injured",
+  "summary": "Stuck in the car after the head-on crash with a truck, freed by the firefighters: a young man injured - PHOTO ...",
+  "url": "https://www.piacenza24.eu/incastrato-nellauto-dopo-lo-schianto-frontale-con-un-camion/",
+  "source": "Piacenza24",
+  "region": "Italy",
+  "published": "2026-12-26T02:08:00+00:00",
+  "image": "https://www.piacenza24.eu/wp-content/uploads/2026/12/Incastrato-nellauto-dopo-lo-schianto-frontale-con-un-camion-liberato-dai-vigili-del-fuoco-ferito-un-giovane-FOTO-1.jpg",
+  "score": 9,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-26T10:40:53.416103+00:00",
+  "lang": "it",
+  "original_title": "Incastrato nell’auto dopo lo schianto frontale con un camion, liberato dai vigili del fuoco: ferito un giovane",
+  "original_summary": "Incastrato nell'auto dopo lo schianto frontale con un camion, liberato dai vigili del fuoco: ferito un giovane - FOTO ...",
+  "translated_from": "Italian"
+ },
+ {
   "id": "87c567f246eae7f7",
   "title": "Two rescued from car perched ‘precariously’ on two wheels after late-night Christmas crash",
   "summary": "Firefighters rescued two people trapped in a car which ended up teetering precariously on two wheels after a late-night Christmas crash.",
@@ -62,7 +90,8 @@
    "firefighters",
    "trapped"
   ],
-  "first_seen": "2026-12-26T09:44:03.498431+00:00"
+  "first_seen": "2026-12-26T09:44:03.498431+00:00",
+  "lang": "en"
  },
  {
   "id": "6960a115ab8b3699",
@@ -3670,22 +3699,6 @@
    "trapped"
   ],
   "first_seen": "2026-12-20T00:59:43.836155+00:00",
-  "lang": "en"
- },
- {
-  "id": "e85865f99a407b7a",
-  "title": "Vehicle crash with possible extrication, Columbus OH",
-  "summary": "Vehicle crash with possible extrication, Columbus OH NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQblV2bHZxNEgzM1lIWTNTYWhnQ19pVkFieU9JUGFjdmk3UGdMSHAwa1RMU1R6UjA5UkxiX2dIdVY0V0VibnhCODZ2S1RiMU5RY08tMGZ2N2NLb0FVcDhMR01OcHNVbkUtOVRIcnpkRlVPa21RUTU2bGRLeFVnV2d1Rm9xS1N0N0VfX1VaUkR2ak96S0M0anBEQ0preF84NzBWWVZ4TlNLSmhnWWJMMU5QZnd2dDY?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "Canada",
-  "published": "2026-12-19T18:36:06+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "extrication"
-  ],
-  "first_seen": "2026-12-23T22:46:48.198247+00:00",
   "lang": "en"
  }
 ]
