@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 26 Dec 2026 07:58:53 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 08:52:37 +0000</lastBuildDate>
 <item>
 <title>He goes off the road with the car and gets stuck between the sheets of metal</title>
 <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxOaV9rRE9DeDhQWHlVNVFyeTZDTVVneEpXZHQ4Q0t2Y29VeWJHcDhzR2otaHFjRDk1bFFJbGMwY0Ewd0dBSGZvbHBKOGYzT1ZSb2ZiZDRCZnczRl9IZzViZ2xkbThQMTVDc0xmajJnQm1vdGVwV3ZwTDE0NV9ZUGZFU2pDR1RfMHdHUmlXMTZiWU9pcGF4NGh1cGdyelRhS3pjMXhMZjRQMnRFQmdhRUtF?oc=5</link>
@@ -12,6 +12,22 @@
 <pubDate>Sat, 26 Dec 2026 07:11:59 +0000</pubDate>
 <category>Italy</category>
 <description>[Italy] He goes off the road with the car and gets stuck between the TrevisoToday sheets of metal (Source: TrevisoToday)</description>
+</item>
+<item>
+<title>Collision between a truck and a car at the Gossolengo roundabout, one person stuck</title>
+<link>https://www.piacenzasera.it/2026/12/scontro-tra-un-camion-e-unauto-alla-rotonda-di-gossolengo-un-incastrato/676471/</link>
+<guid isPermaLink="false">6960a115ab8b3699</guid>
+<pubDate>Sat, 26 Dec 2026 00:50:00 +0000</pubDate>
+<category>Italy</category>
+<description>[Italy] Head-on collision along the Gossolengo provincial road between a waste collection truck and a Fiat Panda. The accident occurred at 3.30 pm... (Source: PiacenzaSera)</description>
+</item>
+<item>
+<title>Maser: car goes off the road. Stuck driver freed</title>
+<link>https://www.giornalenordest.it/maser-auto-finisce-fuori-strada-liberato-conducente-incastrato/</link>
+<guid isPermaLink="false">7ff181c11efe8c52</guid>
+<pubDate>Sat, 26 Dec 2026 00:19:00 +0000</pubDate>
+<category>Italy</category>
+<description>[Italy] Intervention by the Treviso Fire Brigade on the evening of 25 December. Shortly before 10.00 pm, along the SP248 Marosticana in Maser, a car ... (Source: Giornale Nord Est)</description>
 </item>
 <item>
 <title>Two people trapped: Serious traffic accident between Ulfen and Breitau</title>
@@ -1714,23 +1730,5 @@
 <pubDate>Sat, 19 Dec 2026 14:22:49 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Accident near Schlepzig: Car falls down the embankment and overturns, driver trapped Lausitzer Rundschau (Source: Lausitzer Rundschau)</description>
-</item>
-<item>
-<title>Vehicle crash with person trapped at South Hamilton, Columbus OH</title>
-<link>https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTVURlcwa0FsdjZYOVdyUkYzWFpFRXdPVXlCYlllRXJRNmE2c0VoV3I4Rmc2aWN0TnFxWTRJRkhDYlJKcGgxaTJmMUhOcTg4aHB3eFhZNUhoaHlkZjNKdHVOVWFTazRSZV9COTRQRWZvaS1wVkdGLWJtc2trN0ZOMFVxNkE2MGJlN1V6UllramRPbl9iVHRpTHplT0xsS25RaGdkMFBuNzFHb3dtRmo0V1EySVRRd1k5R1RkOUdGLVFvWnhw?oc=5</link>
-<guid isPermaLink="false">af7d90b93a226ea2</guid>
-<pubDate>Sat, 19 Dec 2026 13:47:37 +0000</pubDate>
-<category>Canada</category>
-<description>[Canada] Vehicle crash with person trapped at South Hamilton, Columbus OH NewsBreak: Local News &amp; Alerts (Source: NewsBreak: Local News &amp; Alerts)</description>
-</item>
-<item>
-<title>Three injured after a refusal of priority in Longuenesse: a young woman extricated</title>
-<link>https://www.deltafm.fr/trois-blesses-apres-un-refus-de-priorite-a-longuenesse-un-jeune-homme-desincarcere</link>
-<guid isPermaLink="false">6dc0e1782132de91</guid>
-<pubDate>Sat, 19 Dec 2026 13:27:47 +0000</pubDate>
-<category>France</category>
-<description>[France] Three people were injured this Saturday morning in Longuenesse after a collision on Avenue Georges-Clemenceau. A 26-year-old young woman had to be extricated. (Source: Delta FM)</description>
-<media:content url="https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/filters:format(jpeg)/medias/ZXlfPmROz9/image/bocid-688-908d07028274-format16by9.jpg" medium="image"/>
-<enclosure url="https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/filters:format(jpeg)/medias/ZXlfPmROz9/image/bocid-688-908d07028274-format16by9.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>

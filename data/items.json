@@ -19,6 +19,45 @@
   "translated_from": "Italian"
  },
  {
+  "id": "6960a115ab8b3699",
+  "title": "Collision between a truck and a car at the Gossolengo roundabout, one person stuck",
+  "summary": "Head-on collision along the Gossolengo provincial road between a waste collection truck and a Fiat Panda. The accident occurred at 3.30 pm...",
+  "url": "https://www.piacenzasera.it/2026/12/scontro-tra-un-camion-e-unauto-alla-rotonda-di-gossolengo-un-incastrato/676471/",
+  "source": "PiacenzaSera",
+  "region": "Italy",
+  "published": "2026-12-26T00:50:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-26T08:51:56.349274+00:00",
+  "lang": "it",
+  "original_title": "Scontro tra un camion e un’auto alla rotonda di Gossolengo, un incastrato",
+  "original_summary": "Scontro frontale lungo la provinciale di Gossolengo tra un camion di raccolta rifiuti e una Fiat Panda. L'incidente è avvenuto alle tre e trenta di ...",
+  "translated_from": "Italian"
+ },
+ {
+  "id": "7ff181c11efe8c52",
+  "title": "Maser: car goes off the road. Stuck driver freed",
+  "summary": "Intervention by the Treviso Fire Brigade on the evening of 25 December. Shortly before 10.00 pm, along the SP248 Marosticana in Maser, a car ...",
+  "url": "https://www.giornalenordest.it/maser-auto-finisce-fuori-strada-liberato-conducente-incastrato/",
+  "source": "Giornale Nord Est",
+  "region": "Italy",
+  "published": "2026-12-26T00:19:00+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-26T08:51:56.349123+00:00",
+  "lang": "it",
+  "original_title": "Maser: auto finisce fuori strada. Liberato conducente incastrato",
+  "original_summary": "Intervento dei Vigili del Fuoco del comando di Treviso nella serata del 25 dicembre. Poco prima delle ore 22:00, lungo la SP248 Marosticana a Maser, un’aut ...",
+  "translated_from": "Italian"
+ },
+ {
   "id": "9b0a92d466289242",
   "title": "Two people trapped: Serious traffic accident between Ulfen and Breitau",
   "summary": "Two people trapped: Serious traffic accident between Ulfen and Breitau HNA",
@@ -3657,41 +3696,5 @@
   "original_title": "Unfall bei Schlepzig: Auto stürzt Böschung hinab und überschlägt sich, Fahrer eingeklemmt",
   "original_summary": "Unfall bei Schlepzig: Auto stürzt Böschung hinab und überschlägt sich, Fahrer eingeklemmt Lausitzer Rundschau",
   "translated_from": "German"
- },
- {
-  "id": "af7d90b93a226ea2",
-  "title": "Vehicle crash with person trapped at South Hamilton, Columbus OH",
-  "summary": "Vehicle crash with person trapped at South Hamilton, Columbus OH NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTVURlcwa0FsdjZYOVdyUkYzWFpFRXdPVXlCYlllRXJRNmE2c0VoV3I4Rmc2aWN0TnFxWTRJRkhDYlJKcGgxaTJmMUhOcTg4aHB3eFhZNUhoaHlkZjNKdHVOVWFTazRSZV9COTRQRWZvaS1wVkdGLWJtc2trN0ZOMFVxNkE2MGJlN1V6UllramRPbl9iVHRpTHplT0xsS25RaGdkMFBuNzFHb3dtRmo0V1EySVRRd1k5R1RkOUdGLVFvWnhw?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "Canada",
-  "published": "2026-12-19T13:47:37+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-23T22:46:48.198084+00:00",
-  "lang": "en"
- },
- {
-  "id": "6dc0e1782132de91",
-  "title": "Three injured after a refusal of priority in Longuenesse: a young woman extricated",
-  "summary": "Three people were injured this Saturday morning in Longuenesse after a collision on Avenue Georges-Clemenceau. A 26-year-old young woman had to be extricated.",
-  "url": "https://www.deltafm.fr/trois-blesses-apres-un-refus-de-priorite-a-longuenesse-un-jeune-homme-desincarcere",
-  "source": "Delta FM",
-  "region": "France",
-  "published": "2026-12-19T13:27:47+00:00",
-  "image": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/filters:format(jpeg)/medias/ZXlfPmROz9/image/bocid-688-908d07028274-format16by9.jpg",
-  "score": 9,
-  "tags": [
-   "désincarcér",
-   "incarcéré"
-  ],
-  "first_seen": "2026-12-19T17:36:46.614207+00:00",
-  "lang": "fr",
-  "original_title": "Trois blessées après un refus de priorité à Longuenesse : une jeune femme désincarcérée",
-  "original_summary": "Trois personnes ont été blessées ce samedi matin à Longuenesse après une collision avenue Georges-Clemenceau. Une jeune femme de 26 ans a dû être désincarcérée.",
-  "translated_from": "French"
  }
 ]

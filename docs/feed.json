@@ -19,6 +19,33 @@
    "_source": "TrevisoToday"
   },
   {
+   "id": "6960a115ab8b3699",
+   "url": "https://www.piacenzasera.it/2026/12/scontro-tra-un-camion-e-unauto-alla-rotonda-di-gossolengo-un-incastrato/676471/",
+   "title": "Collision between a truck and a car at the Gossolengo roundabout, one person stuck",
+   "content_text": "Head-on collision along the Gossolengo provincial road between a waste collection truck and a Fiat Panda. The accident occurred at 3.30 pm...",
+   "image": null,
+   "date_published": "2026-12-26T00:50:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "PiacenzaSera"
+  },
+  {
+   "id": "7ff181c11efe8c52",
+   "url": "https://www.giornalenordest.it/maser-auto-finisce-fuori-strada-liberato-conducente-incastrato/",
+   "title": "Maser: car goes off the road. Stuck driver freed",
+   "content_text": "Intervention by the Treviso Fire Brigade on the evening of 25 December. Shortly before 10.00 pm, along the SP248 Marosticana in Maser, a car ...",
+   "image": null,
+   "date_published": "2026-12-26T00:19:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Giornale Nord Est"
+  },
+  {
    "id": "9b0a92d466289242",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQlVlNGhRWEh1eUI1blEzYmpTNjBpcDZLZndtVHRzcmJqeThORWFoS29kRkVrYlhzdDlRdzc2SFUtS0pPUlE3RlI5c0g3WWdDTC0wajdLYWJSeWNtN01ZMnBZMnFxNWVqTGNCR2xQeXZVVXV2YUNUY0ZDZGVicXZva2EwZE5Kem1UcnRJQjJkS0tFUGdfeER5QWhhY3RkbU5KVjNjckNFVWNYWWZwM3JyeVJqQVZfS090UE1sTllpcUxkRHliMkIxc3Nn?oc=5",
    "title": "Two people trapped: Serious traffic accident between Ulfen and Breitau",
@@ -2688,33 +2715,6 @@
     "eingeklemmt"
    ],
    "_source": "Lausitzer Rundschau"
-  },
-  {
-   "id": "af7d90b93a226ea2",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTVURlcwa0FsdjZYOVdyUkYzWFpFRXdPVXlCYlllRXJRNmE2c0VoV3I4Rmc2aWN0TnFxWTRJRkhDYlJKcGgxaTJmMUhOcTg4aHB3eFhZNUhoaHlkZjNKdHVOVWFTazRSZV9COTRQRWZvaS1wVkdGLWJtc2trN0ZOMFVxNkE2MGJlN1V6UllramRPbl9iVHRpTHplT0xsS25RaGdkMFBuNzFHb3dtRmo0V1EySVRRd1k5R1RkOUdGLVFvWnhw?oc=5",
-   "title": "Vehicle crash with person trapped at South Hamilton, Columbus OH",
-   "content_text": "Vehicle crash with person trapped at South Hamilton, Columbus OH NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-19T13:47:37+00:00",
-   "tags": [
-    "Canada",
-    "trapped"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "6dc0e1782132de91",
-   "url": "https://www.deltafm.fr/trois-blesses-apres-un-refus-de-priorite-a-longuenesse-un-jeune-homme-desincarcere",
-   "title": "Three injured after a refusal of priority in Longuenesse: a young woman extricated",
-   "content_text": "Three people were injured this Saturday morning in Longuenesse after a collision on Avenue Georges-Clemenceau. A 26-year-old young woman had to be extricated.",
-   "image": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/filters:format(jpeg)/medias/ZXlfPmROz9/image/bocid-688-908d07028274-format16by9.jpg",
-   "date_published": "2026-12-19T13:27:47+00:00",
-   "tags": [
-    "France",
-    "désincarcér",
-    "incarcéré"
-   ],
-   "_source": "Delta FM"
   }
  ]
 }
