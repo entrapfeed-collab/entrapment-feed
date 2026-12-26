@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "e0b1c9b8cebc1691",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUU4Vmhuc3FiZWFrU2thV3hjZGF2N09raFkteWU0VmtCdVJTUmZrcFd3OUdfZ2VfcVF5bTl2YUp4NTFGYjYycEQzTmdrZThhaVVReFZXdVhOV2JLWjY2eldmRnF5U2ZGQ0JJTm9RX2FvcG40QkRVLU9vNjJOZmdUcU1DdkRPaUU3eUpQQUpIcHc5M2JsSEt3alZ4Wlg0OVp2WXNXWXBkOTNRazJiNGp2TFVFU25QQnhrOEF2aUZNX3NnSE5KNkxLRS04TGZPSGtQelBz0gHYAUFVX3lxTE5KcUhMR3lWb2J4VDRzMTQzZ2tEdjVhdWQxaHVqX2ltM0hHamNFRXJpU3RJNnVaSFlSdkUxdnFvZlVBaFBxR1o1ajlwajNPMjBsXzU5d3p4MGE5Unh6OHJ4eUVIZEMtWG1RdWVEbHVURHowOHdNTlpEVmIwWlhXbndmUWVWc24zeTRKcDFSOHVPRWhpRFgwLWdvZkJRRHViTkhRem1raGNWSlk3RVFrTUNfLVJodXc1ZWN2ZlF0Rm1IRFpURjd5b0VOOWd6WTVyRGxmak94OGJaQQ?oc=5",
+   "title": "He goes off the road and gets stuck between the sheets of the car which catches fire: seriously ill in hospital",
+   "content_text": "He goes off the road and gets stuck between the sheets of the car which catches fire: serious in hospital Quotidiano Di Puglia",
+   "image": null,
+   "date_published": "2026-12-26T12:34:49+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Quotidiano Di Puglia"
+  },
+  {
    "id": "7a1b1589ab4b73ba",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNW1UT2NaQmEtdDNRWWNseUlYTjhkMjVGd0E1aFVONzBVSkczRndKMnVReW9xV0tXLVR1bGxwbWpZZ01ZSlZISFRPNjBtNHh1Wk9Na2NMcGdUc1FWdVhmNnppVXhWeWxwdU9qWEczanhiYkY1bkdLdkt6WVg4NjRrcGZVV2ZwNWhSVzNoNGItY2N2SmVRbmlfRGp0RDF2d9IBmAFBVV95cUxOTDFPLXFYM01RakFXTHlYajNVYkh3a2dabF82V2RBSkZRZ1pWSUtWbXFuclliVWRaREY0SGR5ODE5SVNvNEhiUGxlT3JPazRTeGdmdWg0dVpkaXp2bEhPV2V0UFVVZ3BBQkI0akFFQ1VYVE5aaGt1WnpqRDJ1SHdNb0tVZHRBWG1yZXp3NFJuYnNNcTY0NGNpdQ?oc=5",
    "title": "Maser, car goes off the road and ends up in a field: driver pulled from the wreckage in serious condition",
@@ -370,6 +383,19 @@
     "trapped"
    ],
    "_source": "WBTW"
+  },
+  {
+   "id": "62c2f277e4901d60",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2ZuTDkwSERtQlBGd3lrWmtDaE5CcXRHOEh0azkycm42cktobHdjbUpEaGNJdzl2aEo3ZlEyZExVSU0wTmtmZ2JDQkJncm91NU93WjJDS2NuVVVVSkhCN1JpRDNlRVJmaS00QlYtRW1INDM0WmQ3d2dTYXJxSjdyUjdZZnZhSk5jRk1EekdxTG9FX0lFcFB4MnhsM0xzYTU4YU1mXzBqdU9tdURiLW45U0hzZHA2YlBSQlpicGVn?oc=5",
+   "title": "Vehicle crash with extrication on Roberts Road, Columbus OH",
+   "content_text": "Vehicle crash with extrication on Roberts Road, Columbus OH NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-24T21:06:23+00:00",
+   "tags": [
+    "USA",
+    "extrication"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
   },
   {
    "id": "2f7bed383cadf059",
@@ -2691,33 +2717,6 @@
     "vigili del fuoco"
    ],
    "_source": "Il Secolo XIX"
-  },
-  {
-   "id": "ddbeccf4d46ef7ed",
-   "url": "https://www.msn.com/en-us/news/other/driver-extricated-after-medical-emergency-causes-crash-csfd/ar-AA2jWZgw",
-   "title": "Driver extricated after medical emergency causes crash: CSFD",
-   "content_text": "Driver extricated after medical emergency causes crash: CSFD Yahoo",
-   "image": null,
-   "date_published": "2026-12-19T21:07:44+00:00",
-   "tags": [
-    "USA",
-    "extricate",
-    "extricated"
-   ],
-   "_source": "Yahoo"
-  },
-  {
-   "id": "64d824955fb0cf50",
-   "url": "https://francesnews.com.br/post/2026/12/19/50234-homem-fica-preso-as-ferragens-apos-colisao-entre-carro-e-carreta-em-coruripe",
-   "title": "Man is trapped in wreckage after collision between car and trailer in Coruripe",
-   "content_text": "A 50-year-old victim was rescued by Samu with serious injuries in the village of Poxim and transferred by helicopter to HGE, in Maceió.",
-   "image": "https://img.dhost.cloud/eHXwVFxTngwlx2J-RW5-r9SFKyo=/1200x630/smart/https://fcomunic.s3.us-west-004.backblazeb2.com/images/04650/9723b9695b45c1950f2c9eea813ad543fb2.png?name=homem-fica-preso-as-ferragens.png",
-   "date_published": "2026-12-19T20:50:00+00:00",
-   "tags": [
-    "Brazil",
-    "preso às ferragens"
-   ],
-   "_source": "Francês News"
   }
  ]
 }
