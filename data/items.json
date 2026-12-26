@@ -1,5 +1,21 @@
 [
  {
+  "id": "62c5b6c3277dd001",
+  "title": "Man reportedly driving 'aggressively' left injured, trapped in rollover crash that shut down Route 41 in Lake Bluff",
+  "summary": "A man was trapped and hospitalized after police say he may have been driving aggressively before his vehicle rolled over and landed on its roof, shutting down southbound Route 41 in Lake Bluff.",
+  "url": "https://www.lakemchenryscanner.com/2026/12/26/man-reportedly-driving-aggressively-left-injured-trapped-in-rollover-crash-that-shut-down-route-41-in-lake-bluff/",
+  "source": "Lake and McHenry County Scanner",
+  "region": "USA",
+  "published": "2026-12-26T17:53:23+00:00",
+  "image": "https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/lake-bluff-route-41-rollover-crash-lmcs414e3908fb.jpg",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-26T18:49:28.014584+00:00",
+  "lang": "en"
+ },
+ {
   "id": "04ef1c0a512b9d86",
   "title": "Santo Stefano, he loses control of the car and overturns: driver stuck in the passenger compartment",
   "summary": "Santo Stefano, loses control of the car and overturns: driver stuck in the cockpit Città della Spezia",
@@ -37,6 +53,26 @@
   "original_title": "Los bomberos rescatan a dos heridos atrapados en un coche tras un accidente en Sarrión",
   "original_summary": "Los bomberos rescatan a dos heridos atrapados en un coche tras un accidente en Sarrión Heraldo de Aragón",
   "translated_from": "Spanish"
+ },
+ {
+  "id": "6b33c0f44eae4312",
+  "title": "Co-driver trapped in head-on collision between two cars",
+  "summary": "Co-driver trapped in head-on collision of two cars 112Meldkamer.nl",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGZhaFlKQnJQMTJGbGRKSjJQeHREQS1EQ21QaEFqTC1CMHFyTFBnWXdhWGZlYlU0eTVOdlgydkNiZWRMSERaeWMyUDl0MFpVWHFHWWtQTG1Scm5aLVphM2MzZ0V2RTQxUkZRbEJaRGs2MlE3R2hhcXk3eGxOV2dHcDktV1lnV1VZMHJ5NXNoQjBlYjRPUXc?oc=5",
+  "source": "112Meldkamer.nl",
+  "region": "Netherlands",
+  "published": "2026-12-26T16:51:22+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-26T18:49:46.536191+00:00",
+  "lang": "nl",
+  "original_title": "Bijrijder bekneld bij frontale botsing twee auto's",
+  "original_summary": "Bijrijder bekneld bij frontale botsing twee auto's 112Meldkamer.nl",
+  "translated_from": "Dutch"
  },
  {
   "id": "2d4e82b98c396833",
@@ -105,7 +141,7 @@
   "region": "Italy",
   "published": "2026-12-26T12:34:49+00:00",
   "image": "",
-  "score": 6,
+  "score": 7,
   "tags": [
    "incastrat"
   ],
@@ -192,6 +228,23 @@
   "original_title": "Esce di strada con l'auto e rimane incastrato tra le lamiere",
   "original_summary": "Esce di strada con l'auto e rimane incastrato tra le lamiere TrevisoToday",
   "translated_from": "Italian"
+ },
+ {
+  "id": "b0065e8bd117a2f7",
+  "title": "Two freed after cars collide in Christmas Day crash",
+  "summary": "Two people had to be freed from their car by emergency crews after a collision on Christmas Day. Fire crews were called at about 22:30 GMT to Longslow near Market Dayton, after the two-car crash, ...",
+  "url": "https://www.bbc.co.uk/news/articles/cmy00n1pl754o",
+  "source": "BBC News",
+  "region": "UK",
+  "published": "2026-12-26T06:07:00+00:00",
+  "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/196a/live/0d527640-0131-11f2-b23c-992667df8a33.jpg",
+  "score": 9,
+  "tags": [
+   "fire crews",
+   "freed from"
+  ],
+  "first_seen": "2026-12-26T18:49:33.980698+00:00",
+  "lang": "en"
  },
  {
   "id": "b1b775eb9f1da188",
@@ -3647,61 +3700,5 @@
   "original_title": "Despiste em Aradas provoca um ferido ligeiro",
   "original_summary": "Um homem de 26 anos ficou ferido na sequência de um despiste automóvel ocorrido no fim da tarde de ontem, na freguesia de Aradas, em Aveiro, junto ao supermercado Mercadona. A vítima ficou encarcerada ...",
   "translated_from": "Portuguese"
- },
- {
-  "id": "a7be373324205a18",
-  "title": "Two-car crash with reported entrapment at Howe and Fair Oaks, Sacramento CA",
-  "summary": "Two-car crash with reported entrapment at Howe and Fair Oaks, Sacramento CA NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNazY1Qzc4OEFydzlYX1A0Wks3Y0RCZmNKdXc2X3ZTZ2FDU3duWExiUlBtdF9RQVFyRVQ2azJZVzJZb0dibldLaXR6aGtFLXRUamZhQjZZT2RRXzEwZ29mUWdJSnhIY1IyaVE3TlBseEsyMnZJZDRZaXNZU3BwcEQ4bTJFdFgwTzFldEtmSXFzRDkyRTNJRW9fZHRXMjd6bEZIQnVHOXY5TmFGeEhJUS1YUkxtekVJVHJsdTFvNjBIdWhEcGtPazh3aTNCc2tXdmV4c1E?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "USA",
-  "published": "2026-12-20T06:57:35+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "entrapment"
-  ],
-  "first_seen": "2026-12-25T03:57:33.355101+00:00",
-  "lang": "en"
- },
- {
-  "id": "5156ac4921aff571",
-  "title": "The car ends up upside down in the ditch, trapping two occupants",
-  "summary": "Car ends up upside down in the ditch, two occupants trapped StadIndex.nl",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXVmY3M3RWExbi1JWGFya2lqRWwtcHlESXlwaUpxbmstYVI4bGQtaGJQcVJ4QW1jSEI1bGJiTmxqRTFreDhjcE1aZGZhZHAtRnJ2OE9tRHdqOTg2RGEwUVdTYWpMb3lLSmhMWHlWdDNfUFBKS1g4VURtZ1dkTjBJem1ZMDlDVm0yMlNGREhfUkliQ203OEpfdmFfSkExSTRYWlNR?oc=5",
-  "source": "StadIndex.nl",
-  "region": "Netherlands",
-  "published": "2026-12-20T06:46:10+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-20T09:41:59.089677+00:00",
-  "lang": "nl",
-  "original_title": "Auto belandt ondersteboven in de sloot, twee inzittenden bekneld",
-  "original_summary": "Auto belandt ondersteboven in de sloot, twee inzittenden bekneld StadIndex.nl",
-  "translated_from": "Dutch"
- },
- {
-  "id": "291da5cf7739910f",
-  "title": "Accident with entrapment at Leeuweriklaan",
-  "summary": "'s-Gravenzande 20.12.2026 - The fire brigade and ambulance were responded to an accident on Leeuweriklaan in 's-Gravenzande on Sunday afternoon. The fire brigade...",
-  "url": "https://westlanders.nu/nieuws/ongeval-met-beknelling-aan-leeuweriklaan/",
-  "source": "Westlanders.nu",
-  "region": "Netherlands",
-  "published": "2026-12-20T06:44:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "beknel",
-   "brandweer"
-  ],
-  "first_seen": "2026-12-20T14:54:16.094880+00:00",
-  "lang": "nl",
-  "original_title": "Ongeval met beknelling aan Leeuweriklaan",
-  "original_summary": "'s-Gravenzande 20.12.2026 – De brandweer en ambulance zijn zondagmiddag uitgerukt voor een ongeval aan de Leeuweriklaan in ’s-Gravenzande. De brandweer ...",
-  "translated_from": "Dutch"
  }
 ]
