@@ -2369,6 +2369,21 @@
   "lang": "en"
  },
  {
+  "id": "dec96a8d476c29e9",
+  "title": "Truck crash with person pinned under vehicle, Westland MI",
+  "summary": "Truck crash with person pinned under vehicle, Westland MI NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMHBOLWlhelg4aG5Wa2NaY08tdmZQb3JMRENmT2NmejFMOXl1dnJFbjRYam5lWXQzVGg0X1BfV2U2aURKSGd5ZEJRSWI1dl9QcVR5bFdray0wYmI1YjM0VDFSVU5WODdQbEhZVkF2NmFuZWlZTTRPa1kwUllZcGxfZzlmT0Y5ZkZYRkR5clB3RFAwSldHWko2V000Zml5RjRFendtNy1ZZ01aWG90SVNibXlyVjk?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-21T12:06:52+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "pinned"
+  ],
+  "first_seen": "2026-12-26T01:05:07.158776+00:00"
+ },
+ {
   "id": "b7c60ebd643c1b8f",
   "title": "Car trapped under box truck; eastbound Cedar Grove closed, Shepherdsville KY",
   "summary": "Car trapped under box truck; eastbound Cedar Grove closed, Shepherdsville KY NewsBreak: Local News & Alerts",
@@ -3680,24 +3695,5 @@
   "original_title": "Auto contro un palo a Paluzza. Conducente incastrato liberato dai Vigili",
   "original_summary": "Auto contro un palo a Paluzza. Conducente incastrato liberato dai Vigili RaiNews",
   "translated_from": "Italian"
- },
- {
-  "id": "e9b565e463c85a26",
-  "title": "Man trapped in car crash in Thalgau, three injured, some seriously",
-  "summary": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three men between the ages of 23 and 26 were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
-  "url": "https://www.salzburg24.at/news/salzburg/flachgau/mann-bei-auto-crash-in-thalgau-eingeklemmt-drei-teils-schwerverletzte-art-348401",
-  "source": "SALZBURG24",
-  "region": "Austria",
-  "published": "2026-12-19T11:04:30+00:00",
-  "image": "https://www.salzburg24.at/storage/image/8/5/3/0/1170358_vu-in-thalgau_metadaten_1H9xOh_tLQiH5.jpg",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-19T11:39:48.755445+00:00",
-  "lang": "de",
-  "original_title": "Mann bei Auto-Crash in Thalgau eingeklemmt, drei teils Schwerverletzte",
-  "original_summary": "Schwerer Verkehrsunfall am Freitagabend auf der Fuschler Straße (L227) in Thalgau: Drei Männer im Alter zwischen 23 und 26 Jahren wurden verletzt, zwei davon schwer. Eine Person musste von der Feuerwehr mit hydraulischem Rettungsgerät aus dem Wrack befreit werden.",
-  "translated_from": "German"
  }
 ]
