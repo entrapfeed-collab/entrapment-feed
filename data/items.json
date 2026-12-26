@@ -2837,6 +2837,21 @@
   "translated_from": "German"
  },
  {
+  "id": "e2ad9c8343331974",
+  "title": "Tesla faces wrongful death lawsuit after father and son were trapped in car fire: \"Why couldn't they get out?\"",
+  "summary": "A Georgia family has filed a wrongful death lawsuit against Tesla after a father and his 14-year-old son died in a vehicle fire following a crash in December 2024. The complaint alleges that the pair ...",
+  "url": "https://www.msn.com/en-us/news/other/tesla-faces-wrongful-death-lawsuit-after-father-and-son-were-trapped-in-car-fire-why-couldn-t-they-get-out/ar-AA2k3g5R",
+  "source": "The Mary Sue on MSN",
+  "region": "USA",
+  "published": "2026-12-21T07:00:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-26T15:40:26.983257+00:00"
+ },
+ {
   "id": "292748dc3b4b9ce0",
   "title": "First Responders Extricate Driver After Pickup Crashes Into Tree on Route 392",
   "summary": "First responders from several area agencies worked together Saturday morning to rescue a driver trapped inside a pickup truck that crashed into a tree along Route 392.",
@@ -3681,26 +3696,5 @@
   ],
   "first_seen": "2026-12-20T22:52:30.670042+00:00",
   "lang": "en"
- },
- {
-  "id": "c835715048547ae2",
-  "title": "Accident in Neu-Ulm: 87-year-old crashes his motorhome into a tree",
-  "summary": "An old driver loses control of his motorhome. The man is trapped inside the vehicle and has to be freed by the fire department.",
-  "url": "https://www.frankenpost.de/inhalt.unfall-in-neu-ulm-87-jaehriger-rast-mit-wohnmobil-gegen-baum.5d6f5a20-340b-436d-ade3-24ee8c7e00f2.html",
-  "source": "Frankenpost",
-  "region": "Germany",
-  "published": "2026-12-20T00:08:00+00:00",
-  "image": "https://www.frankenpost.de/media.media.c05e8f6a-6541-4f3d-bc55-14d9881ca537.original1024.jpg",
-  "score": 13,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-20T08:49:18.049736+00:00",
-  "lang": "de",
-  "original_title": "Unfall in Neu-Ulm 87-Jähriger rast mit Wohnmobil gegen Baum",
-  "original_summary": "Ein alter Autofahrer verliert die Kontrolle über sein Wohnmobil. Der Mann wird im Inneren des Fahrzeugs eingeklemmt und muss von der Feuerwehr befreit werden.",
-  "translated_from": "German"
  }
 ]
