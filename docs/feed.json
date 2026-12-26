@@ -100,6 +100,21 @@
    "_source": "Giornale Nord Est"
   },
   {
+   "id": "609079d3a92cef25",
+   "url": "https://www.ww-kurier.de/artikel/179940-aktualisiert--unfall-auf-der-b414-in-nister-moehrendorf---fahrer-schwer-verletzt",
+   "title": "Updated: Accident on the B414 in Nister-Möhrendorf",
+   "content_text": "A 37-year-old was seriously injured in an accident on the B414 in Nister-Möhrendorf on Boxing Day. The fire department freed the trapped driver from his van...",
+   "image": "https://www.ak-kurier.de/akkurier/www/upload/WW_NMVU261226Z01.JPEG",
+   "date_published": "2026-12-26T00:03:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Westerwald Kurier"
+  },
+  {
    "id": "9b0a92d466289242",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQlVlNGhRWEh1eUI1blEzYmpTNjBpcDZLZndtVHRzcmJqeThORWFoS29kRkVrYlhzdDlRdzc2SFUtS0pPUlE3RlI5c0g3WWdDTC0wajdLYWJSeWNtN01ZMnBZMnFxNWVqTGNCR2xQeXZVVXV2YUNUY0ZDZGVicXZva2EwZE5Kem1UcnRJQjJkS0tFUGdfeER5QWhhY3RkbU5KVjNjckNFVWNYWWZwM3JyeVJqQVZfS090UE1sTllpcUxkRHliMkIxc3Nn?oc=5",
    "title": "Two people trapped: Serious traffic accident between Ulfen and Breitau",
@@ -2703,19 +2718,6 @@
     "preso às ferragens"
    ],
    "_source": "Francês News"
-  },
-  {
-   "id": "fd5684565f3a70d9",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkZ0SENGX28td1BxX3RQRVk3anFmSk92T1EwM3VCUWRRRkZBd29aQnFTSlpOVnpWcm5kVzNJaUxudW9QaG0yWHhoSXM3UktJRXRvZ0lPUmN4OGdUSnJOTHY1QV93UlAzWEhCSTl1bFF0U1JyYk5oVXZyUHFORHJfSENoN2ljbm4xVzhZ?oc=5",
-   "title": "Two people trapped in vehicle after Route 18 crash - Marlboro cops",
-   "content_text": "Two people trapped in vehicle after Route 18 crash - Marlboro cops Yahoo",
-   "image": null,
-   "date_published": "2026-12-19T19:19:12+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "Yahoo"
   }
  ]
 }

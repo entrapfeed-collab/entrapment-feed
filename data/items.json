@@ -133,6 +133,27 @@
   "translated_from": "Italian"
  },
  {
+  "id": "609079d3a92cef25",
+  "title": "Updated: Accident on the B414 in Nister-Möhrendorf",
+  "summary": "A 37-year-old was seriously injured in an accident on the B414 in Nister-Möhrendorf on Boxing Day. The fire department freed the trapped driver from his van...",
+  "url": "https://www.ww-kurier.de/artikel/179940-aktualisiert--unfall-auf-der-b414-in-nister-moehrendorf---fahrer-schwer-verletzt",
+  "source": "Westerwald Kurier",
+  "region": "Germany",
+  "published": "2026-12-26T00:03:00+00:00",
+  "image": "https://www.ak-kurier.de/akkurier/www/upload/WW_NMVU261226Z01.JPEG",
+  "score": 11,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-26T11:39:48.784566+00:00",
+  "lang": "de",
+  "original_title": "Aktualisiert: Unfall auf der B414 in Nister-Möhrendorf",
+  "original_summary": "Bei einem Unfall auf der B414 in Nister-Möhrendorf ist am zweiten Weihnachtsfeiertag ein 37-Jähriger schwer verletzt worden. Die Feuerwehr befreite den eingeklemmten Fahrer aus seinem Kleintransporter ...",
+  "translated_from": "German"
+ },
+ {
   "id": "9b0a92d466289242",
   "title": "Two people trapped: Serious traffic accident between Ulfen and Breitau",
   "summary": "Two people trapped: Serious traffic accident between Ulfen and Breitau HNA",
@@ -3684,21 +3705,5 @@
   "original_title": "Homem fica preso às ferragens após colisão entre carro e carreta em Coruripe",
   "original_summary": "Vítima de 50 anos foi resgatada pelo Samu com ferimentos graves no povoado Poxim e transferida de helicóptero para o HGE, em Maceió.",
   "translated_from": "Portuguese"
- },
- {
-  "id": "fd5684565f3a70d9",
-  "title": "Two people trapped in vehicle after Route 18 crash - Marlboro cops",
-  "summary": "Two people trapped in vehicle after Route 18 crash - Marlboro cops Yahoo",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkZ0SENGX28td1BxX3RQRVk3anFmSk92T1EwM3VCUWRRRkZBd29aQnFTSlpOVnpWcm5kVzNJaUxudW9QaG0yWHhoSXM3UktJRXRvZ0lPUmN4OGdUSnJOTHY1QV93UlAzWEhCSTl1bFF0U1JyYk5oVXZyUHFORHJfSENoN2ljbm4xVzhZ?oc=5",
-  "source": "Yahoo",
-  "region": "USA",
-  "published": "2026-12-19T19:19:12+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-20T00:59:43.836155+00:00",
-  "lang": "en"
  }
 ]
