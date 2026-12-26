@@ -6,6 +6,46 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "2d4e82b98c396833",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDR6ZnVJUnpxRGx5bzlzcVdPM0MtMm9pNVBKX0diS3NWaUdpQTRzSEdNYUpOTWwyR1ZGejBFQlhyaTVGXzctcFZhSGlpdkJON2twMXdBZ0R0ZzFBZjVVVmhOTFFnTzRHZHdwRGNoZTRlS19Mcy1DbXRmVzd6QXNmSUFMd0pITVNxVG1KSF9OUDVYVWp2WEk2YnNZV1I4NUp1TmNqcXQ2NTg?oc=5",
+   "title": "Car crashes head-on into house wall in Bavaria – man is trapped and dies",
+   "content_text": "Car crashes head-on into house wall in Bavaria – man is trapped and dies Merkur.de",
+   "image": null,
+   "date_published": "2026-12-26T14:37:09+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Merkur.de"
+  },
+  {
+   "id": "c63f2dfb5323397c",
+   "url": "https://minasacontece.com.br/noticias/motorista-fica-presa-as-ferragens-apos-carro-capotar-na-mg-369-em-alfenas/",
+   "title": "Driver is trapped in wreckage after car overturns on MG-369",
+   "content_text": "Driver is trapped in wreckage after car rolls over on MG-369 Jornal da Região",
+   "image": null,
+   "date_published": "2026-12-26T13:58:00+00:00",
+   "tags": [
+    "Brazil",
+    "presa às ferragens"
+   ],
+   "_source": "Jornal da Região"
+  },
+  {
+   "id": "5217f546df4cbcfb",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWFY5elBPTG5qQTZYLVU1SnNwQ25JZUhYQVc1ejI4S0ZuT0ptV0NoVGdRQ2xmUlFjT1hSRjdnUVZGT0JPWTFvOTlzYU9hNU9qbjZnS2NTZDk2RGtVWElNdlhva21tRVFZVjh3eWRoN0V3ZVpiV1JpTTV3ZUw4bFhpWVZGZ09tU2Uzam1rZEdFT0hwR2JlUW1ZOFlrSV9obnltSkxUVFlGNWNxSDdwckhkV2hPanUwTVVKZm9MSXE1S3RhcEstejRxLTJRTGdPX21MM0lUcnNTQ2w2SjZoaEk4VGNLWnJITjVNdml3?oc=5",
+   "title": "Serious accident on MG-050: Firefighters need to use hydraulic equipment to remove driver trapped in wreckage",
+   "content_text": "Serious accident on MG-050: Firefighters need to use hydraulic equipment to remove driver trapped in wreckage www.jornaldaregiaoonline.com.br",
+   "image": null,
+   "date_published": "2026-12-26T13:50:00+00:00",
+   "tags": [
+    "Brazil",
+    "bombeiros",
+    "preso às ferragens"
+   ],
+   "_source": "www.jornaldaregiaoonline.com.br"
+  },
+  {
    "id": "e0b1c9b8cebc1691",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUU4Vmhuc3FiZWFrU2thV3hjZGF2N09raFkteWU0VmtCdVJTUmZrcFd3OUdfZ2VfcVF5bTl2YUp4NTFGYjYycEQzTmdrZThhaVVReFZXdVhOV2JLWjY2eldmRnF5U2ZGQ0JJTm9RX2FvcG40QkRVLU9vNjJOZmdUcU1DdkRPaUU3eUpQQUpIcHc5M2JsSEt3alZ4Wlg0OVp2WXNXWXBkOTNRazJiNGp2TFVFU25QQnhrOEF2aUZNX3NnSE5KNkxLRS04TGZPSGtQelBz0gHYAUFVX3lxTE5KcUhMR3lWb2J4VDRzMTQzZ2tEdjVhdWQxaHVqX2ltM0hHamNFRXJpU3RJNnVaSFlSdkUxdnFvZlVBaFBxR1o1ajlwajNPMjBsXzU5d3p4MGE5Unh6OHJ4eUVIZEMtWG1RdWVEbHVURHowOHdNTlpEVmIwWlhXbndmUWVWc24zeTRKcDFSOHVPRWhpRFgwLWdvZkJRRHViTkhRem1raGNWSlk3RVFrTUNfLVJodXc1ZWN2ZlF0Rm1IRFpURjd5b0VOOWd6WTVyRGxmak94OGJaQQ?oc=5",
    "title": "He goes off the road and gets stuck between the sheets of the car which catches fire: seriously ill in hospital",
@@ -139,6 +179,20 @@
     "eingeklemmt"
    ],
    "_source": "HNA"
+  },
+  {
+   "id": "fd55a7c8fa0def40",
+   "url": "https://www.rhein-zeitung.de/lokales/westerwaelder-zeitung/schwerverletzt-37-jaehriger-kracht-mit-lastauto-an-baum_arid-4180059.html",
+   "title": "Accident in Nister-Möhrendorf: Seriously injured: 37-year-old truck crashes into tree",
+   "content_text": "The local fire brigade frees a trapped driver in Nister-Möhrendorf on Boxing Day. Local residents provided first aid. According to police, the driver was speeding and drunk when the accident occurred.",
+   "image": "https://www.rhein-zeitung.de/cms_media/module_img/8743/4371734_1_defaultxl_img_3959.jpeg?v=1798295318",
+   "date_published": "2026-12-25T17:08:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Rhein-Zeitung"
   },
   {
    "id": "fd7a131e6fc25762",
@@ -2661,62 +2715,6 @@
     "feuerwehr"
    ],
    "_source": "Frankenpost"
-  },
-  {
-   "id": "9510458dc1f4c40e",
-   "url": "https://www.welt.de/regionales/bayern/article6b2782f60cf392f75acb9e6b/zwei-schwerverletzte-nach-unfall-auf-der-b15.html",
-   "title": "Two seriously injured after accident on the B15",
-   "content_text": "A car skids and a second car overturns. The fire department has to free two trapped people from the wreckage.",
-   "image": "https://images.welt.de/6b2782f60cf392f75acb9e6b/77fd5642c5e4ad34b88385f4b1ede9f9-master/ci16x9-w1200/symbolbild-polizei",
-   "date_published": "2026-12-19T23:25:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "DIE WELT"
-  },
-  {
-   "id": "00b0779412ba3305",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVFpVFQyVHJxSGpVcDRwS0pZUkZIV0FXcGVhZEd4VzZMdFJibllpekE1N2lmdnQyRU8xWUpPRkpUUFpBTnQtM01jRUIxTlE5aDllSWZiM280QXQ4SGV2aG8telFlN21DNy1DOXZPVVVhcHA2SGotRUt1a00zbERaWEVjY3Y4VkwzbUpLdE5TU2FKUWJGSC1jQkEtdl9FMVVzTkNla1ZLY2l5Zw?oc=5",
-   "title": "Person gets trapped at PostNL parcel depot",
-   "content_text": "Person becomes trapped at PostNL Drimble parcel depot",
-   "image": null,
-   "date_published": "2026-12-19T22:49:44+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "Drimble"
-  },
-  {
-   "id": "4922878bb2f8c452",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMV9EYTR6UFctNVk2ZUhQWmk5Yk9rSUM0azJlRlZzSUdJS0pQM0Zub0pBS0VjLVRlOEpCNG1JOTF5UnZGV2tkYUJJNVRZVTQzcEhXWW80THF2N2dhenBhdl9TTTMtUnZGeWVTTGdodm1kNnhhRDNRcWsxRnFUN2llMldSS1VDNkdPQUJV?oc=5",
-   "title": "Person trapped in accident in PostNL Hoogeveen sorting center",
-   "content_text": "Person trapped in accident in PostNL Hoogeveen Numeppel sorting center",
-   "image": null,
-   "date_published": "2026-12-19T22:21:56+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "Numeppel"
-  },
-  {
-   "id": "76014e8b82030960",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSEdOZjV4elI1T2ZpTUR3dWpfbEFoTXdHbXpVV0ZnOTRJQmhNbS0wWGptS3VzWmVJOHNlSnhYVHN2bzJxM2o1aGlWYmdfVGdIV2thWEZkeUNZN1g1YmxKQi1HSzIxZFU4cWlFYWhJT2ZrcTRLbnNOMS1mbXhiMTN4em44RVZsU1hRR0RWTE9KMG8yOUk?oc=5",
-   "title": "Blackboard, child stuck in the chair in the auditorium. The firefighters arrive",
-   "content_text": "Blackboard, child stuck in the chair in the auditorium. The firefighters arrive Il Secolo XIX",
-   "image": null,
-   "date_published": "2026-12-19T21:47:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Il Secolo XIX"
   }
  ]
 }
