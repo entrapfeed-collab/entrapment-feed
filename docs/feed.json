@@ -6,6 +6,33 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "1ab1f7856a105898",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0t0VUpRR0ZMUlJOd0I1V25Qb01KRmRoR3haYlJsaGN5ZHBxTDFTZ2JKUGtRTXBlcmstTzQ3dmlDR3VOUmJlb2RDRjEwczVYNTRsS2FLTXB3QlRRenJsb0FWVnlRRjhkQlM5UjU5VmNCS01MQ1ktWE80OERYRFZYZ0dfY0ZoNGNPQ0ktLXpPTkptaWFtOHU5SVJDMjlZVThWWk9j?oc=5",
+   "title": "St. Petersburg Christmas Crash: Woman Extricated, Truck Probed",
+   "content_text": "St. Petersburg Christmas Crash: Woman Extricated, Truck Probed Hoodline",
+   "image": null,
+   "date_published": "2026-12-26T20:26:09+00:00",
+   "tags": [
+    "Ireland",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "Hoodline"
+  },
+  {
+   "id": "0896e0000fcb454b",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUU4Vmhuc3FiZWFrU2thV3hjZGF2N09raFkteWU0VmtCdVJTUmZrcFd3OUdfZ2VfcVF5bTl2YUp4NTFGYjYycEQzTmdrZThhaVVReFZXdVhOV2JLWjY2eldmRnF5U2ZGQ0JJTm9RX2FvcG40QkRVLU9vNjJOZmdUcU1DdkRPaUU3eUpQQUpIcHc5M2JsSEt3alZ4Wlg0OVp2WXNXWXBkOTNRazJiNGp2TFVFU25QQnhrOEF2aUZNX3NnSE5KNkxLRS04TGZPSGtQelBz0gHYAUFVX3lxTE5KcUhMR3lWb2J4VDRzMTQzZ2tEdjVhdWQxaHVqX2ltM0hHamNFRXJpU3RJNnVaSFlSdkUxdnFvZlVBaFBxR1o1ajlwajNPMjBsXzU5d3p4MGE5Unh6OHJ4eUVIZEMtWG1RdWVEbHVURHowOHdNTlpEVmIwWlhXbndmUWVWc24zeTRKcDFSOHVPRWhpRFgwLWdvZkJRRHViTkhRem1raGNWSlk3RVFrTUNfLVJodXc1ZWN2ZlF0Rm1IRFpURjd5b0VOOWd6WTVyRGxmak94OGJaQQ?oc=5",
+   "title": "He goes off the road and gets stuck between the sheets of the car which catches fire: an elderly man dies in hospital",
+   "content_text": "He goes off the road and gets stuck between the sheets of the car which catches fire: elderly man dies in hospital Quotidiano Di Puglia",
+   "image": null,
+   "date_published": "2026-12-26T20:25:03+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Quotidiano Di Puglia"
+  },
+  {
    "id": "62c5b6c3277dd001",
    "url": "https://www.lakemchenryscanner.com/2026/12/26/man-reportedly-driving-aggressively-left-injured-trapped-in-rollover-crash-that-shut-down-route-41-in-lake-bluff/",
    "title": "Man reportedly driving 'aggressively' left injured, trapped in rollover crash that shut down Route 41 in Lake Bluff",
@@ -288,6 +315,20 @@
     "eingeklemmt"
    ],
    "_source": "HNA"
+  },
+  {
+   "id": "ecd6cb4237ae0f73",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLUJtU2FDSFlSZkR2eHd1a1BwMUwwS0N5aHFZaTJzR0Y0WEZTNmtuQlBSNFprazF3RmxaZVlsM2lMSlZxcFN0Q0l0dEtYQnRKOXpuemlJTnVXcjYwLUM3REtSMEdpbXhtMlhWUzUwcEJUMTBqNlVYVzZ5ZHM5bXlQUVI5UldPbmVmLXdiVHllQzBjVlVuT0JhRHRaeTlFRWZaR24tLVF6bUpTTEZmb0dkbzdzTGcwTXpKMWNRSmhRalkzeUk5bllBNWU2VDgtMVVWYnVLMHBadzBhUQ?oc=5",
+   "title": "YappApp . . A person was freed by firefighters after a four-vehicle crash on the A63 near Lumby late on Christmas Eve. The collision happened about…",
+   "content_text": "YappApp . . A person was freed by firefighters after a four-vehicle crash on the A63 near Lumby late on Christmas Eve. The collision happened about teatime. Firefighters from Selby removed the driver’s side of one vehicle to free the trapped person, who was taken to hospital by ambulance. Other people in the vehicles suffered minor injuries. What are your thoughts on the roads around there this Christmas? 📲 Yapp, the app for hyper-local community updates with push notifications in real-time. Yapp - Shaping local news together! Facebook",
+   "image": null,
+   "date_published": "2026-12-25T20:36:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Facebook"
   },
   {
    "id": "d71f771f8c28f894",
@@ -2675,47 +2716,6 @@
     "befreit"
    ],
    "_source": "nachrichten-heute.net"
-  },
-  {
-   "id": "f289c87e005fb634",
-   "url": "https://www.nw.de/lokal/kreis_paderborn/paderborn/24489659_25-jaehrige-Autofahrerin-in-Wewer-bei-Verkehrsunfall-massiv-eingeklemmt.html",
-   "title": "25-year-old driver massively trapped in a traffic accident in Wewer",
-   "content_text": "A street tree limited the fire department's scope for rescue. The rescue helicopter “Christoph 13” was also in use at Weltsöden.",
-   "image": null,
-   "date_published": "2026-12-20T08:43:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Neue Westfälische"
-  },
-  {
-   "id": "6d1e2f30c00929cf",
-   "url": "https://www.msn.com/en-us/news/other/person-rescued-after-rollover-crash-on-route-8-in-shelton/ar-AA2jZjic",
-   "title": "Person rescued after rollover crash on Route 8 in Shelton",
-   "content_text": "Firefighters freed a person trapped in a vehicle after a rollover crash on Route 8 southbound near Exit 11 early Sunday, according to the Shelton Fire Department.",
-   "image": null,
-   "date_published": "2026-12-20T08:42:18+00:00",
-   "tags": [
-    "Australia",
-    "fire department",
-    "trapped"
-   ],
-   "_source": "WFSB on MSN"
-  },
-  {
-   "id": "7a8cd1110ca0d635",
-   "url": "https://www.infoilawa.pl/aktualnosci/item/83920-rozbite-auto-i-zakleszczony-kierowca-wypadek-na-trasie-miedzy-lubawa-a-nowym-miastem",
-   "title": "Crashed car and stuck driver - accident on the route between Lubawa and Nowe Miasto!",
-   "content_text": "The Sunday morning before Christmas begins anxiously on the roads of our region. In Rakowice, on national road number 15, an accident occurred",
-   "image": "http://www.infoilawa.pl/img/artykuly/83920_rozbite-auto-i-zakleszczony-kierowca-wypad_1.jpg",
-   "date_published": "2026-12-20T07:35:00+00:00",
-   "tags": [
-    "Poland",
-    "zakleszcz"
-   ],
-   "_source": "Info Iława"
   }
  ]
 }
