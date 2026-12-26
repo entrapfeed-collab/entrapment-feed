@@ -54,6 +54,22 @@
   "lang": "en"
  },
  {
+  "id": "cc1fa2f125ac5379",
+  "title": "Vehicle crash with entrapment in Torrance, Torrance CA",
+  "summary": "Vehicle crash with entrapment in Torrance, Torrance CA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlVjYndmWk5LdHZEOVgwLXZOOXZGYjRQSzVZYksxdllNWFRqbk1kYXpWU3RUS3o4WDE1YzJHSDBCRUtmQnQ4M0NOOXg4Yzg3UEhBcEVwVlZGUWwyU01IVThyQjZCanJzWVJGcXpmeDI0eXFYSm1YOVowWmZSVTBxaFdCcVJRanZyRkNOMHlkUGhjZzZGeUh6SDR1c1BEV1hYeE9zWUduc3FidVhqNEw0?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-25T12:48:55+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "entrapment"
+  ],
+  "first_seen": "2026-12-26T02:00:18.605161+00:00",
+  "lang": "en"
+ },
+ {
   "id": "313d14a45168918c",
   "title": "Person seriously injured after being pinned by car: SFR",
   "summary": "A person was seriously injured after they were pinned under a car on Friday, according to Suffolk Fire & Rescue.",
@@ -2381,7 +2397,8 @@
   "tags": [
    "pinned"
   ],
-  "first_seen": "2026-12-26T01:05:07.158776+00:00"
+  "first_seen": "2026-12-26T01:05:07.158776+00:00",
+  "lang": "en"
  },
  {
   "id": "b7c60ebd643c1b8f",
@@ -3676,24 +3693,5 @@
   "original_title": "Schwerer Verkehrsunfall als Übungsszenario - mehrere Personen eingeklemmt - kfv-ab.de",
   "original_summary": "Schwerer Verkehrsunfall als Übungsszenario - mehrere Personen eingeklemmt kfv-ab.de",
   "translated_from": "German"
- },
- {
-  "id": "119de74e2301e8f4",
-  "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
-  "summary": "Car hits a pole in Paluzza. Trapped driver freed by RaiNews police",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWGktdkxhdzNNNGp3SlVxbklFMmU3bXp4X0hXTFFDR2YxLXhiV0ZpWmVmUHh1NEJfNEJpTEZQb1BuSGJxbjF6cXBhM241SVJldmdsRVNFSU02UGtYWjBvU2JseDdIREJjb3VHZDFqTWplY1E1NFBmU0VNa3Z2Y0N0VVZXWHRrbVNPMXp1a2dDbG01U0ZFNkhNdWF0MDFuZnBoUllKcjRZUVRqanFNajNDbWZPZ2JhVDhZbkloTlZVbFlxVXFETmlraUFLNnIzeDhJWUlwRHQtLWpVNHhZa29tOEdNNFlDNDB2M1kwLVA1ZERRMXNt0gH6AUFVX3lxTE1oc3NJajJjc1hpYVNsVi1UQWdGcTEzQWZVQlJyY0ZUaTgwVGRUQm9VYTVZZVhvVlZvQTNBMUNZNG85M2R3eEdLTHkzZTN5TTJWSTB1czJscHJRMlg4RXUyU3FTbmNNQnlValQybjh6YVZpaVNhRk9OOEhtQWFPZEVWSVU4LUtESzY5cWxOeTNLOU9sbTJ2dm5tNHM2b1hvWDZaanhWU0ZjMHlRNXVTUC1xV3o0RDctTTNFaHBzOVU4ZVVxNlpsLW1QTzNZTXJ6RVY0UXN6Q3YweFJ0SGZVVzdMR0hrbmREZGxoRGkwa1hySnVzV1B0Wmdkc2c?oc=5",
-  "source": "RaiNews",
-  "region": "Italy",
-  "published": "2026-12-19T11:08:40+00:00",
-  "image": "",
-  "score": 13,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-25T16:48:56.704704+00:00",
-  "lang": "it",
-  "original_title": "Auto contro un palo a Paluzza. Conducente incastrato liberato dai Vigili",
-  "original_summary": "Auto contro un palo a Paluzza. Conducente incastrato liberato dai Vigili RaiNews",
-  "translated_from": "Italian"
  }
 ]
