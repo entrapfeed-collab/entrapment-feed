@@ -58,6 +58,26 @@
   "translated_from": "German"
  },
  {
+  "id": "34d16ca0893ec1a7",
+  "title": "Horror accident involving a young scooter driver: In the thick fog, every minute counts for the fire department",
+  "summary": "A young scooter driver was trapped under a car and seriously injured in a traffic accident on Saturday evening.",
+  "url": "https://www.msn.com/de-ch/autos/allgemein/horror-unfall-mit-jungem-rollerfahrer-im-dichten-nebel-z%C3%A4hlt-f%C3%BCr-die-feuerwehr-jede-minute/ar-AA2knMdD",
+  "source": "Schwäbische Zeitung on MSN",
+  "region": "Switzerland",
+  "published": "2026-12-26T23:35:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-27T09:46:04.463027+00:00",
+  "lang": "de",
+  "original_title": "Horror-Unfall mit jungem Rollerfahrer: Im dichten Nebel zählt für die Feuerwehr jede Minute",
+  "original_summary": "Ein junger Rollerfahrer ist bei einem Verkehrsunfall am Samstagabend unter einem Auto eingeklemmt und schwer verletzt worden.",
+  "translated_from": "German"
+ },
+ {
   "id": "1ab1f7856a105898",
   "title": "St. Petersburg Christmas Crash: Woman Extricated, Truck Probed",
   "summary": "St. Petersburg Christmas Crash: Woman Extricated, Truck Probed Hoodline",
@@ -184,6 +204,25 @@
   "original_title": "Los bomberos rescatan a dos heridos atrapados en un coche tras un accidente en Sarrión",
   "original_summary": "Los bomberos rescatan a dos heridos atrapados en un coche tras un accidente en Sarrión Heraldo de Aragón",
   "translated_from": "Spanish"
+ },
+ {
+  "id": "5d6dd13de98a10b2",
+  "title": "Serious accident in Albstadt-Tailfingen: motorcyclist trapped under car - Hechinger Straße closed",
+  "summary": "Serious accident in Albstadt-Tailfingen: Motorcyclist trapped under car - Hechinger Straße closed Schwarzwälder Bote",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlRTS1dVcEpva1ZudXFybDdKZElUY0laeGNGVnVWa2RHTXRLSUNQQjJ4RUgzdTZEZGZhX3pNaVBHMjFQcnVxYjBKZDNKc09IUHl0X01PSjJ4blB1QXlWSUhUb2c1c1VUVEFrdmdVR1J0QXRqeU13WjdNeDRVbGJXcGFJNE5aclAwRzhlZVFUT25JSmM3WVhxR1o4b2xBNzZ1ekEtOUVwc1BTMW83QnowU29FVEI4R2MzRHRVTFVnQVA1RVpIMWFjdi1VeWtFZ1RPc1NMOENzUzRQQQ?oc=5",
+  "source": "Schwarzwälder Bote",
+  "region": "Germany",
+  "published": "2026-12-26T16:51:23+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-27T09:46:03.844877+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall in Albstadt-Tailfingen: Motorradfahrer unter Auto eingeklemmt – Hechinger Straße gesperrt",
+  "original_summary": "Schwerer Unfall in Albstadt-Tailfingen: Motorradfahrer unter Auto eingeklemmt – Hechinger Straße gesperrt Schwarzwälder Bote",
+  "translated_from": "German"
  },
  {
   "id": "6b33c0f44eae4312",
@@ -3644,43 +3683,5 @@
   ],
   "first_seen": "2026-12-21T02:57:46.042468+00:00",
   "lang": "en"
- },
- {
-  "id": "9fe30d67ae9b2aa4",
-  "title": "Serious traffic accident near Paderborn – driver freed after 75 minutes - nachrichten-heute.net",
-  "summary": "Serious traffic accident near Paderborn – driver freed after 75 minutes nachrichten-heute.net",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2RuNXlrV3RwXzJaZGV1a0Z5cXhQekZnQVlwbGhCaXhKU25xeFBTWnpYWTVvWFE4VGJsRkdTU1Z4NjdIUzdSVWZ6UDItOHo3eGJFb2xWX1UxRDk2dGhLNzdhR05uRXgxMFBuQ0U0UVduU0pXODVMUFdueGphTWdaQVNfMlBFNDFjTVpzVnhjRWZjeWMxQTJ2ay1rRzdNNlNKZUZWQXFCeTNPWU03ZkhTTTczZ1IzOTU2?oc=5",
-  "source": "nachrichten-heute.net",
-  "region": "Germany",
-  "published": "2026-12-20T17:00:06+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "befreit"
-  ],
-  "first_seen": "2026-12-20T23:46:13.055391+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Verkehrsunfall bei Paderborn – Fahrerin nach 75 Minuten befreit - nachrichten-heute.net",
-  "original_summary": "Schwerer Verkehrsunfall bei Paderborn – Fahrerin nach 75 Minuten befreit nachrichten-heute.net",
-  "translated_from": "German"
- },
- {
-  "id": "ebcfa1b24d19f033",
-  "title": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes - tixio",
-  "summary": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes tixio - News",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5ZUFOM2d5QlRXT0RFSWN2N2tDZDJsSzMtbUVrWjNqYU1Qckdwd2xWNW90UVE5b2wxSzFNem5IN1FkNnBlMWc?oc=5",
-  "source": "tixio - Nachrichten",
-  "region": "Germany",
-  "published": "2026-12-20T16:58:58+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "befreit"
-  ],
-  "first_seen": "2026-12-20T17:00:19.773645+00:00",
-  "lang": "de",
-  "original_title": "News, Nordrhein-Westfalen, Regional: Schwerer Verkehrsunfall bei Paderborn – Fahrerin nach 75 Minuten befreit - tixio",
-  "original_summary": "News, Nordrhein-Westfalen, Regional: Schwerer Verkehrsunfall bei Paderborn – Fahrerin nach 75 Minuten befreit tixio - Nachrichten",
-  "translated_from": "German"
  }
 ]

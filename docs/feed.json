@@ -49,6 +49,20 @@
    "_source": "Schwäbische Zeitung on MSN"
   },
   {
+   "id": "34d16ca0893ec1a7",
+   "url": "https://www.msn.com/de-ch/autos/allgemein/horror-unfall-mit-jungem-rollerfahrer-im-dichten-nebel-z%C3%A4hlt-f%C3%BCr-die-feuerwehr-jede-minute/ar-AA2knMdD",
+   "title": "Horror accident involving a young scooter driver: In the thick fog, every minute counts for the fire department",
+   "content_text": "A young scooter driver was trapped under a car and seriously injured in a traffic accident on Saturday evening.",
+   "image": null,
+   "date_published": "2026-12-26T23:35:00+00:00",
+   "tags": [
+    "Switzerland",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Schwäbische Zeitung on MSN"
+  },
+  {
    "id": "1ab1f7856a105898",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0t0VUpRR0ZMUlJOd0I1V25Qb01KRmRoR3haYlJsaGN5ZHBxTDFTZ2JKUGtRTXBlcmstTzQ3dmlDR3VOUmJlb2RDRjEwczVYNTRsS2FLTXB3QlRRenJsb0FWVnlRRjhkQlM5UjU5VmNCS01MQ1ktWE80OERYRFZYZ0dfY0ZoNGNPQ0ktLXpPTkptaWFtOHU5SVJDMjlZVThWWk9j?oc=5",
    "title": "St. Petersburg Christmas Crash: Woman Extricated, Truck Probed",
@@ -142,6 +156,19 @@
     "bomberos"
    ],
    "_source": "heraldo.es"
+  },
+  {
+   "id": "5d6dd13de98a10b2",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlRTS1dVcEpva1ZudXFybDdKZElUY0laeGNGVnVWa2RHTXRLSUNQQjJ4RUgzdTZEZGZhX3pNaVBHMjFQcnVxYjBKZDNKc09IUHl0X01PSjJ4blB1QXlWSUhUb2c1c1VUVEFrdmdVR1J0QXRqeU13WjdNeDRVbGJXcGFJNE5aclAwRzhlZVFUT25JSmM3WVhxR1o4b2xBNzZ1ekEtOUVwc1BTMW83QnowU29FVEI4R2MzRHRVTFVnQVA1RVpIMWFjdi1VeWtFZ1RPc1NMOENzUzRQQQ?oc=5",
+   "title": "Serious accident in Albstadt-Tailfingen: motorcyclist trapped under car - Hechinger Straße closed",
+   "content_text": "Serious accident in Albstadt-Tailfingen: Motorcyclist trapped under car - Hechinger Straße closed Schwarzwälder Bote",
+   "image": null,
+   "date_published": "2026-12-26T16:51:23+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Schwarzwälder Bote"
   },
   {
    "id": "6b33c0f44eae4312",
@@ -2690,32 +2717,6 @@
     "trapped"
    ],
    "_source": "DC News Now on MSN"
-  },
-  {
-   "id": "9fe30d67ae9b2aa4",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2RuNXlrV3RwXzJaZGV1a0Z5cXhQekZnQVlwbGhCaXhKU25xeFBTWnpYWTVvWFE4VGJsRkdTU1Z4NjdIUzdSVWZ6UDItOHo3eGJFb2xWX1UxRDk2dGhLNzdhR05uRXgxMFBuQ0U0UVduU0pXODVMUFdueGphTWdaQVNfMlBFNDFjTVpzVnhjRWZjeWMxQTJ2ay1rRzdNNlNKZUZWQXFCeTNPWU03ZkhTTTczZ1IzOTU2?oc=5",
-   "title": "Serious traffic accident near Paderborn – driver freed after 75 minutes - nachrichten-heute.net",
-   "content_text": "Serious traffic accident near Paderborn – driver freed after 75 minutes nachrichten-heute.net",
-   "image": null,
-   "date_published": "2026-12-20T17:00:06+00:00",
-   "tags": [
-    "Germany",
-    "befreit"
-   ],
-   "_source": "nachrichten-heute.net"
-  },
-  {
-   "id": "ebcfa1b24d19f033",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5ZUFOM2d5QlRXT0RFSWN2N2tDZDJsSzMtbUVrWjNqYU1Qckdwd2xWNW90UVE5b2wxSzFNem5IN1FkNnBlMWc?oc=5",
-   "title": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes - tixio",
-   "content_text": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes tixio - News",
-   "image": null,
-   "date_published": "2026-12-20T16:58:58+00:00",
-   "tags": [
-    "Germany",
-    "befreit"
-   ],
-   "_source": "tixio - Nachrichten"
   }
  ]
 }
