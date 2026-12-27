@@ -37,8 +37,8 @@
   {
    "id": "8a0b861f19ac9204",
    "url": "https://www.msn.com/de-ch/nachrichten/other/horror-unfall-mit-jungem-rollerfahrer-im-dichten-neben-z%C3%A4hlt-f%C3%BCr-die-feuerwehr-jede-minute/ar-AA2knbY2",
-   "title": "Horror-Unfall mit jungem Rollerfahrer: Im dichten Neben zählt für die Feuerwehr jede Minute",
-   "content_text": "Ein junger Rollerfahrer ist bei einem Verkehrsunfall am Samstagabend unter einem Auto eingeklemmt und schwer verletzt worden.",
+   "title": "Horror accident involving a young scooter driver: Every minute counts for the fire department in the dense neighborhood",
+   "content_text": "A young scooter driver was trapped under a car and seriously injured in a traffic accident on Saturday evening.",
    "image": null,
    "date_published": "2026-12-26T23:35:00+00:00",
    "tags": [
@@ -116,6 +116,20 @@
    "_source": "Città della Spezia"
   },
   {
+   "id": "8198fec5dba3c13b",
+   "url": "https://en.philenews.com/local/livadia-motorway-exit-crash-firefighters-rescue-person/",
+   "title": "Firefighters free person trapped in car after crash at Livadia motorway exit",
+   "content_text": "Firefighters freed a person trapped in a car following a crash at the Livadia exit of the Larnaca–Famagusta motorway on Saturday evening. The Fire Service said it received the emergency call at 7.26 ...",
+   "image": "https://en.philenews.com/wp-content/uploads/2024/07/Cyprus-Delays-Decision-on-National-Ambulance-Authority-Amidst-Mounting-Concerns.jpg",
+   "date_published": "2026-12-26T17:08:00+00:00",
+   "tags": [
+    "Australia",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "en.philenews"
+  },
+  {
    "id": "b28952d0be9d0e1b",
    "url": "https://www.heraldo.es/noticias/aragon/teruel/2026/12/26/los-bomberos-rescatan-dos-heridos-atrapados-un-coche-sarrion-2080063.html",
    "title": "Firefighters rescue two injured people trapped in a car after an accident in Sarrión",
@@ -142,6 +156,20 @@
     "bekneld"
    ],
    "_source": "112Meldkamer.nl"
+  },
+  {
+   "id": "f668a9ec831e81ea",
+   "url": "https://www.kiprinform.com/en/news/larnaca-firefighters-free-person-trapped-after-car-leaves-motorway-at-livadia/",
+   "title": "Larnaca: firefighters free person trapped after car leaves motorway at Livadia",
+   "content_text": "Larnaca: firefighters free person trapped after car leaves motorway at Livadia. A private vehicle ended up in roadside bushes on Saturday evening at the Livadia exit towards Famagusta, and one person ...",
+   "image": null,
+   "date_published": "2026-12-26T16:00:00+00:00",
+   "tags": [
+    "Australia",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "kiprinform"
   },
   {
    "id": "9a0d982fcf9be203",
@@ -2688,33 +2716,6 @@
     "befreit"
    ],
    "_source": "tixio - Nachrichten"
-  },
-  {
-   "id": "72672cf8c2bd0cca",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZX3VsWHVLRUwtT0hvT0YzX1dWWEVnaUZfSXpNZTlMTk1HTGQzRE1ycFk5NkZrQjUzYTZRN2RESHFRTDZKOEZJS09DNng3SEphcWIxQkF0T2JvYjZmUllLOWVvNG5hZw?oc=5",
-   "title": "FW Paderborn: Traffic accident with a trapped person",
-   "content_text": "FW Paderborn: Traffic accident with a trapped person Press portal",
-   "image": null,
-   "date_published": "2026-12-20T16:41:54+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Presseportal"
-  },
-  {
-   "id": "746140542b7ffdc2",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVZsLTlYaHREQkZ0UTZhWHY3UUoxRDJZV1Znc3ZYVkItVjBWVG41MlNmeXE0RWEtRlJ3RzQ2TlVsQ2l2T1p6MnVLMmNObi1Gd3IwdUlJeGQ0OTB3TTJDX1JBU1lwd180S3dxZzZwaFFmTnFDR3p6SWdXek9SQnN0WF91TW9vS0tKcy14aUdIUWNmMXdqbXFzS1FKVExZX19kUXVyNWNiMmxZZ3BRTG5lLWVudklxWmJGVGY2el9RTVc?oc=5",
-   "title": "Paderborn fire brigade pulls car with trapped driver from tree using cable winch - Westfalen-Blatt",
-   "content_text": "Paderborn fire brigade pulls a car with a trapped driver from the Westfalen-Blatt tree using a cable winch",
-   "image": null,
-   "date_published": "2026-12-20T16:14:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Westfalen-Blatt"
   }
  ]
 }
