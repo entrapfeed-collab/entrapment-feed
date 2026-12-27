@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "5a1be61484f9f1e9",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOazNVcDBFTjdPYk5YSWhiWWNkbWx3TS1zRHhQcnFHbjF1MDEzc1pVWXVsYjdxbElmT0VSbjFTOGpZODlPXzJjTGNCUG4tV19CakxsbVRVUmptbkU5aENIZVBLQXdsZ2p1Mm1qVnVlampES29GX0EyZDBMUEJjZUFnMWpnUGR4Z1NaZVIwZmVrYUcyZFBxUTU2LWQ5VTJRdW9jVVh3bjFUSQ?oc=5",
+   "title": "Driver trapped after accident, road closed and tram blocked Parallelweg The Hague",
+   "content_text": "Driver trapped after accident, road closed and tram blocked Parallelweg The Hague District8.net",
+   "image": null,
+   "date_published": "2026-12-27T01:00:29+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "District8.net"
+  },
+  {
    "id": "1ab1f7856a105898",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0t0VUpRR0ZMUlJOd0I1V25Qb01KRmRoR3haYlJsaGN5ZHBxTDFTZ2JKUGtRTXBlcmstTzQ3dmlDR3VOUmJlb2RDRjEwczVYNTRsS2FLTXB3QlRRenJsb0FWVnlRRjhkQlM5UjU5VmNCS01MQ1ktWE80OERYRFZYZ0dfY0ZoNGNPQ0ktLXpPTkptaWFtOHU5SVJDMjlZVThWWk9j?oc=5",
    "title": "St. Petersburg Christmas Crash: Woman Extricated, Truck Probed",
@@ -2698,20 +2712,6 @@
     "eingeklemmt"
    ],
    "_source": "Neue Westfälische"
-  },
-  {
-   "id": "ffdc7a670abee79c",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2dmVUNZX0NrNFpsS2MzZGlvQTk5empzYUkycTRPSk1HQ0pMOVlCR3pDQno1eGh5UEhxblNQMnduLVk2TEFkbHFSZmNOQnBMOHd1V1Z4QTFtR0hNbm1QSHEzQU10UTg0TlVUT0p3anlQU1dtbXA4YmV4T0UzZTk5TlB4SzJuT3JRUzBkX3g2ZkVlVmJoZXZ5Vk02LWRtS2NLVEc2SlRqb0x4OF82aUE?oc=5",
-   "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
-   "content_text": "Driver extricated after serious rollover crash on Route 8 in Shelton New Haven Register",
-   "image": null,
-   "date_published": "2026-12-20T15:27:59+00:00",
-   "tags": [
-    "USA",
-    "extricate",
-    "extricated"
-   ],
-   "_source": "New Haven Register"
   }
  ]
 }
