@@ -1,5 +1,25 @@
 [
  {
+  "id": "91433abfacd26075",
+  "title": "Country road closed: Serious accident near Spiesen – fire brigade frees injured driver from car",
+  "summary": "Country road closed: Serious accident near Spiesen – fire brigade frees injured driver from car Saarbrücker Zeitung",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3diMGFQc0NKZXF6OXdYUUVlYmVNdF9xbmNmdlNjTmtJTHN0VHJvUmY5U19ZaEFxVEk3RjQ4ZlpoOHFtd3VCLVBvZkNaSldkWG9tc0pNY1NEOVN4Q1I0ckFuWk16QjFuVWlQYkVDdTVuSkl4UDlVc29VbkN1UTE4aXBLcnZGWG5Td203T0VWYTJHNUdNTXMzYzdfYVF5d0laTFR0a1lxaWdzSUtPVDdaQ0pDQzNMLWFx?oc=5",
+  "source": "Saarbrücker Zeitung",
+  "region": "Germany",
+  "published": "2026-12-27T10:45:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-27T11:45:25.664964+00:00",
+  "lang": "de",
+  "original_title": "Landstraße gesperrt: Schwerer Unfall bei Spiesen – Feuerwehr befreit verletzten Fahrer aus Auto",
+  "original_summary": "Landstraße gesperrt: Schwerer Unfall bei Spiesen – Feuerwehr befreit verletzten Fahrer aus Auto Saarbrücker Zeitung",
+  "translated_from": "German"
+ },
+ {
   "id": "5d2d6a4cdbc79cca",
   "title": "TRAFFIC ADVISORY - HIGHWAY 76 Please avoid the area of Highway 76 and Highway 9 in Nichols, as lanes of traffic are currently blocked due to response…",
   "summary": "TRAFFIC ADVISORY - HIGHWAY 76 Please avoid the area of Highway 76 and Highway 9 in Nichols, as lanes of traffic are currently blocked due to response to a crash incident with reported entrapment in which one of the involved vehicles overturned off a bridge. Horry County Fire Rescue crews deployed extrication operations to remove the entrapped. One person is being transported to the hospital with injuries at this time. Horry County Fire Rescue HCFR was dispatched at 10:35 p.m. South Carolina Highway Patrol is investigating. Horry County Police Department is assisting. Please avoid the area to a",
@@ -16,6 +36,27 @@
   ],
   "first_seen": "2026-12-27T05:49:16.613794+00:00",
   "lang": "en"
+ },
+ {
+  "id": "dd071c39298de650",
+  "title": "Serious accident near Spiesen",
+  "summary": "Spiesen-Elversberg. In a serious accident near Spiesen-Elversberg, a car ended up in a ditch - the driver was trapped inside. The police have initial clues as to how the accident occurred.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-bei-spiesen-feuerwehr-befreit-verletzten-fahrer-aus-auto/ar-AA2kpNIY",
+  "source": "Saarbrücker Zeitung on MSN",
+  "region": "Germany",
+  "published": "2026-12-27T02:46:00+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-27T11:45:24.973743+00:00",
+  "lang": "de",
+  "original_title": "Schwerer Unfall bei Spiesen",
+  "original_summary": "Spiesen-Elversberg. Bei einem schweren Unfall nahe Spiesen-Elversberg landete ein Auto im Graben – der Fahrer wurde darin eingeklemmt. Die Polizei hat erste Hinweise, wie es zu dem Unfall kam.",
+  "translated_from": "German"
  },
  {
   "id": "5a1be61484f9f1e9",
@@ -546,6 +587,38 @@
    "freed from"
   ],
   "first_seen": "2026-12-26T18:49:33.980698+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "5dff11a8ef3168e2",
+  "title": "Vehicle crash with people trapped at N 72nd and Congress, Milwaukee WI",
+  "summary": "Vehicle crash with people trapped at N 72nd and Congress, Milwaukee WI NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcm9URGJWMjFocHozd2JoTkVzaVdvRkJFQmpYLVJLajFWSjRRRXUybzI2RmFreDQ4N3dxYzhOMGZ2Yk91UFBTcVdFZ21aNmg2VG5DUVdJc09id21YZTlQM2ZKNzNXeG5SeFFPcjJ3MGJKc05aT1pDaUszQXJaSHZVeXVLT3FpVWYzZFJ6bzRCSVpGY3dCQTRsNVJmUDRCZVJfTnc0MWFiWEI0NUZ0R1FNOHpQc0dwVWxlbW0xUF9lMG1XMFQ5LVE?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "Canada",
+  "published": "2026-12-26T04:30:35+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-27T11:45:20.397198+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "d4a120fdb44aee0c",
+  "title": "Two-vehicle crash with one person trapped in Waldorf, Waldorf MD",
+  "summary": "Two-vehicle crash with one person trapped in Waldorf, Waldorf MD NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSktDQ2s2dmkwTXB6UXFYdklvR2JoTDBlWGlwcUpjV05vOVZyZVRpNlVYSEIwUmphZHBiaHR3cXJMU0NLcmk4ZVJpblo1Q0xDX3J1UlgtYzRYQVZXUkdWeWtwc3RNVlBsdzhqeXFkdWhJNnU1Um9Ta0VxSU1IbjJtajNKVDdyQmU4T3lEaUhMTUEtYXo3c2I0SWRGb3BtYVR1T0xiYldubkR1eVRYQU00UUJKQnNLazBQZ2FtSzRn?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "Canada",
+  "published": "2026-12-26T02:43:28+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-27T11:45:20.397773+00:00",
   "lang": "en"
  },
  {
@@ -1182,6 +1255,22 @@
   "original_title": "Alarm mitten in der Weihnachtsnacht: Unfall auf der Pyhrnautobahn",
   "original_summary": "Ein Verkehrsunfall auf der Pyhrnautobahn (A9) beschäftigte in der Nacht auf den Christtag die Einsatzkräfte. Zunächst bestand der Verdacht, dass Personen in einem Fahrzeug eingeklemmt sein könnten.",
   "translated_from": "German"
+ },
+ {
+  "id": "548a2fbb55665521",
+  "title": "Vehicle crash with person trapped on Bethlehem Pike, Coopersburg PA",
+  "summary": "Vehicle crash with person trapped on Bethlehem Pike, Coopersburg PA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOUx1T09RaGY0SmEzZGpMcW9sS05ZcmZIS1FST1FhWFFlTnowTEpnekNRNFExZU5aMkN0aGlMZEdRc2lWOTNSazJjdmxTUjlzbUhNTWN2SG11Q29Rc3BKaW9GS0ZaWU9PUHU4Y1dJZDJaZ1B3YW5wMHFmdDE3YS1qdE5kRFF1MFNvR2VGR25id3RldEw0ZGNfdkhpbHJZX2FqXzJtZWxNaFBqRERXelVYYlpzM05pVXJEWVA1UWh3c2E?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "Canada",
+  "published": "2026-12-24T17:44:30+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-27T11:45:20.397911+00:00",
+  "lang": "en"
  },
  {
   "id": "9cf937b5cca7cf64",
@@ -3596,92 +3685,5 @@
   "original_title": "Acidente com três veículos deixa sete feridos e motorista preso às ferragens na MG-050",
   "original_summary": "Acidente com três veículos deixa sete feridos e motorista preso às ferragens na MG-050 Notícias de São José do Rio Pardo",
   "translated_from": "Portuguese"
- },
- {
-  "id": "d88035fc0ef209c6",
-  "title": "Serious accident on B467 near Tettnang: Two people trapped",
-  "summary": "A 71-year-old man died in a serious traffic accident near Tettnang on Monday. The route will remain completely closed until the evening.",
-  "url": "https://www.suedkurier.de/bodenseekreis/bodenseekreis/schwerer-unfall-auf-b467-bei-tettnang-zwei-personen-eingeklemmt-115932327",
-  "source": "suedkurier",
-  "region": "Germany",
-  "published": "2026-12-20T23:12:00+00:00",
-  "image": "https://images.mgpd.de/img/115932450/crop/c16_9-w1200/1581052357/705849283/img9283.jpg",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-21T16:54:06.677181+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall auf B467 bei Tettnang: Zwei Personen eingeklemmt",
-  "original_summary": "Bei einem schweren Verkehrsunfall bei Tettnang ist am Montag ein 71 Jahre alter Mann ums Leben gekommen. Die Strecke bleibt bis zum Abend voll gesperrt.",
-  "translated_from": "German"
- },
- {
-  "id": "f2f8eff3531eb405",
-  "title": "Doors removed with rescue equipment: Fire brigade frees injured person from accident vehicle",
-  "summary": "(Coppenbrügge, Lower Saxony). On Monday afternoon, the fire departments of Bäntorf, Bessingen, Bisperode, Coppenbrügge, Herkensen, Hohnsen and the management group of the municipal fire department were given the keyword...",
-  "url": "https://polizei.news/2026/12/21/tueren-mit-rettungsgeraet-entfernt-feuerwehr-befreit-verletzte-person-aus-unfallwagen/",
-  "source": "polizei",
-  "region": "Austria",
-  "published": "2026-12-20T23:12:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-21T20:49:11.077377+00:00",
-  "lang": "de",
-  "original_title": "Türen mit Rettungsgerät entfernt: Feuerwehr befreit verletzte Person aus Unfallwagen",
-  "original_summary": "(Coppenbrügge, Niedersachsen). Am Montagnachmittag wurden die Feuerwehren Bäntorf, Bessingen, Bisperode, Coppenbrügge, Herkensen, Hohnsen und die Führungsgruppe der Gemeindefeuerwehr mit dem Stichwort ...",
-  "translated_from": "German"
- },
- {
-  "id": "caf9e884316b6a87",
-  "title": "Single-car crash with person trapped in vehicle, Columbus OH",
-  "summary": "Single-car crash with person trapped in vehicle, Columbus OH NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnZpUnlDbDBiMTB4LTc2WnE4eU40OVRGVk9xWTRSeGhpbkpBX0xPTWhXZkVhYWxRREVzWGp0cmdIckpSMms1MHAyY2dnUVVPMHVpRnUwdF8tTVotQkozSWg2S0pwUDRYRlUtY1dYaE9WMjJXejRkV2NuVmpXbkU5WmZVU2I1SUh4bmJxaHAzMUxIQmpsc05Tc3dzcjQyRDM5U1dQRDlMbHlCaXZDVHhrdjQzNjZ6WmFZWWFCalFwVQ?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "Ireland",
-  "published": "2026-12-20T19:00:40+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-22T20:51:42.570323+00:00",
-  "lang": "en"
- },
- {
-  "id": "7c138cf86b11d2c0",
-  "title": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle",
-  "summary": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle County News Service",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1hWNWxGWlNUNWRCQUlVTGFNbzdSdG1DZVdRajZRYjJsR2drbEk1bmc5YW5Md3RqeTZjZ2ZDV3FxbVA3YzZGTHN4UEtwb0hKUlFJRXkwakM1S0NXbGUyVXdNang2U25WaEI2Mjk3V0hCeGllQ01XeUVzTUV2RkpLRkJHRjhfV1pDV244RXpFN3U5ZTRLOWgzMEdBTm95WFJsREV0NXJ5OHJhUQ?oc=5",
-  "source": "County News Service",
-  "region": "USA",
-  "published": "2026-12-20T17:46:52+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-26T23:38:24.490592+00:00",
-  "lang": "en"
- },
- {
-  "id": "d6d926f13fe388f5",
-  "title": "MCFRS: 1 driver trapped among 5 injured in crash",
-  "summary": "Five people were injured in a multi-vehicle crash in Montgomery County Sunday evening.",
-  "url": "https://www.msn.com/en-us/news/news/mcfrs-1-driver-trapped-among-5-injured-in-crash/ar-AA2k0L92",
-  "source": "DC News Now on MSN",
-  "region": "USA",
-  "published": "2026-12-20T17:15:45+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-21T02:57:46.042468+00:00",
-  "lang": "en"
  }
 ]
