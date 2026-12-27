@@ -12,7 +12,8 @@
   "tags": [
    "trapped"
   ],
-  "first_seen": "2026-12-27T19:43:13.039202+00:00"
+  "first_seen": "2026-12-27T19:43:13.039202+00:00",
+  "lang": "en"
  },
  {
   "id": "a2ac0691f85c8b34",
@@ -36,8 +37,8 @@
  },
  {
   "id": "8ce69b9dff79718f",
-  "title": "Condutora sofre ferimentos graves após embater com viatura contra parede na Marinheira",
-  "summary": "Mulher de 49 anos ficou encarcerada no interior do automóvel, após uma colisão na Rua da Marinheira, no Estreito de Câmara de Lobos. A vítima sofreu vários ferimentos, um deles muito grave na cabeça e foi transportada para o hospital.",
+  "title": "Driver suffers serious injuries after crashing car into wall in Marinheira",
+  "summary": "A 49-year-old woman was trapped inside the car after a collision on Rua da Marinheira, in Estreito de Câmara de Lobos. The victim suffered several injuries, one of them very serious to the head, and was transported to the hospital.",
   "url": "https://www.jm-madeira.pt/not%C3%ADcias/in-cio/30012069/condutora-sofre-ferimentos-graves-apos-embater-com-viatura-contra-parede-na-marinheira.html",
   "source": "JM Madeira",
   "region": "Portugal",
@@ -47,7 +48,11 @@
   "tags": [
    "encarcerad"
   ],
-  "first_seen": "2026-12-27T19:43:36.152440+00:00"
+  "first_seen": "2026-12-27T19:43:36.152440+00:00",
+  "lang": "pt",
+  "original_title": "Condutora sofre ferimentos graves após embater com viatura contra parede na Marinheira",
+  "original_summary": "Mulher de 49 anos ficou encarcerada no interior do automóvel, após uma colisão na Rua da Marinheira, no Estreito de Câmara de Lobos. A vítima sofreu vários ferimentos, um deles muito grave na cabeça e foi transportada para o hospital.",
+  "translated_from": "Portuguese"
  },
  {
   "id": "91433abfacd26075",
