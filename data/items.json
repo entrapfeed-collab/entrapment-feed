@@ -664,6 +664,24 @@
   "translated_from": "German"
  },
  {
+  "id": "fcc8cd4922444dcf",
+  "title": "Driver extricated from overturned vehicle after early morning crash in Menifee",
+  "summary": "A driver was extricated from an overturned vehicle and hospitalized with injuries of unknown severity following a two-vehicle collision early Saturday morning.Cal Fire crews responded around 2 a.m. Dec. 19 to reports of a traffic collision with a person trapped.Upon arrival, firefighters fou",
+  "url": "https://myvalleynews.com/blog/2026/12/25/driver-extricated-from-overturned-vehicle-after-early-morning-crash-in-menifee-2/",
+  "source": "Valley News",
+  "region": "Canada",
+  "published": "2026-12-25T17:04:00+00:00",
+  "image": "https://myvalleynews.com/wp-content/uploads/2026/12/12-25-26-Driver-extricated-from-overturned-vehicle-RC.jpeg",
+  "score": 13,
+  "tags": [
+   "extricate",
+   "extricated",
+   "fire crews"
+  ],
+  "first_seen": "2026-12-27T04:56:03.757216+00:00",
+  "lang": "en"
+ },
+ {
   "id": "fd7a131e6fc25762",
   "title": "Woman Extricated Following Christmas Morning Crash in St. Petersburg",
   "summary": "Woman Extricated Following Christmas Morning Crash in St. Petersburg IONTB",
@@ -3668,25 +3686,5 @@
   ],
   "first_seen": "2026-12-27T02:00:35.464503+00:00",
   "lang": "en"
- },
- {
-  "id": "33ce33f58928d031",
-  "title": "The Volkswagen hit a tree and fell into a ditch. Firefighters freed the stuck driver",
-  "summary": "On Sunday, December 20, at 12:31, a serious road accident occurred in Nowe Trzepowo in the Stara Biała commune (Płock poviat). The passenger car hit a tree and then went off the road.",
-  "url": "https://informacje.wp.pl/wiadomosci/volkswagen-uderzyl-w-drzewo-i-wpadl-do-rowu-zakleszczonego-kierowce-uwalniali-strazacy-7363805459536288a",
-  "source": "WP Info",
-  "region": "Poland",
-  "published": "2026-12-20T15:55:00+00:00",
-  "image": "https://v.wpimg.pl/Y2RmZTM3dlMzDyxnYkh7RnBXeD0kEXUQJ09gdmICaQBmFW1idRw_Wz4IKDE9XHdVIBgqNTpDd0I-QjskJBwvA30JMyc9XzhLfQg3NihXdgEwXmxidQBhH2dUbG1gBzpTYUBjYy8BdAdqWDkwK1ZqBTRfYnYw",
-  "score": 7,
-  "tags": [
-   "strażacy",
-   "zakleszcz"
-  ],
-  "first_seen": "2026-12-21T15:54:56.716684+00:00",
-  "lang": "pl",
-  "original_title": "Volkswagen uderzył w drzewo i wpadł do rowu. Zakleszczonego kierowcę uwolnili strażacy",
-  "original_summary": "W niedzielę, 20 grudnia o godzinie 12:31 w miejscowości Nowe Trzepowo w gminie Stara Biała (pow. płocki) doszło do poważnego wypadku drogowego. Samochód osobowy uderzył w drzewo, a następnie wypadł z jezdni.",
-  "translated_from": "Polish"
  }
 ]
