@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "a2ac0691f85c8b34",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjBtcC1RVklmY2NnVUxQNzdUVHJLdll4MlhNdzJ3TTBnTEhZN2x2OTd5c0M1X200eTE0WnNYdF9ZbEczQ1V1UkxkMkNPNHhsUUtMSkNrZEZuUlNxdmhQdHdJYmRqTEpjSThEa3Z6MGhuaWJzU29lUVV0UG1rRThOMG1PMmxzcGx0bVM4bWM4c05OU3QxcDNLWk40aV8?oc=5",
+   "title": "Accident between two cars, he gets stuck: extracted by firefighters",
+   "content_text": "Accident between two cars, he gets stuck: extracted by the Telefriuli firefighters",
+   "image": null,
+   "date_published": "2026-12-27T13:50:21+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "incastrat"
+   ],
+   "_source": "Telefriuli"
+  },
+  {
    "id": "91433abfacd26075",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3diMGFQc0NKZXF6OXdYUUVlYmVNdF9xbmNmdlNjTmtJTHN0VHJvUmY5U19ZaEFxVEk3RjQ4ZlpoOHFtd3VCLVBvZkNaSldkWG9tc0pNY1NEOVN4Q1I0ckFuWk16QjFuVWlQYkVDdTVuSkl4UDlVc29VbkN1UTE4aXBLcnZGWG5Td203T0VWYTJHNUdNTXMzYzdfYVF5d0laTFR0a1lxaWdzSUtPVDdaQ0pDQzNMLWFx?oc=5",
    "title": "Country road closed: Serious accident near Spiesen – fire brigade frees injured driver from car",
@@ -18,6 +32,19 @@
     "feuerwehr"
    ],
    "_source": "Saarbrücker Zeitung"
+  },
+  {
+   "id": "2d0a6214a5b0b14f",
+   "url": "https://hoodline.com/2026/12/st-petersburg-driver-with-two-prior-duis-accused-in-christmas-crash-that-pinned-woman-in-car/",
+   "title": "St. Petersburg Driver With Two Prior DUIs Accused in Christmas Crash That Pinned Woman In Car",
+   "content_text": "A St. Petersburg man with two past DUI convictions is accused of fleeing a Christmas morning crash that pinned a woman in her car.",
+   "image": "https://img.hoodline.com/2026/12/st-petersburg-driver-with-two-prior-duis-accused-in-christmas-crash-that-pinned-woman-in-car-1.webp",
+   "date_published": "2026-12-27T06:24:00+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Hoodline"
   },
   {
    "id": "d788e304f362d779",
@@ -119,6 +146,20 @@
     "feuerwehr"
    ],
    "_source": "Schwäbische Zeitung on MSN"
+  },
+  {
+   "id": "27e2f4904aa7e958",
+   "url": "https://www.ad.nl/112-nieuws-den-haag/auto-ramt-hekwerk-bij-trambaan-in-schilderswijk-bestuurder-raakt-bekneld~a089c1e4/",
+   "title": "Car rams fence at tram track in Schilderswijk, driver becomes trapped",
+   "content_text": "A motorist was injured in a single-vehicle accident on Parallelweg in The Hague on Saturday evening. The driver knocked over the fence along the tram track and eventually came to a stop against a parked van behind the fence.",
+   "image": "https://images.ad.nl/ODI2ODkyZjlhMDZhMzFiN2VkODQvZGlvLzI4MTY0OTU5Mi9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-hulpdiensten-bekommeren-zich-om-het-slachtoffer",
+   "date_published": "2026-12-26T22:12:12+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "AD.nl"
   },
   {
    "id": "1ab1f7856a105898",
@@ -1155,6 +1196,19 @@
     "trapped"
    ],
    "_source": "Ink.com"
+  },
+  {
+   "id": "d28050ad01251c8c",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNy1QNVFxaDlPa1YxdlBvTWNFbGgzemN0dDJCUnRuLUxHb1hCSG1jaERxQXpWN2xtSlk2dW1QQWVDV2c3ZTd6bGV1d1BYc3BRSmRDdVZyczZsMUhGWTRIMHFKZDFVa2JqZGhaVEtKbkZEdGQ2Z1U0cnoyRFlYeU16RmV6VUwzOTVIOXJfRUVnbFc3LTU4ZFZGMC0wampEWnZlajRYVm5VQzFXd0l2ZWplYTlYMnRhb3h5WG1FMFkyX1NUdw?oc=5",
+   "title": "Vehicle crash with person trapped on Rich Hill Road, Cheswick PA",
+   "content_text": "Vehicle crash with person trapped on Rich Hill Road, Cheswick PA NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-24T06:33:06+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
   },
   {
    "id": "1c753afb051f897a",
@@ -2667,62 +2721,6 @@
     "bomberos"
    ],
    "_source": "El Periódico de Alicante"
-  },
-  {
-   "id": "e2ad9c8343331974",
-   "url": "https://www.msn.com/en-us/news/other/tesla-faces-wrongful-death-lawsuit-after-father-and-son-were-trapped-in-car-fire-why-couldn-t-they-get-out/ar-AA2k3g5R",
-   "title": "Tesla faces wrongful death lawsuit after father and son were trapped in car fire: \"Why couldn't they get out?\"",
-   "content_text": "A Georgia family has filed a wrongful death lawsuit against Tesla after a father and his 14-year-old son died in a vehicle fire following a crash in December 2024. The complaint alleges that the pair ...",
-   "image": null,
-   "date_published": "2026-12-21T07:00:00+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "The Mary Sue on MSN"
-  },
-  {
-   "id": "292748dc3b4b9ce0",
-   "url": "https://www.wxhc.com/first-responders-extricate-driver-after-pickup-crashes-into-tree-on-route-392/",
-   "title": "First Responders Extricate Driver After Pickup Crashes Into Tree on Route 392",
-   "content_text": "First responders from several area agencies worked together Saturday morning to rescue a driver trapped inside a pickup truck that crashed into a tree along Route 392.",
-   "image": "https://www.wxhc.com/wp-content/uploads/2026/12/News-Ft-Images-1640x924-53.png",
-   "date_published": "2026-12-21T06:15:00+00:00",
-   "tags": [
-    "Canada",
-    "extricate",
-    "trapped"
-   ],
-   "_source": "X101 Always Classic - WXHC.com"
-  },
-  {
-   "id": "14a5fc77e53dc7fc",
-   "url": "https://www.lavoixdunord.fr/1765813/article/2026-12-21/camblain-chatelain-une-automobiliste-de-57-ans-desincarceree-apres-un-accident",
-   "title": "In Camblain-Châtelain, a 57-year-old motorist extricated after a traffic accident",
-   "content_text": "It was shortly before 2 p.m. this Monday, December 21, when the firefighters were alerted to a traffic accident that occurred on rue Anatole-France, in Camblain-Châtelain. For some reason...",
-   "image": null,
-   "date_published": "2026-12-21T05:50:00+00:00",
-   "tags": [
-    "France",
-    "désincarcér",
-    "incarcéré",
-    "pompiers"
-   ],
-   "_source": "La Voix du Nord"
-  },
-  {
-   "id": "15aa033093930604",
-   "url": "https://www.lavozdelsur.es/ediciones/jerez/vuelca-un-camion-en-la-carretera-de-el-portal-en-jerez-los-bomberos-ayudan-al-conductor-a-salir-del-vehiculo.html",
-   "title": "A truck overturns on the El Portal road in Jerez: firefighters help the driver get out of the vehicle",
-   "content_text": "The accident occurred at kilometer 10 of the highway and required the intervention of health services, without the need to release the truck driver...",
-   "image": "https://d2mqpxndxh0mbq.cloudfront.net/articulos/articulos-213574.jpg",
-   "date_published": "2026-12-21T05:46:00+00:00",
-   "tags": [
-    "Spain",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "lavozdelsur.es"
   }
  ]
 }

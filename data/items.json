@@ -1,5 +1,25 @@
 [
  {
+  "id": "a2ac0691f85c8b34",
+  "title": "Accident between two cars, he gets stuck: extracted by firefighters",
+  "summary": "Accident between two cars, he gets stuck: extracted by the Telefriuli firefighters",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjBtcC1RVklmY2NnVUxQNzdUVHJLdll4MlhNdzJ3TTBnTEhZN2x2OTd5c0M1X200eTE0WnNYdF9ZbEczQ1V1UkxkMkNPNHhsUUtMSkNrZEZuUlNxdmhQdHdJYmRqTEpjSThEa3Z6MGhuaWJzU29lUVV0UG1rRThOMG1PMmxzcGx0bVM4bWM4c05OU3QxcDNLWk40aV8?oc=5",
+  "source": "Telefriuli",
+  "region": "Italy",
+  "published": "2026-12-27T13:50:21+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "estratt",
+   "incastrat"
+  ],
+  "first_seen": "2026-12-27T16:43:33.891342+00:00",
+  "lang": "it",
+  "original_title": "Incidente tra due auto, resta incastrato: estratto dai pompieri",
+  "original_summary": "Incidente tra due auto, resta incastrato: estratto dai pompieri Telefriuli",
+  "translated_from": "Italian"
+ },
+ {
   "id": "91433abfacd26075",
   "title": "Country road closed: Serious accident near Spiesen – fire brigade frees injured driver from car",
   "summary": "Country road closed: Serious accident near Spiesen – fire brigade frees injured driver from car Saarbrücker Zeitung",
@@ -18,6 +38,22 @@
   "original_title": "Landstraße gesperrt: Schwerer Unfall bei Spiesen – Feuerwehr befreit verletzten Fahrer aus Auto",
   "original_summary": "Landstraße gesperrt: Schwerer Unfall bei Spiesen – Feuerwehr befreit verletzten Fahrer aus Auto Saarbrücker Zeitung",
   "translated_from": "German"
+ },
+ {
+  "id": "2d0a6214a5b0b14f",
+  "title": "St. Petersburg Driver With Two Prior DUIs Accused in Christmas Crash That Pinned Woman In Car",
+  "summary": "A St. Petersburg man with two past DUI convictions is accused of fleeing a Christmas morning crash that pinned a woman in her car.",
+  "url": "https://hoodline.com/2026/12/st-petersburg-driver-with-two-prior-duis-accused-in-christmas-crash-that-pinned-woman-in-car/",
+  "source": "Hoodline",
+  "region": "USA",
+  "published": "2026-12-27T06:24:00+00:00",
+  "image": "https://img.hoodline.com/2026/12/st-petersburg-driver-with-two-prior-duis-accused-in-christmas-crash-that-pinned-woman-in-car-1.webp",
+  "score": 6,
+  "tags": [
+   "pinned"
+  ],
+  "first_seen": "2026-12-27T16:43:15.776270+00:00",
+  "lang": "en"
  },
  {
   "id": "d788e304f362d779",
@@ -158,6 +194,26 @@
   "original_title": "Horror-Unfall mit jungem Rollerfahrer: Im dichten Nebel zählt für die Feuerwehr jede Minute",
   "original_summary": "Ein junger Rollerfahrer ist bei einem Verkehrsunfall am Samstagabend unter einem Auto eingeklemmt und schwer verletzt worden.",
   "translated_from": "German"
+ },
+ {
+  "id": "27e2f4904aa7e958",
+  "title": "Car rams fence at tram track in Schilderswijk, driver becomes trapped",
+  "summary": "A motorist was injured in a single-vehicle accident on Parallelweg in The Hague on Saturday evening. The driver knocked over the fence along the tram track and eventually came to a stop against a parked van behind the fence.",
+  "url": "https://www.ad.nl/112-nieuws-den-haag/auto-ramt-hekwerk-bij-trambaan-in-schilderswijk-bestuurder-raakt-bekneld~a089c1e4/",
+  "source": "AD.nl",
+  "region": "Netherlands",
+  "published": "2026-12-26T22:12:12+00:00",
+  "image": "https://images.ad.nl/ODI2ODkyZjlhMDZhMzFiN2VkODQvZGlvLzI4MTY0OTU5Mi9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-hulpdiensten-bekommeren-zich-om-het-slachtoffer",
+  "score": 10,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-27T16:43:31.261265+00:00",
+  "lang": "nl",
+  "original_title": "Auto ramt hekwerk bij trambaan in Schilderswijk, bestuurder raakt bekneld",
+  "original_summary": "Een automobilist is zaterdagavond bij een eenzijdig ongeval op de Parallelweg in Den Haag gewond geraakt. De bestuurder reed het hekwerk langs de trambaan omver en kwam uiteindelijk tot stilstand tegen een geparkeerde bestelbus achter het hek.",
+  "translated_from": "Dutch"
  },
  {
   "id": "1ab1f7856a105898",
@@ -1556,6 +1612,22 @@
    "trapped"
   ],
   "first_seen": "2026-12-24T09:55:58.650536+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "d28050ad01251c8c",
+  "title": "Vehicle crash with person trapped on Rich Hill Road, Cheswick PA",
+  "summary": "Vehicle crash with person trapped on Rich Hill Road, Cheswick PA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNy1QNVFxaDlPa1YxdlBvTWNFbGgzemN0dDJCUnRuLUxHb1hCSG1jaERxQXpWN2xtSlk2dW1QQWVDV2c3ZTd6bGV1d1BYc3BRSmRDdVZyczZsMUhGWTRIMHFKZDFVa2JqZGhaVEtKbkZEdGQ2Z1U0cnoyRFlYeU16RmV6VUwzOTVIOXJfRUVnbFc3LTU4ZFZGMC0wampEWnZlajRYVm5VQzFXd0l2ZWplYTlYMnRhb3h5WG1FMFkyX1NUdw?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-24T06:33:06+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-27T16:43:15.178221+00:00",
   "lang": "en"
  },
  {
@@ -3623,80 +3695,6 @@
   "lang": "es",
   "original_title": "Un conductor queda atrapado en su furgoneta tras chocar contra un camión en la AP-7 en El Campello",
   "original_summary": "El conductor de una furgoneta ha sido rescatado por los bomberos y evacuado al hospital después de quedar atrapado en un accidente con un camión en la AP-7, a la altura de El Campello. La colisión se ...",
-  "translated_from": "Spanish"
- },
- {
-  "id": "e2ad9c8343331974",
-  "title": "Tesla faces wrongful death lawsuit after father and son were trapped in car fire: \"Why couldn't they get out?\"",
-  "summary": "A Georgia family has filed a wrongful death lawsuit against Tesla after a father and his 14-year-old son died in a vehicle fire following a crash in December 2024. The complaint alleges that the pair ...",
-  "url": "https://www.msn.com/en-us/news/other/tesla-faces-wrongful-death-lawsuit-after-father-and-son-were-trapped-in-car-fire-why-couldn-t-they-get-out/ar-AA2k3g5R",
-  "source": "The Mary Sue on MSN",
-  "region": "USA",
-  "published": "2026-12-21T07:00:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-26T15:40:26.983257+00:00",
-  "lang": "en"
- },
- {
-  "id": "292748dc3b4b9ce0",
-  "title": "First Responders Extricate Driver After Pickup Crashes Into Tree on Route 392",
-  "summary": "First responders from several area agencies worked together Saturday morning to rescue a driver trapped inside a pickup truck that crashed into a tree along Route 392.",
-  "url": "https://www.wxhc.com/first-responders-extricate-driver-after-pickup-crashes-into-tree-on-route-392/",
-  "source": "X101 Always Classic - WXHC.com",
-  "region": "Canada",
-  "published": "2026-12-21T06:15:00+00:00",
-  "image": "https://www.wxhc.com/wp-content/uploads/2026/12/News-Ft-Images-1640x924-53.png",
-  "score": 10,
-  "tags": [
-   "extricate",
-   "trapped"
-  ],
-  "first_seen": "2026-12-21T15:54:41.773870+00:00",
-  "lang": "en"
- },
- {
-  "id": "14a5fc77e53dc7fc",
-  "title": "In Camblain-Châtelain, a 57-year-old motorist extricated after a traffic accident",
-  "summary": "It was shortly before 2 p.m. this Monday, December 21, when the firefighters were alerted to a traffic accident that occurred on rue Anatole-France, in Camblain-Châtelain. For some reason...",
-  "url": "https://www.lavoixdunord.fr/1765813/article/2026-12-21/camblain-chatelain-une-automobiliste-de-57-ans-desincarceree-apres-un-accident",
-  "source": "La Voix du Nord",
-  "region": "France",
-  "published": "2026-12-21T05:50:00+00:00",
-  "image": "",
-  "score": 15,
-  "tags": [
-   "désincarcér",
-   "incarcéré",
-   "pompiers"
-  ],
-  "first_seen": "2026-12-21T14:10:48.218346+00:00",
-  "lang": "fr",
-  "original_title": "À Camblain-Châtelain, une automobiliste de 57 ans désincarcérée après un accident de la circulation",
-  "original_summary": "Il était peu avant 14 heures, ce lundi 21 décembre, lorsque les sapeurs-pompiers ont été alertés pour un accident de la circulation survenu rue Anatole-France, à Camblain-Châtelain. Pour une raison ...",
-  "translated_from": "French"
- },
- {
-  "id": "15aa033093930604",
-  "title": "A truck overturns on the El Portal road in Jerez: firefighters help the driver get out of the vehicle",
-  "summary": "The accident occurred at kilometer 10 of the highway and required the intervention of health services, without the need to release the truck driver...",
-  "url": "https://www.lavozdelsur.es/ediciones/jerez/vuelca-un-camion-en-la-carretera-de-el-portal-en-jerez-los-bomberos-ayudan-al-conductor-a-salir-del-vehiculo.html",
-  "source": "lavozdelsur.es",
-  "region": "Spain",
-  "published": "2026-12-21T05:46:00+00:00",
-  "image": "https://d2mqpxndxh0mbq.cloudfront.net/articulos/articulos-213574.jpg",
-  "score": 9,
-  "tags": [
-   "bomberos",
-   "excarcel"
-  ],
-  "first_seen": "2026-12-21T14:10:50.871958+00:00",
-  "lang": "es",
-  "original_title": "Vuelca un camión en la carretera de El Portal en Jerez: los bomberos ayudan al conductor a salir del vehículo",
-  "original_summary": "El accidente se ha registrado a la altura del kilómetro 10 de la carretera y ha requerido la intervención de los servicios sanitarios, sin necesidad de excarcelar al camionero ...",
   "translated_from": "Spanish"
  }
 ]
