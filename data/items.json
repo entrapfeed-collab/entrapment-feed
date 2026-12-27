@@ -2418,6 +2418,25 @@
   "translated_from": "Polish"
  },
  {
+  "id": "9111b75b5952a6ca",
+  "title": "The bus collided with a truck. The driver was trapped in the vehicle",
+  "summary": "The bus collided with a truck. The driver was stuck in the TVP Info vehicle",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk50MGJSV1lXbmhHQTBrYVBnOWFqaVFVb3lwV2Y4Z3djMWJuV290X1l1amRvd09EbXJrSkFDU2YzUzNhZzBvSDAta1REemVDZHJDWkhYVVdJT0FHclJaZjR6QWFhV0ZNdVZVMTBZWElvM1lQcFdBclg4T3FGVEMxNTQwZVlFZTM2b0Ftd0s4eXhYdXREUkhN?oc=5",
+  "source": "TVP Info",
+  "region": "Poland",
+  "published": "2026-12-22T14:29:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "zakleszcz"
+  ],
+  "first_seen": "2026-12-27T15:40:47.679279+00:00",
+  "lang": "pl",
+  "original_title": "Autobus zderzył się ciężarówką. Kierowca był zakleszczony w pojeździe",
+  "original_summary": "Autobus zderzył się ciężarówką. Kierowca był zakleszczony w pojeździe TVP Info",
+  "translated_from": "Polish"
+ },
+ {
   "id": "6df8124638900437",
   "title": "The Provincial Firefighters Consortium of Valencia invests in extrication tools for traffic accidents",
   "summary": "The Provincial Firefighters Consortium of Valencia, an organization dependent on the Provincial Council of Valencia, continues to strengthen its material resources with an investment of 1,120,715 euros destined to the...",
@@ -3679,21 +3698,5 @@
   "original_title": "Vuelca un camión en la carretera de El Portal en Jerez: los bomberos ayudan al conductor a salir del vehículo",
   "original_summary": "El accidente se ha registrado a la altura del kilómetro 10 de la carretera y ha requerido la intervención de los servicios sanitarios, sin necesidad de excarcelar al camionero ...",
   "translated_from": "Spanish"
- },
- {
-  "id": "effc535d4908a9b2",
-  "title": "Two Transported to Trauma Center After Rollover Collision Leaves Both Trapped in Charlotte Hall",
-  "summary": "Two Transported to Trauma Center After Rollover Collision Leaves Both Trapped in Charlotte Hall Southern Maryland News Net",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdmVwRXB6cHM0R291NUxTNUtJTEl2LVVVWVkwSzkxTHdfaTBzT0JwTURuUGt3MlpEcm8waGR1SWIxMkRCdXVRRVFFMHI1QzByXzdna0dwcFZhcU04UU9GOThuV2hDZ1RLU3VhX1hUb2JSQjF6aUprLUNGZ25lcHVKSDJFVE01MmFESE1EWjh0aEFmdEpUdmNtNHdINzY1VmlUYjQ5MXI3ajJtUVVkZU4yZDFoeW1UM0ZVZmQtY29ORjRpWlJRRS11SHhiSF9xRVE?oc=5",
-  "source": "Southern Maryland News Net",
-  "region": "USA",
-  "published": "2026-12-21T04:12:47+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-21T05:03:27.131815+00:00",
-  "lang": "en"
  }
 ]
