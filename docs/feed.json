@@ -2687,6 +2687,20 @@
    "_source": "Westfalen-Blatt"
   },
   {
+   "id": "ffdc7a670abee79c",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGVHNGNXdzdtTHRZUVQtaWowT19fd182SFg1UWgxTkhoVFFvTU51cHpRMGlhelBZN05CUGxOejZHYXJXZW9Fa3JKb2JCME01d20zemFzdWRYTnlzT1hFVFhpaGM1SVRoNUJHRnRlUTFiblJMNlNBVWppRDUtVkRlZFVuSmZXTFZLb29DVHZ3ZDl3RGFsb1NheWJaWW1VWGJ3eHBRbXMyazFGWWdSTUZzcWpB?oc=5",
+   "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
+   "content_text": "Driver extricated after serious rollover crash on Route 8 in Shelton Greenwich Time",
+   "image": null,
+   "date_published": "2026-12-20T15:59:21+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "Greenwich Time"
+  },
+  {
    "id": "33ce33f58928d031",
    "url": "https://informacje.wp.pl/wiadomosci/volkswagen-uderzyl-w-drzewo-i-wpadl-do-rowu-zakleszczonego-kierowce-uwalniali-strazacy-7363805459536288a",
    "title": "The Volkswagen hit a tree and fell into a ditch. Firefighters freed the stuck driver",
@@ -2699,19 +2713,6 @@
     "zakleszcz"
    ],
    "_source": "WP Info"
-  },
-  {
-   "id": "f289c87e005fb634",
-   "url": "https://www.nw.de/lokal/kreis_paderborn/paderborn/24489659_25-jaehrige-Autofahrerin-in-Wewer-bei-Verkehrsunfall-massiv-eingeklemmt.html",
-   "title": "25-year-old driver massively trapped in a traffic accident in Wewer",
-   "content_text": "25-year-old driver massively trapped in a traffic accident in Wewer Neue Westfälische",
-   "image": null,
-   "date_published": "2026-12-20T15:42:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Neue Westfälische"
   }
  ]
 }

@@ -3653,6 +3653,23 @@
   "translated_from": "German"
  },
  {
+  "id": "ffdc7a670abee79c",
+  "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
+  "summary": "Driver extricated after serious rollover crash on Route 8 in Shelton Greenwich Time",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGVHNGNXdzdtTHRZUVQtaWowT19fd182SFg1UWgxTkhoVFFvTU51cHpRMGlhelBZN05CUGxOejZHYXJXZW9Fa3JKb2JCME01d20zemFzdWRYTnlzT1hFVFhpaGM1SVRoNUJHRnRlUTFiblJMNlNBVWppRDUtVkRlZFVuSmZXTFZLb29DVHZ3ZDl3RGFsb1NheWJaWW1VWGJ3eHBRbXMyazFGWWdSTUZzcWpB?oc=5",
+  "source": "Greenwich Time",
+  "region": "USA",
+  "published": "2026-12-20T15:59:21+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-27T02:00:35.464503+00:00",
+  "lang": "en"
+ },
+ {
   "id": "33ce33f58928d031",
   "title": "The Volkswagen hit a tree and fell into a ditch. Firefighters freed the stuck driver",
   "summary": "On Sunday, December 20, at 12:31, a serious road accident occurred in Nowe Trzepowo in the Stara Biała commune (Płock poviat). The passenger car hit a tree and then went off the road.",
@@ -3671,24 +3688,5 @@
   "original_title": "Volkswagen uderzył w drzewo i wpadł do rowu. Zakleszczonego kierowcę uwolnili strażacy",
   "original_summary": "W niedzielę, 20 grudnia o godzinie 12:31 w miejscowości Nowe Trzepowo w gminie Stara Biała (pow. płocki) doszło do poważnego wypadku drogowego. Samochód osobowy uderzył w drzewo, a następnie wypadł z jezdni.",
   "translated_from": "Polish"
- },
- {
-  "id": "f289c87e005fb634",
-  "title": "25-year-old driver massively trapped in a traffic accident in Wewer",
-  "summary": "25-year-old driver massively trapped in a traffic accident in Wewer Neue Westfälische",
-  "url": "https://www.nw.de/lokal/kreis_paderborn/paderborn/24489659_25-jaehrige-Autofahrerin-in-Wewer-bei-Verkehrsunfall-massiv-eingeklemmt.html",
-  "source": "Neue Westfälische",
-  "region": "Germany",
-  "published": "2026-12-20T15:42:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-26T21:39:29.498032+00:00",
-  "lang": "de",
-  "original_title": "25-jährige Autofahrerin in Wewer bei Verkehrsunfall massiv eingeklemmt",
-  "original_summary": "25-jährige Autofahrerin in Wewer bei Verkehrsunfall massiv eingeklemmt Neue Westfälische",
-  "translated_from": "German"
  }
 ]
