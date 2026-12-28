@@ -212,6 +212,25 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "988da1a3d0494902",
+  "title": "Head-on between car and truck, driver stuck between the sheets of metal",
+  "summary": "Head-on collision between car and truck, driver stuck between the sheets of metal La Voce Vercellese",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUhhYmp4VTNfenZENVhQWkhiMnJIdGNzWHliOFZCc2FDNWtvTXBHbC1mX2hTU3NQR1lGemlnUVJoLXE3Z01kbkUwaGtUYnFzdl9rUlVEb3hGcFgyUmxNQjVHdXp2WktzaGVQMjN3aUlkQXNGX2cyZElsYUlIb3pTU1pqS2dWZkQwSWFhVEdlUjRseWhGc0xLNEU2TVRkcm81eVdlRGRUS1BsN1U?oc=5",
+  "source": "La Voce Vercellese",
+  "region": "Italy",
+  "published": "2026-12-28T11:00:05+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "incastrat"
+  ],
+  "first_seen": "2026-12-28T20:49:22.425403+00:00",
+  "lang": "it",
+  "original_title": "Frontale tra auto e autocarro, conducente incastrato tra le lamiere",
+  "original_summary": "Frontale tra auto e autocarro, conducente incastrato tra le lamiere La Voce Vercellese",
+  "translated_from": "Italian"
+ },
+ {
   "id": "b615ad0763682c7c",
   "title": "Police officers trapped in car after horror crash with Mercedes in London",
   "summary": "Police officers trapped in car after horror crash with Mercedes in London The Mirror",
@@ -413,7 +432,7 @@
   "region": "USA",
   "published": "2026-12-27T16:03:13+00:00",
   "image": "",
-  "score": 6,
+  "score": 7,
   "tags": [
    "trapped"
   ],
@@ -3682,21 +3701,5 @@
   "original_title": "Schwerer Unfall bei Nerchau: Feuerwehr befreit eingeklemmten Mann",
   "original_summary": "Auf der Verbindungsstraße zwischen Nerchau und Neichen ist am Montagabend ein Mann mit seinem BMW gegen einen Baum geprallt. Er wurde schwer verletzt aus dem Wrack gerettet. Warum er von der Fahrbahn ...",
   "translated_from": "German"
- },
- {
-  "id": "db5c2b18e404147b",
-  "title": "Driver pinned in serious 2-car crash on Outville Road SW, Pataskala OH",
-  "summary": "Driver pinned in serious 2-car crash on Outville Road SW, Pataskala OH NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVU9IU1J6d2RqSThjS1p5UUIyUW9Pek1hckNTbTNiMFkzMmxyYTVDTHYwRnRudnRmVXd4N3h4SVlIUDNnc3hrSEhOc1E0LWEweDFNMVZnT3ZMazVkYVlmNmRVR3p5RkpsRklxMTdCYWplc2ZNMjhXRVE2UVFzUkV3Y3ZNdE83eHdrNDE1VDh3RkJ4UGczbG5TRHZuYnVHNmVtNFI0VWk0SXN0Uk1PRTBtQUM1eEkxUmdFV0xlbVZhTWI?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "USA",
-  "published": "2026-12-22T02:44:08+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-25T20:44:06.172355+00:00",
-  "lang": "en"
  }
 ]
