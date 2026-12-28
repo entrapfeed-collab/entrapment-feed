@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "46522daf20e1cf06",
+   "url": "https://nx1.com.br/2026/12/28/corpo-de-bombeiros-resgata-motorista-de-caminhao-preso-as-ferragens-de-veiculo-apos-acidente-na-br-163/",
+   "title": "Firefighters rescue truck driver trapped in vehicle after accident on BR-163",
+   "content_text": "Firefighters rescue truck driver trapped in vehicle after accident on BR-163 passaalimpomt.com.br",
+   "image": null,
+   "date_published": "2026-12-28T15:37:01+00:00",
+   "tags": [
+    "Brazil",
+    "bombeiros",
+    "preso às ferragens"
+   ],
+   "_source": "passandoalimpomt.com.br"
+  },
+  {
    "id": "b50eef7cdb189dc6",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1NPWkJkV2RDZ2h3a1BuMnVJdlFNYXdNaFFhcllKTGJucWdFSG9WQlpWUHpXMUpHT01iZk9BcTQwTHd1Si1vMzhyVm5TeEN6a1FJUE9IMXUtMDdXdlZMeXp6NUxSeXNjdS1NR3FnOFdmcTlaeXAxUHA4cFpWVko0cDIzX0tvaDdOU2c4elBHLUlVcTVHeF8zWjg4ME5EaEREUU1ieTZpMA?oc=5",
    "title": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday",
@@ -2700,20 +2714,6 @@
     "trapped"
    ],
    "_source": "Facebook"
-  },
-  {
-   "id": "cecb47791f02b1cb",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOG52WWpjaGJ2NHhzSjJaWDZWLTRXVWhQLVl2NFBvSG5jdDVnNHU2UFV6dGZPUUlvX09qTjRqZFJCdXE2ZlpjRnJqYkRvTUZWSkVoREJBck55UVkzVGxyUXY2VHJVSk9SWGcwR04zRmwxN3N0aGpLNFQxZmY5YXhjWjhKNHIzRWFCc0Fhbk9yd3RpUFBYZ2JJ0gG3AUFVX3lxTE1aZ1B2c3AtRWsxaWNhNG9TcldXNTNvNG5Fbm1QY2xjNk9LQ2ZZamh6UXFqU2w1U2ZMbVM0YXB4QlBvc0F5Umx0WGZ5bXlCWDg5Zkllb21SeHd4dm1qQnJjMm1UdEFFaWlGdHZXcFRVSFdUOTFmV1NuZkFaTWhwS0RLYzFheV85WWpDR0ZZNXF1UG9PUlJnM2NZZ0pDUjhpY213SDI2T09Ud0lJdmxWRjRlWGV4WkkzTQ?oc=5",
-   "title": "Vehicle Rolls Over In Shelton, Firefighters Free Trapped Driver: FD",
-   "content_text": "Vehicle Rolls Over In Shelton, Firefighters Free Trapped Driver: FD Patch",
-   "image": null,
-   "date_published": "2026-12-21T18:31:57+00:00",
-   "tags": [
-    "USA",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "Patch"
   }
  ]
 }
