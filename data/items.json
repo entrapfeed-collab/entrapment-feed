@@ -57,6 +57,26 @@
   "translated_from": "Spanish"
  },
  {
+  "id": "489e02b3aaefe236",
+  "title": "Ciudad Real: Firefighters rescue a person trapped in an accident in Argamasilla de Alba",
+  "summary": "Ciudad Real: Firefighters rescue a person trapped in an accident in Argamasilla de Alba La Tribuna de Ciudad Real",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcF81dlV5S1VwdldfQnpjMFQ0UDNyYUJkNF9RcEFXaFVpV2ViV0FHeGpMOG5lZ29rajdheUxCOFRxZDBuQU9KRURPdDJVMXRiYTBkTEtKVkY3d2h5ajNJZGllU280LUlyWENUUVYxVkZTdlZIQ2lWdW45TVVobUt6T0ZqLWhtNU9IdHlqUm1tbUVicTVvalhndVVhQVFFbE93c3kxMzQ0Y0VhYXlMRzFDZ09ET2QxVU00dFk1SEhiUlVQTGo3R0xwRUwtMG5RSUpTVTlUUmRPU1RlMlo3?oc=5",
+  "source": "La Tribuna de Ciudad Real",
+  "region": "Spain",
+  "published": "2026-12-28T16:09:00+00:00",
+  "image": "",
+  "score": 8,
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "first_seen": "2026-12-28T19:53:40.214063+00:00",
+  "lang": "es",
+  "original_title": "Ciudad Real: Los bomberos rescatan a una persona atrapada en un accidente en Argamasilla de Alba",
+  "original_summary": "Ciudad Real: Los bomberos rescatan a una persona atrapada en un accidente en Argamasilla de Alba La Tribuna de Ciudad Real",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "4dc9da2bcc3f7a02",
   "title": "Firefighters free a person trapped in an accident with three vehicles in Argamasilla de Alba",
   "summary": "Firefighters free a person trapped in an accident with three vehicles in Argamasilla de Alba MiCiudadReal.es",
@@ -152,6 +172,24 @@
   "original_title": "Un violent accident de la route a nécessité la désincarcération des victimes par les secours",
   "original_summary": "Un violent accident de la route a nécessité la désincarcération des victimes par les secours France 3 Régions",
   "translated_from": "French"
+ },
+ {
+  "id": "efdebd0c26580645",
+  "title": "Semi-truck driver transported to hospital after vehicle struck by train car in Cleburne, fire department says",
+  "summary": "Cleburne Fire told CBS News Texas that the driver of the semi was trapped inside the cab and was extricated after about 45 minutes.",
+  "url": "https://www.msn.com/en-us/news/other/semi-truck-driver-transported-to-hospital-after-vehicle-struck-by-train-car-in-cleburne-fire-department-says/ar-AA2kujEm",
+  "source": "CBS News on MSN",
+  "region": "Canada",
+  "published": "2026-12-28T11:37:11+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "extricate",
+   "fire department",
+   "trapped"
+  ],
+  "first_seen": "2026-12-28T19:53:29.704457+00:00",
+  "lang": "en"
  },
  {
   "id": "890c38a4e8c0c407",
@@ -3660,43 +3698,5 @@
   ],
   "first_seen": "2026-12-25T20:44:06.172355+00:00",
   "lang": "en"
- },
- {
-  "id": "830d35a539aafe44",
-  "title": "Serious accident in Teltow: 20-year-old trapped in car against house wall",
-  "summary": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
-  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-20-j%C3%A4hrige-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
-  "source": "Märkische Allgemeine Zeitung on MSN",
-  "region": "Germany",
-  "published": "2026-12-22T02:34:14+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-22T10:52:56.507469+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall in Teltow: 20-Jährige von Auto an Hauswand eingeklemmt",
-  "original_summary": "Auf einem Privatgrundstück in Teltow wurde am Montagabend eine junge Frau zwischen einem VW und einer Hauswand eingeklemmt. Sie erlitt lebensbedrohliche Verletzungen und wurde mit einem Hubschrauber i ...",
-  "translated_from": "German"
- },
- {
-  "id": "d8b6af80e274529a",
-  "title": "Serious accident in Teltow: Woman trapped by car against house wall",
-  "summary": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
-  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-frau-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
-  "source": "Märkische Allgemeine Zeitung on MSN",
-  "region": "Switzerland",
-  "published": "2026-12-22T01:37:25+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-22T09:55:03.634916+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall in Teltow: Frau von Auto an Hauswand eingeklemmt",
-  "original_summary": "Auf einem Privatgrundstück in Teltow wurde am Montagabend eine junge Frau zwischen einem VW und einer Hauswand eingeklemmt. Sie erlitt lebensbedrohliche Verletzungen und wurde mit einem Hubschrauber i ...",
-  "translated_from": "German"
  }
 ]
