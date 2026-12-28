@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "af6fbdf0be60231e",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZE5zWjNxZHlnRmFtMktIc3l2aWVtN1NFeGZLb0Z5V1lhMG5GTGsxME1saXp5VTEybUx5Z1FJYklCNFZVZWQtbXZHY3hXUllXWlZSbjdoX3dEeWRBRWpuVU1keEgwd3EyNmJwNF9GSGp1VVZhakpDcWhhYk1URnZXM1NEbkJHSVRQNnRfR2x1NUVFb0MxT2xXZERMTTc4Mk5zbmN6Ql92cnlQSW5PY25nUlVpWUlZa3pyN0pELTRSTFZBaWFzekt0d2hnaVFlWm9IR3M2dTliZkRSQUJEX1BPbU4wRzZsUHl1blczX05LNUJCSTM3Tk5YekRDMjRBOWgtNDFIbGx3N1EtbGJFOEE?oc=5",
+   "title": "Two injured in highway rollover, person cut from car",
+   "content_text": "Two injured in highway rollover, person cut from car The Cairns Post",
+   "image": null,
+   "date_published": "2026-12-28T06:48:52+00:00",
+   "tags": [
+    "Australia",
+    "cut from"
+   ],
+   "_source": "The Cairns Post"
+  },
+  {
    "id": "cb45275ad917a417",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2T0M5S2VMZHo5anc5YU45ZmFKTlV5RnBsUG93SFA0Mzh4a2JETXpZeTIxd3hzZ1B5ZFNWbFNRUmtKNVdTT1BpLVZQYkVRcS1xVG5BNFZlSEZ0Y29FQjROeXZySGdCQ2tLdWdkdDJCREdtUllqZWo1RGRTOXVtZGs?oc=5",
    "title": "Crash leaves cop car without roof as officers are cut free from mangled wreck",
@@ -2701,21 +2714,6 @@
     "Spain",
     "firefighters",
     "trapped"
-   ],
-   "_source": "TodoAlicante"
-  },
-  {
-   "id": "5b0e74e84e04fd8c",
-   "url": "https://www.todoalicante.es/sucesos/conductor-atrapado-chocar-talud-20261221203121-nt.html",
-   "title": "A driver is trapped after crashing head-on into a slope on the A-31 in Villena",
-   "content_text": "The firefighters have had to free the man, who has suffered multiple fractures after leaving the highway with a car with a trailer...",
-   "image": "https://s1.ppllstatics.com/todoalicante/www/multimedia/sucesos/2026/12/21/bomberos-k0WH-U40998224785lHI-1200x840@TodoAlicante-TodoAlicante.jpg",
-   "date_published": "2026-12-21T11:34:00+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos",
-    "excarcel"
    ],
    "_source": "TodoAlicante"
   }

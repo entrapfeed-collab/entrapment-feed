@@ -1,5 +1,21 @@
 [
  {
+  "id": "af6fbdf0be60231e",
+  "title": "Two injured in highway rollover, person cut from car",
+  "summary": "Two injured in highway rollover, person cut from car The Cairns Post",
+  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZE5zWjNxZHlnRmFtMktIc3l2aWVtN1NFeGZLb0Z5V1lhMG5GTGsxME1saXp5VTEybUx5Z1FJYklCNFZVZWQtbXZHY3hXUllXWlZSbjdoX3dEeWRBRWpuVU1keEgwd3EyNmJwNF9GSGp1VVZhakpDcWhhYk1URnZXM1NEbkJHSVRQNnRfR2x1NUVFb0MxT2xXZERMTTc4Mk5zbmN6Ql92cnlQSW5PY25nUlVpWUlZa3pyN0pELTRSTFZBaWFzekt0d2hnaVFlWm9IR3M2dTliZkRSQUJEX1BPbU4wRzZsUHl1blczX05LNUJCSTM3Tk5YekRDMjRBOWgtNDFIbGx3N1EtbGJFOEE?oc=5",
+  "source": "The Cairns Post",
+  "region": "Australia",
+  "published": "2026-12-28T06:48:52+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "cut from"
+  ],
+  "first_seen": "2026-12-28T07:33:22.617873+00:00",
+  "lang": "en"
+ },
+ {
   "id": "cb45275ad917a417",
   "title": "Crash leaves cop car without roof as officers are cut free from mangled wreck",
   "summary": "Crash leaves cop car without roof as officers are cut free from mangled wreck The Sun",
@@ -3660,26 +3676,5 @@
   ],
   "first_seen": "2026-12-21T20:49:08.318986+00:00",
   "lang": "en"
- },
- {
-  "id": "5b0e74e84e04fd8c",
-  "title": "A driver is trapped after crashing head-on into a slope on the A-31 in Villena",
-  "summary": "The firefighters have had to free the man, who has suffered multiple fractures after leaving the highway with a car with a trailer...",
-  "url": "https://www.todoalicante.es/sucesos/conductor-atrapado-chocar-talud-20261221203121-nt.html",
-  "source": "TodoAlicante",
-  "region": "Spain",
-  "published": "2026-12-21T11:34:00+00:00",
-  "image": "https://s1.ppllstatics.com/todoalicante/www/multimedia/sucesos/2026/12/21/bomberos-k0WH-U40998224785lHI-1200x840@TodoAlicante-TodoAlicante.jpg",
-  "score": 13,
-  "tags": [
-   "atrapad",
-   "bomberos",
-   "excarcel"
-  ],
-  "first_seen": "2026-12-21T19:50:36.328662+00:00",
-  "lang": "es",
-  "original_title": "Un conductor queda atrapado tras chocar de frente contra un talud en la A-31 en Villena",
-  "original_summary": "Los bomberos han tenido que excarcelar al hombre, que ha sufrido múltiples fracturas tras salirse de la autovía con un coche con remolque ...",
-  "translated_from": "Spanish"
  }
 ]
