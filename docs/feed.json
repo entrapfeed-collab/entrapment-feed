@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "b50eef7cdb189dc6",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1NPWkJkV2RDZ2h3a1BuMnVJdlFNYXdNaFFhcllKTGJucWdFSG9WQlpWUHpXMUpHT01iZk9BcTQwTHd1Si1vMzhyVm5TeEN6a1FJUE9IMXUtMDdXdlZMeXp6NUxSeXNjdS1NR3FnOFdmcTlaeXAxUHA4cFpWVko0cDIzX0tvaDdOU2c4elBHLUlVcTVHeF8zWjg4ME5EaEREUU1ieTZpMA?oc=5",
+   "title": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday",
+   "content_text": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday Hoodline",
+   "image": null,
+   "date_published": "2026-12-28T13:54:50+00:00",
+   "tags": [
+    "UK",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "Hoodline"
+  },
+  {
    "id": "bd4103f8236ce611",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMEZBTVc5TGZkdl9NdndodlV0dDVNSVhlVE53NHh1MEhWV21TNlI4SUxQeXNxS0JqQlRfSHhNbWwtMDNqLXkwa0xUWG1JLXl2RHNuMTdGS0dZSW9ybS1KVnAyY1piV3NJc044dDNHQWV5c29uVjFwOVo5V21QTFFZWmZFMjctZTB0amd4RFhyVExOMnpxWGRYVnY5MURmVmdNWktRZzJXMXA5MWd3NkNCbVZJRG5QMExQQkNCNEMwenJ3RWY0dHNSX0FwZFd1Z1dKN2MtRm5RNmM0OUlmMnlpamNJcEFJMThWenZVRTFBY3VLUEpINzQ2b1ZWTHpXWE1DTDRLUGJCSQ?oc=5",
    "title": "A violent road accident required the extrication of the victims by emergency services",
@@ -45,6 +59,19 @@
    "_source": "Ruhr24"
   },
   {
+   "id": "1ed59c0c58441885",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDNHUXFpOTBXemx5LVpfbEZhQVJRckdPNzllQUxUYVFmdmhFbmk0U2RHbTJhOXh0V3BTdm5sQlJwZEQ2WTcySWdnbjY5OEt1Y2tHWnlqUjB6NnFhWmpkTFl0ZjFWbndmNjMwSElIcVpwV1hCZ2JhVjRYUm9IZVhUMmRMZDFadEllSWN4QWVyZXl6eUcwaDJfa0RjLU9KNVhjbkUwYlBJYnZiREYzSV8wejZqQjY5R2hORDNHbjZUQzJrUQ?oc=5",
+   "title": "Car crash with occupant trapped at Express and Coit, Dallas TX",
+   "content_text": "Car crash with occupant trapped at Express and Coit, Dallas TX NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-28T07:44:43+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
    "id": "af6fbdf0be60231e",
    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZE5zWjNxZHlnRmFtMktIc3l2aWVtN1NFeGZLb0Z5V1lhMG5GTGsxME1saXp5VTEybUx5Z1FJYklCNFZVZWQtbXZHY3hXUllXWlZSbjdoX3dEeWRBRWpuVU1keEgwd3EyNmJwNF9GSGp1VVZhakpDcWhhYk1URnZXM1NEbkJHSVRQNnRfR2x1NUVFb0MxT2xXZERMTTc4Mk5zbmN6Ql92cnlQSW5PY25nUlVpWUlZa3pyN0pELTRSTFZBaWFzekt0d2hnaVFlWm9IR3M2dTliZkRSQUJEX1BPbU4wRzZsUHl1blczX05LNUJCSTM3Tk5YekRDMjRBOWgtNDFIbGx3N1EtbGJFOEE?oc=5",
    "title": "Two injured in highway rollover, person cut from car",
@@ -56,6 +83,19 @@
     "cut from"
    ],
    "_source": "The Cairns Post"
+  },
+  {
+   "id": "3bc5c2262d797de8",
+   "url": "https://www.novagente.pt/bombeiro-chega-a-acidente-no-ic2-e-descobre-que-as-vitimas-sao-os-sogros-e-o-filho/",
+   "title": "Firefighter arrives at an accident at IC2 and discovers that the victims are his in-laws and son",
+   "content_text": "Benedita's firefighter came across her in-laws and son trapped in the crashed car on the IC2. Listen to this article: Firefighter arrives at an accident at IC2 and discovers that the victims are his in-laws and son ...",
+   "image": null,
+   "date_published": "2026-12-28T06:00:00+00:00",
+   "tags": [
+    "Portugal",
+    "encarcerad"
+   ],
+   "_source": "Nova Gente"
   },
   {
    "id": "98c94b9eef4e5690",
@@ -2674,49 +2714,6 @@
     "trapped"
    ],
    "_source": "Patch"
-  },
-  {
-   "id": "206a82b01644f2c8",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261222/diputacion-valencia-invierte-11-millones-euros-herramientas-excarcelacion-accidentes-trafico_494543.html",
-   "title": "The Provincial Council of Valencia invests 1.1 million euros in release tools for traffic accidents",
-   "content_text": "The Provincial Firefighters Consortium acquires 22 pieces of equipment, of which four have already been received and another ten will be incorporated during 2027...",
-   "image": "https://www.eldebate.com/files/article_social/files/fp/uploads/2026/12/22/6b2a9431ab222.r_d.1965-936-2930.jpeg",
-   "date_published": "2026-12-21T18:16:00+00:00",
-   "tags": [
-    "Spain",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "El Debate"
-  },
-  {
-   "id": "b435cf41a3d36348",
-   "url": "https://valenciaplaza.com/valenciaplaza/comarca-y-empresa/el-consorcio-de-bomberos-invierte-11-millones-en-herramientas-de-excarcelacion-para-accidentes-de-trafico",
-   "title": "The Firefighters Consortium invests 1.1 million in extrication tools for traffic accidents",
-   "content_text": "The entity dependent on the Provincial Council of Valencia acquires 22 pieces of equipment to improve the service for extracting trapped people, of which four have already been received and another ten will be incorporated during 2027",
-   "image": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1994417.jpg",
-   "date_published": "2026-12-21T17:37:00+00:00",
-   "tags": [
-    "Spain",
-    "atrapad",
-    "bomberos",
-    "excarcel"
-   ],
-   "_source": "Valencia Plaza"
-  },
-  {
-   "id": "f85cc8c38b38fd5c",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPd2NWbFpWUWdjY1VtemR4Y0hxQWF0bnppQU1HaXM0NVlacnJwd3RXT0xlN0NNTEYydzRaUUNSQTF4SlVxMkNXX1RnM2d2b21Ic29Ickx6aVlyQU0ydzhWSXdaODF3WERULTMzS2t6NWh0Wk82YXNEVEQ0OUI2b2FhZ2JZeDBzeF94VFY1UGRrTFozNXYxNDBWQVBsbEhuVl8ydFVLdFVlanBUVnJCRndGWVR1Q0pranE2QU5rUkItNWFEY2xiaFptNVNDMXBCRkNmbmZ1OVBRNzllXzRUZ2xQcjZuN3BXZ0pXYXV1R1Rpb0gtYmZ1c2NobzZJYVdUYmF1RlkycUdlUjU1S1JWU3hZZWZlZU03TXNVVlpNbWVxVmE3UQ?oc=5",
-   "title": "Accident in Finistère: four vehicles involved, one person extricated and three injured hospitalized - Ouest-France",
-   "content_text": "Accident in Finistère: four vehicles involved, one person extricated and three injured hospitalized Ouest-France",
-   "image": null,
-   "date_published": "2026-12-21T17:16:17+00:00",
-   "tags": [
-    "France",
-    "désincarcér",
-    "incarcéré"
-   ],
-   "_source": "Ouest-France"
   }
  ]
 }
