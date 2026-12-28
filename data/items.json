@@ -119,6 +119,25 @@
   "lang": "en"
  },
  {
+  "id": "46e9a31e956c73dd",
+  "title": "Road accident: a collision between a car and a van causes extrication and paralyzes traffic south of the…",
+  "summary": "A major rescue system was deployed this Monday, December 28 in the morning on a departmental road, near Estancarbon, in Haute-Garonne following a road accident. The event, involving two...",
+  "url": "https://www.ladepeche.fr/2026/12/28/accident-de-la-route-une-collision-entre-une-voiture-et-un-fourgon-provoque-une-desincarceration-et-paralyse-la-circulation-au-sud-de-la-haute-garonne-13722515.php",
+  "source": "ladepeche.fr",
+  "region": "France",
+  "published": "2026-12-27T13:53:00+00:00",
+  "image": "https://images.ladepeche.fr/api/v1/images/view/6b323f46def8294f5304d340/hd/image.jpg?v=1",
+  "score": 7,
+  "tags": [
+   "désincarcér"
+  ],
+  "first_seen": "2026-12-28T10:59:40.215153+00:00",
+  "lang": "fr",
+  "original_title": "Accident de la route : une collision entre une voiture et un fourgon provoque une désincarcération et paralyse la circulation au sud de la…",
+  "original_summary": "Un important dispositif de secours a été déployé ce lundi 28 décembre au matin sur une route départementale, à hauteur d'Estancarbon, en Haute-Garonne à la suite d'un accident de la route. L'événement, impliquant deux...",
+  "translated_from": "French"
+ },
+ {
   "id": "a2ac0691f85c8b34",
   "title": "Accident between two cars, he gets stuck: extracted by firefighters",
   "summary": "Accident between two cars, he gets stuck: extracted by the Telefriuli firefighters",
@@ -137,6 +156,25 @@
   "original_title": "Incidente tra due auto, resta incastrato: estratto dai pompieri",
   "original_summary": "Incidente tra due auto, resta incastrato: estratto dai pompieri Telefriuli",
   "translated_from": "Italian"
+ },
+ {
+  "id": "d3b1823e2bf5cdea",
+  "title": "Oranienburg: 14-year-old trapped in moped car accident",
+  "summary": "A moped car crashes into a parked car in Oranienburg. The passenger (14) is trapped and is flown to the clinic in a helicopter...",
+  "url": "https://www.bz-berlin.de/brandenburg/oranienburg-14-jaehrige-bei-unfall-mit-mopedauto-eingeklemmt-6b322b225a25007e0a36e0a6",
+  "source": "bz-berlin.de",
+  "region": "Germany",
+  "published": "2026-12-27T13:40:00+00:00",
+  "image": "https://images.bz-berlin.de/6b322b225a25007e0a36e0a6/e7096857b76f84887916a661e6526190-landscape,f212eb41?w=1280",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-28T10:59:36.454523+00:00",
+  "lang": "de",
+  "original_title": "Oranienburg: 14-Jährige bei Unfall mit Mopedauto eingeklemmt",
+  "original_summary": "Ein Mopedauto prallt in Oranienburg in einen geparkten Wagen. Die Beifahrerin (14) wird eingeklemmt und wird mit einem Hubschrauber in die Klinik geflogen ...",
+  "translated_from": "German"
  },
  {
   "id": "8ce69b9dff79718f",
@@ -3649,37 +3687,5 @@
   "original_title": "Autofahrer stirbt nach schwerem Unfall trotz technischer Rettung",
   "original_summary": "(Bottrop, Nordrhein-Westfalen). Ein etwa 70-jähriger Autofahrer ist am Montag, 21. Dezember 2026, nach einem schweren Verkehrsunfall auf der Oberhausener Strasse gestorben. Die Feuerwehr befreite ihn ...",
   "translated_from": "German"
- },
- {
-  "id": "cbc48376a225a9cb",
-  "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Culpeper Star-Exponent",
-  "summary": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph Culpeper Star-Exponent",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFowR0d5djVac01lOS1NMUZnT21WRFVhc2JoR2FDVzVNTE93SklPUVZuSTBERGxqMnk1VkpjUGFnTFBxN2lRVldKWDgzRHdfU2d4dmFUS1h3ZmloeVBLbXFjcEdoQXVlb3R1TUpiek84VGlEdWlPZW5IV1RpcUtGemRPWFgzQXlTNnY3R0FDOWFnV2RhY0tmM2h3cmZQcVVUVFMwbG1wQTVMd2c?oc=5",
-  "source": "Culpeper Star-Exponent",
-  "region": "USA",
-  "published": "2026-12-21T12:15:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-22T19:54:52.999784+00:00",
-  "lang": "en"
- },
- {
-  "id": "dec96a8d476c29e9",
-  "title": "Truck crash with person pinned under vehicle, Westland MI",
-  "summary": "Truck crash with person pinned under vehicle, Westland MI NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMHBOLWlhelg4aG5Wa2NaY08tdmZQb3JMRENmT2NmejFMOXl1dnJFbjRYam5lWXQzVGg0X1BfV2U2aURKSGd5ZEJRSWI1dl9QcVR5bFdray0wYmI1YjM0VDFSVU5WODdQbEhZVkF2NmFuZWlZTTRPa1kwUllZcGxfZzlmT0Y5ZkZYRkR5clB3RFAwSldHWko2V000Zml5RjRFendtNy1ZZ01aWG90SVNibXlyVjk?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "USA",
-  "published": "2026-12-21T12:06:52+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-26T01:05:07.158776+00:00",
-  "lang": "en"
  }
 ]
