@@ -1,5 +1,45 @@
 [
  {
+  "id": "2b61e917241a7776",
+  "title": "Three-vehicle crash leaves one person trapped",
+  "summary": "A three-vehicle crash leaves one person trapped La Tribuna de Ciudad Real",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcF81dlV5S1VwdldfQnpjMFQ0UDNyYUJkNF9RcEFXaFVpV2ViV0FHeGpMOG5lZ29rajdheUxCOFRxZDBuQU9KRURPdDJVMXRiYTBkTEtKVkY3d2h5ajNJZGllU280LUlyWENUUVYxVkZTdlZIQ2lWdW45TVVobUt6T0ZqLWhtNU9IdHlqUm1tbUVicTVvalhndVVhQVFFbE93c3kxMzQ0Y0VhYXlMRzFDZ09ET2QxVU00dFk1SEhiUlVQTGo3R0xwRUwtMG5RSUpTVTlUUmRPU1RlMlo3?oc=5",
+  "source": "La Tribuna de Ciudad Real",
+  "region": "Spain",
+  "published": "2026-12-28T16:09:00+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "atrapad"
+  ],
+  "first_seen": "2026-12-28T16:57:52.079546+00:00",
+  "lang": "es",
+  "original_title": "Un choque de tres vehículos deja a una persona atrapada",
+  "original_summary": "Un choque de tres vehículos deja a una persona atrapada La Tribuna de Ciudad Real",
+  "translated_from": "Spanish"
+ },
+ {
+  "id": "4dc9da2bcc3f7a02",
+  "title": "Firefighters free a person trapped in an accident with three vehicles in Argamasilla de Alba",
+  "summary": "Firefighters free a person trapped in an accident with three vehicles in Argamasilla de Alba MiCiudadReal.es",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTFNfdld4ZzVQdXppWlRWd2w1VE14aml6UU1EX2FiVDdCVzVlck9VZjk3Nk5CcGl0OVEyeXpERUZwaEpMcTByRm00MWVuNG54V3V3ejE1cEdINjlCU2VMalY4VkpWTVlyQUtQQkpYVExVTzNMUWJfUjlPYWdXdUJ4OGNtU3BabkdmcmZWWEt5NzVkV2RTVkRjWWRGV2dSMmdlaHl0eUZXbTdqR3hqaTRfOGRTQWpGd1IyNVUtNHk0eFFfdmtiVllNaXRGRGhhQVJkM05DR2IxTQ?oc=5",
+  "source": "MiCiudadReal.es",
+  "region": "Spain",
+  "published": "2026-12-28T16:06:54+00:00",
+  "image": "",
+  "score": 13,
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "first_seen": "2026-12-28T16:57:52.080124+00:00",
+  "lang": "es",
+  "original_title": "Bomberos excarcelan a una persona atrapada en un accidente con tres vehículos en Argamasilla de Alba",
+  "original_summary": "Bomberos excarcelan a una persona atrapada en un accidente con tres vehículos en Argamasilla de Alba MiCiudadReal.es",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "46522daf20e1cf06",
   "title": "Firefighters rescue truck driver trapped in vehicle after accident on BR-163",
   "summary": "Firefighters rescue truck driver trapped in vehicle after accident on BR-163 passaalimpomt.com.br",
@@ -54,6 +94,26 @@
   "original_title": "Un violent accident de la route a nécessité la désincarcération des victimes par les secours",
   "original_summary": "Un violent accident de la route a nécessité la désincarcération des victimes par les secours France 3 Régions",
   "translated_from": "French"
+ },
+ {
+  "id": "890c38a4e8c0c407",
+  "title": "Firefighters rescue truck driver trapped in wreckage after accident on BR-163",
+  "summary": "Firefighters rescue truck driver trapped in wreckage after accident on BR-163 PORTAL MATO GROSSO",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc29ENlkzcHdZam9hM1NHN3J4ckRQejRsZ0FSdW16Vll5c0FRb1RmZ3BNbUtPMndVQ1BSQ3hSbmFlQTFPcW9xcXd5ay1mdG9LaE04VXhRZkNNcERId1Y2aHB6alZwdHFGRlVybTgtUjZueGNkaEFzWUcxQUUxRm5BeU5ZWGp1eWd6aGJielNPLWRDUU96cHpEVlFJdG5BbHpBYzlySFJKaVlaRkRzbWc4Zk5jdHJ0ekk?oc=5",
+  "source": "PORTAL MATO GROSSO",
+  "region": "Brazil",
+  "published": "2026-12-28T11:28:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "bombeiros",
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-28T16:57:56.224347+00:00",
+  "lang": "pt",
+  "original_title": "Bombeiros resgatam motorista de caminhão preso às ferragens após acidente na BR-163",
+  "original_summary": "Bombeiros resgatam motorista de caminhão preso às ferragens após acidente na BR-163 PORTAL MATO GROSSO",
+  "translated_from": "Portuguese"
  },
  {
   "id": "2934fd2c6e268618",
@@ -988,6 +1048,25 @@
   "lang": "de",
   "original_title": ": Motorradfahrer unter Auto eingeklemmt",
   "original_summary": "Die Hechinger Straße in Albstadt-Tailfingen ist nach einem schweren Unfall voll gesperrt. Nach ersten Informationen sollen ein Auto und ein Motorrad beteiligt sein. Auch ein Rettungshubschrauber ist im Einsatz.",
+  "translated_from": "German"
+ },
+ {
+  "id": "f2148801e10fd7a9",
+  "title": ": 16-year-old motorcyclist trapped under car",
+  "summary": "A 16-year-old motorcyclist was seriously injured in a traffic accident in Tailfingen. The police suspect that a driver involved in the accident was influenced by medication that he or she had previously taken.",
+  "url": "https://www.swp.de/lokales/albstadt/unfall-in-albstadt-tailfingen-hechinger-strasse-am-netto-markt-voll-gesperrt-79896217.html",
+  "source": "Südwest Presse",
+  "region": "Germany",
+  "published": "2026-12-26T09:51:00+00:00",
+  "image": "https://cdn.swp.de/2026/12/26/cd043582-313c-4544-9454-d2004793a126.jpg?width=1200&crop=4779%2C2688%2C191%2C974&format=webp&token=938117c6773466449571409a078e76a07c84b478a27d785cee8d919dc6029f51",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-28T16:57:45.772262+00:00",
+  "lang": "de",
+  "original_title": ": 16-jähriger Motorradfahrer unter Auto eingeklemmt",
+  "original_summary": "Bei einem Verkehrsunfall in Tailfingen wurde ein 16-jähriger Motorradfahrer schwer verletzt. Die Polizei vermutet Beeinflussung durch zuvor eingenommene Medikamente bei einem unfallbeteiligten Autofahrer.",
   "translated_from": "German"
  },
  {
@@ -3615,79 +3694,5 @@
   "original_title": "Unfall in Teltow: Frau zwischen Auto und Hauswand eingeklemmt",
   "original_summary": "Eine junge Frau ist bei einem Unfall am Montagabend (21. Dezember) in Teltow verletzt worden. Sie wurde auf einem Privatgrundstück zwischen einem Auto und einer Hauswand eingeklemmt, wie die Polizei m ...",
   "translated_from": "German"
- },
- {
-  "id": "b3b2b3fd1fd30597",
-  "title": "Caught between the car and the wall of the house",
-  "summary": "A woman is trapped between a car and a house wall and is injured. She is taken to a clinic by rescue helicopter.",
-  "url": "https://www.welt.de/regionales/berlin/article6b2a185e369371d2290f146e/zwischen-auto-und-hauswand-eingeklemmt-junge-frau-verletzt.html",
-  "source": "DIE WELT",
-  "region": "Germany",
-  "published": "2026-12-21T22:27:00+00:00",
-  "image": "https://images.welt.de/6b2a185e369371d2290f146e/0920fb08c0910934c1c9e0effe9e5adc-master/ci16x9-w1200/rettungsdienst",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-22T07:10:41.225332+00:00",
-  "lang": "de",
-  "original_title": "Zwischen Auto und Hauswand eingeklemmt",
-  "original_summary": "Eine Frau wird zwischen einem Auto und einer Hauswand eingeklemmt und dabei verletzt. Sie wird per Rettungshubschrauber in eine Klinik gebracht.",
-  "translated_from": "German"
- },
- {
-  "id": "8978e206aff6b13f",
-  "title": "Serious accident in Bottrop - trapped driver dies in ambulance",
-  "summary": "Serious accident in Bottrop - trapped driver dies in WAZ ambulance",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUcxVkdLYWNPOVB2eWJIRTd5bE1CSFE1RHQ0VUhEZFhaS0ZtUlEwTnJCOW90Tlp0cHY1ZW1CV3RXLUVoalJvb1M5OXh5Y2NpWk56dzdwWEQ1MDVrSDhXNHozZmxla1lmSFhwSnJfVHRPMVhIcVZTS3UzRXlKQl9aWnE5bFpEY09uRW1uNUcxaW1yV1dMLWVDNktkU29QOWpWSEt3TGZVSWxnWHJLbE84NUZoZEdZcmZvMFN4UFE1SjJvdnpYclk3cUxWa1Q?oc=5",
-  "source": "WAZ",
-  "region": "Germany",
-  "published": "2026-12-21T21:04:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-21T21:47:47.931220+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall in Bottrop - eingeklemmter Autofahrer stirbt in Rettungswagen",
-  "original_summary": "Schwerer Unfall in Bottrop - eingeklemmter Autofahrer stirbt in Rettungswagen WAZ",
-  "translated_from": "German"
- },
- {
-  "id": "6e27f0e0396f0ac6",
-  "title": "Driver is trapped in wreckage after accident between car and truck",
-  "summary": "Driver is trapped in wreckage after accident between car and truck Mídia Sudoeste",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkxkQmlickg0SG56NUVDOXFSaFlUcFJ3LVlCQUVqckhLYWVvRkZYMklGazlJUDhMSWh2U09nR1pVZm1PTGhSM3BkRUVJdjdpbTVJc0FBYXdPR0FHR1kyRGpTaTlSbmxUaHFnb0VwbElPNXQzVUpvMjNlY1d2TVVMZGRpOHJqRXE2U05CMURPOXR0WUwwWkN2ZHQ2em11cTRwTUZ0LUkzRW9fT3gwLWc?oc=5",
-  "source": "Mídia Sudoeste",
-  "region": "Brazil",
-  "published": "2026-12-21T19:47:49+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-21T19:50:38.484788+00:00",
-  "lang": "pt",
-  "original_title": "Motorista fica preso às ferragens após acidente entre carro e caminhão",
-  "original_summary": "Motorista fica preso às ferragens após acidente entre carro e caminhão Mídia Sudoeste",
-  "translated_from": "Portuguese"
- },
- {
-  "id": "770c2f37bf651a9a",
-  "title": "Hemet, CA – Adam Brown, 49, Killed in Motorcycle Crash on Sage RoadThe collision occurred at approximately 5:08 p.m. on Sage Road near Riverside…",
-  "summary": "Hemet, CA – Adam Brown, 49, Killed in Motorcycle Crash on Sage RoadThe collision occurred at approximately 5:08 p.m. on Sage Road near Riverside County Fire Department Station 28. Hemet, CA – Authorities have identified the motorcyclist who died following a collision involving a car on Sage Road in Hemet Sunday afternoon. The Riverside County Sheriff’s Office Coroner’s Bureau identified the victim as Adam Brown, 49, of Aguanga, California. Brown died at the scene on December 20, 2026, at approximately 5:22 p.m., after being injured in the crash. The collision occurred at approximately 5:08 p.m",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFlWS3JwckhMcjFSanMzUHJqbGFJVkJtckY1T0xxeTk3RlQxNjNaNU5qdUE4bWpiM2hjX3drMEFrTGExZTRYOVdtdHVaeVJvNUhQMWM1M3BOTnhaUTUyNDIzcW50LTY0RS1IUDVJYWs3NnExT0VjZlBzdmpOZTNOMEpWMk02QlBnc1FjYmVUZzdabzFiTmxjc3kwY2tnWmZ1czBPcWI3NDU3dkh0ZHBkdVUwdU5HZ2pVYjJxME9UUVJJZ2N0Qm4tWWkybk9CZEFRWE1FS1hvR3BQcEdJd3F3?oc=5",
-  "source": "Facebook",
-  "region": "USA",
-  "published": "2026-12-21T19:31:02+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "fire department",
-   "trapped"
-  ],
-  "first_seen": "2026-12-21T19:50:15.097761+00:00",
-  "lang": "en"
  }
 ]
