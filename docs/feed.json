@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "2934fd2c6e268618",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR3F1SzFZNi04djZZTzlCX3VhakhaUy1VX3NOSEVWWG1NN1ZkVE9rWUZ4UHpaajdXV1VUamRTZnJHRUh2b0c1aW9zbFVSQzV0V3Z4QnhZZTNjUEpDd2hCTDJTMXk5X1NwZUVpZmhYQnpzN1hvRWJvSmd2aEJydHJ5cmxSRDZNRlBqeWJNUVFfbEYzbWZtWUE1NE1POWFRa2dOdUhnZEJRbnMzeG1LNmJBSGFpVDJCMjVpbV9Tcg?oc=5",
+   "title": "Sedico, car goes off the road: an injured person stuck in the passenger compartment",
+   "content_text": "Sedico, car goes off the road: an injured person stuck in the passenger compartment La Piazza Web",
+   "image": null,
+   "date_published": "2026-12-28T09:00:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "La Piazza Web"
+  },
+  {
    "id": "af6fbdf0be60231e",
    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZE5zWjNxZHlnRmFtMktIc3l2aWVtN1NFeGZLb0Z5V1lhMG5GTGsxME1saXp5VTEybUx5Z1FJYklCNFZVZWQtbXZHY3hXUllXWlZSbjdoX3dEeWRBRWpuVU1keEgwd3EyNmJwNF9GSGp1VVZhakpDcWhhYk1URnZXM1NEbkJHSVRQNnRfR2x1NUVFb0MxT2xXZERMTTc4Mk5zbmN6Ql92cnlQSW5PY25nUlVpWUlZa3pyN0pELTRSTFZBaWFzekt0d2hnaVFlWm9IR3M2dTliZkRSQUJEX1BPbU4wRzZsUHl1blczX05LNUJCSTM3Tk5YekRDMjRBOWgtNDFIbGx3N1EtbGJFOEE?oc=5",
    "title": "Two injured in highway rollover, person cut from car",
@@ -17,6 +30,32 @@
     "cut from"
    ],
    "_source": "The Cairns Post"
+  },
+  {
+   "id": "9af41a01e9c92062",
+   "url": "https://www.msn.com/de-de/nachrichten/other/22-j%C3%A4hriger-stirbt-bei-unfall-in-nrw-drei-m%C3%A4nner-in-autowrack-eingeklemmt/ar-AA2ksivB",
+   "title": "22-year-old dies in accident in North Rhine-Westphalia",
+   "content_text": "Four young men are traveling together, but the journey ends in tragedy.",
+   "image": null,
+   "date_published": "2026-12-28T01:03:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "RUHR24 on MSN"
+  },
+  {
+   "id": "cef4bf4bf739085e",
+   "url": "https://www.thesun.co.uk/news/41500131/car-bursts-into-flames-after-three-vehicle-crash/",
+   "title": "Car bursts into flames and people trapped after three-vehicle smash as two rushed to hospital",
+   "content_text": "TWO people have been hospitalised after a horror three-car crash which caused a vehicle to burst into flames. One car was left burnt out and another flipped onto its side, trapping people inside. E…",
+   "image": "https://www.thesun.co.uk/wp-content/uploads/2026/12/20120731antrimbombalert3of6jpg-JS1113080106.jpg?quality=90&strip=all&w=1057&h=702&crop=1",
+   "date_published": "2026-12-28T00:35:00+00:00",
+   "tags": [
+    "UK",
+    "trapped"
+   ],
+   "_source": "The Sun"
   },
   {
    "id": "cb45275ad917a417",
@@ -2676,46 +2715,6 @@
     "pinned"
    ],
    "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "5d3e7daac3bf89be",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaEhQU01rbWt4Y205R3o3UXN0SVNBTzM2YWV2Q19zWUIwc01ldnd3Vnk1clFXUm5wUFcteFU5bVBwcmRKSklNOGtWTzVnMlVqR1RGaUtwT0h0UTZXT19qQ0FPY2tuSUp0Zmo3akFPQUVYR2doaGJyaTQzUDVsenhfdUt2bWJTcC1raVNEbVU5V3J3Wk91emd6TE9lWWdkSUZ6YzdLSnA5NkIzQXp1Z094WXBVRjRSR01NZ0EyU0tCWXRoazNYempkQWw2OTNPSzU4eTJPSkJQWGxTSElDSU9INzhLYTY3ZExOR05Xdnln0gHzAUFVX3lxTE1EQVc0ZHZEc0w0MjRVZGo5b1ZWWFhwOHZhSDN2ZlZCRDRoTlB5b19yLS1iWjdUVDFVbmpqUlBmTEpuQ1gtaGJ2MFFBeE1yX0djVUdCOW5JUmdPQkI1TmJBNl9KLUpsTmxqajlaSVotN0tQZjFGQTcxUlRlZEpJdFlIbGhHeEpwVzZfNlhsT1JTa090WVJ1dG5KTi1sTFp1dkZKU3hDeVp1elRfTTdjNEVIU05PaC15TVZPYm1aNXg1R1hTMWhpUVRBMjN4WGFTcWFlQU9oMXlDS0VhMEZHaUl0SHJFU2dObi1KQmg1cFlGNnpGbw?oc=5",
-   "title": "Man hospitalized after car pinned under tractor-trailer during Upper Marlboro crash",
-   "content_text": "Man hospitalized after car pinned under tractor-trailer during Upper Marlboro crash DC News Now",
-   "image": null,
-   "date_published": "2026-12-21T12:03:41+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "DC News Now"
-  },
-  {
-   "id": "b7c60ebd643c1b8f",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRXlsa2YwUDNXV1Fsd2R5c0puQXQ3MDdvbG1hWldSOEZlM0lRTmF4UEF6THRfcVlHTElEVFlna2dUN2pkbGlRcmZDeGd2WkdMVXp0NGp3NjV1cjhNbXp2LWdyUEl6d09IVkF0UDVrQUJlaEdZSlR3MFZqa1drMENPNnV1RUFMZmF3M1U4alRZNUNEdnl4VGJnSy1HRmJMRlJmRUdRYlRvMjJpMU1ObGtHREpLN1BSVWtvVnlzb0MxUQ?oc=5",
-   "title": "Car trapped under box truck; eastbound Cedar Grove closed, Shepherdsville KY",
-   "content_text": "Car trapped under box truck; eastbound Cedar Grove closed, Shepherdsville KY NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-21T11:48:05+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "becd8b0604754dd0",
-   "url": "https://www.todoalicante.es/english/driver-trapped-after-crashing-20261221071214-nt.html",
-   "title": "Driver trapped after crashing head-on into embankment on A-31 in Villena",
-   "content_text": "Firefighters had to cut the man free after his car and trailer veered off the dual carriageway, leaving him with multiple fractures ...",
-   "image": "https://s3.ppllstatics.com/todoalicante/www/multimedia/sucesos/2026/12/21/bomberos-k0WH--1200x840@TodoAlicante-TodoAlicante.jpg",
-   "date_published": "2026-12-21T11:41:00+00:00",
-   "tags": [
-    "Spain",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "TodoAlicante"
   }
  ]
 }
