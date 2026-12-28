@@ -1,5 +1,24 @@
 [
  {
+  "id": "bd4103f8236ce611",
+  "title": "A violent road accident required the extrication of the victims by emergency services",
+  "summary": "A violent road accident required the extrication of the victims by emergency services France 3 Regions",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMEZBTVc5TGZkdl9NdndodlV0dDVNSVhlVE53NHh1MEhWV21TNlI4SUxQeXNxS0JqQlRfSHhNbWwtMDNqLXkwa0xUWG1JLXl2RHNuMTdGS0dZSW9ybS1KVnAyY1piV3NJc044dDNHQWV5c29uVjFwOVo5V21QTFFZWmZFMjctZTB0amd4RFhyVExOMnpxWGRYVnY5MURmVmdNWktRZzJXMXA5MWd3NkNCbVZJRG5QMExQQkNCNEMwenJ3RWY0dHNSX0FwZFd1Z1dKN2MtRm5RNmM0OUlmMnlpamNJcEFJMThWenZVRTFBY3VLUEpINzQ2b1ZWTHpXWE1DTDRLUGJCSQ?oc=5",
+  "source": "France 3 Régions",
+  "region": "France",
+  "published": "2026-12-28T11:51:38+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "désincarcér"
+  ],
+  "first_seen": "2026-12-28T11:54:22.112771+00:00",
+  "lang": "fr",
+  "original_title": "Un violent accident de la route a nécessité la désincarcération des victimes par les secours",
+  "original_summary": "Un violent accident de la route a nécessité la désincarcération des victimes par les secours France 3 Régions",
+  "translated_from": "French"
+ },
+ {
   "id": "2934fd2c6e268618",
   "title": "Sedico, car goes off the road: an injured person stuck in the passenger compartment",
   "summary": "Sedico, car goes off the road: an injured person stuck in the passenger compartment La Piazza Web",
@@ -117,6 +136,27 @@
   ],
   "first_seen": "2026-12-27T19:43:13.039202+00:00",
   "lang": "en"
+ },
+ {
+  "id": "ed3396af241007bc",
+  "title": "Tomelloso firefighters rescue a driver trapped after an accident in Argamasilla de Alba",
+  "summary": "The accident occurred this Monday on La Solana Street and forced the use of extrication tools to free the occupant of a vehicle from a bakery...",
+  "url": "https://lavozdetomelloso.com/77693/bomberos_tomelloso_rescatan_conductor_atrapado_tras_accidente_argamasilla_alba",
+  "source": "El siniestro se ha producido este lunes en la calle La Solana y ha obligado a utilizar herramientas de excarcelación para liberar al ocupante de un vehículo de una panadería",
+  "region": "Spain",
+  "published": "2026-12-27T16:00:00+00:00",
+  "image": "https://lavozdetomelloso.com/api/mediafiles/a1fbb867-e63b-42a8-bdcd-a1d9205d2491",
+  "score": 13,
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "first_seen": "2026-12-28T11:54:25.254803+00:00",
+  "lang": "es",
+  "original_title": "Los bomberos de Tomelloso rescatan a un conductor atrapado tras un accidente en Argamasilla de Alba",
+  "original_summary": "El siniestro se ha producido este lunes en la calle La Solana y ha obligado a utilizar herramientas de excarcelación para liberar al ocupante de un vehículo de una panadería ...",
+  "translated_from": "Spanish"
  },
  {
   "id": "46e9a31e956c73dd",
@@ -3648,44 +3688,5 @@
   ],
   "first_seen": "2026-12-21T17:48:41.583134+00:00",
   "lang": "en"
- },
- {
-  "id": "dbf53b486ba44d2c",
-  "title": "Serious accident at a private house in Teltow: young woman trapped by car",
-  "summary": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
-  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-an-privathaus-in-teltow-junge-frau-von-auto-eingeklemmt/ar-AA2k4yaG",
-  "source": "Märkische Allgemeine Zeitung on MSN",
-  "region": "Switzerland",
-  "published": "2026-12-21T14:03:23+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-21T23:42:28.535871+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall an Privathaus in Teltow: junge Frau von Auto eingeklemmt",
-  "original_summary": "Auf einem Privatgrundstück in Teltow wurde am Montagabend eine junge Frau zwischen einem VW und einer Hauswand eingeklemmt. Sie erlitt lebensbedrohliche Verletzungen und wurde mit einem Hubschrauber i ...",
-  "translated_from": "German"
- },
- {
-  "id": "a4a82fe2844c6744",
-  "title": "Driver dies after serious accident despite technical rescue",
-  "summary": "(Bottrop, North Rhine-Westphalia). An approximately 70-year-old driver died on Monday, December 21, 2026, after a serious traffic accident on Oberhausener Strasse. The fire department rescued him...",
-  "url": "https://polizei.news/2026/12/21/autofahrer-stirbt-nach-schwerem-unfall-trotz-technischer-rettung/",
-  "source": "polizei",
-  "region": "Germany",
-  "published": "2026-12-21T13:12:00+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "befreit",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-21T21:47:45.738065+00:00",
-  "lang": "de",
-  "original_title": "Autofahrer stirbt nach schwerem Unfall trotz technischer Rettung",
-  "original_summary": "(Bottrop, Nordrhein-Westfalen). Ein etwa 70-jähriger Autofahrer ist am Montag, 21. Dezember 2026, nach einem schweren Verkehrsunfall auf der Oberhausener Strasse gestorben. Die Feuerwehr befreite ihn ...",
-  "translated_from": "German"
  }
 ]
