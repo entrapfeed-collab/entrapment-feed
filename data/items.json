@@ -1,5 +1,24 @@
 [
  {
+  "id": "95de47b61659eead",
+  "title": "Traffic accident with three vehicles involved and one person trapped in Argamasilla de Alba",
+  "summary": "Traffic accident with three vehicles involved and one person trapped in Argamasilla de Alba La Comarca de Puertollano",
+  "url": "https://www.lacomarcadepuertollano.com/provincia/accidente-trafico-tres-vehiculos-implicados-persona-atrapada-argamasilla-alba/20261228183113660595.html",
+  "source": "La Comarca de Puertollano",
+  "region": "Spain",
+  "published": "2026-12-28T17:31:13+00:00",
+  "image": "https://www.lacomarcadepuertollano.com/media/lacomarcadepuertollano/images/2026/12/28/2026122818264857171.jpg",
+  "score": 7,
+  "tags": [
+   "atrapad"
+  ],
+  "first_seen": "2026-12-28T17:52:28.303524+00:00",
+  "lang": "es",
+  "original_title": "Accidente de tráfico con tres vehículos implicados y una persona atrapada en Argamasilla de Alba",
+  "original_summary": "Accidente de tráfico con tres vehículos implicados y una persona atrapada en Argamasilla de Alba La Comarca de Puertollano",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "2b61e917241a7776",
   "title": "Three-vehicle crash leaves one person trapped",
   "summary": "A three-vehicle crash leaves one person trapped La Tribuna de Ciudad Real",
@@ -3674,25 +3693,6 @@
   "lang": "de",
   "original_title": "Unfall: Zwischen Auto und Hauswand eingeklemmt",
   "original_summary": "Hier finden Sie Informationen zu dem Thema „Unfall“. Lesen Sie jetzt „Zwischen Auto und Hauswand eingeklemmt - junge Frau verletzt“.",
-  "translated_from": "German"
- },
- {
-  "id": "758d529798a25c90",
-  "title": "Accident in Teltow: Woman trapped between car and house wall",
-  "summary": "A young woman was injured in an accident on Monday evening (December 21st) in Teltow. She was trapped between a car and a house wall on private property, police said.",
-  "url": "https://www.msn.com/de-de/nachrichten/other/unfall-in-teltow-frau-zwischen-auto-und-hauswand-eingeklemmt/ar-AA2k6tmN",
-  "source": "Märkische Onlinezeitung on MSN",
-  "region": "Germany",
-  "published": "2026-12-21T22:36:08+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-22T08:16:11.796220+00:00",
-  "lang": "de",
-  "original_title": "Unfall in Teltow: Frau zwischen Auto und Hauswand eingeklemmt",
-  "original_summary": "Eine junge Frau ist bei einem Unfall am Montagabend (21. Dezember) in Teltow verletzt worden. Sie wurde auf einem Privatgrundstück zwischen einem Auto und einer Hauswand eingeklemmt, wie die Polizei m ...",
   "translated_from": "German"
  }
 ]

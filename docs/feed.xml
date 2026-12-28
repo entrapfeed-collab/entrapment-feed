@@ -4,7 +4,17 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 16:58:11 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:52:37 +0000</lastBuildDate>
+<item>
+<title>Traffic accident with three vehicles involved and one person trapped in Argamasilla de Alba</title>
+<link>https://www.lacomarcadepuertollano.com/provincia/accidente-trafico-tres-vehiculos-implicados-persona-atrapada-argamasilla-alba/20261228183113660595.html</link>
+<guid isPermaLink="false">95de47b61659eead</guid>
+<pubDate>Mon, 28 Dec 2026 17:31:13 +0000</pubDate>
+<category>Spain</category>
+<description>[Spain] Traffic accident with three vehicles involved and one person trapped in Argamasilla de Alba La Comarca de Puertollano (Source: La Comarca de Puertollano)</description>
+<media:content url="https://www.lacomarcadepuertollano.com/media/lacomarcadepuertollano/images/2026/12/28/2026122818264857171.jpg" medium="image"/>
+<enclosure url="https://www.lacomarcadepuertollano.com/media/lacomarcadepuertollano/images/2026/12/28/2026122818264857171.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>Three-vehicle crash leaves one person trapped</title>
 <link>https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcF81dlV5S1VwdldfQnpjMFQ0UDNyYUJkNF9RcEFXaFVpV2ViV0FHeGpMOG5lZ29rajdheUxCOFRxZDBuQU9KRURPdDJVMXRiYTBkTEtKVkY3d2h5ajNJZGllU280LUlyWENUUVYxVkZTdlZIQ2lWdW45TVVobUt6T0ZqLWhtNU9IdHlqUm1tbUVicTVvalhndVVhQVFFbE93c3kxMzQ0Y0VhYXlMRzFDZ09ET2QxVU00dFk1SEhiUlVQTGo3R0xwRUwtMG5RSUpTVTlUUmRPU1RlMlo3?oc=5</link>
@@ -1728,13 +1738,5 @@
 <pubDate>Mon, 21 Dec 2026 23:24:00 +0000</pubDate>
 <category>Germany</category>
 <description>[Germany] Here you will find information on the subject of “accidents”. Now read “Pinched between car and house wall – young woman injured”. (Source: ZEIT ONLINE)</description>
-</item>
-<item>
-<title>Accident in Teltow: Woman trapped between car and house wall</title>
-<link>https://www.msn.com/de-de/nachrichten/other/unfall-in-teltow-frau-zwischen-auto-und-hauswand-eingeklemmt/ar-AA2k6tmN</link>
-<guid isPermaLink="false">758d529798a25c90</guid>
-<pubDate>Mon, 21 Dec 2026 22:36:08 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] A young woman was injured in an accident on Monday evening (December 21st) in Teltow. She was trapped between a car and a house wall on private property, police said. (Source: Märkische Onlinezeitung on MSN)</description>
 </item>
 </channel></rss>
