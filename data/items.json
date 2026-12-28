@@ -38,6 +38,25 @@
   "translated_from": "Italian"
  },
  {
+  "id": "2cb50ed09cff2fe9",
+  "title": "22-year-old dies in accident in North Rhine-Westphalia - three men trapped in wrecked car",
+  "summary": "22-year-old dies in accident in North Rhine-Westphalia - three men trapped in wrecked car Ruhr24",
+  "url": "https://www.msn.com/de-de/nachrichten/other/22-j%C3%A4hriger-stirbt-bei-unfall-in-nrw-drei-m%C3%A4nner-in-autowrack-eingeklemmt/ar-AA2ksivB",
+  "source": "Ruhr24",
+  "region": "Germany",
+  "published": "2026-12-28T08:03:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-28T14:15:39.703977+00:00",
+  "lang": "de",
+  "original_title": "22-Jähriger stirbt bei Unfall in NRW – drei Männer in Autowrack eingeklemmt",
+  "original_summary": "22-Jähriger stirbt bei Unfall in NRW – drei Männer in Autowrack eingeklemmt Ruhr24",
+  "translated_from": "German"
+ },
+ {
   "id": "af6fbdf0be60231e",
   "title": "Two injured in highway rollover, person cut from car",
   "summary": "Two injured in highway rollover, person cut from car The Cairns Post",
@@ -305,6 +324,22 @@
    "pinned"
   ],
   "first_seen": "2026-12-27T16:43:15.776270+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "6c440ee80c1249dc",
+  "title": "Vehicle crash with trapped driver in Kingsland, Kingsland TX",
+  "summary": "Vehicle crash with trapped driver in Kingsland, Kingsland TX NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdGtaRHRXTGthdW1weV9yMjUwWVlQOHNNejFub3EtUWlKMS01R1FqcFdHUXhmdnpwajhDbnFFVENhbXBiMTNnLTFMeTlNeDlES2l0cGd3ZFB4UXZwVlBUUkxlZFNVcUFMdk0yeHJkZV82c2tkWWhWemdHbUFnX1lFdnhoZXFYYk9xWVZHaGxhU3NKcDNSWU5rXzVmckE1OVhhTE5xYk9KX2VFcjJLTEcyX0JyOEp2QTZQLWc?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "Canada",
+  "published": "2026-12-27T05:38:34+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-28T14:15:32.613926+00:00",
   "lang": "en"
  },
  {
@@ -3660,37 +3695,5 @@
   "original_title": "Accident dans le Finistère : quatre véhicules impliqués, une personne désincarcérée et trois blessés hospitalisés - Ouest-France",
   "original_summary": "Accident dans le Finistère : quatre véhicules impliqués, une personne désincarcérée et trois blessés hospitalisés Ouest-France",
   "translated_from": "French"
- },
- {
-  "id": "298b665cf9d28c29",
-  "title": "Five in hospital after horror Newcastle Coast Road crash involving bus and lorry leaves people 'trapped'",
-  "summary": "Five in hospital after horror Newcastle Coast Road crash involving bus and lorry leaves people 'trapped' Chronicle Live",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxhckVYRWEtdkQ4bmZBUlg1ek53MmNvMWlEMkd3enlQTHpCdjdaTlQtVVZwZTI3b2dwdzVmOEJLQnd6S0M2R3Y0bzVtYlYxVjhxYVNjT20yM1ZENzliRmcyRGpfTFhDbUdtX3dld0JZWGQ1Wkw3MEJZNmFmd1pBaldXMlNWNGZHWXpoaExDVDV3Y2poajBhdEIzOWRFam_SAaQBQVVfeXFMTjZQWVl4REptTGF4TzhibkFhbVFRaFAxdWZ0WWxySHNtVTRUbkVSWVVhSnBva1hzYzZWWDE5dV82eWlLd2otZFl3ZkUxalhhVGQ0RVNOc1h4NzE4RV9PMzEwYUhFTUdjM1NTVXk5WWh1VFc5aFF2YUdWVnlpRFFuSlZWNFladkE0c0pQWlJzV2F4X3dTQm5JMUlDTXROQjdIWUI5bFg?oc=5",
-  "source": "Chronicle Live",
-  "region": "UK",
-  "published": "2026-12-21T15:54:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-21T16:53:52.578263+00:00",
-  "lang": "en"
- },
- {
-  "id": "4a5384ca3bb8c258",
-  "title": "Five taken to hospital as three freed from vehicles after crash with bus and lorry",
-  "summary": "Five taken to hospital as three freed from vehicles after crash with bus and lorry Yahoo News UK",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DaG5WbE5tOFFxUG5acHhPWkhPelFER2UtazZOUm5jYzZ0RXcydFhaUF9kZVgyenNDTEgzT0JoTGFXYkJFYjRybjZSZ2Fxek9hMVpjSk8wNVBnQXJhZm8tMXR6ZXBPTUxCQlE2MW81NXZTNjM3bHB3Y0tfOVc?oc=5",
-  "source": "Yahoo News UK",
-  "region": "Australia",
-  "published": "2026-12-21T15:38:32+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "freed from"
-  ],
-  "first_seen": "2026-12-21T16:54:00.681081+00:00",
-  "lang": "en"
  }
 ]
