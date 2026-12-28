@@ -54,6 +54,26 @@
   "lang": "en"
  },
  {
+  "id": "98c94b9eef4e5690",
+  "title": "Headlight shines in the forest: Firefighter finds trapped driver",
+  "summary": "A Ford Fiesta is lying 100 meters off the road in the forest after an accident on the L 3475 near Gießen. Only a still glowing headlight makes the wreck visible.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/scheinwerfer-leuchtet-im-wald-feuerwehrmann-findet-eingeklemmten-fahrer/ar-AA2ktsBe",
+  "source": "Giessener Anzeiger on MSN",
+  "region": "Switzerland",
+  "published": "2026-12-28T04:50:06+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-28T13:06:37.418864+00:00",
+  "lang": "de",
+  "original_title": "Scheinwerfer leuchtet im Wald: Feuerwehrmann findet eingeklemmten Fahrer",
+  "original_summary": "Ein Ford Fiesta liegt nach einem Unfall auf der L 3475 bei Gießen 100 Meter abseits der Straße im Wald. Nur ein noch leuchtender Scheinwerfer macht das Wrack sichtbar.",
+  "translated_from": "German"
+ },
+ {
   "id": "9af41a01e9c92062",
   "title": "22-year-old dies in accident in North Rhine-Westphalia",
   "summary": "Four young men are traveling together, but the journey ends in tragedy.",
@@ -3671,22 +3691,6 @@
    "freed from"
   ],
   "first_seen": "2026-12-21T16:54:00.681081+00:00",
-  "lang": "en"
- },
- {
-  "id": "63400b72ed2e91d0",
-  "title": "Middle TN crash leaves car suspended upside down in trees, occupants trapped",
-  "summary": "Middle TN crash leaves car suspended upside down in trees, occupants trapped WSMV",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWdRejRYaTA4Z1U1bmw5aHFxNG53UDNDc0tMNmY2U2JVczZEVmgtd1FrX1ZxQVFfM3JoN3FfTjJkbTFqNk83dGtiOU0zSWdEVTFHTzVoY1F2eXJySnFxX3FiSVMwLTNCT05NTlhSRWE1TDZHOUFZMEQtWlh0b0lVQ0s4Y0ZZQnNqWVBMcWM1ZVFULVdpZ09lLVYxYjF3NFJmMUc4ZlNIdGE?oc=5",
-  "source": "WSMV",
-  "region": "USA",
-  "published": "2026-12-21T14:52:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-21T17:48:41.583134+00:00",
   "lang": "en"
  }
 ]

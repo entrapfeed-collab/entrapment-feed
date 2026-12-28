@@ -45,6 +45,20 @@
    "_source": "The Cairns Post"
   },
   {
+   "id": "98c94b9eef4e5690",
+   "url": "https://www.msn.com/de-de/nachrichten/other/scheinwerfer-leuchtet-im-wald-feuerwehrmann-findet-eingeklemmten-fahrer/ar-AA2ktsBe",
+   "title": "Headlight shines in the forest: Firefighter finds trapped driver",
+   "content_text": "A Ford Fiesta is lying 100 meters off the road in the forest after an accident on the L 3475 near Gießen. Only a still glowing headlight makes the wreck visible.",
+   "image": null,
+   "date_published": "2026-12-28T04:50:06+00:00",
+   "tags": [
+    "Switzerland",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Giessener Anzeiger on MSN"
+  },
+  {
    "id": "9af41a01e9c92062",
    "url": "https://www.msn.com/de-de/nachrichten/other/22-j%C3%A4hriger-stirbt-bei-unfall-in-nrw-drei-m%C3%A4nner-in-autowrack-eingeklemmt/ar-AA2ksivB",
    "title": "22-year-old dies in accident in North Rhine-Westphalia",
@@ -2703,19 +2717,6 @@
     "freed from"
    ],
    "_source": "Yahoo News UK"
-  },
-  {
-   "id": "63400b72ed2e91d0",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWdRejRYaTA4Z1U1bmw5aHFxNG53UDNDc0tMNmY2U2JVczZEVmgtd1FrX1ZxQVFfM3JoN3FfTjJkbTFqNk83dGtiOU0zSWdEVTFHTzVoY1F2eXJySnFxX3FiSVMwLTNCT05NTlhSRWE1TDZHOUFZMEQtWlh0b0lVQ0s4Y0ZZQnNqWVBMcWM1ZVFULVdpZ09lLVYxYjF3NFJmMUc4ZlNIdGE?oc=5",
-   "title": "Middle TN crash leaves car suspended upside down in trees, occupants trapped",
-   "content_text": "Middle TN crash leaves car suspended upside down in trees, occupants trapped WSMV",
-   "image": null,
-   "date_published": "2026-12-21T14:52:00+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "WSMV"
   }
  ]
 }
