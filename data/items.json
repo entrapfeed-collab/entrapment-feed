@@ -1,5 +1,21 @@
 [
  {
+  "id": "889cc4734f0c416c",
+  "title": "Person trapped after three vehicles crash in Yorkshire town",
+  "summary": "Person trapped after three vehicles crash in Yorkshire town The York Press",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWmFwc0xvb3JYcWt5SW05SXpySjlXRjBRY1ZfVXlZcTVCdE5qX05HMzFUdG5KMjIzV3dKYmdxQkRQRG9WNF9wajRQdHdVNVJ5eHpUSUxwZlN2bGtlSUZlRWJLdkV2NUxUWGp6bERxVEU3cFdCVE9XeGFzcEptcHItUUZwS3A5b1BqeXBkZWxPYjRndw?oc=5",
+  "source": "The York Press",
+  "region": "UK",
+  "published": "2026-12-29T09:25:08+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-29T09:57:12.912196+00:00",
+  "lang": "en"
+ },
+ {
   "id": "1d2950eaefe5c0a7",
   "title": "Trapped in an accident: Fire brigade frees motorists in Adelebsen - GT/ET Göttinger Tageblatt",
   "summary": "Trapped in an accident: Fire brigade frees motorists in Adelebsen GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
@@ -59,6 +75,26 @@
   "original_title": "Bei Unfall eingeklemmt: Feuerwehr befreit Autofahrer in Adelebsen",
   "original_summary": "Ein Autofahrer ist am Montag auf der L554 im Flecken Adelebsen von der Fahrbahn abgekommen und auf einer Wiese zum Stehen gekommen. Die Feuerwehr befreite den Verletzten.",
   "translated_from": "German"
+ },
+ {
+  "id": "ebaeb986174772a8",
+  "title": "Two dead and five injured in a serious multiple accident in Malaga tonight",
+  "summary": "The accident, with several vehicles involved, forced the road towards Malaga to be cut off and several fire stations were mobilized to rescue people who had been trapped in the vehicles.",
+  "url": "https://www.msn.com/es-es/noticias/other/dos-fallecidos-y-cinco-heridos-en-un-grave-accidente-m%C3%BAltiple-en-m%C3%A1laga-esta-noche/ar-AA2kwAtF",
+  "source": "Diario de Mallorca on MSN",
+  "region": "Spain",
+  "published": "2026-12-29T00:01:25+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "first_seen": "2026-12-29T09:57:32.392136+00:00",
+  "lang": "es",
+  "original_title": "Dos fallecidos y cinco heridos en un grave accidente múltiple en Málaga esta noche",
+  "original_summary": "El siniestro, con varios vehículos implicados, obligó a cortar la carretera en sentido Málaga y movilizó a varios parques de bomberos para rescatar a personas que habían quedado atrapadas en los vehíc ...",
+  "translated_from": "Spanish"
  },
  {
   "id": "86a7de4064dda160",
@@ -1499,6 +1535,22 @@
    "entrapment"
   ],
   "first_seen": "2026-12-26T19:41:50.245480+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "8dbf78ccc5dcd792",
+  "title": "Auto accident with possible entrapment on Watkins Road, Columbus OH",
+  "summary": "Auto accident with possible entrapment on Watkins Road, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYXdGcV9LZG9SM0l6Yk44Si04Z2hkNGhFdThmYkgwMkxTeDBtbGViMW9SeUgxLWp5LTIwSHNpQU15X1lCS2YxQXFaR3h1bFFyMkhUTTNuZ3lQclN1Tm1tMk81c2FXUmdtVThGOG1EVHNwUDM5eWhNVnJhZTE4TlhaUnZ1R081czRwcHZ3TWFlNktzUnh1Yjl0eU83eFowcm14Mm5pd0RCeGh3TC14LVIyNFAzUTR3Tk9uMjdwUW5HUHR5QQ?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-26T01:59:49+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "entrapment"
+  ],
+  "first_seen": "2026-12-29T09:57:15.473667+00:00",
   "lang": "en"
  },
  {
@@ -3644,63 +3696,5 @@
   "original_title": "Los bomberos de Valencia invierten 1,1 millones en nuevos equipos para rescatar a personas atrapadas en accidentes",
   "original_summary": "El Consorcio Provincial de Bomberos de Valencia ha destinado 1.120.715 euros a la compra de 22 equipos completos de herramientas ...",
   "translated_from": "Spanish"
- },
- {
-  "id": "910b2d0c6b1b0122",
-  "title": "Ferrol Firefighters free a person trapped in their vehicle",
-  "summary": "The Ferrol Firefighters released an injured person after his car overturned at kilometer 2 of the FE-15.",
-  "url": "https://ferrol360.es/los-bomberos-de-ferrol-liberan-a-una-persona-atrapada-en-su-vehiculo/",
-  "source": "Ferrol 360",
-  "region": "Spain",
-  "published": "2026-12-22T07:05:26+00:00",
-  "image": "https://ferrol360.es/wp-content/uploads/2020/06/bomberos-ferrol-camion.jpg",
-  "score": 7,
-  "tags": [
-   "atrapad",
-   "bomberos"
-  ],
-  "first_seen": "2026-12-22T16:56:31.287238+00:00",
-  "lang": "es",
-  "original_title": "Los Bomberos de Ferrol liberan a una persona atrapada en su vehículo",
-  "original_summary": "Los Bomberos de Ferrol excarcelaron a una persona herida tras volcar con su coche en el kilómetro 2 de la FE-15.",
-  "translated_from": "Spanish"
- },
- {
-  "id": "181e3b0859bfa0f2",
-  "title": "Accident: young woman trapped between car and house wall - injured",
-  "summary": "A woman is trapped between a car and a house wall and is injured. She is taken to a clinic by rescue helicopter.",
-  "url": "https://www.tagesspiegel.de/berlin/dpa-unfall-zwischen-auto-und-hauswand-eingeklemmt-junge-frau-verletzt-16442826.html",
-  "source": "Tagesspiegel",
-  "region": "Germany",
-  "published": "2026-12-22T06:26:27+00:00",
-  "image": "https://www.tagesspiegel.de/images/16442825/alternates/BASE_16_9_W1400/1797920817000/rettungsdienst.jpeg",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-23T17:52:41.136091+00:00",
-  "lang": "de",
-  "original_title": "Unfall: Zwischen Auto und Hauswand eingeklemmt - junge Frau verletzt",
-  "original_summary": "Eine Frau wird zwischen einem Auto und einer Hauswand eingeklemmt und dabei verletzt. Sie wird per Rettungshubschrauber in eine Klinik gebracht.",
-  "translated_from": "German"
- },
- {
-  "id": "b0df4e700153c532",
-  "title": "Serious accident in Saxony: BMW crashes into tree, driver trapped in car",
-  "summary": "Violent accident in Saxony: BMW crashes into tree, driver trapped in car DAY24",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONEh0Yzh5OENVdmNNUHUtdUhhRThLUTYxYTVjNkRnSUJJdlRvRnNadXRLT3lWcHh1MUVGTVRUOW1QbGF2UWtxcl8zZnl5X3VhSEFwVTZjRUo1a3R4dGRwdy1XZTlkQjQ2SnNSNWI1WThpRDRRTll1akZmOHVCbXFpOWFIMFFuZUJ3dmcydFF3ak5RQzJpSmpVTWEtSFBQclpDSmhLYmlWNUFyQnpZNXczazU2R0dEcUZCc05WblUzNTRFSXN6clE?oc=5",
-  "source": "TAG24",
-  "region": "Germany",
-  "published": "2026-12-22T06:19:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-22T07:10:40.598116+00:00",
-  "lang": "de",
-  "original_title": "Heftiger Unfall in Sachsen: BMW kracht gegen Baum, Fahrer im Auto eingeklemmt",
-  "original_summary": "Heftiger Unfall in Sachsen: BMW kracht gegen Baum, Fahrer im Auto eingeklemmt TAG24",
-  "translated_from": "German"
  }
 ]
