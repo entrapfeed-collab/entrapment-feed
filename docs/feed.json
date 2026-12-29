@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9530520592a59ff2",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWFdzMGszMy1fTnVtMGxvYkFtT2h4MUZuVnYyanIwbjUxTVdzQWhuUmFhY2pXUGtrbVU1V1hkX1RESFZUenhLNFRuTTJET3RnSXdpeFY2MHhSRXhVOXdmLXhXZU82QUZuUHNFVWNtZGxWSm4xLWIxU2R3cWRQN0F1QXBrd3FSUTh0ajN1aDlpMndRbngxWmNqUElRWjJfQ2MyNlZXOTF3aHl2bi00SS1Gd3VOTkpOTmV2T24yRW1NSUlEZll0WEp1am1oX2dsQ0pZZVJWcnc0MkF5VlMtSDQ1UHhneGtleWk4eW1IWlVCTVdOeV9NSlhkTzNrb2htd3ZFa29vZFRMZEFFNExLVm5r0gGCAkFVX3lxTE5oRGMyTlpXVXNMZlctWDZpblBwS1doaWZjU1J3TGdBU3EtQUZJWllnRVFpSnAyY2dnTjNGejdMVURGLWtVYVNYbE9wdm5lRm8zaEpTS1FmYmR3NEZ2UzFpWFBFcERtbjVJbjRaUTZ6OEdxUGNkTi13cVI0T3dQVmM1Tk9HNHd5amMzaU1kVXNrdUFtNTB3UW5CY18xRndwMDNkdFdITDJGYjQ3b0xWN3B5MXJyRmZGamRqTXdVbkllR3BtUmk3b0JhMEtIUy1YYXAxbG15TUhIVlA3dENBb05WLVdrcjUzaTVBOXh5c0EzRlNHcnNIby1vWDdTTnZVUTNHQQ?oc=5",
+   "title": "Roccasparvera, car ends up in the canal near the power station: driver pulled from the wreckage",
+   "content_text": "Roccasparvera, car ends up in the canal near the power station: driver pulled out of the TargatoCN sheet metal",
+   "image": null,
+   "date_published": "2026-12-29T17:26:00+00:00",
+   "tags": [
+    "Italy",
+    "estratt"
+   ],
+   "_source": "TargatoCN"
+  },
+  {
    "id": "65fffffb5c85aee6",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmOTlkSW9WaXVzYXczRFFuam5vcWk5NnBNNjduOEEyWXVyYXhqdDVjd3NYRDlXaDN0V0JGRWNzb1RNYVdHZkhxc0lKbEFxd1FtOW5TZ1hPSE0wdEZmNzVyQXF6MXpsS1ZpVkQzdjNfMUJVQdIBd0FVX3lxTFBpTk1SZnFEa3pNUlkxQ0hwM1RoOVFhcTRteDZtWkl5RHBYVFpsT0dUTVZSeUE0RUZxb1c3bmpOWTVkZGVIckpmcVlkTU43QkN4eTlvd3g5RUY2dzdEd1p6LWlYVUw2Yll0c1JtMnZkOUZsZ1Z6YUY4?oc=5",
    "title": "One person extricated following crash outside Midland city limits",
@@ -2708,19 +2721,6 @@
     "excarcel"
    ],
    "_source": "Levante-EMV"
-  },
-  {
-   "id": "95b0bc092ca9d645",
-   "url": "https://hoodline.com/2026/12/kapolei-crash-pins-woman-in-wreckage-shuts-down-h-1-westbound/",
-   "title": "Kapolei Crash Pins Woman In Wreckage, Shuts Down H-1 Westbound",
-   "content_text": "A 40-year-old woman was critically injured and pinned inside her vehicle Monday afternoon, December 21, 2026, after a multi-vehicle crash shut down the westbound lanes of H-1 in the Kapolei/Makakilo ...",
-   "image": "https://img.hoodline.com/2026/12/kapolei-crash-pins-woman-in-wreckage-shuts-down-h-1-westbound.webp",
-   "date_published": "2026-12-22T13:35:00+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "Hoodline"
   }
  ]
 }
