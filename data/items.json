@@ -36,6 +36,23 @@
   "lang": "en"
  },
  {
+  "id": "5e650d871f949fe3",
+  "title": "Occupant Trapped After Car Slams Into Utility Pole on Bowie's Annapolis Road",
+  "summary": "A vehicle crashed into a utility pole in Bowie early Tuesday morning, leaving an occupant trapped inside until they were extricated. The crash happened along Annapolis Road in Prince George's County, ...",
+  "url": "https://hoodline.com/2026/12/occupant-trapped-after-car-slams-into-utility-pole-on-bowie-s-annapolis-road/",
+  "source": "Hoodline",
+  "region": "USA",
+  "published": "2026-12-29T14:54:00+00:00",
+  "image": "https://img.hoodline.com/2026/12/driver-trapped-after-car-slams-into-utility-pole-on-bowie-s-annapolis-road.webp",
+  "score": 11,
+  "tags": [
+   "extricate",
+   "trapped"
+  ],
+  "first_seen": "2026-12-29T23:42:57.854514+00:00",
+  "lang": "en"
+ },
+ {
   "id": "dcca2fc4239aa7c9",
   "title": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police",
   "summary": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police Patch",
@@ -188,6 +205,23 @@
    "trapped"
   ],
   "first_seen": "2026-12-29T21:47:55.981653+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "e710f00d93011563",
+  "title": "Three injured after serious crash on SH35",
+  "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+  "url": "https://www.sunlive.co.nz/news/388525-person-trapped-after-serious-crash-on-sh35.html",
+  "source": "SunLive",
+  "region": "New Zealand",
+  "published": "2026-12-29T11:56:00+00:00",
+  "image": "https://cdn.sunlive.co.nz/images/sunlive/301226seriouscrash1.jpg",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-29T23:43:05.423319+00:00",
   "lang": "en"
  },
  {
@@ -3651,45 +3685,5 @@
   "original_title": "Carro despista-se e embate contra árvore. Ferido teve de ser desencarcerado",
   "original_summary": "Carro despista-se e embate contra árvore. Ferido teve de ser desencarcerado contacto.lu",
   "translated_from": "Portuguese"
- },
- {
-  "id": "3930f22538918a8a",
-  "title": "These are the new tools of the Valencia firefighters to free people trapped after an accident",
-  "summary": "The devices run on batteries and are part of an investment of more than 1.1 million euros to modernize emergency resources...",
-  "url": "https://www.elperiodicodeaqui.com/valencia/son-nuevas-herramientas-bomberos-valencia-liberar-personas-atrapadas-accidente_100126126_102.html",
-  "source": "El Periodico de Aquí",
-  "region": "Spain",
-  "published": "2026-12-22T16:01:00+00:00",
-  "image": "https://www.elperiodicodeaqui.com/uploads/s1/21/26/79/1/excarc_23_1200x630.jpeg",
-  "score": 8,
-  "tags": [
-   "atrapad",
-   "bomberos"
-  ],
-  "first_seen": "2026-12-23T07:10:55.889041+00:00",
-  "lang": "es",
-  "original_title": "Así son las nuevas herramientas de los bomberos de Valencia para liberar a personas atrapadas tras un accidente",
-  "original_summary": "Los dispositivos funcionan con batería y forman parte de una inversión de más de 1,1 millones de euros para modernizar los recursos de emergencias ...",
-  "translated_from": "Spanish"
- },
- {
-  "id": "87cba91bf594450b",
-  "title": "Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene",
-  "summary": "Accident late yesterday afternoon on the A11 Firenze-Mare motorway, where a rear-end collision occurred in the stretch between Prato Ovest and Prato Est. The accident occurred around 6.30pm ...",
-  "url": "https://www.tvprato.it/incidente-sulla11-autista-rimane-incastrato-nellabitacolo-del-camion-intervengono-i-vigili-del-fuoco/",
-  "source": "TV Prato",
-  "region": "Italy",
-  "published": "2026-12-22T16:01:00+00:00",
-  "image": "https://www.tvprato.it/wp-content/uploads/2026/12/IMG-20261222-WA0012.webp",
-  "score": 9,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-23T07:10:57.227000+00:00",
-  "lang": "it",
-  "original_title": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco",
-  "original_summary": "Incidente nel tardo pomeriggio di ieri sull’autostrada A11 Firenze-Mare, dove si è verificato un tamponamento nel tratto compreso tra Prato Ovest e Prato Est. Il sinistro è avvenuto intorno alle 18.30 ...",
-  "translated_from": "Italian"
  }
 ]
