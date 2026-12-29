@@ -1,5 +1,25 @@
 [
  {
+  "id": "3f0f5ea48e7970e1",
+  "title": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters",
+  "summary": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters Cliquef5",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd3RBWHMwU2xVM2NLbDdrUzk3bHNtb0YwVHpoeW8wR3RMeWI4cVgwU01nM3BtTWtZdVkzS002ckszQWpFbklYR2x2Z2FYd0paRU91bUM0NnhDR09JOF95VWcxdGU0bGFXNjZSdjNkWU1PTFl4SEJ1dDNMa2tmdW5PYkpJMS1PLUFkbDExeGNIZ3puOGFqTjNLSGxWekJLYWRLVVFtMVZLV1R6ZzZ2cndZcVRyTWNWa25SSnpfZGRiTkQzbUV3LVpmbTRkSzRwN2tsVVhrVm8tMlBHQjd6RFYtYUZ6Wlh4dmVtcEFIZ0Q4RQ?oc=5",
+  "source": "Cliquef5",
+  "region": "Brazil",
+  "published": "2026-12-29T12:18:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "bombeiros",
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-29T14:05:04.787632+00:00",
+  "lang": "pt",
+  "original_title": "Motorista fica preso às ferragens após colisão entre caminhões em Nova Santa Helena e é resgatado pelos Bombeiros",
+  "original_summary": "Motorista fica preso às ferragens após colisão entre caminhões em Nova Santa Helena e é resgatado pelos Bombeiros Cliquef5",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "889cc4734f0c416c",
   "title": "Person trapped after three vehicles crash in Yorkshire town",
   "summary": "Person trapped after three vehicles crash in Yorkshire town The York Press",
@@ -37,6 +57,26 @@
   "translated_from": "German"
  },
  {
+  "id": "5abe1a8ed99c38ec",
+  "title": "Injured in an accident: Fire brigade frees motorist in Adelebsen - GT/ET Göttinger Tageblatt",
+  "summary": "Injured in an accident: Fire brigade frees motorist in Adelebsen GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRlk5WVJiaUNaSHZXeWdxVEo1dzJEUlNaVXBNUC1NNHUxc2ZLU0RsZTFWbjJ6a3k1TG1LSkVNTTE1eE1qS0VwTWlCNUxMMUJrd245XzRJMnpkLUg2enlhTWszS3ZUYkRIUVdndEVNaDhqdlA1al8zS0NHQkNFb0JWTzhtZWlpVzVsTkc0SXE0NV9zMFBTMzlVLWF3WG40QWRVWUJwelRpOEVNYjBIUHE4NTJxRllBSlNkR1FFTFVlYko4blROVXZILTVCQjFLMnExTXJYdEtoMGRLYlRoRWhtYkdFY3JlZlhmSzRqbnVYR1gzMDJibS1CaWhVNEpkclR6cFFJ?oc=5",
+  "source": "GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
+  "region": "Germany",
+  "published": "2026-12-29T08:06:27+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-29T14:04:55.252829+00:00",
+  "lang": "de",
+  "original_title": "Bei Unfall verletzt: Feuerwehr befreit Autofahrer in Adelebsen - GT/ET Göttinger Tageblatt",
+  "original_summary": "Bei Unfall verletzt: Feuerwehr befreit Autofahrer in Adelebsen GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
+  "translated_from": "German"
+ },
+ {
   "id": "72debe68df8d094e",
   "title": "Car crashes into tree: two people are trapped",
   "summary": "Car crashes into tree: two people trapped MOPO",
@@ -53,6 +93,26 @@
   "lang": "de",
   "original_title": "Auto kracht gegen Baum: Zwei Menschen eingeklemmt",
   "original_summary": "Auto kracht gegen Baum: Zwei Menschen eingeklemmt MOPO",
+  "translated_from": "German"
+ },
+ {
+  "id": "b7b04466b0a138ac",
+  "title": "Burgebrach: Worker trapped by tree",
+  "summary": "A forest worker had an accident in the Bamberg district. Before the rescue workers arrived, his colleagues acted in an exemplary manner, as the fire department describes.",
+  "url": "https://www.infranken.de/lk/bamberg/blaulicht/burgebrach-arbeiter-von-baum-eingeklemmt-feuerwehr-schildert-rettung-art-6421722",
+  "source": "inFranken.de",
+  "region": "Germany",
+  "published": "2026-12-29T04:59:00+00:00",
+  "image": "https://www.infranken.de/storage/image/6/5/2/1/4631256_splitimage-1798549036_ogimage_1HcWXT_r9lups.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-29T14:04:58.735899+00:00",
+  "lang": "de",
+  "original_title": "Burgebrach: Arbeiter von Baum eingeklemmt",
+  "original_summary": "Ein Waldarbeiter ist im Kreis Bamberg verunglückt. Vor dem Eintreffen der Rettungskräfte ragierten seine Kollegen vorbildlich, wie die Feuerwehr schildert.",
   "translated_from": "German"
  },
  {
@@ -657,6 +717,26 @@
   ],
   "first_seen": "2026-12-28T09:08:42.135976+00:00",
   "lang": "en"
+ },
+ {
+  "id": "2fee4dd4a920c7c7",
+  "title": "Accident on A5 Malsch: person was trapped and had to be freed",
+  "summary": "Accident on A5 Malsch: Person was trapped and had to be freed SWR",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjc2MGJkdnZ4cnRkZlVhYXVOb3NlVGhna3JVTWRCYXJ3eTNLN0psdm15T2VKUkszcDBDNk5OV2IzaHJ5Nm9yVnZUd2NfMkZrR2xhQmZMTnlfOUJtbkxiLUp0c3hDYl9LelJ6ZGJpMmU2NVhXcnNWSEVHOUE2aXZCLUxaR29yNWw3WVlmNDFSOHNFaEhfcXlDMVJuajJOanBm?oc=5",
+  "source": "SWR",
+  "region": "Germany",
+  "published": "2026-12-27T23:00:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-29T14:04:56.614980+00:00",
+  "lang": "de",
+  "original_title": "Unfall auf A5 Malsch: Person war eingeklemmt und musste befreit werden",
+  "original_summary": "Unfall auf A5 Malsch: Person war eingeklemmt und musste befreit werden SWR",
+  "translated_from": "German"
  },
  {
   "id": "cb45275ad917a417",
@@ -3622,82 +3702,5 @@
   "original_title": "Autobus zderzył się z ciężarówką. Kierowca był zakleszczony, są ranni",
   "original_summary": "W Opolu miejski autobus zderzyÅ siÄ z samochodem ciÄÅ¼arowym. Poszkodowanych jest czworo pasaÅ¼erÃ³w, najprawdopodobniej najpowaÅ¼niej ranny zostaÅ kierowca autobusu, ktÃ³ry byÅ zakleszczony w pojeÅºdzie.",
   "translated_from": "Polish"
- },
- {
-  "id": "1c81c5f143a6ae1b",
-  "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
-  "summary": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
-  "source": "SWR",
-  "region": "Germany",
-  "published": "2026-12-22T11:00:00+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "befreit",
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-24T10:57:30.575003+00:00",
-  "lang": "de",
-  "original_title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
-  "original_summary": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR",
-  "translated_from": "German"
- },
- {
-  "id": "c5797e0aefdfa497",
-  "title": "Serious accident near Nerchau: Fire brigade frees trapped man - LVZ",
-  "summary": "Serious accident near Nerchau: Fire brigade frees trapped man LVZ - Leipziger Volkszeitung",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVkMzNUZYZTItYnQ2dk0yU1Vfdjl5OVpLT3VYM1VaLUVBZFBUSXB0aTZ6eWJjYng1VmZMazIyd3Y4cWVlTDR5RlVmSEFwcmxHdXBGdVBYY3pKSWUyRXI1bkR6SFNkQUhuaUJOVHhzZENqSm1TYjFYV3lNdEhNbmhmanl4M3BRRll4MXU0d0ozN3BJc3hVV0N1Sm9qRkJNejJFd2I1R1h3NjJnQ09KYmdCdlVGdFR4SUJtRlZaRVpRNV9iTEZ3YW9SQ1NydzdSb1ZkdWZ2aE5pdUTSAfQBQVVfeXFMT2xPckZweTJ4YXlVWDd0VTZRQjNEUzBWWWJ3V1NYbk9GRW5hLWVPaDlzYmxPQlNjNy1kZXRkLU13ajNhaVRnN05DY25WcGJyTUtPZ1ZZU3ByenN2T3pURmJuaXZPRUp4bjhzS1JZMXFhLVFjREhWdG1ETldCRk4yRjBiVThNdHR6b1A3amhueGUzbHY3enN3N3NIZEo4c3JUYV84enNVZDh1TThkSGlEcHBtR3ItOFdlbXRNOGMzRHpSZzU4aXIzME5McWFLNy1COGFCVjZmWk9BU0RxYXYtN3l4QUNNMmdTUzBQX1BkVE1RRzlNSA?oc=5",
-  "source": "LVZ - Leipziger Volkszeitung",
-  "region": "Germany",
-  "published": "2026-12-22T10:58:04+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-22T13:02:03.349637+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall bei Nerchau: Feuerwehr befreit eingeklemmten Mann - LVZ",
-  "original_summary": "Schwerer Unfall bei Nerchau: Feuerwehr befreit eingeklemmten Mann LVZ - Leipziger Volkszeitung",
-  "translated_from": "German"
- },
- {
-  "id": "39d8e51e9d458847",
-  "title": "Firefighters rescue trapped driver after two-car crash north of New Church",
-  "summary": "Firefighters rescue trapped driver after two-car crash north of New Church Shore Daily News",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3Y4VkJ2cXNvY2xSeG4wYkwxUkVzOGNJQVRhYWpwSHhTYmJPYmRmUVBMV0ljY0Rtc0cwM2dJcDNSaXR1M0Zra05KSnVYMmJFMnRDYUpxODVmLWpRdUZjMklNVW9LV2xUOXdlUW1SWmJmN0p4T0dFV0RCXzNwUzUyQXU1aGFCUktncmc1MFdIQVJ5djJsWTBKNjFpd3FYWDBidW1GUFU4a1NtLVZ4eElQOGtJY3k3dFFHNlhtSXRMaHB6UUc0ZjFqcXlaeGltbDFWU0JzYWN4NXR4cFk?oc=5",
-  "source": "Shore Daily News",
-  "region": "USA",
-  "published": "2026-12-22T10:36:14+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-22T10:52:42.340725+00:00",
-  "lang": "en"
- },
- {
-  "id": "4808797709eaed52",
-  "title": "Accident between car and truck: two people stuck between the sheets of metal",
-  "summary": "Collision between a car and a truck on the A31, between Longare and Albettone, towards Rovigo: two occupants were stuck in the passenger compartment ...",
-  "url": "https://www.oggitreviso.it/auto-e-camion-si-scontrano-sulla-a31-23-12-2026",
-  "source": "Oggi Treviso",
-  "region": "Italy",
-  "published": "2026-12-22T10:21:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "incastrat"
-  ],
-  "first_seen": "2026-12-23T08:17:03.502981+00:00",
-  "lang": "it",
-  "original_title": "Incidente tra auto e camion: due persone incastrate tra le lamiere",
-  "original_summary": "Scontro tra un’auto e un camion sulla A31, tra Longare e Albettone, in direzione Rovigo: due occupanti sono rimasti incastrati nell’abitacolo ...",
-  "translated_from": "Italian"
  }
 ]
