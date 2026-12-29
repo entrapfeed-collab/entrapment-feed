@@ -38,6 +38,23 @@
   "translated_from": "Spanish"
  },
  {
+  "id": "9ec52a050222068a",
+  "title": "Driver Extricated After White SUV Wedged Against Home in Silver Star Foothills",
+  "summary": "VERNON, B.C. - Emergency crews responded to a dramatic crash in the Silver Star foothills on Monday afternoon after a white SUV left the roadway and became wedged against the side of a home.",
+  "url": "https://www.exnews.net/vernon-news/driver-extricated-after-white-suv-wedged-against-home-in-silver-star-foothills",
+  "source": "ExNews.net",
+  "region": "Canada",
+  "published": "2026-12-28T16:40:00+00:00",
+  "image": "https://static.wixstatic.com/media/e30afb_3aee0dccd5c842a99cb90a7edfae70f8~mv2.jpg/v1/fill/w_1549,h_872,al_c,q_85/e30afb_3aee0dccd5c842a99cb90a7edfae70f8~mv2.jpg",
+  "score": 10,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-29T01:53:55.642749+00:00",
+  "lang": "en"
+ },
+ {
   "id": "2b61e917241a7776",
   "title": "Three-vehicle crash leaves one person trapped",
   "summary": "A three-vehicle crash leaves one person trapped La Tribuna de Ciudad Real",
@@ -3684,22 +3701,6 @@
    "trapped"
   ],
   "first_seen": "2026-12-22T13:01:56.076647+00:00",
-  "lang": "en"
- },
- {
-  "id": "ed6a331b04a25cb4",
-  "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
-  "summary": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene WKOW",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3B4Z1lFOWNxb2FCeC1hc3RocHJEaHI2eDlOVlItY3FpY3FRVmxrNmVKUHEwUHRrYTVmdUpWMHFkRVNlbnhabXptUDBDeDB5eG1XcXNSUmZVMWVhOXB5N3c0RjVzcENJZ2kwZzNYSmdIQUl2RkJ4bFMyTHVkc3JIXzVaaWI0YjJOblc3bGNjOUpJTmRyOVVPR1N3M05rVjRrWjZlRk1XMVZBby1PMHE5Nm9OTlJIRDFRcFdnWV95X0RIX2dMdkVvSlRtU2RmOHd3SVNZWmJIUWpvb1loeGc?oc=5",
-  "source": "WKOW",
-  "region": "USA",
-  "published": "2026-12-22T03:09:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2026-12-22T08:16:01.913807+00:00",
   "lang": "en"
  }
 ]

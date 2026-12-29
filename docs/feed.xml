@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 23:47:38 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 01:54:13 +0000</lastBuildDate>
 <item>
 <title>Traffic accident with three vehicles involved and one person trapped in Argamasilla de Alba</title>
 <link>https://www.lacomarcadepuertollano.com/provincia/accidente-trafico-tres-vehiculos-implicados-persona-atrapada-argamasilla-alba/20261228183113660595.html</link>
@@ -22,6 +22,16 @@
 <pubDate>Mon, 28 Dec 2026 17:04:57 +0000</pubDate>
 <category>Spain</category>
 <description>[Spain] They rescue a person trapped in an accident with three vehicles in Argamasilla de Alba El Semanal de La Mancha (Source: El Semanal de La Mancha)</description>
+</item>
+<item>
+<title>Driver Extricated After White SUV Wedged Against Home in Silver Star Foothills</title>
+<link>https://www.exnews.net/vernon-news/driver-extricated-after-white-suv-wedged-against-home-in-silver-star-foothills</link>
+<guid isPermaLink="false">9ec52a050222068a</guid>
+<pubDate>Mon, 28 Dec 2026 16:40:00 +0000</pubDate>
+<category>Canada</category>
+<description>[Canada] VERNON, B.C. - Emergency crews responded to a dramatic crash in the Silver Star foothills on Monday afternoon after a white SUV left the roadway and became wedged against the side of a home. (Source: ExNews.net)</description>
+<media:content url="https://static.wixstatic.com/media/e30afb_3aee0dccd5c842a99cb90a7edfae70f8~mv2.jpg/v1/fill/w_1549,h_872,al_c,q_85/e30afb_3aee0dccd5c842a99cb90a7edfae70f8~mv2.jpg" medium="image"/>
+<enclosure url="https://static.wixstatic.com/media/e30afb_3aee0dccd5c842a99cb90a7edfae70f8~mv2.jpg/v1/fill/w_1549,h_872,al_c,q_85/e30afb_3aee0dccd5c842a99cb90a7edfae70f8~mv2.jpg" type="image/jpeg" length="0"/>
 </item>
 <item>
 <title>Three-vehicle crash leaves one person trapped</title>
@@ -1730,13 +1740,5 @@
 <description>[UK] A man was left trapped in a van that turned on its side following a crash near Bodmin. Emergency services were called to the scene at Sweetshouse at 10pm on Friday (December 18) following report of a ... (Source: Cornwall Live)</description>
 <media:content url="https://i2-prod.cornwalllive.com/article11289669.ece/ALTERNATES/s1200d/0_Sweetshouse-near-Bodmin.jpg" medium="image"/>
 <enclosure url="https://i2-prod.cornwalllive.com/article11289669.ece/ALTERNATES/s1200d/0_Sweetshouse-near-Bodmin.jpg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Crash leaves driver pinned underneath vehicle, pronounced dead at the scene</title>
-<link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3B4Z1lFOWNxb2FCeC1hc3RocHJEaHI2eDlOVlItY3FpY3FRVmxrNmVKUHEwUHRrYTVmdUpWMHFkRVNlbnhabXptUDBDeDB5eG1XcXNSUmZVMWVhOXB5N3c0RjVzcENJZ2kwZzNYSmdIQUl2RkJ4bFMyTHVkc3JIXzVaaWI0YjJOblc3bGNjOUpJTmRyOVVPR1N3M05rVjRrWjZlRk1XMVZBby1PMHE5Nm9OTlJIRDFRcFdnWV95X0RIX2dMdkVvSlRtU2RmOHd3SVNZWmJIUWpvb1loeGc?oc=5</link>
-<guid isPermaLink="false">ed6a331b04a25cb4</guid>
-<pubDate>Tue, 22 Dec 2026 03:09:00 +0000</pubDate>
-<category>USA</category>
-<description>[USA] Crash leaves driver pinned underneath vehicle, pronounced dead at the scene WKOW (Source: WKOW)</description>
 </item>
 </channel></rss>
