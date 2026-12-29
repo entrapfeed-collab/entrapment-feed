@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 10:57:14 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 11:51:57 +0000</lastBuildDate>
 <item>
 <title>Person trapped after three vehicles crash in Yorkshire town</title>
 <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxPWmFwc0xvb3JYcWt5SW05SXpySjlXRjBRY1ZfVXlZcTVCdE5qX05HMzFUdG5KMjIzV3dKYmdxQkRQRG9WNF9wajRQdHdVNVJ5eHpUSUxwZlN2bGtlSUZlRWJLdkV2NUxUWGp6bERxVEU3cFdCVE9XeGFzcEptcHItUUZwS3A5b1BqeXBkZWxPYjRndw?oc=5</link>
@@ -30,12 +30,22 @@
 <description>[Germany] Car crashes into tree: two people trapped MOPO (Source: MOPO)</description>
 </item>
 <item>
-<title>Überschlagen und in Wrack eingeklemmt: Mann bei Unfall auf Autobahn in Franken schwer verletzt</title>
+<title>Nope: field of rubble and trapped person after car accident in Aschbach</title>
+<link>https://www.fireworld.at/2026/12/29/noe-truemmerfeld-und-eingeklemmte-person-nach-pkw-unfall-in-aschbach/</link>
+<guid isPermaLink="false">9de39e2adcf873f7</guid>
+<pubDate>Tue, 29 Dec 2026 03:35:00 +0000</pubDate>
+<category>Austria</category>
+<description>[Austria] ASCHBACH (Lower Austria): Later on Monday evening, December 28th, 2026, the Aschbach (Amstetten district), Sindelburg and Aukental fire departments were called to rescue people after ... (Source: Fireworld.at)</description>
+<media:content url="https://www.fireworld.at/wp-content/uploads/2026/12/Aschbach_Vu1.jpg" medium="image"/>
+<enclosure url="https://www.fireworld.at/wp-content/uploads/2026/12/Aschbach_Vu1.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Overturned and trapped in wreckage: man seriously injured in accident on motorway in Franconia</title>
 <link>https://www.msn.com/de-de/nachrichten/other/%C3%BCberschlagen-und-in-wrack-eingeklemmt-mann-bei-unfall-auf-autobahn-in-franken-schwer-verletzt/ar-AA2kxmTB</link>
 <guid isPermaLink="false">92ef6a833c5a140c</guid>
 <pubDate>Tue, 29 Dec 2026 02:27:14 +0000</pubDate>
 <category>Germany</category>
-<description>[Germany] Am Montagabend ist ein Mann bei einem Verkehrsunfall auf der A93 im Landkreis Hof schwer verletzt worden. Der 29-Jährige kam mit seinem Auto von der Fahrbahn ab, überschlug sich und kam auf dem Dach z ... (Source: Nordbayern on MSN)</description>
+<description>[Germany] On Monday evening, a man was seriously injured in a traffic accident on the A93 in the Hof district. The 29-year-old drove his car off the road, rolled over and ended up on its roof. (Source: Nordbayern on MSN)</description>
 </item>
 <item>
 <title>Trapped in an accident: Fire brigade frees motorists in Adelebsen</title>
@@ -132,6 +142,26 @@
 <description>[Brazil] Firefighters rescue truck driver trapped in vehicle after accident on BR-163 passaalimpomt.com.br (Source: passandoalimpomt.com.br)</description>
 </item>
 <item>
+<title>Engine block torn from car: driver seriously injured in accident in Aschbach</title>
+<link>https://www.nachrichten.at/panorama/chronik/motorblock-aus-auto-gerissen-lenker-bei-unfall-in-aschbach-schwer-verletzt;art58,4245265</link>
+<guid isPermaLink="false">df90680dea57fae2</guid>
+<pubDate>Mon, 28 Dec 2026 14:27:00 +0000</pubDate>
+<category>Austria</category>
+<description>[Austria] In a serious traffic accident in Aschbach, the engine block of a car was torn out of the vehicle. The trapped handlebar was seriously injured. (Source: nachrichten.at)</description>
+<media:content url="https://www4.nachrichten.at/images/og_image/?ogimg=https://www.nachrichten.at/storage/image/5/9/7/8/3678795_schwerer-verkehrunfall-in-aschbach_facebook_1HcVAs_HwEFHj.jpg" medium="image"/>
+<enclosure url="https://www4.nachrichten.at/images/og_image/?ogimg=https://www.nachrichten.at/storage/image/5/9/7/8/3678795_schwerer-verkehrunfall-in-aschbach_facebook_1HcVAs_HwEFHj.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Car driver trapped in crash in Aschbach: engine flew away</title>
+<link>https://kurier.at/chronik/niederoesterreich/aschbach-verkehrsunfall-amstetten-feuerwehr-c2-eingeklemmter/403216113</link>
+<guid isPermaLink="false">d94a8a77f6a9d4a5</guid>
+<pubDate>Mon, 28 Dec 2026 14:01:00 +0000</pubDate>
+<category>Austria</category>
+<description>[Austria] Firefighters rescued those trapped from the wrecked car. Rescue helicopter flew accident victims to Linz. The Aschbach-Markt fire department in the Amstetten district reported a serious car accident. A ... (Source: Kurier)</description>
+<media:content url="https://image.kurier.at/images/facebook/9402229/46-236801251.jpg?versionId=d40efcfbe33e" medium="image"/>
+<enclosure url="https://image.kurier.at/images/facebook/9402229/46-236801251.jpg?versionId=d40efcfbe33e" type="image/jpeg" length="0"/>
+</item>
+<item>
 <title>Jerome Idaho Crash: Person Extricated, Airlifted Sunday</title>
 <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1NPWkJkV2RDZ2h3a1BuMnVJdlFNYXdNaFFhcllKTGJucWdFSG9WQlpWUHpXMUpHT01iZk9BcTQwTHd1Si1vMzhyVm5TeEN6a1FJUE9IMXUtMDdXdlZMeXp6NUxSeXNjdS1NR3FnOFdmcTlaeXAxUHA4cFpWVko0cDIzX0tvaDdOU2c4elBHLUlVcTVHeF8zWjg4ME5EaEREUU1ieTZpMA?oc=5</link>
 <guid isPermaLink="false">b50eef7cdb189dc6</guid>
@@ -148,6 +178,14 @@
 <description>[Italy] The accident occurred on the evening of Monday 28 December, with the 118 rescuers and firefighters on site - UPDATING ... (Source: ParmaToday)</description>
 <media:content url="https://www.parmatoday.it/~media/horizontal-hi/39488087086461/img-20261228-wa0174.jpg" medium="image"/>
 <enclosure url="https://www.parmatoday.it/~media/horizontal-hi/39488087086461/img-20261228-wa0174.jpg" type="image/jpeg" length="0"/>
+</item>
+<item>
+<title>Two-car crash with one person trapped in vehicle, Charlotte NC</title>
+<link>https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWRNQ1JxSlVPRlg0TGNvT2pQYW1IdXZJeEdhbUgzY2pSU1JNdUtQWjNjMHYxWmJycDlBOEhtZzVUdzlVYms1Y1ZKOEZvRWI3SElvWTV2alYwY1ItQXlxNTV4R3MzVmNCTGVCUm44OGExUWp6M1h3MFZId1YwN1VjZzRtQUNQSnRQaWVvY1ltYkx2b25zcGxqbndGekxqQkE3SXlDYk5RTDBUTHk1c1JRSnlvWmZHM2dldXdZRHFGMA?oc=5</link>
+<guid isPermaLink="false">9a443b05e0e1d3d0</guid>
+<pubDate>Mon, 28 Dec 2026 12:05:47 +0000</pubDate>
+<category>USA</category>
+<description>[USA] Two-car crash with one person trapped in vehicle, Charlotte NC NewsBreak: Local News &amp; Alerts (Source: NewsBreak: Local News &amp; Alerts)</description>
 </item>
 <item>
 <title>A violent road accident required the extrication of the victims by emergency services</title>
@@ -1252,12 +1290,12 @@
 <description>[UK] Emergency services at scene of crash as person trapped in vehicle Belfast Telegraph (Source: Belfast Telegraph)</description>
 </item>
 <item>
-<title>Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne</title>
+<title>Vendée: a 55-year-old woman extricated after an accident on the RD 160 in Les Sables-d’Olonne</title>
 <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3AtbmlUOGstYjJZa2gtcU01bTczSVJ4cWFIaUhLcWZOTXRRejUyNVpsa0Zud25SOG41VHVyb3Z2dUt2ZndsV0lUSkh2c2Rmd0xZRVlYY05IVy0wSnFiME84aHc2UEVoVjBmTEtnN3NiX29la2pTdHVTYkRDMmNvd1FPemQ1dmF4Z0VGdXNkUGM4NWFwT2xGZWZRVUJpV3pheXo4T3FiTWxQMlo5T0FYVGg1ZlhBdmZ3TmRpN2lYM2lmWk0?oc=5</link>
 <guid isPermaLink="false">45f5fada55b98f1a</guid>
 <pubDate>Wed, 23 Dec 2026 14:31:16 +0000</pubDate>
 <category>France</category>
-<description>[France] Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne Vendée Info (Source: Vendée Info)</description>
+<description>[France] Vendée: a 55-year-old woman extricated after an accident on the RD 160 in Les Sables-d’Olonne Vendée Info (Source: Vendée Info)</description>
 </item>
 <item>
 <title>All lanes of Pee Dee Highway blocked after crash with entrapment</title>
@@ -1694,41 +1732,5 @@
 <pubDate>Tue, 22 Dec 2026 10:21:00 +0000</pubDate>
 <category>Italy</category>
 <description>[Italy] Collision between a car and a truck on the A31, between Longare and Albettone, towards Rovigo: two occupants were stuck in the passenger compartment ... (Source: Oggi Treviso)</description>
-</item>
-<item>
-<title>Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved?</title>
-<link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUFpUWhiYUNTYWVnY2N5T2FJWmtmUHRpMEEyQkpacHhvU0Utb2VCdm1nalo5N3JsS2Vwb0JHanNjbkJJQ2tubElrWVdaeTluNkU5LU1uZTFTNnk1UGNfWWZjcXI4SzdubmhKcE9tbmkwb2F4UnNSMEFRYmNXcXlOaTRVT2N1Wm1WMXlBckNfLVVtcGdjYTRreUdWMTY5ckxNSHZWY2JxWWZKRERCUDlqQWl4M2QySm9KSmt2QXlR?oc=5</link>
-<guid isPermaLink="false">e9243cb05f392750</guid>
-<pubDate>Tue, 22 Dec 2026 09:45:05 +0000</pubDate>
-<category>Germany</category>
-<description>[Germany] Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved? DAY24 (Source: TAG24)</description>
-</item>
-<item>
-<title>Firefighters and police attend Chalfont St Giles crash</title>
-<link>https://www.bucksfreepress.co.uk/news/26841236.firefighters-police-attend-chalfont-st-giles-crash/</link>
-<guid isPermaLink="false">5fef92a2f2ac7c57</guid>
-<pubDate>Tue, 22 Dec 2026 09:34:00 +0000</pubDate>
-<category>UK</category>
-<description>[UK] Firefighters and police attended a crash in Chalfont St Giles after an adult became trapped and needed assistance from emergency services. (Source: Bucks Free Press)</description>
-<media:content url="https://www.bucksfreepress.co.uk/resources/images/21342886.jpg?type=og-image&amp;xType=0&amp;yType=109" medium="image"/>
-<enclosure url="https://www.bucksfreepress.co.uk/resources/images/21342886.jpg?type=og-image&amp;xType=0&amp;yType=109" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>A driver was rescued after being trapped in his vehicle in an accident on the A-31 as it passed through Villena</title>
-<link>https://www.intercomarcal.com/villena/rescatado-un-conductor-tras-quedar-atrapado-en-su-vehiculo-en-un-accidente-en-la-a-31-a-su-paso-por-villena/</link>
-<guid isPermaLink="false">65c4d3b153c15b01</guid>
-<pubDate>Tue, 22 Dec 2026 08:49:55 +0000</pubDate>
-<category>Spain</category>
-<description>[Spain] The man suffered various fractures and multiple trauma after the car he was driving, equipped with a trailer, left the road and crashed into a sand slope. (Source: Actualitat de l´Alt Vinalopó, el Vinalopó Mitjà, l´Alcoià, El Comtat i l´Alacantí)</description>
-<media:content url="https://www.intercomarcal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-20.25.35.jpeg" medium="image"/>
-<enclosure url="https://www.intercomarcal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-20.25.35.jpeg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>The Valencia Provincial Firefighters Consortium invests 1.1 million euros in extrication tools for traffic accidents</title>
-<link>https://www.elperiodic.com/pvalencia/consorcio-provincial-bomberos-valencia-invierte-millones-euros-herramientas-excarcelacion-para-accidentes-trafico_1108643</link>
-<guid isPermaLink="false">fcfa3991dee685a5</guid>
-<pubDate>Tue, 22 Dec 2026 08:41:00 +0000</pubDate>
-<category>Spain</category>
-<description>[Spain] The Provincial Firefighters Consortium of Valencia, an organization dependent on the Provincial Council of Valencia, continues to strengthen its material resources with an investment of 1,120,715 euros destined to the acquisition ... (Source: El Periódico de Alicante)</description>
 </item>
 </channel></rss>

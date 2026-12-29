@@ -56,9 +56,29 @@
   "translated_from": "German"
  },
  {
+  "id": "9de39e2adcf873f7",
+  "title": "Nope: field of rubble and trapped person after car accident in Aschbach",
+  "summary": "ASCHBACH (Lower Austria): Later on Monday evening, December 28th, 2026, the Aschbach (Amstetten district), Sindelburg and Aukental fire departments were called to rescue people after ...",
+  "url": "https://www.fireworld.at/2026/12/29/noe-truemmerfeld-und-eingeklemmte-person-nach-pkw-unfall-in-aschbach/",
+  "source": "Fireworld.at",
+  "region": "Austria",
+  "published": "2026-12-29T03:35:00+00:00",
+  "image": "https://www.fireworld.at/wp-content/uploads/2026/12/Aschbach_Vu1.jpg",
+  "score": 8,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-29T11:51:33.166779+00:00",
+  "lang": "de",
+  "original_title": "Nö: Trümmerfeld und eingeklemmte Person nach Pkw-Unfall in Aschbach",
+  "original_summary": "ASCHBACH (NÖ): Am späteren Montagabend den 28.12.2026 wurde die Feuerwehr Aschbach (Bezirk Amstetten), Sindelburg und Aukental zu einer Menschenrettung nach e ...",
+  "translated_from": "German"
+ },
+ {
   "id": "92ef6a833c5a140c",
-  "title": "Überschlagen und in Wrack eingeklemmt: Mann bei Unfall auf Autobahn in Franken schwer verletzt",
-  "summary": "Am Montagabend ist ein Mann bei einem Verkehrsunfall auf der A93 im Landkreis Hof schwer verletzt worden. Der 29-Jährige kam mit seinem Auto von der Fahrbahn ab, überschlug sich und kam auf dem Dach z ...",
+  "title": "Overturned and trapped in wreckage: man seriously injured in accident on motorway in Franconia",
+  "summary": "On Monday evening, a man was seriously injured in a traffic accident on the A93 in the Hof district. The 29-year-old drove his car off the road, rolled over and ended up on its roof.",
   "url": "https://www.msn.com/de-de/nachrichten/other/%C3%BCberschlagen-und-in-wrack-eingeklemmt-mann-bei-unfall-auf-autobahn-in-franken-schwer-verletzt/ar-AA2kxmTB",
   "source": "Nordbayern on MSN",
   "region": "Germany",
@@ -68,7 +88,11 @@
   "tags": [
    "eingeklemmt"
   ],
-  "first_seen": "2026-12-29T10:57:01.615076+00:00"
+  "first_seen": "2026-12-29T10:57:01.615076+00:00",
+  "lang": "de",
+  "original_title": "Überschlagen und in Wrack eingeklemmt: Mann bei Unfall auf Autobahn in Franken schwer verletzt",
+  "original_summary": "Am Montagabend ist ein Mann bei einem Verkehrsunfall auf der A93 im Landkreis Hof schwer verletzt worden. Der 29-Jährige kam mit seinem Auto von der Fahrbahn ab, überschlug sich und kam auf dem Dach z ...",
+  "translated_from": "German"
  },
  {
   "id": "a732bff886e59705",
@@ -287,6 +311,45 @@
   "translated_from": "Portuguese"
  },
  {
+  "id": "df90680dea57fae2",
+  "title": "Engine block torn from car: driver seriously injured in accident in Aschbach",
+  "summary": "In a serious traffic accident in Aschbach, the engine block of a car was torn out of the vehicle. The trapped handlebar was seriously injured.",
+  "url": "https://www.nachrichten.at/panorama/chronik/motorblock-aus-auto-gerissen-lenker-bei-unfall-in-aschbach-schwer-verletzt;art58,4245265",
+  "source": "nachrichten.at",
+  "region": "Austria",
+  "published": "2026-12-28T14:27:00+00:00",
+  "image": "https://www4.nachrichten.at/images/og_image/?ogimg=https://www.nachrichten.at/storage/image/5/9/7/8/3678795_schwerer-verkehrunfall-in-aschbach_facebook_1HcVAs_HwEFHj.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-29T11:51:31.699153+00:00",
+  "lang": "de",
+  "original_title": "Motorblock aus Auto gerissen: Lenker bei Unfall in Aschbach schwer verletzt",
+  "original_summary": "Bei einem schweren Verkehrsunfall in Aschbach wurde der Motorblock eines Pkw aus dem Fahrzeug gerissen. Der eingeklemmte Lenker wurde schwer verletzt.",
+  "translated_from": "German"
+ },
+ {
+  "id": "d94a8a77f6a9d4a5",
+  "title": "Car driver trapped in crash in Aschbach: engine flew away",
+  "summary": "Firefighters rescued those trapped from the wrecked car. Rescue helicopter flew accident victims to Linz. The Aschbach-Markt fire department in the Amstetten district reported a serious car accident. A ...",
+  "url": "https://kurier.at/chronik/niederoesterreich/aschbach-verkehrsunfall-amstetten-feuerwehr-c2-eingeklemmter/403216113",
+  "source": "Kurier",
+  "region": "Austria",
+  "published": "2026-12-28T14:01:00+00:00",
+  "image": "https://image.kurier.at/images/facebook/9402229/46-236801251.jpg?versionId=d40efcfbe33e",
+  "score": 9,
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "first_seen": "2026-12-29T11:51:33.166435+00:00",
+  "lang": "de",
+  "original_title": "Pkw-Lenker bei Crash in Aschbach eingeklemmt: Motor flog davon",
+  "original_summary": "Feuerwehrleute retteten Eingeklemmten aus dem Autowrack. Rettungshubschrauber flog Unfallopfer nach Linz. Über einen schweren Pkw-Unfall berichtet die Feuerwehr Aschbach-Markt im Bezirk Amstetten. Ein ...",
+  "translated_from": "German"
+ },
+ {
   "id": "b50eef7cdb189dc6",
   "title": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday",
   "summary": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday Hoodline",
@@ -322,6 +385,22 @@
   "original_title": "Auto si schianta contro la rotatoria di via Emilio Lepido. Grave un 24enne incastrato nell'abitacolo, ferito anche un 37enne",
   "original_summary": "L'incidente nella serata di lunedì 28 dicembre, sul posto i soccorritori del 118 e i vigili del fuoco - IN AGGIORNAMENTO ...",
   "translated_from": "Italian"
+ },
+ {
+  "id": "9a443b05e0e1d3d0",
+  "title": "Two-car crash with one person trapped in vehicle, Charlotte NC",
+  "summary": "Two-car crash with one person trapped in vehicle, Charlotte NC NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWRNQ1JxSlVPRlg0TGNvT2pQYW1IdXZJeEdhbUgzY2pSU1JNdUtQWjNjMHYxWmJycDlBOEhtZzVUdzlVYms1Y1ZKOEZvRWI3SElvWTV2alYwY1ItQXlxNTV4R3MzVmNCTGVCUm44OGExUWp6M1h3MFZId1YwN1VjZzRtQUNQSnRQaWVvY1ltYkx2b25zcGxqbndGekxqQkE3SXlDYk5RTDBUTHk1c1JRSnlvWmZHM2dldXdZRHFGMA?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-28T12:05:47+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-29T11:51:20.816807+00:00",
+  "lang": "en"
  },
  {
   "id": "bd4103f8236ce611",
@@ -2666,8 +2745,8 @@
  },
  {
   "id": "45f5fada55b98f1a",
-  "title": "Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne",
-  "summary": "Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne Vendée Info",
+  "title": "Vendée: a 55-year-old woman extricated after an accident on the RD 160 in Les Sables-d’Olonne",
+  "summary": "Vendée: a 55-year-old woman extricated after an accident on the RD 160 in Les Sables-d’Olonne Vendée Info",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3AtbmlUOGstYjJZa2gtcU01bTczSVJ4cWFIaUhLcWZOTXRRejUyNVpsa0Zud25SOG41VHVyb3Z2dUt2ZndsV0lUSkh2c2Rmd0xZRVlYY05IVy0wSnFiME84aHc2UEVoVjBmTEtnN3NiX29la2pTdHVTYkRDMmNvd1FPemQ1dmF4Z0VGdXNkUGM4NWFwT2xGZWZRVUJpV3pheXo4T3FiTWxQMlo5T0FYVGg1ZlhBdmZ3TmRpN2lYM2lmWk0?oc=5",
   "source": "Vendée Info",
   "region": "France",
@@ -2678,7 +2757,11 @@
    "désincarcér",
    "incarcéré"
   ],
-  "first_seen": "2026-12-29T10:57:05.014417+00:00"
+  "first_seen": "2026-12-29T10:57:05.014417+00:00",
+  "lang": "fr",
+  "original_title": "Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne",
+  "original_summary": "Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne Vendée Info",
+  "translated_from": "French"
  },
  {
   "id": "94798338f742a03d",
@@ -3616,80 +3699,5 @@
   "original_title": "Incidente tra auto e camion: due persone incastrate tra le lamiere",
   "original_summary": "Scontro tra un’auto e un camion sulla A31, tra Longare e Albettone, in direzione Rovigo: due occupanti sono rimasti incastrati nell’abitacolo ...",
   "translated_from": "Italian"
- },
- {
-  "id": "e9243cb05f392750",
-  "title": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved?",
-  "summary": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved? DAY24",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUFpUWhiYUNTYWVnY2N5T2FJWmtmUHRpMEEyQkpacHhvU0Utb2VCdm1nalo5N3JsS2Vwb0JHanNjbkJJQ2tubElrWVdaeTluNkU5LU1uZTFTNnk1UGNfWWZjcXI4SzdubmhKcE9tbmkwb2F4UnNSMEFRYmNXcXlOaTRVT2N1Wm1WMXlBckNfLVVtcGdjYTRreUdWMTY5ckxNSHZWY2JxWWZKRERCUDlqQWl4M2QySm9KSmt2QXlR?oc=5",
-  "source": "TAG24",
-  "region": "Germany",
-  "published": "2026-12-22T09:45:05+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-22T09:55:03.023910+00:00",
-  "lang": "de",
-  "original_title": "Heftiger Unfall bei Grimma: BMW kracht gegen Baum, Fahrer im Auto eingeklemmt - war Alkohol im Spiel?",
-  "original_summary": "Heftiger Unfall bei Grimma: BMW kracht gegen Baum, Fahrer im Auto eingeklemmt - war Alkohol im Spiel? TAG24",
-  "translated_from": "German"
- },
- {
-  "id": "5fef92a2f2ac7c57",
-  "title": "Firefighters and police attend Chalfont St Giles crash",
-  "summary": "Firefighters and police attended a crash in Chalfont St Giles after an adult became trapped and needed assistance from emergency services.",
-  "url": "https://www.bucksfreepress.co.uk/news/26841236.firefighters-police-attend-chalfont-st-giles-crash/",
-  "source": "Bucks Free Press",
-  "region": "UK",
-  "published": "2026-12-22T09:34:00+00:00",
-  "image": "https://www.bucksfreepress.co.uk/resources/images/21342886.jpg?type=og-image&xType=0&yType=109",
-  "score": 7,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-22T17:49:57.160924+00:00",
-  "lang": "en"
- },
- {
-  "id": "65c4d3b153c15b01",
-  "title": "A driver was rescued after being trapped in his vehicle in an accident on the A-31 as it passed through Villena",
-  "summary": "The man suffered various fractures and multiple trauma after the car he was driving, equipped with a trailer, left the road and crashed into a sand slope.",
-  "url": "https://www.intercomarcal.com/villena/rescatado-un-conductor-tras-quedar-atrapado-en-su-vehiculo-en-un-accidente-en-la-a-31-a-su-paso-por-villena/",
-  "source": "Actualitat de l´Alt Vinalopó, el Vinalopó Mitjà, l´Alcoià, El Comtat i l´Alacantí",
-  "region": "Spain",
-  "published": "2026-12-22T08:49:55+00:00",
-  "image": "https://www.intercomarcal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-20.25.35.jpeg",
-  "score": 7,
-  "tags": [
-   "atrapad"
-  ],
-  "first_seen": "2026-12-22T09:00:20.083216+00:00",
-  "lang": "es",
-  "original_title": "Rescatado un conductor tras quedar atrapado en su vehículo en un accidente en la A-31 a su paso por Villena",
-  "original_summary": "El hombre sufrió diversas fracturas y politraumatismos después de que el coche que conducía, equipado con un remolque, se saliera de la vía y chocara contra un talud de arena.",
-  "translated_from": "Spanish"
- },
- {
-  "id": "fcfa3991dee685a5",
-  "title": "The Valencia Provincial Firefighters Consortium invests 1.1 million euros in extrication tools for traffic accidents",
-  "summary": "The Provincial Firefighters Consortium of Valencia, an organization dependent on the Provincial Council of Valencia, continues to strengthen its material resources with an investment of 1,120,715 euros destined to the acquisition ...",
-  "url": "https://www.elperiodic.com/pvalencia/consorcio-provincial-bomberos-valencia-invierte-millones-euros-herramientas-excarcelacion-para-accidentes-trafico_1108643",
-  "source": "El Periódico de Alicante",
-  "region": "Spain",
-  "published": "2026-12-22T08:41:00+00:00",
-  "image": "",
-  "score": 13,
-  "tags": [
-   "bomberos",
-   "excarcel"
-  ],
-  "first_seen": "2026-12-22T16:56:31.924968+00:00",
-  "lang": "es",
-  "original_title": "El Consorcio Provincial de Bomberos de Valencia invierte 1,1 millones de euros en herramientas de excarcelación para accidentes de tráfico",
-  "original_summary": "El Consorcio Provincial de Bomberos de Valencia, organismo dependiente de la Diputació de València, continúa reforzando sus recursos materiales con una inversión de 1.120.715 euros destinada a la adqu ...",
-  "translated_from": "Spanish"
  }
 ]
