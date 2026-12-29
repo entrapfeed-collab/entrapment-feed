@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "65fffffb5c85aee6",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmOTlkSW9WaXVzYXczRFFuam5vcWk5NnBNNjduOEEyWXVyYXhqdDVjd3NYRDlXaDN0V0JGRWNzb1RNYVdHZkhxc0lKbEFxd1FtOW5TZ1hPSE0wdEZmNzVyQXF6MXpsS1ZpVkQzdjNfMUJVQdIBd0FVX3lxTFBpTk1SZnFEa3pNUlkxQ0hwM1RoOVFhcTRteDZtWkl5RHBYVFpsT0dUTVZSeUE0RUZxb1c3bmpOWTVkZGVIckpmcVlkTU43QkN4eTlvd3g5RUY2dzdEd1p6LWlYVUw2Yll0c1JtMnZkOUZsZ1Z6YUY4?oc=5",
+   "title": "One person extricated following crash outside Midland city limits",
+   "content_text": "One person extricated following crash outside Midland city limits Yourbasin",
+   "image": null,
+   "date_published": "2026-12-29T17:13:23+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "Yourbasin"
+  },
+  {
    "id": "dcca2fc4239aa7c9",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2dOWWhxVlI3ZHJoTzE1TDhjQ0p2aFV6NVkwcU9mSmp1WVBhYTRuOHI3NU45UFhGb3FZcDd3TFN2OC1XeXhvd2FRbkZrdU9wMnpfMFNPRXNrMlpFUXJ1Zko2RnlPM2dxeHBxeG5lYXMycG5nY2QwNm9jUVN6M2lrY1JOZm1aNmJieUdTNFM2S20tSUtJRHRmMGItYTF1eGlmYzA4TVFRSGVldmliNjROVGdlUktJY0FsZEHSAe8BQVVfeXFMTWZVcUVQbmxwTEo0eUF4ZzJTSDJMMVNITVM0UFBNWW4wU1poOFcxN0NUQ21Oc2E1eFdnRTV1Y2FaNm5UU2lhUk1BOGZZTnk0QnRzYWtKVmtNNjZzQ19EeGFuN2ZHeFBNZ1NLa24xdGZLUkdON2E1NEp1VWFkTS1FMTFUQWkxQlRBVzBteWtWcDAxUkxvSHVTLWlxeFhBZDRQVzZqVjh1c2gwN25GUHN1TFZHdEg5dG1CVXNuSi0tSEVfUkhucVlrXzJWdzQ3NFptQmxnbUVxeWNyTmNpeDJMYXJEOS1xTGZsdFE2YlkyYWs?oc=5",
    "title": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police",
@@ -46,6 +60,19 @@
    "_source": "MyNewsLA.com"
   },
   {
+   "id": "8374887f57499075",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkJmNmhRU0puV3psTHRNM1dsdlVkQ1VxZVRjMEVvWVB1dElwUkhvbVU0c2ZxVzZtTHF2SnZSTTd1TTN2czE2N3Z2ZmpNUzVoNFcwTEVjX2YyLVhvaVFoWGU4NnBxMjZnaWFzQlJoNHJFVVJrM2Y3TldORV9zMk5GcXdZMmpydEtUTjBXQlRBaV8wYk4xYUE?oc=5",
+   "title": "Car overturns with people trapped inside in terrifying County Durham crash",
+   "content_text": "Car overturns with people trapped inside in terrifying County Durham crash The Northern Echo",
+   "image": null,
+   "date_published": "2026-12-29T14:22:52+00:00",
+   "tags": [
+    "UK",
+    "trapped"
+   ],
+   "_source": "The Northern Echo"
+  },
+  {
    "id": "3502a8ee5d7ad57a",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWh0dGI4d0JMbHoxdDg0M1lNcld3VklJMU5raEtfcTY3eUxUOS0yV1J3SnlDUTRQdlZaeklMSmcycWpaS3Z1cUxtSlVwSGNwVDMzZnFwRi1mejJzUk03aERYbVZsazFybFNCbWdYd3RELVB6UXlGZ3BWTWlaR044QU5WNlVYOUtVWGt2TjRPd01Ja1Q3bUpiXzBPenpacXRQNWhlQVpIQUp5M1IwTlhqNW5JVXNOSDlwN28tNXM5Ynd0Smky?oc=5",
    "title": "Collision between a car and a van on the Tosco-Romagnola road: the wound remains stuck in the passenger compartment",
@@ -71,6 +98,19 @@
     "preso às ferragens"
    ],
    "_source": "Cliquef5"
+  },
+  {
+   "id": "b9a6b14131565a45",
+   "url": "https://www.braunschweiger-zeitung.de/niedersachsen/braunschweig/article414057866/grosseinsatz-auf-der-b1-bei-lamme-person-bei-unfall-im-auto-eingeklemmt.html",
+   "title": "Major operation on the B1 near Lamme: Two people seriously injured in an accident",
+   "content_text": "In an accident involving three cars on Hannoversche Straße/B1, one person is trapped in the vehicle. The B1 is completely closed.",
+   "image": "https://img.sparknews.funkemedien.de/414058313/414058313_1798570107_v16_9_1600.jpeg",
+   "date_published": "2026-12-29T10:55:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Braunschweiger Zeitung"
   },
   {
    "id": "889cc4734f0c416c",
@@ -2681,46 +2721,6 @@
     "pinned"
    ],
    "_source": "Hoodline"
-  },
-  {
-   "id": "f7e891478275bc03",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHVkZG81ZVpOV2lmSWNwS1FieUNMakJmLXhRMjNacnFCcW5LOVhWSm1RN2ZCMVNhUzllR0xfX19EbEpYNVUwOG14MGpnNkNCaDdhMkpNdWpqZzEzRjdLNHBIRzZJZXNjTGhaSDBvVkhoZE51ak9NVy04SEFTUlpHMlc4Q3Rrb0s0eWlQT3pISF9sRUtFTWlzU3JXTHk2cUlsUWwzcWk1dlJyOEp1d0JMZDJBajV6dDh3Y1ZQc0lGbHFEVXpyRlYyOW1aRmN0UXpFMFJPMURCRHI4NjBWaWFHVg?oc=5",
-   "title": "Serious accident of an MZK bus in Opole. The driver was trapped in the vehicle, five people were injured",
-   "content_text": "Serious accident of an MZK bus in Opole. Driver trapped in the vehicle, five people injured. Tygodnik Ziemi Opolskiej",
-   "image": null,
-   "date_published": "2026-12-22T13:15:00+00:00",
-   "tags": [
-    "Poland",
-    "zakleszcz"
-   ],
-   "_source": "Tygodnik Ziemi Opolskiej"
-  },
-  {
-   "id": "854bfac0034cdbbb",
-   "url": "https://www.piananotizie.it/tamponamento-sullautostrada-autista-di-un-camion-incastrato-nellabitacolo/",
-   "title": "Collision on the motorway: driver of a truck stuck in the passenger compartment",
-   "content_text": "PRATO - The firefighters of the Prato Command intervened this afternoon around 6.30 pm on the A11 Firenze Mare motorway, in the stretch that goes from ...",
-   "image": null,
-   "date_published": "2026-12-22T13:02:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Piana Notizie"
-  },
-  {
-   "id": "fe7a68874f9d1e30",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1JPcjZ3ODNkaHR2eklaM2hIWUI4ZENMdm14WEZ3Q3lpQXdKenpyV19lNzB3NmVCVzJWU0FBQWQ4RHYwckdEQVNHanpYbjBzQ2NsR0NObkVrQWFILWVaSGtWN25YSGZnNm1kOWJwRzJ5S1VweklvcGhOb1AyU09YZTZDdmdYZjc3ZDZ1Vy1rVjB6TTZWcFpjMGYwb0tTdEJWOWxrWnlBVDhkQjNnUlZfOFpvZzhXRGFUQWNfdl9TYVBSVGxjcmRMQjBLZEdJblZXaWM4Vw?oc=5",
-   "title": "Car comes off the road in Cottbus-Döbbrick, driver freed",
-   "content_text": "Car comes off the road in Cottbus-Döbbrick, driver frees NIEDERLAUSITZ currently",
-   "image": null,
-   "date_published": "2026-12-22T13:00:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit"
-   ],
-   "_source": "NIEDERLAUSITZ aktuell"
   }
  ]
 }

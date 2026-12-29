@@ -1,5 +1,22 @@
 [
  {
+  "id": "65fffffb5c85aee6",
+  "title": "One person extricated following crash outside Midland city limits",
+  "summary": "One person extricated following crash outside Midland city limits Yourbasin",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmOTlkSW9WaXVzYXczRFFuam5vcWk5NnBNNjduOEEyWXVyYXhqdDVjd3NYRDlXaDN0V0JGRWNzb1RNYVdHZkhxc0lKbEFxd1FtOW5TZ1hPSE0wdEZmNzVyQXF6MXpsS1ZpVkQzdjNfMUJVQdIBd0FVX3lxTFBpTk1SZnFEa3pNUlkxQ0hwM1RoOVFhcTRteDZtWkl5RHBYVFpsT0dUTVZSeUE0RUZxb1c3bmpOWTVkZGVIckpmcVlkTU43QkN4eTlvd3g5RUY2dzdEd1p6LWlYVUw2Yll0c1JtMnZkOUZsZ1Z6YUY4?oc=5",
+  "source": "Yourbasin",
+  "region": "USA",
+  "published": "2026-12-29T17:13:23+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2026-12-29T18:58:10.572297+00:00",
+  "lang": "en"
+ },
+ {
   "id": "dcca2fc4239aa7c9",
   "title": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police",
   "summary": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police Patch",
@@ -49,6 +66,22 @@
   "lang": "en"
  },
  {
+  "id": "8374887f57499075",
+  "title": "Car overturns with people trapped inside in terrifying County Durham crash",
+  "summary": "Car overturns with people trapped inside in terrifying County Durham crash The Northern Echo",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkJmNmhRU0puV3psTHRNM1dsdlVkQ1VxZVRjMEVvWVB1dElwUkhvbVU0c2ZxVzZtTHF2SnZSTTd1TTN2czE2N3Z2ZmpNUzVoNFcwTEVjX2YyLVhvaVFoWGU4NnBxMjZnaWFzQlJoNHJFVVJrM2Y3TldORV9zMk5GcXdZMmpydEtUTjBXQlRBaV8wYk4xYUE?oc=5",
+  "source": "The Northern Echo",
+  "region": "UK",
+  "published": "2026-12-29T14:22:52+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-29T18:58:09.170555+00:00",
+  "lang": "en"
+ },
+ {
   "id": "3502a8ee5d7ad57a",
   "title": "Collision between a car and a van on the Tosco-Romagnola road: the wound remains stuck in the passenger compartment",
   "summary": "Collision between a car and a van on the Tosco-Romagnola road: the wound remains stuck in the passenger compartment ForlìToday",
@@ -86,6 +119,25 @@
   "original_title": "Motorista fica preso às ferragens após colisão entre caminhões em Nova Santa Helena e é resgatado pelos Bombeiros",
   "original_summary": "Motorista fica preso às ferragens após colisão entre caminhões em Nova Santa Helena e é resgatado pelos Bombeiros Cliquef5",
   "translated_from": "Portuguese"
+ },
+ {
+  "id": "b9a6b14131565a45",
+  "title": "Major operation on the B1 near Lamme: Two people seriously injured in an accident",
+  "summary": "In an accident involving three cars on Hannoversche Straße/B1, one person is trapped in the vehicle. The B1 is completely closed.",
+  "url": "https://www.braunschweiger-zeitung.de/niedersachsen/braunschweig/article414057866/grosseinsatz-auf-der-b1-bei-lamme-person-bei-unfall-im-auto-eingeklemmt.html",
+  "source": "Braunschweiger Zeitung",
+  "region": "Germany",
+  "published": "2026-12-29T10:55:00+00:00",
+  "image": "https://img.sparknews.funkemedien.de/414058313/414058313_1798570107_v16_9_1600.jpeg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-29T18:58:23.063391+00:00",
+  "lang": "de",
+  "original_title": "Großeinsatz auf der B1 bei Lamme: Zwei Personen bei Unfall schwer verletzt",
+  "original_summary": "Bei einem Unfall mit drei Autos auf der Hannoverschen Straße/B1 wird eine Person im Fahrzeug eingeklemmt. Die B1 ist vollgesperrt.",
+  "translated_from": "German"
  },
  {
   "id": "889cc4734f0c416c",
@@ -3641,63 +3693,5 @@
   ],
   "first_seen": "2026-12-22T22:45:16.386829+00:00",
   "lang": "en"
- },
- {
-  "id": "f7e891478275bc03",
-  "title": "Serious accident of an MZK bus in Opole. The driver was trapped in the vehicle, five people were injured",
-  "summary": "Serious accident of an MZK bus in Opole. Driver trapped in the vehicle, five people injured. Tygodnik Ziemi Opolskiej",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHVkZG81ZVpOV2lmSWNwS1FieUNMakJmLXhRMjNacnFCcW5LOVhWSm1RN2ZCMVNhUzllR0xfX19EbEpYNVUwOG14MGpnNkNCaDdhMkpNdWpqZzEzRjdLNHBIRzZJZXNjTGhaSDBvVkhoZE51ak9NVy04SEFTUlpHMlc4Q3Rrb0s0eWlQT3pISF9sRUtFTWlzU3JXTHk2cUlsUWwzcWk1dlJyOEp1d0JMZDJBajV6dDh3Y1ZQc0lGbHFEVXpyRlYyOW1aRmN0UXpFMFJPMURCRHI4NjBWaWFHVg?oc=5",
-  "source": "Tygodnik Ziemi Opolskiej",
-  "region": "Poland",
-  "published": "2026-12-22T13:15:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "zakleszcz"
-  ],
-  "first_seen": "2026-12-22T14:08:08.727235+00:00",
-  "lang": "pl",
-  "original_title": "Groźny wypadek autobusu MZK w Opolu. Kierowca zakleszczony w pojeździe, pięć osób poszkodowanych",
-  "original_summary": "Groźny wypadek autobusu MZK w Opolu. Kierowca zakleszczony w pojeździe, pięć osób poszkodowanych Tygodnik Ziemi Opolskiej",
-  "translated_from": "Polish"
- },
- {
-  "id": "854bfac0034cdbbb",
-  "title": "Collision on the motorway: driver of a truck stuck in the passenger compartment",
-  "summary": "PRATO - The firefighters of the Prato Command intervened this afternoon around 6.30 pm on the A11 Firenze Mare motorway, in the stretch that goes from ...",
-  "url": "https://www.piananotizie.it/tamponamento-sullautostrada-autista-di-un-camion-incastrato-nellabitacolo/",
-  "source": "Piana Notizie",
-  "region": "Italy",
-  "published": "2026-12-22T13:02:00+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-24T10:57:36.378567+00:00",
-  "lang": "it",
-  "original_title": "Tamponamento sull’autostrada: autista di un camion incastrato nell’abitacolo",
-  "original_summary": "PRATO - I Vigili del fuoco del Comando di Prato sono intervenuti questo pomeriggio verso le 18.30 sull’autostrada A11 Firenze Mare, nel tratto che va da ...",
-  "translated_from": "Italian"
- },
- {
-  "id": "fe7a68874f9d1e30",
-  "title": "Car comes off the road in Cottbus-Döbbrick, driver freed",
-  "summary": "Car comes off the road in Cottbus-Döbbrick, driver frees NIEDERLAUSITZ currently",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1JPcjZ3ODNkaHR2eklaM2hIWUI4ZENMdm14WEZ3Q3lpQXdKenpyV19lNzB3NmVCVzJWU0FBQWQ4RHYwckdEQVNHanpYbjBzQ2NsR0NObkVrQWFILWVaSGtWN25YSGZnNm1kOWJwRzJ5S1VweklvcGhOb1AyU09YZTZDdmdYZjc3ZDZ1Vy1rVjB6TTZWcFpjMGYwb0tTdEJWOWxrWnlBVDhkQjNnUlZfOFpvZzhXRGFUQWNfdl9TYVBSVGxjcmRMQjBLZEdJblZXaWM4Vw?oc=5",
-  "source": "NIEDERLAUSITZ aktuell",
-  "region": "Germany",
-  "published": "2026-12-22T13:00:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "befreit"
-  ],
-  "first_seen": "2026-12-22T14:07:59.059381+00:00",
-  "lang": "de",
-  "original_title": "Auto kommt in Cottbus-Döbbrick von der Straße ab, Fahrerin befreit",
-  "original_summary": "Auto kommt in Cottbus-Döbbrick von der Straße ab, Fahrerin befreit NIEDERLAUSITZ aktuell",
-  "translated_from": "German"
  }
 ]
