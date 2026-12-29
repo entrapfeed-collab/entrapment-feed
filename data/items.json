@@ -137,6 +137,23 @@
   "translated_from": "Italian"
  },
  {
+  "id": "88e7354fb601ab23",
+  "title": "SH35: Person trapped after serious crash between Ōpōtiki and Gisborne",
+  "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+  "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+  "source": "NZ Herald",
+  "region": "New Zealand",
+  "published": "2026-12-29T12:52:00+00:00",
+  "image": "https://www.nzherald.co.nz/resizer/v2/4RXGG6OUFRBATJCUP2QGDLXN7Y.jpg?auth=0e5f35176b1af413ca571cfaee0164dc30335aadc36241fa88a4c1f13629d114&width=1200&height=675&quality=70&smart=true",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-29T21:47:55.981907+00:00",
+  "lang": "en"
+ },
+ {
   "id": "3f0f5ea48e7970e1",
   "title": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters",
   "summary": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters Cliquef5",
@@ -155,6 +172,23 @@
   "original_title": "Motorista fica preso às ferragens após colisão entre caminhões em Nova Santa Helena e é resgatado pelos Bombeiros",
   "original_summary": "Motorista fica preso às ferragens após colisão entre caminhões em Nova Santa Helena e é resgatado pelos Bombeiros Cliquef5",
   "translated_from": "Portuguese"
+ },
+ {
+  "id": "4d16eb9d8648c7d5",
+  "title": "Person trapped after serious crash on SH35",
+  "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+  "url": "https://www.sunlive.co.nz/news/388525-person-trapped-after-serious-crash-on-sh35.html",
+  "source": "SunLive",
+  "region": "New Zealand",
+  "published": "2026-12-29T11:56:00+00:00",
+  "image": "https://cdn.sunlive.co.nz/images/sunlive/301226seriouscrash1.jpg",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-29T21:47:55.981653+00:00",
+  "lang": "en"
  },
  {
   "id": "842d4c33823f2d2d",
@@ -3656,40 +3690,5 @@
   ],
   "first_seen": "2026-12-22T16:56:20.091298+00:00",
   "lang": "en"
- },
- {
-  "id": "41e4dcdf359cac91",
-  "title": "Penghu County car crash leaves driver trapped inside wrecked vehicle",
-  "summary": "Penghu County car crash leaves driver trapped inside wrecked vehicle The Taiwan Times",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc09lTmFOOG5ZMDYyNnFJZzNQb2pRUUZlY19kWElLdk5ZSGRsVVpVei03Wk00VWsxLXJvaWh4NzIxYXRlQTh0RHlGNnJoNzV4VFIyOFZ2d0dZbEdzNXMtbEp6Q2tpcFZWcWJfdS1UYUpuTkZ5Yi1mRXRqTkh1SHVoV1R3OHVSdmY0NFpmWE9tRENEcV9Ec3VQeGJOeG9ub0phNDZ2V3RJOFY?oc=5",
-  "source": "The Taiwan Times",
-  "region": "USA",
-  "published": "2026-12-22T15:52:08+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-22T16:56:10.472444+00:00",
-  "lang": "en"
- },
- {
-  "id": "f5310a72987e4037",
-  "title": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO)",
-  "summary": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO) Straight from Opole Province",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3J0OS1qS3hrZW5VSjMxUGIwcnlHc1BBbmRHQmF0WnpSOUduVHRlS1c0ZG5DT0doNTh6OUhHNkVsZWFFX09kRFhPYVNjV1lySkx0VEcyekZCZkt3RFk0aElHYm5CQ0IzWl9pMGxtT21jSElrZW9PRWtnc1R1TGN2a29VdHVFZjNvZGZqZG9MeGRudG9ZVGJ4U1NRSnVyY3JXeVVIeGJR?oc=5",
-  "source": "Prosto z Opolskiego",
-  "region": "Poland",
-  "published": "2026-12-22T15:45:00+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "zakleszcz"
-  ],
-  "first_seen": "2026-12-22T15:54:42.003551+00:00",
-  "lang": "pl",
-  "original_title": "Groźny wypadek autobusu MZK w Opolu. Kierowca zakleszczony w pojeździe(WIDEO)",
-  "original_summary": "Groźny wypadek autobusu MZK w Opolu. Kierowca zakleszczony w pojeździe(WIDEO) Prosto z Opolskiego",
-  "translated_from": "Polish"
  }
 ]

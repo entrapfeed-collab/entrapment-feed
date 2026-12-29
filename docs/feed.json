@@ -113,6 +113,20 @@
    "_source": "ForlìToday"
   },
   {
+   "id": "88e7354fb601ab23",
+   "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+   "title": "SH35: Person trapped after serious crash between Ōpōtiki and Gisborne",
+   "content_text": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+   "image": "https://www.nzherald.co.nz/resizer/v2/4RXGG6OUFRBATJCUP2QGDLXN7Y.jpg?auth=0e5f35176b1af413ca571cfaee0164dc30335aadc36241fa88a4c1f13629d114&width=1200&height=675&quality=70&smart=true",
+   "date_published": "2026-12-29T12:52:00+00:00",
+   "tags": [
+    "New Zealand",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "NZ Herald"
+  },
+  {
    "id": "3f0f5ea48e7970e1",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd3RBWHMwU2xVM2NLbDdrUzk3bHNtb0YwVHpoeW8wR3RMeWI4cVgwU01nM3BtTWtZdVkzS002ckszQWpFbklYR2x2Z2FYd0paRU91bUM0NnhDR09JOF95VWcxdGU0bGFXNjZSdjNkWU1PTFl4SEJ1dDNMa2tmdW5PYkpJMS1PLUFkbDExeGNIZ3puOGFqTjNLSGxWekJLYWRLVVFtMVZLV1R6ZzZ2cndZcVRyTWNWa25SSnpfZGRiTkQzbUV3LVpmbTRkSzRwN2tsVVhrVm8tMlBHQjd6RFYtYUZ6Wlh4dmVtcEFIZ0Q4RQ?oc=5",
    "title": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters",
@@ -125,6 +139,20 @@
     "preso às ferragens"
    ],
    "_source": "Cliquef5"
+  },
+  {
+   "id": "4d16eb9d8648c7d5",
+   "url": "https://www.sunlive.co.nz/news/388525-person-trapped-after-serious-crash-on-sh35.html",
+   "title": "Person trapped after serious crash on SH35",
+   "content_text": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+   "image": "https://cdn.sunlive.co.nz/images/sunlive/301226seriouscrash1.jpg",
+   "date_published": "2026-12-29T11:56:00+00:00",
+   "tags": [
+    "New Zealand",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "SunLive"
   },
   {
    "id": "842d4c33823f2d2d",
@@ -2696,32 +2724,6 @@
     "extricated"
    ],
    "_source": "Current Publishing"
-  },
-  {
-   "id": "41e4dcdf359cac91",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc09lTmFOOG5ZMDYyNnFJZzNQb2pRUUZlY19kWElLdk5ZSGRsVVpVei03Wk00VWsxLXJvaWh4NzIxYXRlQTh0RHlGNnJoNzV4VFIyOFZ2d0dZbEdzNXMtbEp6Q2tpcFZWcWJfdS1UYUpuTkZ5Yi1mRXRqTkh1SHVoV1R3OHVSdmY0NFpmWE9tRENEcV9Ec3VQeGJOeG9ub0phNDZ2V3RJOFY?oc=5",
-   "title": "Penghu County car crash leaves driver trapped inside wrecked vehicle",
-   "content_text": "Penghu County car crash leaves driver trapped inside wrecked vehicle The Taiwan Times",
-   "image": null,
-   "date_published": "2026-12-22T15:52:08+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "The Taiwan Times"
-  },
-  {
-   "id": "f5310a72987e4037",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3J0OS1qS3hrZW5VSjMxUGIwcnlHc1BBbmRHQmF0WnpSOUduVHRlS1c0ZG5DT0doNTh6OUhHNkVsZWFFX09kRFhPYVNjV1lySkx0VEcyekZCZkt3RFk0aElHYm5CQ0IzWl9pMGxtT21jSElrZW9PRWtnc1R1TGN2a29VdHVFZjNvZGZqZG9MeGRudG9ZVGJ4U1NRSnVyY3JXeVVIeGJR?oc=5",
-   "title": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO)",
-   "content_text": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO) Straight from Opole Province",
-   "image": null,
-   "date_published": "2026-12-22T15:45:00+00:00",
-   "tags": [
-    "Poland",
-    "zakleszcz"
-   ],
-   "_source": "Prosto z Opolskiego"
   }
  ]
 }
