@@ -1,5 +1,61 @@
 [
  {
+  "id": "0be8c7ffab9380e5",
+  "title": "Vehicle crash with extrication on Joedell Road, Houston TX",
+  "summary": "Vehicle crash with extrication on Joedell Road, Houston TX NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjY2blc2bXc0U3hDOU5rTUdHbm9rcjVnRmhrdkU2SHhhWVRLYkxYUVBsaHJpWHZVb2FFQ2xkR2dHVUFsMVhGc2ozeThYcHEtZkd6TkZjbHNZVzNfYXA1d2J1OWlRSWljaVl5dEI2VzVmc3ZQRUJPV0xUSzRuZ1dYNFZkdU9VeDllR2NvaV9aQnNPUExMaEVKQVJjVTBhTG9OaTR0dm1WOHlQVFJESzUwN0FuVVl1UQ?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-30T11:37:10+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "extrication"
+  ],
+  "first_seen": "2026-12-30T12:59:51.287952+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "f758cdf89d8a9e48",
+  "title": "Employee trapped in automatic feeding machine on farm",
+  "summary": "An employee became trapped in an automatic feeding machine on a farm on Voorstsestraat in Voorst (municipality of Oude IJsselstreek) on Wednesday afternoon. The victim was freed by fire brigade and ambulance.",
+  "url": "https://www.gelderlander.nl/112-nieuws-oude-ijsselstreek/medewerker-bekneld-in-automatische-voermachine-op-boerderij~a67dc1c3f/",
+  "source": "gelderlander.nl",
+  "region": "Netherlands",
+  "published": "2026-12-30T11:03:00+00:00",
+  "image": "https://images.gelderlander.nl/YTQyYzUyZDA5MjNhMDBmNGFjNWMvZGlvLzI4MTcxNTYyOS9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/ongeluk-op-een-boerderij-in-voorst",
+  "score": 10,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-30T13:00:09.270468+00:00",
+  "lang": "nl",
+  "original_title": "Medewerker bekneld in automatische voermachine op boerderij",
+  "original_summary": "Een medewerker is woensdagmiddag op een boerderij aan de Voorstsestraat in Voorst (gemeente Oude IJsselstreek) bekneld geraakt in een automatische voermachine. Het slachtoffer is door brandweer en ambulance bevrijd.",
+  "translated_from": "Dutch"
+ },
+ {
+  "id": "e2fd546e8690d590",
+  "title": "Employee trapped in automatic feeding machine on farm in Voorst",
+  "summary": "Employee trapped in automatic feeding machine on farm in Voorst De Gelderlander",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMkh5R0ozejFhbG9FYnJkZjRGVlJpZkI3bjVCN29Fc2kwRWJGaG5FbjZRZ2R4X1dKRHZxYk1EN1hRQnVWWkNBOHhGeWxMS3FhWHMybUZBT0V0OVBLaUsyWUg3RzFlTzUtaFRHckJoUi12UjN6TnMyZEdPMkJKYnlNc29lNXRIejhMNzFTZ2JxWGRRTVJob1lDOWUyNlBOMkROa2dvUjlhX2pnODU5YkhkOEZzLTFydnB2XzJBN0hRU2NDbC1yVUxkZmllMjdtYXQ5V3hV?oc=5",
+  "source": "De Gelderlander",
+  "region": "Netherlands",
+  "published": "2026-12-30T11:03:00+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-30T13:00:09.273347+00:00",
+  "lang": "nl",
+  "original_title": "Medewerker bekneld in automatische voermachine op boerderij in Voorst",
+  "original_summary": "Medewerker bekneld in automatische voermachine op boerderij in Voorst De Gelderlander",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "92b8ed55c79f3b76",
   "title": "Motorist trapped after collision with truck in Zevenbergen",
   "summary": "A motorist was trapped on Wednesday morning in a collision with a truck on the Hazeldonkse Zandweg in Zevenbergen. The fire brigade had to free the driver from the car. It is not known how the driver is doing.",
@@ -2045,6 +2101,25 @@
   "translated_from": "German"
  },
  {
+  "id": "35db3f61e75bea64",
+  "title": "Driver is trapped in wreckage after car crashes into pole on SE-230, in Nossa Senhora das Dores",
+  "summary": "Driver is trapped in wreckage after car crashes into pole on SE-230, in Nossa Senhora das Dores G1",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM21ibXJUNmxNcG5tNXFNSW5mR1ZIZHE1VTlHQU1vbmNQNnhsYlVIa3F5VUp5RmxNSWRYSmdIaV9oNnNkVm53aHdtejF1ZGFYLU9LNWpod2VyVGhQOWQ0MnFvWUNfdEJTdXd5a0lLeW5NSE5KcXZiems4UGYzOU5oeVRka2h5aFBHc0V4YTFMeEdJUHo5V0c4eHhlUWh5UHBzeTlCb3cyMDZmNVJDSHNvak9Pc2ZYOGtWSUlrdUJuMllDQWlmUm42MHdZVkVhRV9xc2IwX2pZWGdHYm1GbVNzVTlDR0xQcHhS0gH3AUFVX3lxTE9uWTV6R2NQcGJGcmVuQ2hHeXBGeVJ3X0hYc2pIdzBhS01YanAycU5tX0Z2WnFzYUlRWjVOcF9qQ2lnWGNGQmlJYXBuNFhQckl6ZlVuUjItWHE2cGcxYl9MamtlQmxFSVFvMi0tZ2RxYWR0MFlzRnZnRDBVTFFFbWZvbTlwQUI4R2RKM3lCeHc5UkNkZ1pvM0FfbDJQU2xhcFpJQzVQX1d5REl6WE83SzZDY1cyX0wxb3NCVmRzNmw5WmlYNXotUkhQOTM0LWVEZVdHeGdRVjB5b2ppYXlkMl96bEpMWVVVRUFrSklodl85a2FGak1CcnM?oc=5",
+  "source": "G1",
+  "region": "Brazil",
+  "published": "2026-12-26T13:36:14+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-30T13:00:13.461018+00:00",
+  "lang": "pt",
+  "original_title": "Motorista fica preso às ferragens após carro bater em poste na SE-230, em Nossa Senhora das Dores",
+  "original_summary": "Motorista fica preso às ferragens após carro bater em poste na SE-230, em Nossa Senhora das Dores G1",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "d75f3d0b2e5b50f7",
   "title": "Accident on the B51: Driver runs into oncoming traffic",
   "summary": "Two cars collide head-on on the B51 near Bassum. The fire department has to get three trapped people out of the wreckage. Investigators are now concerned with what put the 64-year-old on the wrong track.",
@@ -3592,82 +3667,6 @@
    "trapped"
   ],
   "first_seen": "2026-12-23T08:16:41.730753+00:00",
-  "lang": "en"
- },
- {
-  "id": "b5f9d8b91c962af0",
-  "title": "POL-FR: Freiburg: Cyclist injured and trapped after a traffic accident",
-  "summary": "Freiburg (ots) - On Wednesday morning, December 23rd, 2026, around 8:50 a.m., there was a traffic accident in the intersection area of ​​Rankackerweg/Opfinger Straße/Krozinger Straße, in which...",
-  "url": "https://www.presseportal.de/blaulicht/pm/110970/6415944",
-  "source": "presseportal.de",
-  "region": "Germany",
-  "published": "2026-12-23T06:50:00+00:00",
-  "image": "https://www.presseportal.de/some-default.jpg",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-23T15:54:38.819514+00:00",
-  "lang": "de",
-  "original_title": "POL-FR: Freiburg: Fahrradfahrer nach Verkehrsunfall verletzt und eingeklemmt",
-  "original_summary": "Freiburg (ots) - Am Mittwochmorgen, 23.12.2026, gegen 8.50 Uhr, kam es im Kreuzungsbereich Rankackerweg/Opfinger Straße/Krozinger Straße zu einem Verkehrsunfall, an dem ein...",
-  "translated_from": "German"
- },
- {
-  "id": "ac552159982b8f3b",
-  "title": ": Badenova employees free a trapped cyclist in Freiburg",
-  "summary": "Didn't hesitate for a second: Badenova employees freed a cyclist trapped under a car in Freiburg on Tuesday morning - even before the fire department arrived. The police are currently looking for the person who caused the accident.",
-  "url": "https://www.schwarzwaelder-bote.de/lokales/freiburg/lob-von-der-feuerwehr-badenova-mitarbeiter-befreien-eingeklemmten-radfahrer-in-freiburg-79892632.html",
-  "source": "Schwarzwälder Bote",
-  "region": "Germany",
-  "published": "2026-12-23T06:46:00+00:00",
-  "image": "https://cdn.schwarzwaelder-bote.de/2026/12/23/23f258ab-4747-48b3-9e3c-3c233dea47dc.jpg?width=1200&crop=4284%2C2410%2C0%2C1651&format=webp&token=93dba8d1845dc0344daf98190a4b836b345c1eaa8d29c5991baf5b69eb4075a0",
-  "score": 12,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-23T14:59:06.628045+00:00",
-  "lang": "de",
-  "original_title": ": Badenova-Mitarbeiter befreien eingeklemmten Radfahrer in Freiburg",
-  "original_summary": "Keine Sekunde gezögert: Mitarbeiter der Badenova haben am Dienstagmorgen in Freiburg einen unter einem Auto eingeklemmten Radfahrer befreit – noch bevor die Feuerwehr eintraf. Die Polizei sucht derweil nach dem Unfallverursacher.",
-  "translated_from": "German"
- },
- {
-  "id": "87cba91bf594450b",
-  "title": "Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene",
-  "summary": "Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene TV Prato",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUxHcTBDTUxzX0FPZ3BkLUhkM0tUMnktR3FYZU9NYWxhUW01T3pKZkdscm40cFFodWRxaDJteHBrRDNVMnZlLWhQcmtZU3R4dm85T194Z0R4OVpCUFVxcGVkNGduVUR6c2FWOFd1MjVtbU1qNFNUbTJ5MFpUVkpvY1BOOEZtYm1rT25OMm1MZnlUaXBQdlRaZ2pBdDMzYXlXQklTaUM2ckJxUVNPc1M1Q3hOeDBTQ1NlcTJhTk41OFd3QQ?oc=5",
-  "source": "Tv Prato",
-  "region": "Italy",
-  "published": "2026-12-23T06:21:30+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-30T01:05:19.265601+00:00",
-  "lang": "it",
-  "original_title": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco",
-  "original_summary": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco Tv Prato",
-  "translated_from": "Italian"
- },
- {
-  "id": "ce5f0af6519c3158",
-  "title": "Driver trapped after car leaves roadway, hits embankment, goes airborne and rolls over in wooded area near Woodstock",
-  "summary": "A man was hospitalized after his vehicle went off the roadway into a wooded area, struck an embankment, went airborne and rolled over, leaving him trapped inside near Woodstock Tuesday evening, fire officials said.",
-  "url": "https://www.lakemchenryscanner.com/2026/12/23/driver-trapped-after-car-leaves-roadway-hits-embankment-goes-airborne-and-rolls-over-in-wooded-area-near-woodstock/",
-  "source": "Lake and McHenry County Scanner",
-  "region": "USA",
-  "published": "2026-12-23T05:34:00+00:00",
-  "image": "https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/WFRD-Lily-Pond-Rollover-12_22_26-0004-scaled.jpg",
-  "score": 7,
-  "tags": [
-   "trapped"
-  ],
-  "first_seen": "2026-12-23T19:51:30.456245+00:00",
   "lang": "en"
  }
 ]
