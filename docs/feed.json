@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "92b8ed55c79f3b76",
+   "url": "https://www.omroepbrabant.nl/nieuws/6041474/automobilist-bekneld-na-botsing-met-vrachtwagen-in-zevenbergen",
+   "title": "Motorist trapped after collision with truck in Zevenbergen",
+   "content_text": "A motorist was trapped on Wednesday morning in a collision with a truck on the Hazeldonkse Zandweg in Zevenbergen. The fire brigade had to free the driver from the car. It is not known how the driver is doing.",
+   "image": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzY0ODctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1Dd0ZqNzVqaEZjSGVpcnlpWjJ1ZlU4SUVqQUJ5NUdoME02TTR3NnVIUFRnJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY=",
+   "date_published": "2026-12-30T09:23:14+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "Omroep Brabant: het laatste nieuws uit Brabant, sport en informatie uit jouw regio."
+  },
+  {
    "id": "9bd405673f93340e",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGpBY0gtMDN6cEV5QWd6WDBtRkxJNWR0Rng0MHdnY3YzNlM4VWJkdXAxOTkza05lblBGWlJwQkU0NnJ5YmRoQWFVUlk5SWxyVEVhNGJXZm5ra1hYc2JMWkZVaXRMaGFaVGxaRGdfR3F0a245RGp0OWZqQm9VQTFfSnVjTWF1alpOYzk0X0N4VDJsYVFpM2MyZU9zMlVEOVlXMTZIWGF5VQ?oc=5",
    "title": "Truck on its side in accident in Ede: driver trapped",
@@ -31,6 +45,34 @@
     "pinned"
    ],
    "_source": "Facebook"
+  },
+  {
+   "id": "6d18f28508444359",
+   "url": "https://www.lasemainedespyrenees.fr/accident-sur-la-route-de-la-mongie-une-voiture-se-retrouve-sur-le-toit-lacces-a-la-station-coupe/",
+   "title": "Accident on the road to La Mongie: a car ends up on the roof, access to the station cut off",
+   "content_text": "An accident involving two cars occurred on the D918 this Wednesday, December 30, near Gripp, between Bagnères-de-Bigorre and La Mongie. Firefighters are mobilized to extricate a p...",
+   "image": null,
+   "date_published": "2026-12-30T01:04:00+00:00",
+   "tags": [
+    "France",
+    "désincarcér",
+    "pompiers"
+   ],
+   "_source": "La Semaine des Pyrénées"
+  },
+  {
+   "id": "5f7f35839160062b",
+   "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+   "title": "SH35: 3 injured in serious crash between Ōpōtiki and Gisborne",
+   "content_text": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+   "image": "https://www.nzherald.co.nz/resizer/v2/4RXGG6OUFRBATJCUP2QGDLXN7Y.jpg?auth=0e5f35176b1af413ca571cfaee0164dc30335aadc36241fa88a4c1f13629d114&width=1200&height=675&quality=70&smart=true",
+   "date_published": "2026-12-29T21:12:00+00:00",
+   "tags": [
+    "New Zealand",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "NZ Herald"
   },
   {
    "id": "9530520592a59ff2",
@@ -2685,48 +2727,6 @@
     "extricated"
    ],
    "_source": "Lake and McHenry County Scanner"
-  },
-  {
-   "id": "4b59c7adfaff55ce",
-   "url": "https://www.msn.com/en-us/news/other/upstate-man-dies-after-being-extricated-from-vehicle-following-head-on-crash/ar-AA2k85so",
-   "title": "Upstate man dies after being extricated from vehicle following head-on crash",
-   "content_text": "Upstate man dies after being extricated from vehicle following head-on crash WYFF",
-   "image": null,
-   "date_published": "2026-12-23T00:02:00+00:00",
-   "tags": [
-    "USA",
-    "extricate",
-    "extricated"
-   ],
-   "_source": "WYFF"
-  },
-  {
-   "id": "dd9cbea072e8154c",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzE0eDhaZHRwSzVWTk1YWXVuc1RqTXdUZHpfWEJXXzNQZnZxd2RaZVZYVUloelVVWGFMbElTRVBWekhqakpHb2ZuejNSSVJIU0JMdTNYUG1lazlHcFlpeDZSVkpqQmItbTVXQUdSZzh4SmpXb3JhLTcwUnhyT0hHYlJLRDU4Q0N5MndrSFlVeHJ2MDBkY2c?oc=5",
-   "title": "Motorist trapped after collision with tram Loevesteinlaan The Hague",
-   "content_text": "Motorist trapped after collision with tram Loevesteinlaan The Hague District8.net",
-   "image": null,
-   "date_published": "2026-12-22T23:57:58+00:00",
-   "tags": [
-    "Netherlands",
-    "beknel",
-    "bekneld"
-   ],
-   "_source": "District8.net"
-  },
-  {
-   "id": "228bb50ff01924ef",
-   "url": "https://www.mopo.de/im-norden/schleswig-holstein/auto-kracht-gegen-baum-feuerwehr-muss-schwerverletzten-aus-wrack-befreien/5152272",
-   "title": "Serious accident in the Schleswig-Flensburg district: A 23-year-old driver drove his car off the road and hit a tree...",
-   "content_text": "The 23-year-old was trapped in the wreckage. The rescuers had to cut off the roof to save the seriously injured man.",
-   "image": "https://image.mopo.de/5152279.jpg?imageId=5152279&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "date_published": "2026-12-22T21:18:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Hamburger Morgenpost"
   }
  ]
 }

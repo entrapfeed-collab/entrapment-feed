@@ -1,5 +1,25 @@
 [
  {
+  "id": "92b8ed55c79f3b76",
+  "title": "Motorist trapped after collision with truck in Zevenbergen",
+  "summary": "A motorist was trapped on Wednesday morning in a collision with a truck on the Hazeldonkse Zandweg in Zevenbergen. The fire brigade had to free the driver from the car. It is not known how the driver is doing.",
+  "url": "https://www.omroepbrabant.nl/nieuws/6041474/automobilist-bekneld-na-botsing-met-vrachtwagen-in-zevenbergen",
+  "source": "Omroep Brabant: het laatste nieuws uit Brabant, sport en informatie uit jouw regio.",
+  "region": "Netherlands",
+  "published": "2026-12-30T09:23:14+00:00",
+  "image": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzY0ODctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1Dd0ZqNzVqaEZjSGVpcnlpWjJ1ZlU4SUVqQUJ5NUdoME02TTR3NnVIUFRnJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY=",
+  "score": 11,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2026-12-30T09:54:03.501019+00:00",
+  "lang": "nl",
+  "original_title": "Automobilist bekneld na botsing met vrachtwagen in Zevenbergen",
+  "original_summary": "Een automobilist is woensdagochtend bekneld geraakt bij een botsing met een vrachtwagen op de Hazeldonkse Zandweg in Zevenbergen. De brandweer moest de bestuurder uit de auto bevrijden. Hoe het met de automobilist gaat, is niet bekend.",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "9bd405673f93340e",
   "title": "Truck on its side in accident in Ede: driver trapped",
   "summary": "Truck on its side in accident in Ede: driver trapped EdeStad.nl",
@@ -33,6 +53,43 @@
    "pinned"
   ],
   "first_seen": "2026-12-30T07:12:22.735133+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "6d18f28508444359",
+  "title": "Accident on the road to La Mongie: a car ends up on the roof, access to the station cut off",
+  "summary": "An accident involving two cars occurred on the D918 this Wednesday, December 30, near Gripp, between Bagnères-de-Bigorre and La Mongie. Firefighters are mobilized to extricate a p...",
+  "url": "https://www.lasemainedespyrenees.fr/accident-sur-la-route-de-la-mongie-une-voiture-se-retrouve-sur-le-toit-lacces-a-la-station-coupe/",
+  "source": "La Semaine des Pyrénées",
+  "region": "France",
+  "published": "2026-12-30T01:04:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "first_seen": "2026-12-30T09:54:02.809774+00:00",
+  "lang": "fr",
+  "original_title": "Accident sur la route de La Mongie : une voiture se retrouve sur le toit, l’accès à la station coupé",
+  "original_summary": "Un accident impliquant deux voitures s’est produit sur la D918 ce mercredi 30 décembre, à hauteur de Gripp, entre Bagnères-de-Bigorre et La Mongie. Les pompiers sont mobilisés pour désincarcérer une p ...",
+  "translated_from": "French"
+ },
+ {
+  "id": "5f7f35839160062b",
+  "title": "SH35: 3 injured in serious crash between Ōpōtiki and Gisborne",
+  "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+  "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+  "source": "NZ Herald",
+  "region": "New Zealand",
+  "published": "2026-12-29T21:12:00+00:00",
+  "image": "https://www.nzherald.co.nz/resizer/v2/4RXGG6OUFRBATJCUP2QGDLXN7Y.jpg?auth=0e5f35176b1af413ca571cfaee0164dc30335aadc36241fa88a4c1f13629d114&width=1200&height=675&quality=70&smart=true",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-30T09:53:53.186766+00:00",
   "lang": "en"
  },
  {
@@ -3612,62 +3669,5 @@
   ],
   "first_seen": "2026-12-25T19:46:57.645974+00:00",
   "lang": "en"
- },
- {
-  "id": "4b59c7adfaff55ce",
-  "title": "Upstate man dies after being extricated from vehicle following head-on crash",
-  "summary": "Upstate man dies after being extricated from vehicle following head-on crash WYFF",
-  "url": "https://www.msn.com/en-us/news/other/upstate-man-dies-after-being-extricated-from-vehicle-following-head-on-crash/ar-AA2k85so",
-  "source": "WYFF",
-  "region": "USA",
-  "published": "2026-12-23T00:02:00+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "extricate",
-   "extricated"
-  ],
-  "first_seen": "2026-12-23T09:02:02.387970+00:00",
-  "lang": "en"
- },
- {
-  "id": "dd9cbea072e8154c",
-  "title": "Motorist trapped after collision with tram Loevesteinlaan The Hague",
-  "summary": "Motorist trapped after collision with tram Loevesteinlaan The Hague District8.net",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzE0eDhaZHRwSzVWTk1YWXVuc1RqTXdUZHpfWEJXXzNQZnZxd2RaZVZYVUloelVVWGFMbElTRVBWekhqakpHb2ZuejNSSVJIU0JMdTNYUG1lazlHcFlpeDZSVkpqQmItbTVXQUdSZzh4SmpXb3JhLTcwUnhyT0hHYlJLRDU4Q0N5MndrSFlVeHJ2MDBkY2c?oc=5",
-  "source": "District8.net",
-  "region": "Netherlands",
-  "published": "2026-12-22T23:57:58+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-23T02:55:39.440489+00:00",
-  "lang": "nl",
-  "original_title": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag",
-  "original_summary": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag District8.net",
-  "translated_from": "Dutch"
- },
- {
-  "id": "228bb50ff01924ef",
-  "title": "Serious accident in the Schleswig-Flensburg district: A 23-year-old driver drove his car off the road and hit a tree...",
-  "summary": "The 23-year-old was trapped in the wreckage. The rescuers had to cut off the roof to save the seriously injured man.",
-  "url": "https://www.mopo.de/im-norden/schleswig-holstein/auto-kracht-gegen-baum-feuerwehr-muss-schwerverletzten-aus-wrack-befreien/5152272",
-  "source": "Hamburger Morgenpost",
-  "region": "Germany",
-  "published": "2026-12-22T21:18:00+00:00",
-  "image": "https://image.mopo.de/5152279.jpg?imageId=5152279&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-  "score": 9,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-23T18:57:21.463526+00:00",
-  "lang": "de",
-  "original_title": "Schwerer Unfall im Kreis Schleswig-Flensburg: Ein 23-jähriger Autofahrer ist mit seinem Wagen von der Straße abgekommen und gegen einen Baum…",
-  "original_summary": "Der 23-Jährige war im Wrack eingeklemmt. Die Retter mussten das Dach abtrennen, um den Schwerverletzten zu retten.",
-  "translated_from": "German"
  }
 ]
