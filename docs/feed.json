@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "808b37c1c73d5ace",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRkZQbVlUUTFkc1lEOWZLcUdoTnhuVjVNS2tsdWJzSWM0M3JsdlFlTUkzWTlkbEh3WUJSd1lxbWxFTmwyOHQtVUFYYzIxTmNsNVRIdE53WEtnRl9pUU1Ha3FZMU5HODRYa2xrOFVLWnNQeEdxdnVzSURFNUhkZllKZHR6VkRLSkx3UF9rRXpSUXl2UTBLeVJFamE2aVVuV1RIQnJyU0ZJY0dPM0pL?oc=5",
+   "title": "Grayslake Crash: 1 Dead, 4 Trapped After Semi Collision",
+   "content_text": "Grayslake Crash: 1 Dead, 4 Trapped After Semi Collision Hoodline",
+   "image": null,
+   "date_published": "2026-12-30T22:40:41+00:00",
+   "tags": [
+    "Australia",
+    "trapped"
+   ],
+   "_source": "Hoodline"
+  },
+  {
    "id": "0ffaf741faecd86b",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRFQy1DVEtFU3NoOWE0eV9uX0NhUDhCRG5FY1dYMWtyQWh3Y1hya2wxRjVXWGVueFVDSU0za2RvbHgzWTVEb3F5NlZaeEFhR3VQaEJMclhmaG9JWFhXRTJPX1pzOHpBWmNZWFMyN3Vta1dPVmJxajFHbl9teUl5aldkWkRETUR2YmptNnNrR1ljM0Y5RERHS1lxT1cwZw?oc=5",
    "title": "Car stuck on the tracks hit by a train in Montebelluna: the elderly man behind the wheel is saved",
@@ -56,6 +69,20 @@
     "trapped"
    ],
    "_source": "Lake and McHenry County Scanner"
+  },
+  {
+   "id": "0511ceb1637d7bc3",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaVpfZHIyR3BrRGFkNHlRQnZ4ZzRWR2lHZENOcFZCTGRpSEVFVW8tNElRSk5vY2xrb21hTUR0SkxrbUlKUVo0UUEwU0hnaXFvZnNWUFk2bW04WmZhcE01UXBUU05KN0V6V2J6dUlTUVJuUXlGaGFTenlnWVVDNVJUeVcxbnJwUHU2dHZPdlc3elI0ZWU0U2FYUFhYUTY4eDI2TTNKUzhfLXZOazZyeVJhb1d4MnhjQmdVeklCOWtxOG42UUpfWkhn?oc=5",
+   "title": "Tongue River Fire Department Conducts Vehicle Extrication Training with Community Support",
+   "content_text": "Tongue River Fire Department Conducts Vehicle Extrication Training with Community Support Sheridan Media",
+   "image": null,
+   "date_published": "2026-12-30T13:22:04+00:00",
+   "tags": [
+    "USA",
+    "extrication",
+    "fire department"
+   ],
+   "_source": "Sheridan Media"
   },
   {
    "id": "8cb2b8d366f08140",
@@ -2707,32 +2734,6 @@
     "entrapment"
    ],
    "_source": "WPDE"
-  },
-  {
-   "id": "9188cd413143e30a",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YUmNVWXMtNzlYQ0VUMEcyc21tQWN6M0k2QjdXWWF0ODdNYXJsSzdxTHFMZmV3elY4dkc0T2dtclFud2hqdXl1V3hSekNRZU9WN1Rwci1VNTB1S2lGb3VYU1lhQ1lmQ3k4OTVQYzFkdlM1cEpzek5CNnZKNWdBUQ?oc=5",
-   "title": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash",
-   "content_text": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash The Sun Malaysia",
-   "image": null,
-   "date_published": "2026-12-24T00:56:53+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "The Sun Malaysia"
-  },
-  {
-   "id": "e18fb0653246eb69",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXp4aVpncEVaSXZLSGxRS2hfRXBxNlVFRWljdDNld0ZsVTFTTVhnajNZc1pudXZpM3A5OWNWTmUzRWpZREFadXRBUDFBSUpMOWVGd2thQzVQV3dFWk1lc0xVY09BcUE3QUZkVlRLU3ZNVEw3U3YweWRLTUFYWUlpRHlFM0czS1Ax?oc=5",
-   "title": "The driver trapped in the overturned truck smoked a cigarette while waiting to be rescued.",
-   "content_text": "The driver trapped in the overturned truck smoked a cigarette while waiting to be rescued. Haberler.com",
-   "image": null,
-   "date_published": "2026-12-23T21:26:26+00:00",
-   "tags": [
-    "Australia",
-    "trapped"
-   ],
-   "_source": "Haberler.com"
   }
  ]
 }
