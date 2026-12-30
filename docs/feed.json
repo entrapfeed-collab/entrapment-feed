@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "e312a212cc442f48",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUnFFOEJWOG5YcUtzeU9VaXNVSlhxckhDb09iTE9sMkJ4elZIVjdwemZCME9DZHVJczdVbjJWRGFvSWYzbHpLNURKYm0xSmphV0stc04tRUhkSDJWeWtCVDdGMmVGdHFPaC1XeUF3YVBfMklDYWoxMmVkT2c2R0VTZDlnd09OLXE2NHc1Zy1Ea1YxejjSAZgBQVVfeXFMTThIa2VWOWZ6ZUFlOHE5RzIzUzFaZ2d3ejJQR05WcHo1MVBzbmpNNzF5MDBUOWdfRW9wemljSVpybW5SblhYT2l0NXFDRDZQWG1JTkdtU0R2Ui1SWm82Y2NJSWZaNHhUQWM5RjN2ZVpmUFNzNnl0OVl3ZTNTa2duR3JTX3Q3WFl6NmJQVFlTbFdnSGpVdzNZcHY?oc=5",
+   "title": "Bin lorry overturns after crash in Fife as two people trapped rescued from vehicle",
+   "content_text": "Bin lorry overturns after crash in Fife as two people trapped rescued from vehicle Daily Record",
+   "image": null,
+   "date_published": "2026-12-30T19:06:00+00:00",
+   "tags": [
+    "UK",
+    "trapped"
+   ],
+   "_source": "Daily Record"
+  },
+  {
    "id": "a6a7888bee26f6c3",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ0c5QU01UUZMY1Z0SUZkaFJtLW4yOEkzQkpNMlVMWWdmeHZtX0xwWElieWYydk8xS3dQYnNwVTBuZ3B3QWRzZFREVFVWaXlURmxlLUJRX1lSWmpKSkJqSWt2NWNhc2hSYlNMU0xjSU9RX2xmWGx4d2p0Q1p0WUMzdFlpVlBENjZJU296VHR0V1l3ZWpYYWx0azN1bXlFdzRKNllHcjJvX2JlbkFhSWFCQlJqVHgtRDV2Q3BXaXVTZzZyNm1ZWmVLTndMY29IOExOVndULUlTY0pEaDRYcmhmZnZoVDdWbTdXRnlQNU5kR1dCVHM?oc=5",
    "title": "1 dead, 4 others hospitalized after 3-vehicle crash involving semi-truck leaves 4 trapped inside sedan in Grayslake",
@@ -72,6 +85,21 @@
     "extrication"
    ],
    "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
+   "id": "495daa177ac06a9f",
+   "url": "https://www.msn.com/en-us/news/other/multiple-people-extricated-sent-to-hospital-after-derby-rollover-crash-officials-say/ar-AA2kCZFN",
+   "title": "Multiple people extricated, sent to hospital after Derby rollover crash, officials say",
+   "content_text": "Emergency services brought occupants to a local medical facility with \"unknown injuries,\" the Derby Fire Department said.",
+   "image": null,
+   "date_published": "2026-12-30T11:24:02+00:00",
+   "tags": [
+    "Canada",
+    "extricate",
+    "extricated",
+    "fire department"
+   ],
+   "_source": "Connecticut Post on MSN"
   },
   {
    "id": "f758cdf89d8a9e48",
@@ -238,6 +266,20 @@
     "extrication"
    ],
    "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
+   "id": "d61abff7ac34a437",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHB3YmtGNWZwbjVrLTZEZElmeF9vNFBrNzk1a3lyVU5pb0VyNUxzSXdKaU1TampsRUJHN1NWb2p3Y2FCc0hoVjZHNmtUYXk4VDBoOFRiSUJSXzE0S0daOGpnSFFlMGpNbEJuN3NVZ3QzUW1WdVFodXNua2F2ODRVOXcxSURHYUUtb1g5dW5mbUdWRGxkMmwzbUlmbEhPWTdFMEVwVGxRQmk1eWVDeWxR?oc=5",
+   "title": "Ocala Fire Rescue extricates three in wake of five-vehicle collision on I-75",
+   "content_text": "Ocala Fire Rescue extricates three in wake of five-vehicle collision on I-75 352Today.com",
+   "image": null,
+   "date_published": "2026-12-29T21:18:18+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "fire rescue"
+   ],
+   "_source": "352Today.com"
   },
   {
    "id": "5f7f35839160062b",
@@ -1074,6 +1116,20 @@
     "encarcerad"
    ],
    "_source": "Nova Gente"
+  },
+  {
+   "id": "097c4ad917870ecd",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWm9hS00xMEdIWWM3aXlQVktoSzIxajlTbXM2eEZmQU5taEpibllEaXdXUlhiNF9iOWY5Y1FsQmV2N0tyUl9LMV9qbXlMcWx4WUxfMk12MWh3clEzVVU5N2swSTNSREJQWkFvWERBR09DeG9nZFpENEVmeldYN3MxaGFkenFmTGxVemlKdlhwS1hIWWNXQVlZTnEzYTZHUU1BNGFFNWVKQ2VlbXhFbG9rQXNRbkpGRDVXZkxHdEV2TQ?oc=5",
+   "title": "One person extricated following two-car crash Sunday in Jerome",
+   "content_text": "One person extricated following two-car crash Sunday in Jerome NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-28T04:59:14+00:00",
+   "tags": [
+    "USA",
+    "extricate",
+    "extricated"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
   },
   {
    "id": "98c94b9eef4e5690",
@@ -2587,6 +2643,19 @@
    "_source": "The Bee"
   },
   {
+   "id": "94798338f742a03d",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
+   "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
+   "content_text": "All lanes of Pee Dee Highway blocked after crash with entrapment WPDE",
+   "image": null,
+   "date_published": "2026-12-24T01:01:11+00:00",
+   "tags": [
+    "USA",
+    "entrapment"
+   ],
+   "_source": "WPDE"
+  },
+  {
    "id": "9188cd413143e30a",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YUmNVWXMtNzlYQ0VUMEcyc21tQWN6M0k2QjdXWWF0ODdNYXJsSzdxTHFMZmV3elY4dkc0T2dtclFud2hqdXl1V3hSekNRZU9WN1Rwci1VNTB1S2lGb3VYU1lhQ1lmQ3k4OTVQYzFkdlM1cEpzek5CNnZKNWdBUQ?oc=5",
    "title": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash",
@@ -2663,73 +2732,6 @@
     "incastrat"
    ],
    "_source": "tgpadova.telenuovo"
-  },
-  {
-   "id": "d63d404a8a7614da",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOXdKbVlYTExqcThVYzA3OXNLcXFxcF94VlA0d0p2dEJqOTFRWno2Z3pNdGhiLUdQNTR0cUlHV3dDdkhia0FtblI5amhSQ05kZjk0d1NOX25rSFZNbmFETnFOZEZEX0Q4bEdIenE5dmgtSU1QQmJ6aEZycUhBR19uUGFSLXUtSlhacDNUbkRXOEhZT3cxcm1OSlNuRTlYa1B3cXdIZFkzQXlpS3BOUzMybXVfWGRKTG5MUFVHd2NfcGhUdw?oc=5",
-   "title": "Vehicle crash with extrication on I-71 northbound, Columbus OH",
-   "content_text": "Vehicle crash with extrication on I-71 northbound, Columbus OH NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-23T17:59:39+00:00",
-   "tags": [
-    "USA",
-    "extrication"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "1efa375a1a420d88",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDBDRlNfYWo5SEVaTFRRTnNvTi1zWjZVNmV2UldNcE9WWUtjQlpUc0l2c1VreWxhaEd4a3BuNzVSR2JvWkc1V0JvcVpHZENqNEV4cFdMUzNPbGxVOEVWamJOcEJSUDd0UGdpanJ0N3pSWmRhZUd3ZGN1dUh0eEV6WkNiV1ZhWVlEQktxdnRINEhOUG5WcFI5V1dCVEYwTGZsNXRUaTR5YnZ6bVBjV1VkQ1pMaE13dw?oc=5",
-   "title": "Traffic accident in Hückelhoven: Car overturns after collision - one person is trapped",
-   "content_text": "Traffic accident in Hückelhoven: Car overturns after collision - one person is trapped RP Online",
-   "image": null,
-   "date_published": "2026-12-23T17:00:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "RP Online"
-  },
-  {
-   "id": "4c952fd3e52edf72",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNTZ0OHQ5cVR6Sm93U2tsTWkxYzh6ekxmc0RzUWZKcFpWc0ctSlZfVEJ2RGp6bFUwZDdfd3FGajFTa29OU29Uc1JBY2ItcWRLY1ZTd3JibEtySXdtYkFqejdydXIwbHdiTTA1d0dlb0NPU1BwUXFKLWNpUnhtaVFuM2dlTjl1bDNMS011eXdsMndZQTFqUm8waEVnY3hCSFVkYWZLVVJDemhKN0ItUEhJOUR4OE1DQTh6dzJEVGV2bjNGRFQ4ZjdhV0xfWXItbEd2V3VEQjVWQjhPc3U1a2Z0Mw?oc=5",
-   "title": "The fire brigade has been alerted: Serious accident on the L424 near Sulz – person trapped",
-   "content_text": "Fire brigade is alerted: Serious accident on the L424 near Sulz - person trapped Schwarzwälder Bote",
-   "image": null,
-   "date_published": "2026-12-23T15:47:46+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Schwarzwälder Bote"
-  },
-  {
-   "id": "046864eb62a5e775",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOFRxS3JORm0yZ0FfR1gtU1dHMXpRN2ROVTlibnpWWVBLNVQ5dEVWNS1ZbHc2R2QyMXVNelN6Nms4bEM3Mm5zVVJuenhTQmJxak1QMW5EalBPdzhKNzVpSmlpTnNERVZLTVcwcm1vOUF5MUVQYWJyQV9GaFl1Rml4VDhzZk1ReWVHMDBjWUFJNVNYUHU5b0tlWklCUkxFWU9Fc053VG5zUm9kUVNTT3dUWXNaSllNOHVITmFXVmNjcFNoNkVFckVTSTBMQmxHc0lqdkV4TWNR?oc=5",
-   "title": "Emergency services at scene of crash as person trapped in vehicle",
-   "content_text": "Emergency services at scene of crash as person trapped in vehicle Belfast Telegraph",
-   "image": null,
-   "date_published": "2026-12-23T14:45:00+00:00",
-   "tags": [
-    "UK",
-    "trapped"
-   ],
-   "_source": "Belfast Telegraph"
-  },
-  {
-   "id": "45f5fada55b98f1a",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3AtbmlUOGstYjJZa2gtcU01bTczSVJ4cWFIaUhLcWZOTXRRejUyNVpsa0Zud25SOG41VHVyb3Z2dUt2ZndsV0lUSkh2c2Rmd0xZRVlYY05IVy0wSnFiME84aHc2UEVoVjBmTEtnN3NiX29la2pTdHVTYkRDMmNvd1FPemQ1dmF4Z0VGdXNkUGM4NWFwT2xGZWZRVUJpV3pheXo4T3FiTWxQMlo5T0FYVGg1ZlhBdmZ3TmRpN2lYM2lmWk0?oc=5",
-   "title": "Vendée: a 55-year-old woman extricated after an accident on the RD 160 in Les Sables-d’Olonne",
-   "content_text": "Vendée: a 55-year-old woman extricated after an accident on the RD 160 in Les Sables-d’Olonne Vendée Info",
-   "image": null,
-   "date_published": "2026-12-23T14:31:16+00:00",
-   "tags": [
-    "France",
-    "désincarcér",
-    "incarcéré"
-   ],
-   "_source": "Vendée Info"
   }
  ]
 }
