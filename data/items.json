@@ -1,8 +1,8 @@
 [
  {
   "id": "9e525e498506f82c",
-  "title": "Bestuurder bekneld na botsing tussen vrachtwagen en auto",
-  "summary": "Bestuurder bekneld na botsing tussen vrachtwagen en auto 112Brabant",
+  "title": "Driver trapped after truck-car collision",
+  "summary": "Driver trapped after collision between truck and car 112Brabant",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0dhTUFSOVZNTS1wZHJ6LUJScmktcUJDSE1DQzBiU285cmtQdVVjMlo5WmRKTmthQm9wdV8yWm0zUWFrdkNoYXVKTjREVGZWWFljc3pTTEFBMmFJNVBKOUI4SHh0NU5fOVN6Z3R0M0tvdVR4NGhNTm5tV1IxdkdIRHp2Vkd4N0c4VmpaenR6QTlocExtZWdLTEVJdWQ?oc=5",
   "source": "112Brabant",
   "region": "Netherlands",
@@ -13,7 +13,11 @@
    "beknel",
    "bekneld"
   ],
-  "first_seen": "2026-12-30T14:04:49.601207+00:00"
+  "first_seen": "2026-12-30T14:04:49.601207+00:00",
+  "lang": "nl",
+  "original_title": "Bestuurder bekneld na botsing tussen vrachtwagen en auto",
+  "original_summary": "Bestuurder bekneld na botsing tussen vrachtwagen en auto 112Brabant",
+  "translated_from": "Dutch"
  },
  {
   "id": "0be8c7ffab9380e5",
@@ -70,6 +74,25 @@
   "original_title": "Medewerker bekneld in automatische voermachine op boerderij in Voorst",
   "original_summary": "Medewerker bekneld in automatische voermachine op boerderij in Voorst De Gelderlander",
   "translated_from": "Dutch"
+ },
+ {
+  "id": "cfce02b5902a4ab7",
+  "title": "Car against minibus - woman (19) had to be freed with rescue scissors",
+  "summary": "Car against minibus - woman (19) had to be freed with rescue scissors Kronen Zeitung",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9TaC1sNEdwRGpLaXJOVmU4QlVpemVXR2ljaHNEZWw2Tl9VSEhvMEVhcU53d3ZKVGhSMHBsNHhVU0E0QQ?oc=5",
+  "source": "Kronen Zeitung",
+  "region": "Austria",
+  "published": "2026-12-30T10:07:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "befreit"
+  ],
+  "first_seen": "2026-12-30T15:55:05.859597+00:00",
+  "lang": "de",
+  "original_title": "Auto gegen Kleinbus - Frau (19) musste mit Bergeschere befreit werden",
+  "original_summary": "Auto gegen Kleinbus - Frau (19) musste mit Bergeschere befreit werden Kronen Zeitung",
+  "translated_from": "German"
  },
  {
   "id": "92b8ed55c79f3b76",
@@ -129,8 +152,8 @@
  },
  {
   "id": "c50816ab72c196a4",
-  "title": "Rimane incastrato in un tombino mentre tenta di recuperare le chiavi di casa: i pompieri gli salvano il braccio",
-  "summary": "Verona, insolito intervento dei vigili del fuoco che hanno liberato l'uomo dal pozzetto e in ospedale hanno segato il pezzo rimasto attaccato al braccio ...",
+  "title": "He gets stuck in a manhole while trying to retrieve his house keys: firefighters save his arm",
+  "summary": "Verona, unusual intervention by the firefighters who freed the man from the cockpit and in the hospital they sawed off the piece that remained attached to his arm ...",
   "url": "https://corrieredelveneto.corriere.it/notizie/verona/cronaca/26_dicembre_30/rimane-incastrato-in-un-tombino-mentre-tenta-di-recuperare-le-chiavi-di-casa-i-pompieri-gli-salvano-il-braccio-c1cfe333-423c-4529-98bd-6cc1ee12exlk.shtml",
   "source": "Corriere della sera",
   "region": "Italy",
@@ -141,7 +164,27 @@
    "incastrat",
    "vigili del fuoco"
   ],
-  "first_seen": "2026-12-30T14:04:52.786741+00:00"
+  "first_seen": "2026-12-30T14:04:52.786741+00:00",
+  "lang": "it",
+  "original_title": "Rimane incastrato in un tombino mentre tenta di recuperare le chiavi di casa: i pompieri gli salvano il braccio",
+  "original_summary": "Verona, insolito intervento dei vigili del fuoco che hanno liberato l'uomo dal pozzetto e in ospedale hanno segato il pezzo rimasto attaccato al braccio ...",
+  "translated_from": "Italian"
+ },
+ {
+  "id": "68ca2d470d943cbc",
+  "title": "Two Trapped, Airlifted to St. Louis After Marissa Crash on Randolph County Line Road",
+  "summary": "Two people were airlifted to St. Louis after a single-car crash on Randolph County Line Road in Marissa left them trapped and critically injured.",
+  "url": "https://hoodline.com/2026/12/two-trapped-airlifted-to-st-louis-after-marissa-crash-on-randolph-county-line-road/",
+  "source": "Hoodline",
+  "region": "USA",
+  "published": "2026-12-30T04:53:00+00:00",
+  "image": "https://img.hoodline.com/2026/12/two-trapped-airlifted-to-st-louis-after-marissa-crash-on-randolph-county-line-road.webp",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-30T15:54:52.038595+00:00",
+  "lang": "en"
  },
  {
   "id": "f1b854b80c964dc3",
@@ -3625,45 +3668,6 @@
   "lang": "de",
   "original_title": ": Schwerer Unfall auf der L424 bei Sulz",
   "original_summary": "Zu einem Unfall zwischen Sulz und Aistaig sind die Rettungskräfte am Mittwoch gegen 16.20 Uhr alarmiert worden. Nach ersten Meldungen wurde eine Person eingeklemmt: Polizei und Feuerwehr im Einsatz.",
-  "translated_from": "German"
- },
- {
-  "id": "aa7a0aac0ba7aa43",
-  "title": "Truck driver gets stuck after an accident: saved by firefighters on the A11",
-  "summary": "Truck driver gets stuck after an accident: saved by firefighters on the A11 VTrend",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVJjVWhvMUF0TzdGQUZEYkxmczJsbTlJX0NCRFMwZFc3NS1uSFNLZnZhUlhIZndYUXk2clJOU2NmeGR6enRXVWVJa0ZBZmJRU1NMSjVncnJhS3M2Q2dJNDZJUXdEYXVWcVFxZFFFRU4xcUh4aVRZU3UwU2RRRnducXJ1WnBmREl0WEw5NXJVRC1JOEdxZjRycFJvdlhYdlU2cDJQSw?oc=5",
-  "source": "VTrend",
-  "region": "Italy",
-  "published": "2026-12-23T08:07:05+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "first_seen": "2026-12-23T08:17:02.886241+00:00",
-  "lang": "it",
-  "original_title": "Camionista rimane incastrato dopo un incidente: salvato dai Vigili del fuoco sull’A11",
-  "original_summary": "Camionista rimane incastrato dopo un incidente: salvato dai Vigili del fuoco sull’A11 VTrend",
-  "translated_from": "Italian"
- },
- {
-  "id": "88957e60440b346d",
-  "title": "“Practiced civil courage”: Badenova employees free a trapped cyclist in Freiburg",
-  "summary": "A 77-year-old cyclist fell in Freiburg on Wednesday morning. He was dragged by a car and trapped underneath. Badenova employees, who happened to be there, did not hesitate...",
-  "url": "https://www.baden24.de/freiburg/unfall-badenova-mitarbeiter-befreien-eingeklemmten-radfahrer-in-freiburg-zivilcourage-weihnachten-94652982.html",
-  "source": "baden24",
-  "region": "Germany",
-  "published": "2026-12-23T07:53:00+00:00",
-  "image": "https://www.baden24.de/assets/images/45/363/45363706-unfallstelle-3Hef.jpg",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-23T15:54:40.245094+00:00",
-  "lang": "de",
-  "original_title": "„Gelebte Zivilcourage“: Badenova-Mitarbeiter befreien eingeklemmten Radfahrer in Freiburg",
-  "original_summary": "Ein 77-jähriger Fahrradfahrer stürzte am Mittwochmorgen in Freiburg. Er wurde von einem Auto mitgeschleift und darunter eingeklemmt. Badenova-Mitarbeiter, die zufällig vor Ort waren, zögerten nicht ...",
   "translated_from": "German"
  }
 ]
