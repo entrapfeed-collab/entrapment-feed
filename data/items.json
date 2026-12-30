@@ -172,6 +172,25 @@
   "translated_from": "Italian"
  },
  {
+  "id": "7ee2ebbd24e8af54",
+  "title": "Elderly man gets stuck in wreckage after car runs signal and crashes into bus in São José dos Campos",
+  "summary": "Elderly man gets stuck in wreckage after car runs signal and crashes into bus in São José dos Campos G1",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSnVFYnk3MHRHZVdmT1lEaWhKakh5dWZlQ2dMRnVUZnZtWjdYMldfdlpqSmp4aHRaVDFMZkdDeTJpSzlGLVoyZUFoODQyalI1ZmktSXE0ZnVqbzFRbTJlQXlReTVkZ0ZmMnhMb0xCUmdodHRnanNUUV9TajRrQlVWcVgyTTBud2NLaEpYTVdpZDhEcV9Td2pwMk5wSjBERUxGOFRLZmV5MUtLb2dQMXZlU2xvX0JGcUpBczB0S1VPcTFXcUtib0xmX2NTUDRmTGJKZlcyeVhpWHEweFoyei1EendDdHE1UE91MkJueVFmbkI3Qk1ma1Z6Tktud9IBigJBVV95cUxPSS1RRXdra0QyenYweldYRms4NjZEMUZ6VFdSa0Ffbm9Tc1lVS0Q1Um8xOUFpYlB0b3owZE1UUC1ZRXpQc2ZORDl2aThRQXh2R0dKcXNZS3gxY1ZVc2w2TUl1cElNS2FVOGRRbEswb3NTaFRZOS1UVlhwcjY4NktTQ3FVNXBFbHphbTV0blpRSWU1WDFOWHQ5Tmc3SHVsTWJWbzZsem1RUHVvMWhpbmdsSFUtZjE4V0FHbnVQOWN2NzZINlZ4bjFnbFBrb21xcGNaS0xGY3RvWVJaMWtNWHUwSDF6eG9rTGRPSWFUQWVMR0pkTXcxY0piS3FMSE15SnJLblZMQTlzY1YwQQ?oc=5",
+  "source": "G1",
+  "region": "Brazil",
+  "published": "2026-12-29T13:15:28+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "preso às ferragens"
+  ],
+  "first_seen": "2026-12-30T05:01:01.017191+00:00",
+  "lang": "pt",
+  "original_title": "Idoso fica preso às ferragens após carro avançar sinal e bater em ônibus em São José dos Campos",
+  "original_summary": "Idoso fica preso às ferragens após carro avançar sinal e bater em ônibus em São José dos Campos G1",
+  "translated_from": "Portuguese"
+ },
+ {
   "id": "88e7354fb601ab23",
   "title": "SH35: Person trapped after serious crash between Ōpōtiki and Gisborne",
   "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
@@ -3656,25 +3675,5 @@
   "original_title": "Pięć osób rannych po zderzeniu autobusu MZK z ciężarówką w Opolu. Kierowca był zakleszczony w pojeździe",
   "original_summary": "Groźny wypadek autobusu w Opolu na ul. Sosnkowskiego. Autobus MZK najechał na tył naczepy ciężarówki – pięć osób rannych, kierowca był trzeźwy",
   "translated_from": "Polish"
- },
- {
-  "id": "9222459cef68dead",
-  "title": "Scooter rider trapped under car after serious accident in The Hague",
-  "summary": "A scooter rider was seriously injured on Tuesday in a collision with a passenger car at the intersection of the Rijswijkse Waterweg and the Van Essendijk in The Hague. The impact caused the woman to fall under the car and become trapped.",
-  "url": "https://www.ad.nl/112-nieuws-den-haag/scooterrijdster-bekneld-onder-auto-na-ernstig-ongeval-in-den-haag-met-spoed-naar-ziekenhuis~a5853147/",
-  "source": "AD.nl",
-  "region": "Netherlands",
-  "published": "2026-12-22T18:17:05+00:00",
-  "image": "https://images.ad.nl/MjY3MzZhMDFlZGJkNDVkOGIxNmYvZGlvLzI4MTU3MTYxMC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-scooter-onder-de-auto",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-22T18:57:59.762373+00:00",
-  "lang": "nl",
-  "original_title": "Scooterrijdster bekneld onder auto na ernstig ongeval in Den Haag",
-  "original_summary": "Een scooterrijdster is dinsdag ernstig gewond geraakt bij een botsing met een personenauto op de kruising van de Rijswijkse Waterweg met de Van Essendijk in Den Haag. Door de klap kwam de vrouw onder de auto terecht en raakte ze bekneld.",
-  "translated_from": "Dutch"
  }
 ]
