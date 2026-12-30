@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9e525e498506f82c",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0dhTUFSOVZNTS1wZHJ6LUJScmktcUJDSE1DQzBiU285cmtQdVVjMlo5WmRKTmthQm9wdV8yWm0zUWFrdkNoYXVKTjREVGZWWFljc3pTTEFBMmFJNVBKOUI4SHh0NU5fOVN6Z3R0M0tvdVR4NGhNTm5tV1IxdkdIRHp2Vkd4N0c4VmpaenR6QTlocExtZWdLTEVJdWQ?oc=5",
+   "title": "Bestuurder bekneld na botsing tussen vrachtwagen en auto",
+   "content_text": "Bestuurder bekneld na botsing tussen vrachtwagen en auto 112Brabant",
+   "image": null,
+   "date_published": "2026-12-30T12:57:03+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "112Brabant"
+  },
+  {
    "id": "0be8c7ffab9380e5",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjY2blc2bXc0U3hDOU5rTUdHbm9rcjVnRmhrdkU2SHhhWVRLYkxYUVBsaHJpWHZVb2FFQ2xkR2dHVUFsMVhGc2ozeThYcHEtZkd6TkZjbHNZVzNfYXA1d2J1OWlRSWljaVl5dEI2VzVmc3ZQRUJPV0xUSzRuZ1dYNFZkdU9VeDllR2NvaV9aQnNPUExMaEVKQVJjVTBhTG9OaTR0dm1WOHlQVFJESzUwN0FuVVl1UQ?oc=5",
    "title": "Vehicle crash with extrication on Joedell Road, Houston TX",
@@ -86,6 +100,20 @@
     "pinned"
    ],
    "_source": "Facebook"
+  },
+  {
+   "id": "c50816ab72c196a4",
+   "url": "https://corrieredelveneto.corriere.it/notizie/verona/cronaca/26_dicembre_30/rimane-incastrato-in-un-tombino-mentre-tenta-di-recuperare-le-chiavi-di-casa-i-pompieri-gli-salvano-il-braccio-c1cfe333-423c-4529-98bd-6cc1ee12exlk.shtml",
+   "title": "Rimane incastrato in un tombino mentre tenta di recuperare le chiavi di casa: i pompieri gli salvano il braccio",
+   "content_text": "Verona, insolito intervento dei vigili del fuoco che hanno liberato l'uomo dal pozzetto e in ospedale hanno segato il pezzo rimasto attaccato al braccio ...",
+   "image": "https://dimages2.corriereobjects.it/files/og_thumbnail/uploads/2026/12/30/6b34ff6cdeb1d.png",
+   "date_published": "2026-12-30T05:10:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Corriere della sera"
   },
   {
    "id": "f1b854b80c964dc3",
@@ -2700,32 +2728,6 @@
     "eingeklemmt"
    ],
    "_source": "baden24"
-  },
-  {
-   "id": "adccaa38e16bd73d",
-   "url": "https://www.news.de/lokales/860294896/blaulicht-news-polizei-einsatz-freiburg-im-breisgau-23-12-26-unfall-und-brand-heute/1/",
-   "title": "Police News Freiburg im Breisgau, December 23, 2026: Freiburg: Cyclist injured and trapped after accident, witnesses sought",
-   "content_text": "On Wednesday morning, December 23rd, 2026, around 8:50 a.m., there was a traffic accident in the Rankackerweg/Opfinger Straße/Krozinger Straße intersection area involving a cyclist and two cars. According to previous...",
-   "image": "https://media.news.de/resources/thumbs/c0/84/857728920_1200x675/beispielbild-unfall-fuer-das-presseportal-1649768118.jpg",
-   "date_published": "2026-12-23T07:29:00+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "News.de"
-  },
-  {
-   "id": "2f7db2dd3e834c36",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjlrQlJHSVRxeUx6T1ZackRCMDI1dGdxMl8zeWtaWnNwVXhYbjQ4LWZOTzM3cEFENFRPQS1wMEx2ZjlHNkFpcUdvRl9wRFVGaEhQZUJnVDdoVVRrS2lfdG9jZWFWSUZnVE13UjBDVkFjSENhQlJDd3VST3FXMVVnR3dfWFcteXBiUDlNQlRNZFB3SEdKUjlUNkJEQQ?oc=5",
-   "title": "Elderly motorcyclist killed after being trapped under car in Daro crash",
-   "content_text": "Elderly motorcyclist killed after being trapped under car in Daro crash DayakDaily",
-   "image": null,
-   "date_published": "2026-12-23T07:22:34+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "DayakDaily"
   }
  ]
 }
