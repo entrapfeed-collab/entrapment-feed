@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "c3409b004bedab87",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2JBbkZ6OVBNOXI4c1BvT1dfWW56bEVCRmRSRWR2ZUktY19wSHk4NG1sY3IydnBGanYwWXdkd09BQWFvemlrWTVnT1ZROTF1Wmczam9DM0JYZW9lcDMzTFlrcXE0d1NERnA5RFFhNzlZcktkcXJDaTE3XzEtTW5fbVFkVkxQWVFTeGFKa0lWa05YMkhyM2hUUEl4R3gwMGtNeEpSZzlkd2E4aThQdWp3ejFUaw?oc=5",
+   "title": "Man rescued from van pinned beneath tractor-trailer in Mount Olive",
+   "content_text": "Man rescued from van pinned beneath tractor-trailer in Mount Olive Darkhorse Press",
+   "image": null,
+   "date_published": "2026-12-30T20:17:20+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "Darkhorse Press"
+  },
+  {
    "id": "e312a212cc442f48",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUnFFOEJWOG5YcUtzeU9VaXNVSlhxckhDb09iTE9sMkJ4elZIVjdwemZCME9DZHVJczdVbjJWRGFvSWYzbHpLNURKYm0xSmphV0stc04tRUhkSDJWeWtCVDdGMmVGdHFPaC1XeUF3YVBfMklDYWoxMmVkT2c2R0VTZDlnd09OLXE2NHc1Zy1Ea1YxejjSAZgBQVVfeXFMTThIa2VWOWZ6ZUFlOHE5RzIzUzFaZ2d3ejJQR05WcHo1MVBzbmpNNzF5MDBUOWdfRW9wemljSVpybW5SblhYT2l0NXFDRDZQWG1JTkdtU0R2Ui1SWm82Y2NJSWZaNHhUQWM5RjN2ZVpmUFNzNnl0OVl3ZTNTa2duR3JTX3Q3WFl6NmJQVFlTbFdnSGpVdzNZcHY?oc=5",
    "title": "Bin lorry overturns after crash in Fife as two people trapped rescued from vehicle",
@@ -72,6 +85,20 @@
     "bekneld"
    ],
    "_source": "112Brabant"
+  },
+  {
+   "id": "1313ade4c8a25069",
+   "url": "https://hoodline.com/2026/12/five-car-pileup-on-i-75-in-ocala-traps-three-in-hyundai-sends-them-to-hospital/",
+   "title": "Five-Car Pileup on I-75 in Ocala Traps Three in Hyundai, Sends Them to Hospital",
+   "content_text": "A five-vehicle crash on southbound I-75 near exit 350 in Ocala trapped three people inside a black Hyundai, forcing firefighters to cut the car open to get them out before rushing two of them to the ...",
+   "image": "https://img.hoodline.com/2026/12/five-car-pileup-on-i-75-in-ocala-traps-three-in-hyundai-sends-them-to-hospital.webp",
+   "date_published": "2026-12-30T12:25:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "Hoodline"
   },
   {
    "id": "0be8c7ffab9380e5",
@@ -2706,32 +2733,6 @@
     "cut free"
    ],
    "_source": "CornishStuff"
-  },
-  {
-   "id": "0e683f68f61e5454",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFRaVS1fRjRZa09kNGwyUkNPT0pUekhzbVVvTTBRNU4zQm4tanR3SmhsRUZIZDhqOHJDYWhyeURUcGE5cDJRUEFrcjExWUN4V3V0WDh0cTY5TUQ1bHB4VUtLc2dyWkxScmVjcEliamQyeGZ3RFl6X0JqQlBvdjgxTW5TWFVOYVpuYmtJYktoWDVRWjRqOWFYWA?oc=5",
-   "title": "Crash between cars in Valsugana, driver stuck between the sheets of metal",
-   "content_text": "Crash between cars in Valsugana, driver stuck between the sheets of metal VicenzaToday",
-   "image": null,
-   "date_published": "2026-12-23T18:15:04+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "VicenzaToday"
-  },
-  {
-   "id": "56fe517c518c24f8",
-   "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
-   "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
-   "content_text": "Road accident this morning, December 24, in via Callunga, in Cessalto, in the Treviso area. To collide...",
-   "image": "https://cdnimage.telenuovo.it/images/2026/12/24/3af29d40-5a03-48a0-8089-ed1050ccc6d9/1200x620.png",
-   "date_published": "2026-12-23T18:07:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "tgpadova.telenuovo"
   }
  ]
 }
