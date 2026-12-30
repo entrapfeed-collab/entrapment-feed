@@ -36,6 +36,23 @@
   "lang": "en"
  },
  {
+  "id": "9f4b15250d14d037",
+  "title": "Why the Norman Fire Department wants your old car",
+  "summary": "Donated vehicles will be used in hands-on extrication drills to teach recruits how to safely rescue trapped drivers, with free pickup included.",
+  "url": "https://www.msn.com/en-us/news/other/why-the-norman-fire-department-wants-your-old-car-and-how-to-donate-it-for-free/ar-AA2kzI4U",
+  "source": "News 9 on MSN",
+  "region": "USA",
+  "published": "2026-12-29T15:33:18+00:00",
+  "image": "",
+  "score": 12,
+  "tags": [
+   "extrication",
+   "fire department",
+   "trapped"
+  ],
+  "first_seen": "2026-12-30T01:04:58.758875+00:00"
+ },
+ {
   "id": "5e650d871f949fe3",
   "title": "Occupant Trapped After Car Slams Into Utility Pole on Bowie's Annapolis Road",
   "summary": "A vehicle crashed into a utility pole in Bowie early Tuesday morning, leaving an occupant trapped inside until they were extricated. The crash happened along Annapolis Road in Prince George's County, ...",
@@ -452,6 +469,22 @@
   "translated_from": "German"
  },
  {
+  "id": "c04db7b84409bdf5",
+  "title": "SH35: Three injured in serious crash between Ōpōtiki and Gisborne",
+  "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+  "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+  "source": "NZ Herald",
+  "region": "New Zealand",
+  "published": "2026-12-29T04:52:00+00:00",
+  "image": "https://www.nzherald.co.nz/resizer/v2/4RXGG6OUFRBATJCUP2QGDLXN7Y.jpg?auth=0e5f35176b1af413ca571cfaee0164dc30335aadc36241fa88a4c1f13629d114&width=1200&height=675&quality=70&smart=true",
+  "score": 8,
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "first_seen": "2026-12-30T01:05:05.736851+00:00"
+ },
+ {
   "id": "9de39e2adcf873f7",
   "title": "Nope: field of rubble and trapped person after car accident in Aschbach",
   "summary": "ASCHBACH (Lower Austria): Later on Monday evening, December 28th, 2026, the Aschbach (Amstetten district), Sindelburg and Aukental fire departments were called to rescue people after ...",
@@ -781,6 +814,21 @@
   "original_title": "Auto si schianta contro la rotatoria di via Emilio Lepido. Grave un 24enne incastrato nell'abitacolo, ferito anche un 37enne",
   "original_summary": "L'incidente nella serata di lunedì 28 dicembre, sul posto i soccorritori del 118 e i vigili del fuoco - IN AGGIORNAMENTO ...",
   "translated_from": "Italian"
+ },
+ {
+  "id": "10e0c7f75d621683",
+  "title": "18-wheeler driver trapped for 45 minutes after runaway train car hits truck in Cleburne",
+  "summary": "An 18-wheeler driver was trapped Monday morning after an uncoupled train car struck the vehicle in Cleburne, officials said.",
+  "url": "https://www.star-telegram.com/news/local/article318769013.html",
+  "source": "Fort Worth Star-Telegram",
+  "region": "USA",
+  "published": "2026-12-28T12:58:00+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-30T01:04:57.373602+00:00"
  },
  {
   "id": "9a443b05e0e1d3d0",
@@ -3381,6 +3429,22 @@
   "translated_from": "German"
  },
  {
+  "id": "87cba91bf594450b",
+  "title": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco",
+  "summary": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco Tv Prato",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUxHcTBDTUxzX0FPZ3BkLUhkM0tUMnktR3FYZU9NYWxhUW01T3pKZkdscm40cFFodWRxaDJteHBrRDNVMnZlLWhQcmtZU3R4dm85T194Z0R4OVpCUFVxcGVkNGduVUR6c2FWOFd1MjVtbU1qNFNUbTJ5MFpUVkpvY1BOOEZtYm1rT25OMm1MZnlUaXBQdlRaZ2pBdDMzYXlXQklTaUM2ckJxUVNPc1M1Q3hOeDBTQ1NlcTJhTk41OFd3QQ?oc=5",
+  "source": "Tv Prato",
+  "region": "Italy",
+  "published": "2026-12-23T06:21:30+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "first_seen": "2026-12-30T01:05:19.265601+00:00"
+ },
+ {
   "id": "ce5f0af6519c3158",
   "title": "Driver trapped after car leaves roadway, hits embankment, goes airborne and rolls over in wooded area near Woodstock",
   "summary": "A man was hospitalized after his vehicle went off the roadway into a wooded area, struck an embankment, went airborne and rolled over, leaving him trapped inside near Woodstock Tuesday evening, fire officials said.",
@@ -3605,85 +3669,5 @@
   "original_title": "Scooterrijdster bekneld onder auto na ernstig ongeval in Den Haag",
   "original_summary": "Een scooterrijdster is dinsdag ernstig gewond geraakt bij een botsing met een personenauto op de kruising van de Rijswijkse Waterweg met de Van Essendijk in Den Haag. Door de klap kwam de vrouw onder de auto terecht en raakte ze bekneld.",
   "translated_from": "Dutch"
- },
- {
-  "id": "887d11c11eb06bef",
-  "title": "Scooter rider trapped under car in Rijswijkse Waterweg accident",
-  "summary": "Scooter rider trapped under car in Rijswijkse Waterweg Regio15 accident",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEowZE1xYXBpMjZLM1hwaDJVYmlDRXBpVlRTZ0FsbXFBNFZ0YW45b0MyWFRVTGd4clVkcXdYZGhXdjk0RGtDdnJwVGpneVRmZmdBaktoQmN3NDNVeGY1aTBibTJBczJLSk5POEwtazFzcm9hY1l5NWlaTmhMZl83bWpTUGVBQnJzTlY5dldXUVBUN242NGJQaWhZd0M4OGp1SVNsTTVzN280aWs?oc=5",
-  "source": "Regio15",
-  "region": "Netherlands",
-  "published": "2026-12-22T18:04:34+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-22T18:57:59.762547+00:00",
-  "lang": "nl",
-  "original_title": "Scooterrijder bekneld onder auto bij ongeval Rijswijkse Waterweg",
-  "original_summary": "Scooterrijder bekneld onder auto bij ongeval Rijswijkse Waterweg Regio15",
-  "translated_from": "Dutch"
- },
- {
-  "id": "b2cd3f85958691bc",
-  "title": "Scooter rider trapped under car after collision with Rijswijkse Waterweg The Hague",
-  "summary": "Scooter rider trapped under car after collision with Rijswijkse Waterweg The Hague District8.net",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdC0zUTRhd3V5UGZYYlZoMXR3eGlYd2sxWjNnc1R0Mi1LaUk2eGxsVm9WcFo4eDh5Q2dsTFlSSkt4RHVsTmhuMFFqbVNXcVBRZjZrOXJLMktiWWJoTXRrLW9VQUpZM3g3aHZacE9fVlM3TXYybmhqWUh0dUl6MkpFTlUtaUcwRVFqWVE2TWU4OGphNGJJOHJwNmhWejRKMVNIUXRSQw?oc=5",
-  "source": "District8.net",
-  "region": "Netherlands",
-  "published": "2026-12-22T17:45:53+00:00",
-  "image": "",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-22T17:50:09.941457+00:00",
-  "lang": "nl",
-  "original_title": "Scooterrijder bekneld onder auto na aanrijding Rijswijkse Waterweg Den Haag",
-  "original_summary": "Scooterrijder bekneld onder auto na aanrijding Rijswijkse Waterweg Den Haag District8.net",
-  "translated_from": "Dutch"
- },
- {
-  "id": "91143676619a0164",
-  "title": "Scooter rider trapped under car after serious accident in The Hague, rushed to hospital",
-  "summary": "A scooter rider was seriously injured on Tuesday in a collision with a passenger car at the intersection of the Rijswijkse Waterweg and the Van Essendijk in The Hague. The impact caused the woman to fall under the car and become trapped.",
-  "url": "https://www.ad.nl/112-nieuws-den-haag/scooterrijdster-bekneld-onder-auto-na-ernstig-ongeval-in-den-haag-met-spoed-naar-ziekenhuis~a5853147/",
-  "source": "AD.nl",
-  "region": "Netherlands",
-  "published": "2026-12-22T16:47:00+00:00",
-  "image": "https://images.ad.nl/MjY3MzZhMDFlZGJkNDVkOGIxNmYvZGlvLzI4MTU3MTYxMC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-scooter-onder-de-auto",
-  "score": 11,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-23T01:09:42.791412+00:00",
-  "lang": "nl",
-  "original_title": "Scooterrijdster bekneld onder auto na ernstig ongeval in Den Haag, met spoed naar ziekenhuis",
-  "original_summary": "Een scooterrijdster is dinsdag ernstig gewond geraakt bij een botsing met een personenauto op de kruising van de Rijswijkse Waterweg met de Van Essendijk in Den Haag. Door de klap kwam de vrouw onder de auto terecht en raakte ze bekneld.",
-  "translated_from": "Dutch"
- },
- {
-  "id": "ec6ca9d7d8e8e754",
-  "title": "Car leaves the road and crashes into a tree. The injured man had to be extricated",
-  "summary": "Car leaves the road and crashes into a tree. The injured person had to be extricated contato.lu",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjdZSnhUZlJzREFQTUlrS2RQWXBlSGhHb3VKWkh0bnp6U2U4UFYxR2hVVEVMOVhaeWQzS1RoTGpVVFdUZVExYWQ3OHBGaFpuUlBZWmFhUzZGSkRCLVJ0QUk4R3JyV2R2QmNuTkc4WlR3ZWNYaC0zN3p5Q29GaWdoeENFNFM3NVBFVUF2ZmM1XzZqTk5TT0VEVXVlQnFnR3VDdDViVm5peG1Jai1vZ1ZtVkdHa21KOTNhNURTR3l2cldEU00?oc=5",
-  "source": "contacto.lu",
-  "region": "Brazil",
-  "published": "2026-12-22T16:31:52+00:00",
-  "image": "",
-  "score": 10,
-  "tags": [
-   "desencarcer",
-   "encarcerad"
-  ],
-  "first_seen": "2026-12-22T18:58:03.883961+00:00",
-  "lang": "pt",
-  "original_title": "Carro despista-se e embate contra árvore. Ferido teve de ser desencarcerado",
-  "original_summary": "Carro despista-se e embate contra árvore. Ferido teve de ser desencarcerado contacto.lu",
-  "translated_from": "Portuguese"
  }
 ]
