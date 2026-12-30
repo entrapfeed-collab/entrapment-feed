@@ -6,6 +6,20 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "9bd405673f93340e",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGpBY0gtMDN6cEV5QWd6WDBtRkxJNWR0Rng0MHdnY3YzNlM4VWJkdXAxOTkza05lblBGWlJwQkU0NnJ5YmRoQWFVUlk5SWxyVEVhNGJXZm5ra1hYc2JMWkZVaXRMaGFaVGxaRGdfR3F0a245RGp0OWZqQm9VQTFfSnVjTWF1alpOYzk0X0N4VDJsYVFpM2MyZU9zMlVEOVlXMTZIWGF5VQ?oc=5",
+   "title": "Truck on its side in accident in Ede: driver trapped",
+   "content_text": "Truck on its side in accident in Ede: driver trapped EdeStad.nl",
+   "image": null,
+   "date_published": "2026-12-30T07:39:00+00:00",
+   "tags": [
+    "Netherlands",
+    "beknel",
+    "bekneld"
+   ],
+   "_source": "EdeStad.nl"
+  },
+  {
    "id": "cba89eb70e6d1592",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVk9LLTZUdks4Zk5HaDNodWdvSktRWXJnZWZ2eXcwY0h1NmY1dkFCNngxV1NIV1duVDlQb1EzVlNJMnJhY1NrRDR4ZEpOTVY2U2xtVGhqUmhIYnV3RXVPQWtTckxGWFpwcFp6VDZDc3RQWHRDazVZNlhLRHNuRUFjVF9OeGlDY0xDZVlYZGxlX1lZb0N1TUU3UFZVaUhFbmloZnVENHIwdzhFTHc0dHJfSnZPRFZtYjBvTmpDa3N1OV9OY1FIMmpqSjVhNUlHN1ppRGZLeHJ6NkF5QXpVZ0Jn?oc=5",
    "title": "Wasco, CA – At Least One Injured in Crash on Kimberlina Road near Highway 43The accident occurred just before 5 p.m. December 29, just east of…",
@@ -2713,19 +2727,6 @@
     "feuerwehr"
    ],
    "_source": "Hamburger Morgenpost"
-  },
-  {
-   "id": "4987ea354f927d26",
-   "url": "https://www.firenzepost.it/2026/12/22/autostrada-a11-incidente-con-un-tir-fra-prato-est-e-ovest-autista-incastrato-traffico-in-tilt/",
-   "title": "A11 motorway: accident with a lorry between east and west Prato. Driver stuck. Traffic at a standstill",
-   "content_text": "The firefighters of the Prato Command intervened today evening, 22 December 2026, on the A11 Firenze Mare motorway, in the stretch that goes from Prato Ovest to Prato Est",
-   "image": "https://www.firenzepost.it/wp-content/uploads/2026/12/IMG-20261222-WA0011.jpg",
-   "date_published": "2026-12-22T21:17:05+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "Firenze Post"
   }
  ]
 }
