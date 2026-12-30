@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "0ffaf741faecd86b",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRFQy1DVEtFU3NoOWE0eV9uX0NhUDhCRG5FY1dYMWtyQWh3Y1hya2wxRjVXWGVueFVDSU0za2RvbHgzWTVEb3F5NlZaeEFhR3VQaEJMclhmaG9JWFhXRTJPX1pzOHpBWmNZWFMyN3Vta1dPVmJxajFHbl9teUl5aldkWkRETUR2YmptNnNrR1ljM0Y5RERHS1lxT1cwZw?oc=5",
+   "title": "Car stuck on the tracks hit by a train in Montebelluna: the elderly man behind the wheel is saved",
+   "content_text": "Car stuck on tracks hit by a train in Montebelluna: elderly man behind the wheel saved Tribuna di Treviso",
+   "image": null,
+   "date_published": "2026-12-30T21:33:45+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Tribuna di Treviso"
+  },
+  {
    "id": "c3409b004bedab87",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2JBbkZ6OVBNOXI4c1BvT1dfWW56bEVCRmRSRWR2ZUktY19wSHk4NG1sY3IydnBGanYwWXdkd09BQWFvemlrWTVnT1ZROTF1Wmczam9DM0JYZW9lcDMzTFlrcXE0d1NERnA5RFFhNzlZcktkcXJDaTE3XzEtTW5fbVFkVkxQWVFTeGFKa0lWa05YMkhyM2hUUEl4R3gwMGtNeEpSZzlkd2E4aThQdWp3ejFUaw?oc=5",
    "title": "Man rescued from van pinned beneath tractor-trailer in Mount Olive",
@@ -2670,6 +2683,19 @@
    "_source": "The Bee"
   },
   {
+   "id": "56fe517c518c24f8",
+   "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
+   "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
+   "content_text": "Road accident this morning, December 24, in via Callunga, in Cessalto, in the Treviso area. To collide",
+   "image": "https://cdnimage.telenuovo.it/images/2026/12/24/3af29d40-5a03-48a0-8089-ed1050ccc6d9/1200x620.png",
+   "date_published": "2026-12-24T01:07:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "TG Padova Telenuovo"
+  },
+  {
    "id": "94798338f742a03d",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
    "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
@@ -2707,32 +2733,6 @@
     "trapped"
    ],
    "_source": "Haberler.com"
-  },
-  {
-   "id": "833c933f1cb15726",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMm5GQkpLYVdKV0E5bDZJV1RxWjltU21qa1lSRkFpSDgyaTl1ZkVWRTNGbUM1c3Q4THlLQmREZENYSjRYSzNoVlplV1F1OVlPcmdISnZMc0ZxWnRPSE1tYVpsOUg3QWNUOF9XNDVrTnRjQldROUJnLU0zcmdLazBNb1hTcExsYVpsYmx6OUFGbndGdGszVjVzZ0hRSURLdExhQjVhRTlhOG5IVVZQLTY3eVdPWmlCNGh0RE9Hb3JxQy1DZmVGN2NCQmVEZWVIUlQzOXlqVThsdUpQZw?oc=5",
-   "title": "Freiburg Police: Freiburg: Cyclist injured and trapped after traffic accident - witnesses reported... - nachrichten-heute.net",
-   "content_text": "Freiburg Police: Freiburg: Cyclist injured and trapped after traffic accident - witnesses reported... nachrichten-heute.net",
-   "image": null,
-   "date_published": "2026-12-23T20:02:04+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "nachrichten-heute.net"
-  },
-  {
-   "id": "62b421028deaf5d0",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0tsemJ2TWpLWnBWYlRQV2g2VGN4YWlPUGFrR2VFRUFKSVE0NGVjQzJ6Y0poRi15LWR4WnMza3hHdDc3aTYwdjJESUcwMHBLdENfNzY0anlSUU9jWmQ3WDJqaTJDeUwwbWpGdUJnM2UzeU8ySGNPdVJHY3VXb182VEF6SjFyWmxZRGlsRndZYWZKMXVGUUs4RzlKNWU?oc=5",
-   "title": "Casualty cut free after crash on Carlyon Road in St Austell",
-   "content_text": "Casualty cut free after crash on Carlyon Road in St Austell CornishStuff",
-   "image": null,
-   "date_published": "2026-12-23T19:34:33+00:00",
-   "tags": [
-    "UK",
-    "cut free"
-   ],
-   "_source": "CornishStuff"
   }
  ]
 }
