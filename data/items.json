@@ -97,6 +97,22 @@
   "translated_from": "French"
  },
  {
+  "id": "2151d0b09a20c3e8",
+  "title": "Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ",
+  "summary": "Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVhlMFVvM29wenJtOVRkTTdabllvdmZEdzA5LVhhYXZ6YjRFX3BZT29pZWc3QmNlVjJZVDRabGt6Qmd3QmlCY1EtSDIxSDYxV1lMeE8xMDFoM3g5MUNBX0JsX0xJR3N5R1VRd2tXMHBHU2FOajJLcW1hSmdYQnN4Q29VUkVSYW9rSXhOM1JnVmh5OG9hWlcyRnc3RGJ4ZFd0ZGdMakFYUzlxN0xSQXp6NF9sTkhLeHFOLThHZDVMVFducGM?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-29T21:18:50+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "extrication"
+  ],
+  "first_seen": "2026-12-30T11:47:14.083623+00:00",
+  "lang": "en"
+ },
+ {
   "id": "5f7f35839160062b",
   "title": "SH35: 3 injured in serious crash between Ōpōtiki and Gisborne",
   "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
@@ -3653,25 +3669,5 @@
   ],
   "first_seen": "2026-12-23T19:51:30.456245+00:00",
   "lang": "en"
- },
- {
-  "id": "04323fb833b6a85c",
-  "title": "Car lands on its side and occupants become trapped on A27 in Utrecht, air ambulance landed",
-  "summary": "A car left the road on the A27 exit near Utrecht during the night from Tuesday to Wednesday. The car came to a stop on its side. This caused the occupants to become trapped. An air ambulance has landed on the highway.",
-  "url": "https://www.ad.nl/112-nieuws-utrecht/auto-belandt-op-zijkant-en-inzittenden-raakten-bekneld-op-a27-in-utrecht-traumahelikopter-geland~af89cfc0/",
-  "source": "AD.nl",
-  "region": "Netherlands",
-  "published": "2026-12-23T03:29:09+00:00",
-  "image": "https://images.ad.nl/NmFjNWRiZjY2ZjUxYjM5ZjA4NmQvZGlvLzI4MTU3OTY0Ny9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-brandweer-heeft-de-auto-opengeknipt-om-de-inzittenden-te-bevrijden",
-  "score": 10,
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "first_seen": "2026-12-23T08:17:00.365462+00:00",
-  "lang": "nl",
-  "original_title": "Auto belandt op zijkant en inzittenden raakten bekneld op A27 in Utrecht, traumahelikopter geland",
-  "original_summary": "Een auto raakte in de nacht van dinsdag op woensdag van de weg op de afrit A27 bij Utrecht. De auto kwam op de zijkant tot stilstand. Hierdoor raakten de inzittenden bekneld. Een traumahelikopter is op de snelweg geland.",
-  "translated_from": "Dutch"
  }
 ]

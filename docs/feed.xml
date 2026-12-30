@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 10:52:20 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:47:39 +0000</lastBuildDate>
 <item>
 <title>Motorist trapped after collision with truck in Zevenbergen</title>
 <link>https://www.omroepbrabant.nl/nieuws/6041474/automobilist-bekneld-na-botsing-met-vrachtwagen-in-zevenbergen</link>
@@ -46,6 +46,14 @@
 <pubDate>Wed, 30 Dec 2026 01:04:00 +0000</pubDate>
 <category>France</category>
 <description>[France] An accident involving two cars occurred on the D918 this Wednesday, December 30, near Gripp, between Bagnères-de-Bigorre and La Mongie. Firefighters are mobilized to extricate a p... (Source: La Semaine des Pyrénées)</description>
+</item>
+<item>
+<title>Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ</title>
+<link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVhlMFVvM29wenJtOVRkTTdabllvdmZEdzA5LVhhYXZ6YjRFX3BZT29pZWc3QmNlVjJZVDRabGt6Qmd3QmlCY1EtSDIxSDYxV1lMeE8xMDFoM3g5MUNBX0JsX0xJR3N5R1VRd2tXMHBHU2FOajJLcW1hSmdYQnN4Q29VUkVSYW9rSXhOM1JnVmh5OG9hWlcyRnc3RGJ4ZFd0ZGdMakFYUzlxN0xSQXp6NF9sTkhLeHFOLThHZDVMVFducGM?oc=5</link>
+<guid isPermaLink="false">2151d0b09a20c3e8</guid>
+<pubDate>Tue, 29 Dec 2026 21:18:50 +0000</pubDate>
+<category>USA</category>
+<description>[USA] Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ NewsBreak: Local News &amp; Alerts (Source: NewsBreak: Local News &amp; Alerts)</description>
 </item>
 <item>
 <title>SH35: 3 injured in serious crash between Ōpōtiki and Gisborne</title>
@@ -1728,15 +1736,5 @@
 <description>[USA] A man was hospitalized after his vehicle went off the roadway into a wooded area, struck an embankment, went airborne and rolled over, leaving him trapped inside near Woodstock Tuesday evening, fire officials said. (Source: Lake and McHenry County Scanner)</description>
 <media:content url="https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/WFRD-Lily-Pond-Rollover-12_22_26-0004-scaled.jpg" medium="image"/>
 <enclosure url="https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/WFRD-Lily-Pond-Rollover-12_22_26-0004-scaled.jpg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Car lands on its side and occupants become trapped on A27 in Utrecht, air ambulance landed</title>
-<link>https://www.ad.nl/112-nieuws-utrecht/auto-belandt-op-zijkant-en-inzittenden-raakten-bekneld-op-a27-in-utrecht-traumahelikopter-geland~af89cfc0/</link>
-<guid isPermaLink="false">04323fb833b6a85c</guid>
-<pubDate>Wed, 23 Dec 2026 03:29:09 +0000</pubDate>
-<category>Netherlands</category>
-<description>[Netherlands] A car left the road on the A27 exit near Utrecht during the night from Tuesday to Wednesday. The car came to a stop on its side. This caused the occupants to become trapped. An air ambulance has landed on the highway. (Source: AD.nl)</description>
-<media:content url="https://images.ad.nl/NmFjNWRiZjY2ZjUxYjM5ZjA4NmQvZGlvLzI4MTU3OTY0Ny9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-brandweer-heeft-de-auto-opengeknipt-om-de-inzittenden-te-bevrijden" medium="image"/>
-<enclosure url="https://images.ad.nl/NmFjNWRiZjY2ZjUxYjM5ZjA4NmQvZGlvLzI4MTU3OTY0Ny9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-brandweer-heeft-de-auto-opengeknipt-om-de-inzittenden-te-bevrijden" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>
