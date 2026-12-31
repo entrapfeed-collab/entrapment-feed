@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "7b5700384e9c6a5a",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZDJac3Qza2tKRlhfTnRRSS16U3lvc1V0WjJoN0VIaC1JbkNlQnpmRjIzcWJEUmo5RHRteVF0Uk9raEl6VkhWRmFjaXhkb1p3S1pCS25pMzVhd3ZabkhyM243Wl8wNDRiRXl0dmlQcVZxQjZwRHNuTmVkay1Rdl9yakRNSUYySEkzb1FwRVBOYWdTOExoaHNjRzlmUlAxZUVROXZPQ1VKSEtoRDdfY0tNTTZZbzlqSWVrRmZqY1p2T3dWM2dVUWl6Y001bDVGVXZZeUppaXBxeEo5NHJkVHp4X1RNMGVsamtPU2Rhd2xBc0VmRXJTZWdKR1pEdw?oc=5",
+   "title": "Arizona police sergeant discovers his son trapped in car at site of deadly crash",
+   "content_text": "Arizona police sergeant discovers his son trapped in car at site of deadly crash 12News",
+   "image": null,
+   "date_published": "2026-12-31T04:06:00+00:00",
+   "tags": [
+    "USA",
+    "trapped"
+   ],
+   "_source": "12News"
+  },
+  {
    "id": "2bc646f3b83bec35",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYm9UNnVacElnVWRKM0JCNGVmdHBUM2JpUkJ5UkZNbEdDLTZiSFdOTEk2cFJIdXVpYVVsNGhaTHlvODhlamo1T0d6Tk5Va1R2ZllVVXYweEJrWHlTSzNDVEljX0U1UU9CcEVMWU9EcTlQUlZxSlVQT3lhdEZVSEJvVDZzVUY2aENkdmdZX25wNzhRMEU?oc=5",
    "title": "Emergency services: Driver freed from wreckage after accident",
@@ -2720,20 +2733,6 @@
     "trapped"
    ],
    "_source": "YourCentralValley.com"
-  },
-  {
-   "id": "38d365c536ed2a88",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWlEYmRZQjltT3JGRDRfMDJaSUdnNlhwSlBPb1R3bXRMenlnRTZjUUZtbXNRNnotM1dZMFR6ZzF1cUY3UHQ1NWtxeE95SUFBWDRBSldlRmJ1bWhoQkM3VC0tNVdXUGp0UmVyeUpobWVCN0hzZEJhc3ZROF9aYUtvX0hoVmRjdzdEdWI0NWVzakdTTDZPSFlDbEJpb3pnc0NBdk4yeld4b1lDTDNIbm81ZW1CTjNLaFpHbV9CMjJhS2dxRm10WTJTVHcxNWo3SDN3RWVVRXdCOEF1cEdXUmxJX2k4bVFNY2pLdko1MnJ0RlRNRVZKVDc2RXRB?oc=5",
-   "title": "Northern Arizona Fire District Receives $40,546 Highway Safety Grant to Enhance Vehicle Extrication and Emergency Medical Response",
-   "content_text": "Northern Arizona Fire District Receives $40,546 Highway Safety Grant to Enhance Vehicle Extrication and Emergency Medical Response The Bee",
-   "image": null,
-   "date_published": "2026-12-24T01:49:34+00:00",
-   "tags": [
-    "UK",
-    "extrication",
-    "fire district"
-   ],
-   "_source": "The Bee"
   }
  ]
 }
