@@ -1888,6 +1888,22 @@
   "lang": "en"
  },
  {
+  "id": "43cfb09ebc323742",
+  "title": "Two-vehicle crash with person trapped on Dortches Blvd, Rocky Mount NC",
+  "summary": "Two-vehicle crash with person trapped on Dortches Blvd, Rocky Mount NC NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXV0MW1STVJ2enN1MVh4MW5tVldicW5QY2pHR0U2VXVFNWl0N0JHZTdDcHlxb0cxakQ4RTVSYlVmTlo4T041LU5weDNoTVVUZnRxZEVPSWxNM1A1OTJTSXFFaTNSeks3YWZsckVRT0RvYjRxWHN4dmdHOUp1MGVOUzZvdTJuTjVKVWMzcVhJaVc2Slo4SXR2VmRGZy1vZnZsNUdSU3F1SzBrSEotNHRoYnlMZ2o1UXozdGx5Ui1telpEX0tWcVRodXphc2c?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "USA",
+  "published": "2026-12-27T22:11:25+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2026-12-31T11:49:33.729139+00:00",
+  "lang": "en"
+ },
+ {
   "id": "d62538ff8dfb64ba",
   "title": "Crews rescue driver trapped in car after crash in Ross Co.",
   "summary": "Crews rescue driver trapped in car after crash in Ross Co. Fox 28",
@@ -3664,25 +3680,5 @@
   "original_title": "Man in Papendrecht bekneld onder bedrijfsbus tijdens wisselen van wiel",
   "original_summary": "Man in Papendrecht bekneld onder bedrijfsbus tijdens wisselen van wiel DrechtstedenVandaag",
   "translated_from": "Dutch"
- },
- {
-  "id": "21419bc08e287e67",
-  "title": "Cuq-Toulza. Six injured in a violent collision on the RN126, a driver extricated",
-  "summary": "A serious traffic accident occurred this Thursday, December 24, around 6:30 a.m., on the RN126, at the Cuq-Toulza exit, towards Puylaurens.",
-  "url": "https://www.letarnlibre.com/actualite-16201-cuq-toulza-six-blesses-dans-une-violente-collision-sur-la-rn126-une-conductrice-desincarceree",
-  "source": "letarnlibre.com",
-  "region": "France",
-  "published": "2026-12-24T09:27:00+00:00",
-  "image": "https://medias.letarnlibre.com/photos/1200/16201-vsav-pompiers-accident?v=1798104464",
-  "score": 10,
-  "tags": [
-   "désincarcér",
-   "incarcéré"
-  ],
-  "first_seen": "2026-12-25T12:57:00.316105+00:00",
-  "lang": "fr",
-  "original_title": "Cuq-Toulza. Six blessés dans une violente collision sur la RN126, une conductrice désincarcérée",
-  "original_summary": "Un grave accident de la circulation s'est produit, ce jeudi 24 décembre, vers 6h30, sur la RN126, à la sortie de Cuq-Toulza, en direction de Puylaurens.",
-  "translated_from": "French"
  }
 ]
