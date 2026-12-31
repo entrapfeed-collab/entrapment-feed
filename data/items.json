@@ -605,6 +605,22 @@
   "translated_from": "French"
  },
  {
+  "id": "1c81c5f143a6ae1b",
+  "title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
+  "summary": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+  "source": "SWR",
+  "region": "Germany",
+  "published": "2026-12-29T23:00:00+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "first_seen": "2026-12-31T15:54:32.758937+00:00"
+ },
+ {
   "id": "2151d0b09a20c3e8",
   "title": "Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ",
   "summary": "Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ NewsBreak: Local News & Alerts",
@@ -3655,25 +3671,5 @@
   "original_title": "Nach Crash: Beifahrer eingeklemmt, Auto fängt Feuer",
   "original_summary": "Auf der B3 kollidieren zwei Autos, ein Beifahrer wird eingeklemmt – dann fängt der Wagen auch noch Feuer. Polizei und Feuerwehr können den jungen Mann befreien.",
   "translated_from": "German"
- },
- {
-  "id": "0990eb844de07dc5",
-  "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
-  "summary": "Collision occurred on Rodovia ES 341 this Thursday and mobilized rescue teams from the Fire Department in the Northwest of Espírito Santo.",
-  "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
-  "source": "Pérola Capixaba",
-  "region": "Brazil",
-  "published": "2026-12-24T12:13:00+00:00",
-  "image": "https://perolacapixaba.com.br/wp-content/uploads/2026/12/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas-1798153769-1000x600.jpg",
-  "score": 9,
-  "tags": [
-   "bombeiros",
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-24T23:44:44.582669+00:00",
-  "lang": "pt",
-  "original_title": "Acidente entre dois carros deixa motorista preso às ferragens em Pancas",
-  "original_summary": "Colisão ocorreu na Rodovia ES 341 nesta quinta-feira e mobilizou equipes de resgate do Corpo de Bombeiros no Noroeste capixaba.",
-  "translated_from": "Portuguese"
  }
 ]

@@ -458,6 +458,20 @@
    "_source": "La Semaine des Pyrénées"
   },
   {
+   "id": "1c81c5f143a6ae1b",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+   "title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
+   "content_text": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR",
+   "image": null,
+   "date_published": "2026-12-29T23:00:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "eingeklemmt"
+   ],
+   "_source": "SWR"
+  },
+  {
    "id": "2151d0b09a20c3e8",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVhlMFVvM29wenJtOVRkTTdabllvdmZEdzA5LVhhYXZ6YjRFX3BZT29pZWc3QmNlVjJZVDRabGt6Qmd3QmlCY1EtSDIxSDYxV1lMeE8xMDFoM3g5MUNBX0JsX0xJR3N5R1VRd2tXMHBHU2FOajJLcW1hSmdYQnN4Q29VUkVSYW9rSXhOM1JnVmh5OG9hWlcyRnc3RGJ4ZFd0ZGdMakFYUzlxN0xSQXp6NF9sTkhLeHFOLThHZDVMVFducGM?oc=5",
    "title": "Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ",
@@ -2722,20 +2736,6 @@
     "eingeklemmt"
    ],
    "_source": "DIE WELT"
-  },
-  {
-   "id": "0990eb844de07dc5",
-   "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
-   "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
-   "content_text": "Collision occurred on Rodovia ES 341 this Thursday and mobilized rescue teams from the Fire Department in the Northwest of Espírito Santo.",
-   "image": "https://perolacapixaba.com.br/wp-content/uploads/2026/12/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas-1798153769-1000x600.jpg",
-   "date_published": "2026-12-24T12:13:00+00:00",
-   "tags": [
-    "Brazil",
-    "bombeiros",
-    "preso às ferragens"
-   ],
-   "_source": "Pérola Capixaba"
   }
  ]
 }

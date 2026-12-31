@@ -4,7 +4,7 @@
 <link>https://entrapfeed-collab.github.io/entrapment-feed/</link>
 <description>Motor vehicle collisions with entrapment/extrication, as reported by fire &amp; rescue services and news media worldwide.</description>
 <atom:link href="https://entrapfeed-collab.github.io/entrapment-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 14:57:53 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 15:54:46 +0000</lastBuildDate>
 <item>
 <title>Kastoria lake tragedy: How the fatal crash unfolded – 21-year-old woman trapped inside vehicle</title>
 <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxNZTNueFVFQk56Y2RWNjM4OUZlU1dZV3NWQS1lMF9IcWk5UHI0VGh2YlYyWnIzcWhVY081YTFJTFotX3lET0JTbEhOdFNvN0d6U0o4Nkh4XzBoTzB2WktlSG9SbG1ueVY4aVpqblduMEVZX251V3dOMkQtYUh2dENjb0RVcWtTek1yb0pMSS1Wb3F2RzkwR2oxei1SQzNIeU1GVEdkTzEtMnJfMDltVHc1WXJaMkdzaUZVSFHSAb8BQVVfeXFMUDdEY3RycUJSc3ZZaWMwQUU3ZzZaejJMdGR1NWFUMXNxVV9kR0RZQVFJbEx2cUltc3VZbFU5Y0tJT2UtZUttYmVEY0ZlTTJveDJpWXU1QjFLNzR0WElSU1dkbV95TXpSRTM5SHpkaENsWlNXck1iWkdwU0VteEQ3T0R3ZVg5Vms3LXZuQ2RBNFNGTXJrRTFWZ01wQngtZWR4QkJMVnluRnF3bmlac0FXZjZPd09BcktqR2F1ajdrOXc?oc=5</link>
@@ -280,6 +280,14 @@
 <pubDate>Wed, 30 Dec 2026 01:04:00 +0000</pubDate>
 <category>France</category>
 <description>[France] An accident involving two cars occurred on the D918 this Wednesday, December 30, near Gripp, between Bagnères-de-Bigorre and La Mongie. Firefighters are mobilized to extricate a p... (Source: La Semaine des Pyrénées)</description>
+</item>
+<item>
+<title>Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden</title>
+<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5</link>
+<guid isPermaLink="false">1c81c5f143a6ae1b</guid>
+<pubDate>Tue, 29 Dec 2026 23:00:00 +0000</pubDate>
+<category>Germany</category>
+<description>[Germany] Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR (Source: SWR)</description>
 </item>
 <item>
 <title>Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ</title>
@@ -1718,15 +1726,5 @@
 <description>[Germany] Two cars collide on the B3, a passenger is trapped - then the car catches fire. The police and fire department are able to free the young man. (Source: DIE WELT)</description>
 <media:content url="https://images.welt.de/6b2dbf0ea11b8fcd31848467/e33e6d78944e0f0ca5fb8768346777f1-master/ci16x9-w1200/feuerwehr" medium="image"/>
 <enclosure url="https://images.welt.de/6b2dbf0ea11b8fcd31848467/e33e6d78944e0f0ca5fb8768346777f1-master/ci16x9-w1200/feuerwehr" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>Accident between two cars leaves driver trapped in wreckage in Pancas</title>
-<link>https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/</link>
-<guid isPermaLink="false">0990eb844de07dc5</guid>
-<pubDate>Thu, 24 Dec 2026 12:13:00 +0000</pubDate>
-<category>Brazil</category>
-<description>[Brazil] Collision occurred on Rodovia ES 341 this Thursday and mobilized rescue teams from the Fire Department in the Northwest of Espírito Santo. (Source: Pérola Capixaba)</description>
-<media:content url="https://perolacapixaba.com.br/wp-content/uploads/2026/12/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas-1798153769-1000x600.jpg" medium="image"/>
-<enclosure url="https://perolacapixaba.com.br/wp-content/uploads/2026/12/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas-1798153769-1000x600.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel></rss>
