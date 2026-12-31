@@ -6,6 +6,19 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "2bc646f3b83bec35",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYm9UNnVacElnVWRKM0JCNGVmdHBUM2JpUkJ5UkZNbEdDLTZiSFdOTEk2cFJIdXVpYVVsNGhaTHlvODhlamo1T0d6Tk5Va1R2ZllVVXYweEJrWHlTSzNDVEljX0U1UU9CcEVMWU9EcTlQUlZxSlVQT3lhdEZVSEJvVDZzVUY2aENkdmdZX25wNzhRMEU?oc=5",
+   "title": "Emergency services: Driver freed from wreckage after accident",
+   "content_text": "Emergency services: Driver freed from wreckage after accident RTL Today",
+   "image": null,
+   "date_published": "2026-12-31T00:02:01+00:00",
+   "tags": [
+    "UK",
+    "freed from"
+   ],
+   "_source": "RTL Today"
+  },
+  {
    "id": "808b37c1c73d5ace",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRkZQbVlUUTFkc1lEOWZLcUdoTnhuVjVNS2tsdWJzSWM0M3JsdlFlTUkzWTlkbEh3WUJSd1lxbWxFTmwyOHQtVUFYYzIxTmNsNVRIdE53WEtnRl9pUU1Ha3FZMU5HODRYa2xrOFVLWnNQeEdxdnVzSURFNUhkZllKZHR6VkRLSkx3UF9rRXpSUXl2UTBLeVJFamE2aVVuV1RIQnJyU0ZJY0dPM0pL?oc=5",
    "title": "Grayslake Crash: 1 Dead, 4 Trapped After Semi Collision",
@@ -2721,19 +2734,6 @@
     "fire district"
    ],
    "_source": "The Bee"
-  },
-  {
-   "id": "56fe517c518c24f8",
-   "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
-   "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
-   "content_text": "Road accident this morning, December 24, in via Callunga, in Cessalto, in the Treviso area. To collide",
-   "image": "https://cdnimage.telenuovo.it/images/2026/12/24/3af29d40-5a03-48a0-8089-ed1050ccc6d9/1200x620.png",
-   "date_published": "2026-12-24T01:07:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "TG Padova Telenuovo"
   }
  ]
 }
