@@ -1,5 +1,37 @@
 [
  {
+  "id": "17502dfe38991670",
+  "title": "Single-car rollover crash with person trapped, Alexandria VA",
+  "summary": "Single-car rollover crash with person trapped, Alexandria VA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVThiSnlLZmdMc2FKUUt6UUpSbllOUkh5UThMQ0tXaGxFLTlkYWdHVDdJQWVYR2I1OHhGSWMtWUJwcEswTGx5ekNwQXM1Y3Mxd1lWYW0zc0ZuaVV2b2pNQ1B0bkhaanp2bDBNVXlQdmlfb2VQM0FnUi1qVThscVh4Vjh3R0FnYnN1NWpQZDB1RzFSZmxvUVo3NUFpZDU4TGp4NTFjXzFkVEFlRXR1WkR5bUFlUEV4T0E?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "Canada",
+  "published": "2027-01-01T02:18:45+00:00",
+  "image": "",
+  "score": 7,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2027-01-01T03:46:20.609860+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "5ace208969ff4018",
+  "title": "Vehicle crash with fire and trapped person, Houston TX",
+  "summary": "Vehicle crash with fire and trapped person, Houston TX NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVjdUMlh3N0hfNjUxTUVnQkt2aWhITnlYY3FDejZNaWFVbmtOVVY3dWlrV2xZZks5cE5IUkl4MVRhOFVVd01vM0YzXzg3OGFEaVFraVlKYlQ2YWFGQTVpSVRBbWhUWHl2REZrTDdTemRjYUs5WHloeGpVWFNsNjZKRGhMYkJMMVpVanVMNkJld0tzTU1DUXJ4RmhFRGE2cGFFLU5UY0ZoajFnVTZZZ3pJSw?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "Canada",
+  "published": "2026-12-31T11:47:45+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2027-01-01T03:46:20.610108+00:00",
+  "lang": "en"
+ },
+ {
   "id": "2449e8aad2c5e6e7",
   "title": "Kastoria lake tragedy: How the fatal crash unfolded – 21-year-old woman trapped inside vehicle",
   "summary": "Kastoria lake tragedy: How the fatal crash unfolded – 21-year-old woman trapped inside vehicle News 24/7",
@@ -33,6 +65,25 @@
   "lang": "de",
   "original_title": "Einsatzkräfte befreien Fahrer nach Unfall in Geestland",
   "original_summary": "Auf der Ahlenstraße war ein Fahrer in seinem stark deformierten Auto eingeklemmt. Einsatzkräfte befreiten ihn mit hydraulischen Rettungsgeräten.",
+  "translated_from": "German"
+ },
+ {
+  "id": "dbce749052f3f7f9",
+  "title": "D: Driver trapped after accident with car and tram in Bochum",
+  "summary": "BOCHUM (GERMANY): On December 31, 2026, at around 10:55 a.m., there was a serious accident on Castroper Hellweg in Bochum near the motorway entrance to the A 43.",
+  "url": "https://www.fireworld.at/2026/12/31/d-eingeklemmte-fahrerin-nach-unfall-mit-pkw-und-strassenbahn-in-bochum/",
+  "source": "Fireworld.at",
+  "region": "Austria",
+  "published": "2026-12-31T10:03:00+00:00",
+  "image": "https://www.fireworld.at/wp-content/uploads/2023/08/Symbol_Unfall.jpg",
+  "score": 7,
+  "tags": [
+   "eingeklemmt"
+  ],
+  "first_seen": "2027-01-01T03:46:28.094448+00:00",
+  "lang": "de",
+  "original_title": "D: Eingeklemmte Fahrerin nach Unfall mit Pkw und Straßenbahn in Bochum",
+  "original_summary": "BOCHUM (DEUTSCHLAND): Am 31. Dezember 2026 kam es gegen 10:55 Uhr auf dem Castroper Hellweg in Bochum in Höhe der Autobahnauffahrt zur A 43 zu einem schweren V ...",
   "translated_from": "German"
  },
  {
@@ -107,6 +158,23 @@
    "trapped"
   ],
   "first_seen": "2026-12-31T05:00:19.306672+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "6def8e92d2ec5961",
+  "title": "Auto extrication crash with one person trapped, Milwaukee WI",
+  "summary": "Auto extrication crash with one person trapped, Milwaukee WI NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJhbjUwSjVmbzhEZm5TSzFFNE1SOFlTa04xZlN0ejBwZDEtWGNMblp0VDROVXhpV0ZCajBjSmhlSklsZmF1VmFRT3lZTmIyUVFKbXpwQURsRGNOT0tzUEo2cE1ZWGlMbGF2Y3FIa2xINENONTBvSEZBRVlLbDJPcnVHblNNYWVtT0pOWURwYzF0VWJ3MFloQk1pSkdlZWF5bl9LV0VPTEF4cDhhcUVKdXAzS2piTEtO?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "Canada",
+  "published": "2026-12-31T02:44:26+00:00",
+  "image": "",
+  "score": 11,
+  "tags": [
+   "extrication",
+   "trapped"
+  ],
+  "first_seen": "2027-01-01T03:46:20.609590+00:00",
   "lang": "en"
  },
  {
@@ -306,6 +374,22 @@
    "trapped"
   ],
   "first_seen": "2026-12-30T17:49:39.294200+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "9bd1802cbe5bd039",
+  "title": "Three-vehicle crash with one person trapped, Anaheim CA",
+  "summary": "Three-vehicle crash with one person trapped, Anaheim CA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDgtcEZKVlA0QlNBaFZCMER2X1ZlT1VwLXJaTXhvQi1zUjlVVEhuZUtHRFNTNDFQZWhfN1ZhUnlKdml1M09Ta2gzb0IxcjZ0RDBVQzVBdnlycloxZWhrZ2k4NVFSSjNqWVJKdTA3NGZhSzdVMzVvQjNOcEdmS3VtNUlMMHEyaDgzOWpESnMyTnk5V3I2WGxpdkFpa1Jtck1jWGxteDF2eExXMVF4azNHZVh1SndlUQ?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "Canada",
+  "published": "2026-12-30T17:27:17+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2027-01-01T03:46:20.611042+00:00",
   "lang": "en"
  },
  {
@@ -3594,96 +3678,5 @@
   "original_title": "Noël mouvementé pour les pompiers de la Zone VHP",
   "original_summary": "Pendant que beaucoup fêtaient Noël en famille, les pompiers de la Zone Vesdre, Hoëgne & Plateau n’ont pas chômé : deux incendies et un accident avec désincarcération ont mobilisé les secours ces derni ...",
   "translated_from": "French"
- },
- {
-  "id": "0990eb844de07dc5",
-  "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
-  "summary": "Accident between two cars leaves driver trapped in wreckage in Pancas Pérola Capixaba",
-  "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
-  "source": "Pérola Capixaba",
-  "region": "Brazil",
-  "published": "2026-12-24T23:16:59+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-31T16:55:13.035319+00:00",
-  "lang": "pt",
-  "original_title": "Acidente entre dois carros deixa motorista preso às ferragens em Pancas",
-  "original_summary": "Acidente entre dois carros deixa motorista preso às ferragens em Pancas Pérola Capixaba",
-  "translated_from": "Portuguese"
- },
- {
-  "id": "4a772a783f1477ad",
-  "title": "Tram hits car: Fire department has to free trapped driver",
-  "summary": "Tram hits car: Fire department has to free trapped driver SWR",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjhueDVhOURTdWo1MEhGWm9PWnlwUDRpaHVSZTc1UUpzTHNJRERYRDVrTm41dlQ1djEyU2ZjMHJtbXhRSXQzOXFvLW9NTzhIV3RwM0szMG1JZ090YzBLVHU1UjBzaHY4Q2pDRWVUZzBrY0Z4azVSUzJwU1NlQ3FjY211emxZT0RpZVE2TmdpTlprTWxQWlg2Nm9WLXBsSVpiSXRVQTFzV0o1MXFHWEFwcXJhdVR0Zw?oc=5",
-  "source": "SWR",
-  "region": "Germany",
-  "published": "2026-12-24T23:00:00+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-26T16:43:33.779017+00:00",
-  "lang": "de",
-  "original_title": "Straßenbahn erfasst Auto: Feuerwehr muss eingeklemmte Fahrerin befreien",
-  "original_summary": "Straßenbahn erfasst Auto: Feuerwehr muss eingeklemmte Fahrerin befreien SWR",
-  "translated_from": "German"
- },
- {
-  "id": "cd36218bd657dc34",
-  "title": "Driver is trapped in wreckage after crash between two cars in Pancas",
-  "summary": "Driver is trapped in wreckage after crash between two cars in Pancas A Gazeta",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkplQUY4Nmt1c1dEU1lFSWhqY3pmQUs3TEZQV3hhMUJjUHo0aDR1UmdmOEx1SlB6SF9vcEU2ZTAzNlhzZFFOQ0l1T1ZqLUFBcG5jNnV3Nlh2WGFfSjhPMzVfeDhmOWtZYU1UcHVrOVU0VXdDX2RXcVR6QWZWcGxpVzBPS2FJRUhTek1lbDRPN3p0d1Uwb1Q2THJlcnBLVUlsbFpZbXNid2lkZFBWbHdCag?oc=5",
-  "source": "A Gazeta",
-  "region": "Brazil",
-  "published": "2026-12-24T22:01:00+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "preso às ferragens"
-  ],
-  "first_seen": "2026-12-30T18:57:02.083840+00:00",
-  "lang": "pt",
-  "original_title": "Motorista fica preso às ferragens após batida entre dois carros em Pancas",
-  "original_summary": "Motorista fica preso às ferragens após batida entre dois carros em Pancas A Gazeta",
-  "translated_from": "Portuguese"
- },
- {
-  "id": "c8f76fd6281abb34",
-  "title": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says",
-  "summary": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says WBTW",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMkJoNlBmS0h0QUJjRlY0QVhJTEdybG92cUdzMmRSNnI2dDR4U0M5X08xak5ENnJMeHVlY0dxNXBNbnRxMVVuS3Y3MVZfQ0Y5UGdyNWFtaEFwd0tYaEpocWR0djBienNCVVFWcVBWSGFDOU1VdVZidXRVOC1mTl80QWk4djJOalRhR3Ffdk9Gdld5ajh5WHdCclByd3QzLUFvVEJmZ1JiOUxzUHJOalJqYmIya21scE92WHNHTHBuM25iMzVoQkJEdmRIajZlTDNpbEdSNk9sWldlT1nSAeABQVVfeXFMTkhLMF80WDV1OHVLM3o2aXVNNG5qR3lFYWpXQWlhNWVKQVhiY3RWMTJqOE90eUdZRENDZlVGMjFOZWtmc040NnBLcERhMDZyQTJpWm5pZDJuNHZOY2thd1VYMGlkLXp1c1QydDhBLXdFU1ZHRVlCRFQycXJlT2drMEUxaFdaLWx0Rl9OMVczcFd5Q1VidEFMRFNlbUJUazBkUHQwbklOOWpCOGdVbWFBZ2EzOEpPTWR6NEpnZjIwUUQ5NE5kdzZhTWpCNXpQM0FMQ2Mwc3ZJeGZscjNhZzBkVEE?oc=5",
-  "source": "WBTW",
-  "region": "USA",
-  "published": "2026-12-24T21:53:08+00:00",
-  "image": "",
-  "score": 8,
-  "tags": [
-   "fire rescue",
-   "trapped"
-  ],
-  "first_seen": "2026-12-25T19:46:57.636335+00:00",
-  "lang": "en"
- },
- {
-  "id": "62c2f277e4901d60",
-  "title": "Vehicle crash with extrication on Roberts Road, Columbus OH",
-  "summary": "Vehicle crash with extrication on Roberts Road, Columbus OH NewsBreak: Local News & Alerts",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2ZuTDkwSERtQlBGd3lrWmtDaE5CcXRHOEh0azkycm42cktobHdjbUpEaGNJdzl2aEo3ZlEyZExVSU0wTmtmZ2JDQkJncm91NU93WjJDS2NuVVVVSkhCN1JpRDNlRVJmaS00QlYtRW1INDM0WmQ3d2dTYXJxSjdyUjdZZnZhSk5jRk1EekdxTG9FX0lFcFB4MnhsM0xzYTU4YU1mXzBqdU9tdURiLW45U0hzZHA2YlBSQlpicGVn?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "region": "USA",
-  "published": "2026-12-24T21:06:23+00:00",
-  "image": "",
-  "score": 7,
-  "tags": [
-   "extrication"
-  ],
-  "first_seen": "2026-12-26T12:53:31.529137+00:00",
-  "lang": "en"
  }
 ]
