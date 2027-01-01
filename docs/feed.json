@@ -6,6 +6,113 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "5446e1ce25ed273b",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTlJoZzhmelJoNFNhZHB2NHNoeW9fb29oaXRYMTkyMkpwYWU1akpTazdzMmNSRTR4Vmd1cG1YZHM1NDFiMTEzd0Z1OUxpVXFKd3V1X3poZElES3U2Zk5oSmY1VjRRRWVhcFVJbFdhbjJwRTZXSV83XzBnVHZMZG81eGprUW9oTWRUXzAwQnhEVDUzRmJNaVp5RGcyNUY?oc=5",
+   "title": "Accident in Bitonto, garbage truck hits 4 parked cars: operator stuck in the passenger compartment",
+   "content_text": "Accident in Bitonto, garbage truck hits 4 parked cars: operator stuck in the passenger compartment BariToday",
+   "image": null,
+   "date_published": "2027-01-01T11:50:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "BariToday"
+  },
+  {
+   "id": "0dd393f78031a456",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWXl6eTZhdzBIYVgxWm1VVHdLaEt2NVZVaXRwcVFHWWZPb29uN1M0U0JILXl5T3BzMTZzSXdNSnJpZzVXZmd3VmhkYzBzckdhcGdRNnJqc3pocjdUM082NWtKaDNUYWYzejJETlduZGtfQ3VMM2N3SDk2REdRNU9fWTE2TEVvVTBCWXAzS1RFVjhycC14T3B6d0hxT0ljai1zZFhlTHo0LVFqMHVIYkE?oc=5",
+   "title": "Four people are trapped in the car - Westfalen-Blatt",
+   "content_text": "Four people are trapped in the car Westfalen-Blatt",
+   "image": null,
+   "date_published": "2027-01-01T11:47:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "Westfalen-Blatt"
+  },
+  {
+   "id": "bc0344eb7db1a5c4",
+   "url": "https://bari.repubblica.it/cronaca/2027/01/01/news/bitonto_operatore_ecologico_resta_incastrato_nel_camion_dei_rifiuti_dopo_aver_travolto_4_auto-425839477/",
+   "title": "Bitonto, an ecological operator, gets stuck in the waste truck after running over 4 cars",
+   "content_text": "Bitonto, an ecological operator, gets stuck in the waste truck after running over 4 cars in La Repubblica",
+   "image": "https://www.repstatic.it/content/localirep/img/rep-bari/2027/01/01/120233548-db54faaf-5ba5-4650-832b-817f4c7b743d.jpg",
+   "date_published": "2027-01-01T11:02:45+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "la Repubblica"
+  },
+  {
+   "id": "b5a447baf6b38ab9",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0pkZmg3Zmw5NjRCQ2t3ZHZOUUU5WHhsRGZJak90OVI1cEdwSWZLTzJ2c1V2bDJaTjBwaUJGYnQ3MEhXbDZweHRwM1E5NGQ3bjFNS3VZN3ZfOVdnRTBDZXVFYU4tdkFMdlYyZF9QX2JIYUFWazdZb0dGdW1EQndJUWdqRmtmWmpMUzJXd3VXaVdxXzNTZlFVNWIwek1VcW9UOVdKTFNrZEhsZWcyLV8ybFAxRk1KLUx0VUlv?oc=5",
+   "title": "Two-car crash with driver freed from vehicle, Columbus OH",
+   "content_text": "Two-car crash with driver freed from vehicle, Columbus OH NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2027-01-01T10:11:55+00:00",
+   "tags": [
+    "Canada",
+    "freed from"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
+   "id": "5163c887fd72b425",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEF0c2tsS2RqeXdQRHlVOEhPb3NNRTRyRTZqTmFBcXVzRC1ndnI4ektQMVZRTG85Y3RBZ2ZZLUxJTnlpYm03RkhDRTQ0RTdmcUV0UWowLXFZY3dfalhmN2dWaXByaS1xLU9wZTIycUhEaXkxZ2ZjVElyMkdTdEFmaWY1cWV5eWpVWkp5RmNoT2xBbHBiWWhvWkt2MG9YUFFUTEZWc1Z4NlY?oc=5",
+   "title": "Car runs off the road and overturns: driver rescued by firefighters",
+   "content_text": "Car runs off the road and overturns: driver pulled out by firefighters BrindisiReport",
+   "image": null,
+   "date_published": "2027-01-01T06:40:44+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "vigili del fuoco"
+   ],
+   "_source": "BrindisiReport"
+  },
+  {
+   "id": "8f7eee7482a0cf42",
+   "url": "https://www.lostrillonenews.it/news/535427452422/incidente-a-ridosso-di-capodanno-auto-ribaltata-conducente-estratto-dalle-lamiere",
+   "title": "Accident close to New Year's Eve: car overturned, driver pulled out of the wreckage",
+   "content_text": "A man driving an Opel Corsa was stuck in the late evening of December 31st; firefighters, 118 and carabinieri on site...",
+   "image": "https://slyvi-tstorage.fra1.cdn.digitaloceanspaces.com/l216714330312_tml3073772599041_288183571669_1798802389874068.webp",
+   "date_published": "2027-01-01T04:20:00+00:00",
+   "tags": [
+    "Italy",
+    "estratt",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "Lo Strillone"
+  },
+  {
+   "id": "a19cbaf60bfe14ea",
+   "url": "https://www.tag24.de/sachsen-anhalt/unfall-sachsen-anhalt/tragischer-unfall-am-neujahrsmorgen-junger-mann-wird-in-auto-eingeklemmt-und-stirbt-3561171",
+   "title": "Tragic accident on New Year's morning: Young man gets trapped in car and dies",
+   "content_text": "Early on New Year's morning there was a heavy crash in the Salzland district: a young man died in a traffic accident. | DAY24 ...",
+   "image": "https://media.tag24.de/1200x800/4/w/4wmmu9dwrvfbjtxs6c98u0hqv6g3xksc.jpg",
+   "date_published": "2027-01-01T03:49:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt"
+   ],
+   "_source": "TAG24"
+  },
+  {
+   "id": "1ce2744daa80e9e3",
+   "url": "https://www.antennasud.com/auto-fuori-strada-a-ceglie-messapica-conducente-incastrato-nellabitacolo/",
+   "title": "Car off the road in Ceglie Messapica: driver stuck in the passenger compartment",
+   "content_text": "Moments of apprehension late yesterday evening on the former state road 581, in the Ceglie Messapica area, where a road accident involving a car occurred.",
+   "image": "https://www.antennasud.com/media/2027/01/WhatsApp-Image-2027-01-01-at-09.36.01.jpeg",
+   "date_published": "2027-01-01T03:01:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Antenna Sud"
+  },
+  {
    "id": "17502dfe38991670",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVThiSnlLZmdMc2FKUUt6UUpSbllOUkh5UThMQ0tXaGxFLTlkYWdHVDdJQWVYR2I1OHhGSWMtWUJwcEswTGx5ekNwQXM1Y3Mxd1lWYW0zc0ZuaVV2b2pNQ1B0bkhaanp2bDBNVXlQdmlfb2VQM0FnUi1qVThscVh4Vjh3R0FnYnN1NWpQZDB1RzFSZmxvUVo3NUFpZDU4TGp4NTFjXzFkVEFlRXR1WkR5bUFlUEV4T0E?oc=5",
    "title": "Single-car rollover crash with person trapped, Alexandria VA",
@@ -17,6 +124,34 @@
     "trapped"
    ],
    "_source": "NewsBreak: Local News & Alerts"
+  },
+  {
+   "id": "6af145ff5122f2d9",
+   "url": "https://www.bitontoviva.it/notizie/incidente-sul-lavoro-a-bitonto-operatore-ecologico-incastrato-nel-mezzo/",
+   "title": "Accident at work in Bitonto, ecological operator stuck in the middle",
+   "content_text": "The impact in via Modugno: a Sanb vehicle and four cars were involved. The man was freed by the Fire Brigade and entrusted to 118...",
+   "image": "https://bitonto.gocity.it/library/media/img_20270101_wa0022.jpg",
+   "date_published": "2027-01-01T01:56:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "BitontoViva"
+  },
+  {
+   "id": "76a90925a0d3e723",
+   "url": "https://www.newspam.it/incidente-a-ceglie-messapica-conducente-incastrato-nellabitacolo",
+   "title": "Accident in Ceglie Messapica, driver stuck in the passenger compartment",
+   "content_text": "The Fire Brigade team from the Ostuni detachment intervened late yesterday evening on the former SS 581, in the Ceglie Messapica area, for a road accident involving a ...",
+   "image": "https://www.newspam.it/media/uploads/2027/01/IMG-20270101-WA0047.jpg",
+   "date_published": "2026-12-31T23:30:00+00:00",
+   "tags": [
+    "Italy",
+    "incastrat",
+    "vigili del fuoco"
+   ],
+   "_source": "newspam"
   },
   {
    "id": "5ace208969ff4018",
@@ -100,6 +235,19 @@
     "feuerwehr"
    ],
    "_source": "NZ-Online"
+  },
+  {
+   "id": "d74781dc452eee91",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQalJEY1RDa0M2YTAyQTRkX09lSXUxeVBoUGEyTl9YYk1YMHR0OVExanhqNlhNTnJwdDRNcjcxN3lvZDZ0XzI5NkFOVklMcl9DTzRqQVlBLWZMWnd2Q1FqSGtMYi1jNWVWbjdWUEY1bFo1ZUdmODdKNGVVaXJHSEJPbUkyZ3M5eTJxUkROaG9GVThnRVF4a0J1R1BOX3RtTmpCb1MwLVNzZHI3V2ViLXpkU2pFQTQxcjFIUmN3?oc=5",
+   "title": "Semi crash on northbound I-5 leaves driver pinned at Hwy 43, Bakersfield CA",
+   "content_text": "Semi crash on northbound I-5 leaves driver pinned at Hwy 43, Bakersfield CA NewsBreak: Local News & Alerts",
+   "image": null,
+   "date_published": "2026-12-31T08:58:26+00:00",
+   "tags": [
+    "USA",
+    "pinned"
+   ],
+   "_source": "NewsBreak: Local News & Alerts"
   },
   {
    "id": "132db8e0adad5aec",
@@ -2592,153 +2740,6 @@
     "eingeklemmt"
    ],
    "_source": "Radio Zwickau"
-  },
-  {
-   "id": "a83005f5321edd43",
-   "url": "https://www.msn.com/en-nz/news/other/firefighters-smash-windscreen-of-overturned-truck-to-rescue-trapped-person/vi-AA2kkjrz",
-   "title": "Firefighters smash windscreen of overturned truck to rescue trapped person",
-   "content_text": "Firefighters smashed through the windscreen of an overturned truck to rescue a person trapped inside after a crash in Istanbul, Turkey. Footage captured on December 23 shows crews using tools to break ...",
-   "image": null,
-   "date_published": "2026-12-25T06:45:41+00:00",
-   "tags": [
-    "Ireland",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "Stories by SWNS on MSN"
-  },
-  {
-   "id": "6645228cdd64ea92",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcHZySWpGUFF6VXhLZHlzTjhVQUREajdEcWczQ3poZVZycVF3UV9abzZJV012ODlPb0VTXy1lQmZjRXRiVDd0WkJacHRNY1hHaG9BR0Y4RkZWMXdUQ1dCMWlrQ3lRWkN3OGFvMDU1OEJ2c3JOcm16bEIwVEdZeEFYaGp2V2gzbGVEZjlsRk1PRno5aDZOd2xtaW50enlUZ1pzMktWeTNSYUtEZWdXNGNMQjBrLWZ5NVlWQ0ZUTl9Zb1IwaE9EWVVwOXBfaTlwb0RqOTRfRU16VHJKZDJHRFZHMzNMSlc5SkN3MkVwMEx6eG1KV3YyR1RTdlJhR09qR1VZ?oc=5",
-   "title": "Stolen extrication pliers: a Tarn-et-Garonne fire station burglarized for loot of 40,000 euros",
-   "content_text": "Stolen extrication pliers: a Tarn-et-Garonne fire station burglarized for loot of 40,000 euros ladepeche.fr",
-   "image": null,
-   "date_published": "2026-12-25T06:02:00+00:00",
-   "tags": [
-    "France",
-    "désincarcér",
-    "pompiers"
-   ],
-   "_source": "ladepeche.fr"
-  },
-  {
-   "id": "60db8d218611a012",
-   "url": "https://www.msn.com/de-at/nachrichten/other/unfall-in-der-weihnachtsnacht-einsatzkr%C3%A4fte-r%C3%BCcken-auf-a9-aus/ar-AA2kjP9Z",
-   "title": "Accident on Christmas night: emergency services respond to the A9",
-   "content_text": "On the night of December 25, 2026, emergency services were alerted to a traffic accident on the Pyhrnautobahn. Initially there were fears that people could be trapped in the vehicle.",
-   "image": null,
-   "date_published": "2026-12-25T03:37:46+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "5 Minuten on MSN"
-  },
-  {
-   "id": "2fb86ff453ac2560",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXpCUHFKVnlvT3dBV2J5aEJkS0Y4M0dtS2U5WDRLV0s4bEtJY2tWRnBiRXlZc0ZNZEFFVTdTUHp5UHNNTVRaeGpQREtMNVlGdU1lQTBFelZXUGN6d3ZOTks3NjVKQVdsQ0JSVllHWkFnUUlZZG9YYzlqcXdmbnhDTENDWVRxR0NLU05DMnh0RUJBVU4yNUdBdEYzaFl5U3IzY19SVXlDa1ptR0UxQ19GaEkxdkd0NzNCSHhKZVVDeWU?oc=5",
-   "title": "Vehicle crashes into house, person trapped underneath, Ellenwood GA",
-   "content_text": "Vehicle crashes into house, person trapped underneath, Ellenwood GA NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-25T02:50:09+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "c2717387c2d1de9a",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnVPRHR6elBvNVhScXYxLWs4ZDJXYmpDYTZNUmU3V0s2bW1UczBHUlVLa1AwMmM5Y1F6WFhXQ3FoNzhEbkFZdGxMSVZyQmZOSGI0ZTZCeGJ3R1AxcFRmRlRCUFowRmtTTWoxZlBKVHNtMnBkWDZUNEVZVWhkbm9iN0E0eXZHakJZT3dhMU9SSEFOSk1tOVJGZ19udHdqeUdkaVQzWU1VMTFzNFlqOGVCRVlKWVJhMHJFZWxzUXN1eUlxdGN6?oc=5",
-   "title": "Vehicle crash with trapped person on River Ridge Rd, Ellenwood GA",
-   "content_text": "Vehicle crash with trapped person on River Ridge Rd, Ellenwood GA NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-25T02:50:06+00:00",
-   "tags": [
-    "USA",
-    "trapped"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "a6dd9a094c3c47ee",
-   "url": "https://hoodline.com/2026/12/suffolk-driver-pinned-under-overturned-car-airlifted-with-serious-injuries/",
-   "title": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries",
-   "content_text": "A Suffolk crash left one driver pinned under their own car on Christmas morning. Crews freed them in under 30 minutes.",
-   "image": "https://img.hoodline.com/2026/12/suffolk-driver-pinned-under-overturned-car-airlifted-with-serious-injuries.webp",
-   "date_published": "2026-12-25T02:30:00+00:00",
-   "tags": [
-    "USA",
-    "pinned"
-   ],
-   "_source": "Hoodline"
-  },
-  {
-   "id": "8ce3dcf4b60c7e30",
-   "url": "https://www.gazetteherald.co.uk/news/26847354.person-freed-firefighters-four-vehicle-a63-crash/",
-   "title": "Person freed by firefighters after four-vehicle A63 crash",
-   "content_text": "A person was trapped and had to be freed by firefighters when four vehicles were involved in a collision late on Christmas Eve.",
-   "image": "https://www.gazetteherald.co.uk/resources/images/20500179.jpg?type=og-image",
-   "date_published": "2026-12-25T01:13:00+00:00",
-   "tags": [
-    "UK",
-    "firefighters",
-    "trapped"
-   ],
-   "_source": "Gazette & Herald"
-  },
-  {
-   "id": "60d138e06833ac9b",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEZDdWxhSFNDYkc3YUZPMDllNEtrVFA0cGZEMTZfQnRFTTltWHdTRHgxNFE5bDFLUkZUUDI0eG96cXpnTDFod0VocTkzeUdZYVhjMDhxbzFCRkMxYXZKQkIxWmlQaHBsYWU1SHl6RFlEODVLMElKSVlkNzlwbEEwaGRueFduQVhZRXhCc1ZESDgtX04xVzRYRGVKZmN4S3pTd1hCN0tBOEpWUDNpOFp5R2RJUlFqclRGVVFHaFd4SXRLckthVXVnQmN3?oc=5",
-   "title": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the car",
-   "content_text": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the Libertà car",
-   "image": null,
-   "date_published": "2026-12-25T01:00:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "Libertà"
-  },
-  {
-   "id": "9c23c2d2178d6475",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamxZaVRINkJmcXJNNVpLYTRYYVJxR2kxUkYtTTlXN1ZTT1dJLTVNbnc1c1lWYnBQdGFKaS1tNkQ2c18yUVNuUnljNWxWQ3ZvclhaV3FTTjFNZmtwYVZQYXA1WUtKcm5aMkpSUmd1eGEyeGRIOGI5RDhGd1pHLTdua1ZaQkg5OTUzVTN2QnBoTWE4X1EtblNlZ2xEZXhYQklTdW10OTdMMzBGdThnOGJPZzJrY2EwN2trb3J6a1hXenV0Y015NmJyVHZ6T1hiV2hWVFE0anQ4WQ?oc=5",
-   "title": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire",
-   "content_text": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire STERN.de",
-   "image": null,
-   "date_published": "2026-12-25T00:53:13+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "STERN.de"
-  },
-  {
-   "id": "c214fc743bb9ec87",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFo4R0ZDOEJNcHc2aEJfeThqbjkySHRaNzR0aEpaLWlvODFnWFZUTXdKZWg1ZkZHaDJXUXl2cUhJN09WTWlfSWNGOXZ0bnliSms4TkpPWXlCVkhTZ1dkOGZ3RGVnaDd3bmZIQW8tSTZ6WHdwUUdsbGdTaGtGOEVGeGF0amZGcWxfemRlRDJLeFEwSVJGR0FNZWRLYTFoNTBZb1JueGkxcl81c0ZieHo2VmhMOURSYnM?oc=5",
-   "title": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire - Main-Post",
-   "content_text": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire Main-Post",
-   "image": null,
-   "date_published": "2026-12-25T00:53:13+00:00",
-   "tags": [
-    "Germany",
-    "eingeklemmt"
-   ],
-   "_source": "Main-Post"
-  },
-  {
-   "id": "05269cc0a56f5983",
-   "url": "https://www.vedia.be/info/noel-mouvemente-pour-les-pompiers-de-la-zone-vhp/215632",
-   "title": "Eventful Christmas for firefighters in the VHP Zone",
-   "content_text": "While many celebrated Christmas with family, the firefighters of the Vesdre, Hoëgne & Plateau Zone were not idle: two fires and an extrication accident mobilized emergency services in recent ...",
-   "image": null,
-   "date_published": "2026-12-25T00:05:00+00:00",
-   "tags": [
-    "Belgium",
-    "désincarcér",
-    "pompiers"
-   ],
-   "_source": "Vedia"
   }
  ]
 }
