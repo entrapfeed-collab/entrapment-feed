@@ -1,8 +1,44 @@
 [
  {
+  "id": "4adc751e97090cfa",
+  "title": "Person trapped after car crashes into Greenville home",
+  "summary": "Person trapped after car crashes into Greenville home WRGB",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLU9iQ2hVQUNHczk5REdwVHVuMHhmUG56VkprQml3aHYtNkpLd25HaU9VdnV0OE1xQWxiUEZ0LU1EVEw0WVN1UXNFcjFMaWNhLVlEaUxEaXEyVGJ4U2c1TnFzMXRUOGxEc0tKSGFKRlZzUW5BaDBTZy1FOTQ1cWVUczh0SUVuQnNtZ3U2SnFTY0Y?oc=5",
+  "source": "WRGB",
+  "region": "USA",
+  "published": "2027-01-01T23:15:27+00:00",
+  "image": "",
+  "score": 6,
+  "tags": [
+   "trapped"
+  ],
+  "first_seen": "2027-01-02T01:57:57.443554+00:00",
+  "lang": "en"
+ },
+ {
+  "id": "1b174e8a8b10d204",
+  "title": "Car crashes into tree, trapping driver in vehicle",
+  "summary": "Car crashes into tree, driver trapped in vehicle 112Meldkamer.nl",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXNXOGpzdnJBMUlDekRCc090LUd5b3o2M0JqZjlWNE5YcmVxeVF5U1djbThRbkNuTFhIY21HSXE2OFp2ejRrM1A1VzFFVG1fTWlxMjBmNmdDN0hFUDRCMi14Vy1DajM1ZkJVY1RrOWlUamw3M1VFd2JBSUExc3R0ZF8tcDd0dFFBTHk4WklDT19xV3RPLUE?oc=5",
+  "source": "112Meldkamer.nl",
+  "region": "Netherlands",
+  "published": "2027-01-01T19:46:10+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "first_seen": "2027-01-02T01:58:16.299756+00:00",
+  "lang": "nl",
+  "original_title": "Auto botst tegen boom, bestuurder bekneld in voertuig",
+  "original_summary": "Auto botst tegen boom, bestuurder bekneld in voertuig 112Meldkamer.nl",
+  "translated_from": "Dutch"
+ },
+ {
   "id": "bba21a918a44b9fe",
-  "title": "Auto knalt frontaal tegen boom, bestuurder raakt bekneld",
-  "summary": "DE HOEVE - Op de Vinkegavaartweg in De Hoeve heeft vrijdag vanavond een ernstig verkeersongeval plaatsgevonden. Een personenauto botste er frontaal tegen een…",
+  "title": "Car crashes head-on into tree, trapping driver",
+  "summary": "DE HOEVE - A serious traffic accident occurred on the Vinkegavaartweg in De Hoeve on Friday evening. A passenger car crashed head-on into a…",
   "url": "https://noordernieuws.nl/2027/01/auto-knalt-frontaal-tegen-boom-bestuurder-raakt-bekneld/",
   "source": "NoorderNieuws",
   "region": "Netherlands",
@@ -13,7 +49,11 @@
    "beknel",
    "bekneld"
   ],
-  "first_seen": "2027-01-01T20:51:15.336146+00:00"
+  "first_seen": "2027-01-01T20:51:15.336146+00:00",
+  "lang": "nl",
+  "original_title": "Auto knalt frontaal tegen boom, bestuurder raakt bekneld",
+  "original_summary": "DE HOEVE - Op de Vinkegavaartweg in De Hoeve heeft vrijdag vanavond een ernstig verkeersongeval plaatsgevonden. Een personenauto botste er frontaal tegen een…",
+  "translated_from": "Dutch"
  },
  {
   "id": "9785488a7677a3b1",
@@ -29,12 +69,13 @@
    "firefighters",
    "trapped"
   ],
-  "first_seen": "2027-01-01T20:50:56.660999+00:00"
+  "first_seen": "2027-01-01T20:50:56.660999+00:00",
+  "lang": "en"
  },
  {
   "id": "42818d394b6ed69c",
-  "title": "Bitonto, camion dei rifiuti contro quattro auto in sosta nella notte di Capodanno operatore ecologico resta incastrato nell'abitacolo",
-  "summary": "Bitonto, camion dei rifiuti contro quattro auto in sosta nella notte di Capodanno operatore ecologico resta incastrato nell'abitacolo Corriere Bari",
+  "title": "Bitonto, waste truck against four parked cars on New Year's Eve, ecological operator remains stuck in the passenger compartment",
+  "summary": "Bitonto, waste truck against four parked cars on New Year's Eve, ecological operator remains stuck in the passenger compartment Corriere Bari",
   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQY1ItZ0t0M1o4Vlp0UHFFLXFadDNKUHVKRTk3b3BpMTVhYWZaaGpGVk1GZUVwR2ZFeGQyb2xLMXFTdFN4dTUwM1drM1c5VzM1bGRsbmMzRHdVRmpkVnBUQ0lGUVMtamZJQTRDQ2pIM2hORjkyaU9yaHJNUUJRQzVUTGx0TmJVbVRDdXk5bUptaXJROXRxVXBBaUVtWnVPekFKRHA0NUpGckNuaHIxUTBtZ2xGQ3NJdGR3QWVxTUMzMVd1SUk3UEpzMUM2cENfNnE1T3ItbG5jcmRNUzlKbFd3U0FkUEZZbmFQdzJDT0JCa2VqSVVWWXJjZk9hVURQTV9tSE9TTHgwRWZTWHRVRmVDRFh3STVRaUVLczhlM2dmNEp3TlI4RGt6WDNxamJsV1EyMnVPcTJEb0xRME9CX19ueVFR0gHHAkFVX3lxTE9hTThpZXNlWG4tdGphMlEtU3hlb3lwTVlrVl9vYXdrRTJ2TUxYQkNWS2tqOTRCSmF1RDg4Mksxd3VneDgxQ2RSVlZQbU9iLUl0U2Q2aFBLSzNfYlBGdEVsWDJjRmpVY3VVeTg3U0w3YUpxa0NzUG5QSEZtSkVvSmNkM21OOENhOHBTamRRSTA3ZGNaZ0FjUmxTMldCQkloaWk5cnhRLWdDVENET1N5WGlzcVdXbEp3QmtwOXc2Qk1wYkFweDIzRnY4b3B0TkVPQkx3MDN1UFhDcGRlcU9sSXF6bDc5bUhJekpmelZmdk9HbmxGWXhLTGlvZXBtRzRMcTVnV3lzbFNoR2NremlRVng0cm13TE5iRktDOWd0dHBXM1VKRjN3MlFoRWJwVUhQUndYN3V6TVVNTzBJUlZWMnVBY1g0MVY0SQ?oc=5",
   "source": "Corriere Bari",
   "region": "Italy",
@@ -44,7 +85,11 @@
   "tags": [
    "incastrat"
   ],
-  "first_seen": "2027-01-01T20:51:18.341697+00:00"
+  "first_seen": "2027-01-01T20:51:18.341697+00:00",
+  "lang": "it",
+  "original_title": "Bitonto, camion dei rifiuti contro quattro auto in sosta nella notte di Capodanno operatore ecologico resta incastrato nell'abitacolo",
+  "original_summary": "Bitonto, camion dei rifiuti contro quattro auto in sosta nella notte di Capodanno operatore ecologico resta incastrato nell'abitacolo Corriere Bari",
+  "translated_from": "Italian"
  },
  {
   "id": "5446e1ce25ed273b",
@@ -86,8 +131,8 @@
  },
  {
   "id": "6e5670d210c17832",
-  "title": "Un accidente múltiple en Gijón obliga a cortar la A-66 y deja dos personas atrapadas",
-  "summary": "Tres vehículos se han visto implicados en el siniestro, que ha movilizado a los bomberos y a los servicios sanitarios ...",
+  "title": "A multiple accident in Gijón forces the A-66 to be cut and leaves two people trapped",
+  "summary": "Three vehicles have been involved in the accident, which has mobilized firefighters and health services...",
   "url": "https://migijon.com/accidente-a66-gijon-heridos-atrapados/",
   "source": "miGijón",
   "region": "Spain",
@@ -98,12 +143,16 @@
    "atrapad",
    "bomberos"
   ],
-  "first_seen": "2027-01-01T20:51:17.435020+00:00"
+  "first_seen": "2027-01-01T20:51:17.435020+00:00",
+  "lang": "es",
+  "original_title": "Un accidente múltiple en Gijón obliga a cortar la A-66 y deja dos personas atrapadas",
+  "original_summary": "Tres vehículos se han visto implicados en el siniestro, que ha movilizado a los bomberos y a los servicios sanitarios ...",
+  "translated_from": "Spanish"
  },
  {
   "id": "8f0b472fb5b4e7aa",
-  "title": "À Roquebrune-sur-Argens, les pompiers interviennent pour porter secours à cinq personnes blessées lors d’un accident entre deux voitures",
-  "summary": "Ce vendredi 1er janvier 2027, vers 18 heures, les sapeurs-pompiers du SDIS83 sont intervenus dans le secteur du col du Bougnon, à Roquebrune-sur-Argens (dans l’Est-Var) suite à un violent accident de circulation.",
+  "title": "In Roquebrune-sur-Argens, firefighters intervene to rescue five people injured in an accident between two cars",
+  "summary": "This Friday, January 1, 2027, around 6 p.m., firefighters from SDIS83 intervened in the Col du Bougnon sector, in Roquebrune-sur-Argens (in Eastern Var) following a violent traffic accident.",
   "url": "https://www.nicematin.com/faits-divers/a-roquebrune-sur-argens-les-pompiers-interviennent-pour-porter-secours-a-cinq-personnes-blessees-lors-d-un-accident-entre-deux-voitures-10784636",
   "source": "Nice-Matin",
   "region": "France",
@@ -114,12 +163,16 @@
    "désincarcér",
    "pompiers"
   ],
-  "first_seen": "2027-01-01T20:51:14.650048+00:00"
+  "first_seen": "2027-01-01T20:51:14.650048+00:00",
+  "lang": "fr",
+  "original_title": "À Roquebrune-sur-Argens, les pompiers interviennent pour porter secours à cinq personnes blessées lors d’un accident entre deux voitures",
+  "original_summary": "Ce vendredi 1er janvier 2027, vers 18 heures, les sapeurs-pompiers du SDIS83 sont intervenus dans le secteur du col du Bougnon, à Roquebrune-sur-Argens (dans l’Est-Var) suite à un violent accident de circulation.",
+  "translated_from": "French"
  },
  {
   "id": "134b546f0a12f29f",
-  "title": "Ceglie Messapica, auto fuori strada: conducente incastrato in abitacolo",
-  "summary": "Ceglie Messapica, auto fuori strada: conducente incastrato in abitacolo Antenna Sud",
+  "title": "Ceglie Messapica, car off the road: driver stuck in the passenger compartment",
+  "summary": "Ceglie Messapica, car off the road: driver stuck in the South Antenna cockpit",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEpubEQxSFlHLUQ0QTNIdWZZYlVvbWV6LURwdlk0MmR2WDVxQUllZG11eEhuY0lndzlpN2Jhd1VpRnBwYXo2dWJvWW9qUS10Z1B5WENFVks1dDRvUmxrVXRqT2pfdDhmMHlmZTBxa0FpOHl1amZxNGJUZWtieWxYWVctWDFrTXpEc2w2aTBIdzBDOWNkb0tOa0R4QWdEVjc5X2c?oc=5",
   "source": "Antenna Sud",
   "region": "Italy",
@@ -129,7 +182,11 @@
   "tags": [
    "incastrat"
   ],
-  "first_seen": "2027-01-01T20:51:18.340387+00:00"
+  "first_seen": "2027-01-01T20:51:18.340387+00:00",
+  "lang": "it",
+  "original_title": "Ceglie Messapica, auto fuori strada: conducente incastrato in abitacolo",
+  "original_summary": "Ceglie Messapica, auto fuori strada: conducente incastrato in abitacolo Antenna Sud",
+  "translated_from": "Italian"
  },
  {
   "id": "bc0344eb7db1a5c4",
@@ -181,7 +238,8 @@
    "fire & rescue",
    "trapped"
   ],
-  "first_seen": "2027-01-01T20:51:06.301868+00:00"
+  "first_seen": "2027-01-01T20:51:06.301868+00:00",
+  "lang": "en"
  },
  {
   "id": "5163c887fd72b425",
@@ -205,8 +263,8 @@
  },
  {
   "id": "cb56a59be3249bf7",
-  "title": "Silvesternacht: Feuerwehr zu Unfall auf A2 alarmiert",
-  "summary": "In der Nacht auf Neujahr kam es auf der A2 Südautobahn zu einem Verkehrsunfall im Bezirk Graz-Umgebung. Ein Wagen lag auf der Seite. Die Feuerwehr Lieboch wurde wegen einer möglicherweise eingeklemmten Person alarmiert.",
+  "title": "New Year's Eve: Fire brigade alerted to an accident on the A2",
+  "summary": "On the night of New Year's Day, there was a traffic accident on the A2 Südautobahn in the Graz area. A car was on its side. The Lieboch fire department was alerted about a person possibly trapped.",
   "url": "https://www.5min.at/steiermark/5202701011346/silvesternacht-feuerwehr-zu-unfall-auf-a2-alarmiert/",
   "source": "5 Minuten",
   "region": "Austria",
@@ -217,7 +275,11 @@
    "eingeklemmt",
    "feuerwehr"
   ],
-  "first_seen": "2027-01-01T20:51:10.496663+00:00"
+  "first_seen": "2027-01-01T20:51:10.496663+00:00",
+  "lang": "de",
+  "original_title": "Silvesternacht: Feuerwehr zu Unfall auf A2 alarmiert",
+  "original_summary": "In der Nacht auf Neujahr kam es auf der A2 Südautobahn zu einem Verkehrsunfall im Bezirk Graz-Umgebung. Ein Wagen lag auf der Seite. Die Feuerwehr Lieboch wurde wegen einer möglicherweise eingeklemmten Person alarmiert.",
+  "translated_from": "German"
  },
  {
   "id": "8f7eee7482a0cf42",
@@ -335,9 +397,26 @@
   "translated_from": "Italian"
  },
  {
+  "id": "a8544679d3935c9c",
+  "title": "Driver extricated after crash near Antoine and Mitchelldale, Houston TX",
+  "summary": "Driver extricated after crash near Antoine and Mitchelldale, Houston TX NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa016Nlcyb0FpZG85ckhsbXE3ZF9xanEyNVdOVWIyQ2duZEwyUEp2eEphMkVSamFMN0V2Y3hXVmZiWGxZZ0FTVUctZFlOODdKMjdSOUF3bHJlaVhwbWZDbGxwRGxRMjNsR3Bmc0xsOXM1cVhycjhpcUhvd29xRVAwUG9EQTBTUy12NjJ3TzhMNTRoZmFyd1I2RmpvQ2x2SEQ1SUhkLTFCWkJNNHNIbE5qVFJ0cy1aTmc?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "Canada",
+  "published": "2026-12-31T21:24:33+00:00",
+  "image": "",
+  "score": 9,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2027-01-02T01:58:06.892568+00:00",
+  "lang": "en"
+ },
+ {
   "id": "e26bf25459dfa2a0",
-  "title": "Tödlicher Unfall auf der Fernpassstraße: Personen von Feuerwehr aus Fahrzeug befreit",
-  "summary": "Freitagfrüh gegen 8.50 Uhr kam es auf der Fernpassstraße bei Heiterwang zu einem schweren Verkehrsunfall. Aus noch unklarer Ursache war im Wannenbachtunnel ein Fahrzeug auf die Gegenfahrbahn geraten u ...",
+  "title": "Fatal accident on the Fernpass road: people freed from the vehicle by the fire department",
+  "summary": "On Friday morning around 8:50 a.m. there was a serious traffic accident on the Fernpass road near Heiterwang. For reasons that are still unclear, a vehicle crossed into the opposite lane in the Wannenbach Tunnel and...",
   "url": "https://www.tt.com/artikel/30950285/toedlicher-unfall-auf-der-fernpassstrasse-personen-von-feuerwehr-aus-fahrzeug-befreit",
   "source": "Tiroler Tageszeitung Online",
   "region": "Austria",
@@ -348,7 +427,11 @@
    "befreit",
    "feuerwehr"
   ],
-  "first_seen": "2027-01-01T20:51:12.133067+00:00"
+  "first_seen": "2027-01-01T20:51:12.133067+00:00",
+  "lang": "de",
+  "original_title": "Tödlicher Unfall auf der Fernpassstraße: Personen von Feuerwehr aus Fahrzeug befreit",
+  "original_summary": "Freitagfrüh gegen 8.50 Uhr kam es auf der Fernpassstraße bei Heiterwang zu einem schweren Verkehrsunfall. Aus noch unklarer Ursache war im Wannenbachtunnel ein Fahrzeug auf die Gegenfahrbahn geraten u ...",
+  "translated_from": "German"
  },
  {
   "id": "5ace208969ff4018",
@@ -2851,6 +2934,23 @@
   "translated_from": "German"
  },
  {
+  "id": "6993c3249c008615",
+  "title": "Victim extricated in 2-car crash near 4000N and 9000W, Kankakee IL",
+  "summary": "Victim extricated in 2-car crash near 4000N and 9000W, Kankakee IL NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjNBb2ZQUnc2dEwtcGlNcGhzaF9xQ0dvNmFObWw3YUJxZ0JRQnRISDc5VTZ0MDh4bXB1WEYxai1OWVJrR3hOM2tLYVRUa1EyUW5jLUhiMno2NGFmNUQtTm1Rcjl2S210WFlkeXdXTVA0amNCVDJhS1Rvd3c1R0E3dHlaT2VVSVZmQzVidDZiRVBXVlRiMWhtVmptM2lqd3oxZ3lqV1J1bnhaN1dLdTZXVVVhSVVSOVNwc1FTeXh4WDVjeFhVcEl2Szln?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "region": "Canada",
+  "published": "2026-12-26T22:48:24+00:00",
+  "image": "",
+  "score": 10,
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "first_seen": "2027-01-02T01:58:06.892158+00:00",
+  "lang": "en"
+ },
+ {
   "id": "27e2f4904aa7e958",
   "title": "Car rams fence at tram track in Schilderswijk, driver becomes trapped",
   "summary": "A motorist was injured in a single-vehicle accident on Parallelweg in The Hague on Saturday evening. The driver knocked over the fence along the tram track and eventually came to a stop against a parked van behind the fence.",
@@ -3325,6 +3425,27 @@
   "translated_from": "German"
  },
  {
+  "id": "22bd3455246fa4b7",
+  "title": "Firefighters free two people trapped in their vehicle after an accident on the A-23 in Sarrión",
+  "summary": "The members of the Teruel Provincial Council have had to free two of the five occupants of the vehicle that crashed at kilometer 78 of the highway...",
+  "url": "https://www.aragonplay.es/aragonnoticias/teruel/bomberos-excarcelan-dos-personas-atrapadas-vehiculo-accidente-23-sarrion.html",
+  "source": "Aragón Play",
+  "region": "Spain",
+  "published": "2026-12-26T09:08:00+00:00",
+  "image": "https://imagenes.aragonplay.es/files/og_thumbnail/uploads/2026/12/26/6b2fdf7324b5f.png",
+  "score": 13,
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "first_seen": "2027-01-02T01:58:18.325286+00:00",
+  "lang": "es",
+  "original_title": "Los bomberos excarcelan a dos personas atrapadas en su vehículo tras un accidente en la A-23 en Sarrión",
+  "original_summary": "Los efectivos de la Diputación de Teruel han tenido que liberar a dos de los cinco ocupantes del vehículo accidentado en el kilómetro 78 de la autovía ...",
+  "translated_from": "Spanish"
+ },
+ {
   "id": "800b753c7cd10192",
   "title": "Serious accident on the A8 near Saarwellingen – fire brigade frees trapped 24-year-old",
   "summary": "Saarwellingen. On Boxing Day today (December 26th) a serious traffic accident occurred on the A8 near the Saarwellingen exit at around 1.30 p.m. A 24-year-old driver veered off the road to the right for reasons that are still unclear. His Toyota drove across the grass verge, rolled over and ended up crashing between trees and bushes...",
@@ -3574,97 +3695,5 @@
   "original_title": "Maser: auto finisce fuori strada. Liberato conducente incastrato",
   "original_summary": "Intervento dei Vigili del Fuoco del comando di Treviso nella serata del 25 dicembre. Poco prima delle ore 22:00, lungo la SP248 Marosticana a Maser, un’aut ...",
   "translated_from": "Italian"
- },
- {
-  "id": "609079d3a92cef25",
-  "title": "Updated: Accident on the B414 in Nister-Möhrendorf",
-  "summary": "A 37-year-old was seriously injured in an accident on the B414 in Nister-Möhrendorf on Boxing Day. The fire department freed the trapped driver from his van...",
-  "url": "https://www.ww-kurier.de/artikel/179940-aktualisiert--unfall-auf-der-b414-in-nister-moehrendorf---fahrer-schwer-verletzt",
-  "source": "Westerwald Kurier",
-  "region": "Germany",
-  "published": "2026-12-26T00:03:00+00:00",
-  "image": "https://www.ak-kurier.de/akkurier/www/upload/WW_NMVU261226Z01.JPEG",
-  "score": 11,
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "first_seen": "2026-12-26T11:39:48.784566+00:00",
-  "lang": "de",
-  "original_title": "Aktualisiert: Unfall auf der B414 in Nister-Möhrendorf",
-  "original_summary": "Bei einem Unfall auf der B414 in Nister-Möhrendorf ist am zweiten Weihnachtsfeiertag ein 37-Jähriger schwer verletzt worden. Die Feuerwehr befreite den eingeklemmten Fahrer aus seinem Kleintransporter ...",
-  "translated_from": "German"
- },
- {
-  "id": "a6dd9a094c3c47ee",
-  "title": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries",
-  "summary": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries Hoodline",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGZJTmd2SE45RFd2OVJNTENucTEwR0pydWdLcF91UExNRHJVNUcyYVNkX2pDZHF6Y1c1UU5mUGdDVDZoMEdEb2VXNk5KTHhqRllnX3VzNTRHam90dmE5WFpYaG1ZYW5iM3BYSW9HV3V6dEYzckV6QkREd0xzNENEeE0xaGZVd29PaFlrZnI0dk1UcmhGb25JS21ZelhjTExXRXZVWTlQOA?oc=5",
-  "source": "Hoodline",
-  "region": "USA",
-  "published": "2026-12-25T21:13:38+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "pinned"
-  ],
-  "first_seen": "2027-01-01T20:50:59.468989+00:00"
- },
- {
-  "id": "9b0a92d466289242",
-  "title": "Two people trapped: Serious traffic accident between Ulfen and Breitau",
-  "summary": "Two people trapped: Serious traffic accident between Ulfen and Breitau HNA",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQlVlNGhRWEh1eUI1blEzYmpTNjBpcDZLZndtVHRzcmJqeThORWFoS29kRkVrYlhzdDlRdzc2SFUtS0pPUlE3RlI5c0g3WWdDTC0wajdLYWJSeWNtN01ZMnBZMnFxNWVqTGNCR2xQeXZVVXV2YUNUY0ZDZGVicXZva2EwZE5Kem1UcnRJQjJkS0tFUGdfeER5QWhhY3RkbU5KVjNjckNFVWNYWWZwM3JyeVJqQVZfS090UE1sTllpcUxkRHliMkIxc3Nn?oc=5",
-  "source": "HNA",
-  "region": "Germany",
-  "published": "2026-12-25T20:49:03+00:00",
-  "image": "",
-  "score": 6,
-  "tags": [
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-25T22:44:42.013180+00:00",
-  "lang": "de",
-  "original_title": "Zwei Personen eingeklemmt: Schwerer Verkehrsunfall zwischen Ulfen und Breitau",
-  "original_summary": "Zwei Personen eingeklemmt: Schwerer Verkehrsunfall zwischen Ulfen und Breitau HNA",
-  "translated_from": "German"
- },
- {
-  "id": "ecd6cb4237ae0f73",
-  "title": "YappApp . . A person was freed by firefighters after a four-vehicle crash on the A63 near Lumby late on Christmas Eve. The collision happened about…",
-  "summary": "YappApp . . A person was freed by firefighters after a four-vehicle crash on the A63 near Lumby late on Christmas Eve. The collision happened about teatime. Firefighters from Selby removed the driver’s side of one vehicle to free the trapped person, who was taken to hospital by ambulance. Other people in the vehicles suffered minor injuries. What are your thoughts on the roads around there this Christmas? 📲 Yapp, the app for hyper-local community updates with push notifications in real-time. Yapp - Shaping local news together! Facebook",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLUJtU2FDSFlSZkR2eHd1a1BwMUwwS0N5aHFZaTJzR0Y0WEZTNmtuQlBSNFprazF3RmxaZVlsM2lMSlZxcFN0Q0l0dEtYQnRKOXpuemlJTnVXcjYwLUM3REtSMEdpbXhtMlhWUzUwcEJUMTBqNlVYVzZ5ZHM5bXlQUVI5UldPbmVmLXdiVHllQzBjVlVuT0JhRHRaeTlFRWZaR24tLVF6bUpTTEZmb0dkbzdzTGcwTXpKMWNRSmhRalkzeUk5bllBNWU2VDgtMVVWYnVLMHBadzBhUQ?oc=5",
-  "source": "Facebook",
-  "region": "USA",
-  "published": "2026-12-25T20:36:00+00:00",
-  "image": "",
-  "score": 9,
-  "tags": [
-   "firefighters",
-   "trapped"
-  ],
-  "first_seen": "2026-12-26T20:42:14.644675+00:00",
-  "lang": "en"
- },
- {
-  "id": "d71f771f8c28f894",
-  "title": "Accident on N17B: Car hits a tree",
-  "summary": "A car crashed into a tree between Fouhren and Bettel. One person was injured and had to be freed by rescue workers.",
-  "url": "https://www.lessentiel.lu/de/story/luxemburg-auto-prallt-gegen-baum-rettungsdienst-muss-person-befreien-103691992",
-  "source": "L'essentiel",
-  "region": "Switzerland",
-  "published": "2026-12-25T19:53:00+00:00",
-  "image": "https://media.lessentiel.lu/19/image/2026/06/04/011ec914-bd44-4cba-973b-95bf11f549ed.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C4000%2C2667&s=8a0b2bcf6d09d9db1e7e2e9a0f482d91",
-  "score": 11,
-  "tags": [
-   "befreit",
-   "eingeklemmt"
-  ],
-  "first_seen": "2026-12-26T17:39:08.653789+00:00",
-  "lang": "de",
-  "original_title": "Unfall auf N17B: Auto prallt gegen Baum",
-  "original_summary": "Zwischen Fouhren und Bettel krachte ein Auto gegen einen Baum. Eine Person wurde verletzt und musste von Rettungskräften befreit werden.",
-  "translated_from": "German"
  }
 ]
