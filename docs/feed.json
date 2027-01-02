@@ -6,6 +6,88 @@
  "description": "Motor vehicle collisions with entrapment/extrication, as reported by fire & rescue services and news media worldwide.",
  "items": [
   {
+   "id": "ab5d968b4d523046",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMHVydDJNLV9aWERIUU1xUDhyQk5tbjJpWmpJLWZBWHE4X09sLXZuZ2J0WDhxcUg0d2U1WThsRWRyOElJNjlSclNFeU1FbTUwTnJGOXQxZmVlcE5DdnUwNUwwOGEwNE9uM2Z0OXFOVTlUa2MzYVpfYXJlTUNIR08wTlhsY0tsc25OSkRya1Z2Wmp3RDVPOGxvaE9IN2xQMEhGQXM0U0tiRGFRZDNUbmpkQUVxb2U1Vkh5UWw3TXBJMHJKbTZsbDdGY0xlWHh3NzM3MzYxYzdibU5qcFhUNkppcg?oc=5",
+   "title": "Firefighters rescue trapped driver after 3-car Cape Coral crash",
+   "content_text": "Firefighters rescue trapped driver after 3-car Cape Coral crash WINK News",
+   "image": null,
+   "date_published": "2027-01-02T15:54:00+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "WINK News"
+  },
+  {
+   "id": "917667df64ebef0a",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmxnRlp3Zy0xaEVKX1lyV09tWExzb01ndV9NVnVaNVVDalFhSXFKQXQ2SzNYMXU2LTBwVFVVZnRnclpMNUlfdjl4ZUQ2Ti1YNEU3QlZFRWFMaGg2ME1wYS1SbWJIR05EejJJWGtEY2FGcmNDWGhOTTkwNWp4dmxpbDBhcXRiVW1tYnRPd1NyT2N1c0RDaUdRTDhyYlptWmlaQmc?oc=5",
+   "title": "British woman, 78, is freed unhurt after being trapped in overturned car on notorious Ronda road near Marbella",
+   "content_text": "British woman, 78, is freed unhurt after being trapped in overturned car on notorious Ronda road near Marbella Olive Press News Spain",
+   "image": null,
+   "date_published": "2027-01-02T15:05:00+00:00",
+   "tags": [
+    "Spain",
+    "trapped"
+   ],
+   "_source": "Olive Press News Spain"
+  },
+  {
+   "id": "9af30222bcd2e8ba",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGpJaEl6bWlJbUtQdG5vOU9QazMwYlB2MkhPSnExVDE2c1FPS1ZXTVZVSjJKaEtramZGSVVRT1paN2RVOUR1WElfSzZ2MWFBakpiV0pka1VxU05ZbmpQWkQ3MlVOYXlqVm1pSTJiV1FUTWp1a2RYTmZZSC1qMkFvTjQ0RURxUm1kYWE2ZE5fTk81QnhnSDNZ0gGcAUFVX3lxTFBJMUZ1dW5ST3U4SkpnXzBpQTM5X1FKR2kxV1M3YXlGdVQ4YzFQX3RBR0dOLUJXeGlHc29hcDYtd0E1eERUZVN3WmlTdFByVWpsZVl0ZTk2VzRZUFE1eDh5S2hiTTdieklnVUo1TDlidFBnZ2tXS3pNWGdUaG5QTTdpcDU0d2hSeV93YlYzZDVYeW1fcWZoSW9xVURSYw?oc=5",
+   "title": "Collision between five cars in Diano Marina: three injured, one stuck in the passenger compartment",
+   "content_text": "Collision between five cars in Diano Marina: three injured, one stuck in the Primocanale passenger compartment",
+   "image": null,
+   "date_published": "2027-01-02T08:38:59+00:00",
+   "tags": [
+    "Italy",
+    "incastrat"
+   ],
+   "_source": "Primocanale"
+  },
+  {
+   "id": "22ab56c854ff8953",
+   "url": "https://www.thueringer-allgemeine.de/lokales/eichsfeld/article414078686/person-auf-der-a38-eingeklemmt-feuerwehren-zwischen-breitenworbis-und-bleicherode-im-einsatz.html",
+   "title": "Person trapped on the A38: Fire departments in action between Breitenworbis and Bleicherode",
+   "content_text": "Three fire departments from Eichsfeld moved out to the A38 on Saturday: A car was lying in a ditch on the driver's side near Sollstedt. One person is trapped in the car.",
+   "image": "https://img.sparknews.funkemedien.de/414078708/414078708_1798899887_v16_9_1600.jpeg",
+   "date_published": "2027-01-02T07:26:00+00:00",
+   "tags": [
+    "Germany",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Thüringer Allgemeine"
+  },
+  {
+   "id": "74ed4de004b93310",
+   "url": "https://hoodline.com/2027/01/two-hospitalized-after-truck-crash-shuts-down-route-51-in-rostraver/",
+   "title": "Two Hospitalized After Truck Crash Shuts Down Route 51 in Rostraver",
+   "content_text": "Two people were hospitalized Friday evening after a crash involving two trucks shut down Route 51 at Plaza Drive in Rostraver Township, with rescue crews using the Jaws of Life to free one trapped ...",
+   "image": "https://img.hoodline.com/2027/1/two-hospitalized-after-truck-crash-shuts-down-route-51-in-rostraver.webp",
+   "date_published": "2027-01-02T07:03:00+00:00",
+   "tags": [
+    "USA",
+    "jaws of life",
+    "trapped"
+   ],
+   "_source": "Hoodline"
+  },
+  {
+   "id": "dfb2dec621cbb8b3",
+   "url": "https://www.echo24.de/heilbronn/audifahrerin-ueberschlaegt-sich-auf-k2146-ittlingen-kirchardt-verletzte-aus-auto-befreit-feuerwehr-94661769.html",
+   "title": "Audi driver rolls over near Ittlingen",
+   "content_text": "An Audi overturned in an accident between Ittlingen and Kirchardt. The older driver had to be freed by the fire department and was taken to hospital injured.",
+   "image": "https://www.echo24.de/assets/images/45/424/45424814-der-voellig-zerstoerte-audi-a3-nach-dem-unfall-der-aelteren-fahrerin-zwischen-ittlingen-und-kirchardt-1pef.jpg",
+   "date_published": "2027-01-02T04:17:00+00:00",
+   "tags": [
+    "Germany",
+    "befreit",
+    "feuerwehr"
+   ],
+   "_source": "echo24.de"
+  },
+  {
    "id": "8d088697fe64e0ee",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVmliXzBHOGFVN0NjYWNBYnFmZjFwNjVZSGJoWWhNUVZUOXJjN1NubmVNQTJTNWJrVzRrMjlEN19SWnZHWExobW9Bb0pZcVNLOFJqdkZIaDBfNnNCUEtLcjlWZUpFMnc1TVRfNHFPczc2OG5vMGwySmdaSnRtWkpiaVgtV0JlWmhaVWNCU3lNNk4yZGt4NGptLUo0U1RIYWdwNTA5d3MwdkJwalhkMGdfaktUWVk2ckU?oc=5",
    "title": "Ontario firefighters rescue driver trapped in overturned commercial vehicle on I-84",
@@ -18,6 +100,35 @@
     "trapped"
    ],
    "_source": "KBOI"
+  },
+  {
+   "id": "07489d3acf295afa",
+   "url": "https://polizeiticker.at/artikel/toedlicher-unfall-in-lermoos-mann-bei-sturm-von-baum-getroffen-299269",
+   "title": "Fatal accident in Lermoos",
+   "content_text": "On January 1st, 2027 there was a fatal accident in Lermoos. A 29-year-old was hit and trapped by a falling tree in Lusspark. The fire department freed the man, but he died from his injuries at the scene of the accident.",
+   "image": "https://img.polizeiticker.ch/hnwlmxxdz/image/upload/if_ar_gt_1.905/c_crop,g_xy_center,x_0.5,y_0.5,ar_1.905,h_1.0/if_else/c_crop,g_xy_center,x_0.5,y_0.5,ar_1.905,w_1.0/if_end/c_fill,w_1200,h_630/f_auto/q_auto:eco/v1/defaults/yypp1ssk0orudczya7om",
+   "date_published": "2027-01-02T02:53:00+00:00",
+   "tags": [
+    "Austria",
+    "befreit",
+    "eingeklemmt",
+    "feuerwehr"
+   ],
+   "_source": "Polizeiticker.at"
+  },
+  {
+   "id": "a87ef3467ebb08dd",
+   "url": "https://www.msn.com/en-gb/news/other/car-overturns-and-driver-trapped-in-dramatic-emergency-services-rescue/ar-AA2kNIVN",
+   "title": "Car overturns and driver trapped in dramatic emergency services rescue",
+   "content_text": "Police, paramedics and firefighters were scrambled to the scene ...",
+   "image": null,
+   "date_published": "2027-01-02T02:43:27+00:00",
+   "tags": [
+    "USA",
+    "firefighters",
+    "trapped"
+   ],
+   "_source": "The Sentinel on MSN"
   },
   {
    "id": "742b3b3364643a34",
@@ -2632,114 +2743,6 @@
     "excarcel"
    ],
    "_source": "Aragón Play"
-  },
-  {
-   "id": "800b753c7cd10192",
-   "url": "https://blaulichtreport-saarland.de/2026/12/schwerer-unfall-auf-der-a8-bei-saarwellingen-feuerwehr-befreit-eingeklemmten-24-jaehrigen/",
-   "title": "Serious accident on the A8 near Saarwellingen – fire brigade frees trapped 24-year-old",
-   "content_text": "Saarwellingen. On Boxing Day today (December 26th) a serious traffic accident occurred on the A8 near the Saarwellingen exit at around 1.30 p.m. A 24-year-old driver veered off the road to the right for reasons that are still unclear. His Toyota drove across the grass verge, rolled over and ended up crashing between trees and bushes...",
-   "image": "https://blaulichtreport-saarland.de/wp-content/uploads/2026/12/20261226_135720.jpg",
-   "date_published": "2026-12-26T08:53:00+00:00",
-   "tags": [
-    "Germany",
-    "befreit",
-    "eingeklemmt",
-    "feuerwehr"
-   ],
-   "_source": "Blaulichtreport-Saarland.de"
-  },
-  {
-   "id": "7a1b1589ab4b73ba",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNW1UT2NaQmEtdDNRWWNseUlYTjhkMjVGd0E1aFVONzBVSkczRndKMnVReW9xV0tXLVR1bGxwbWpZZ01ZSlZISFRPNjBtNHh1Wk9Na2NMcGdUc1FWdVhmNnppVXhWeWxwdU9qWEczanhiYkY1bkdLdkt6WVg4NjRrcGZVV2ZwNWhSVzNoNGItY2N2SmVRbmlfRGp0RDF2d9IBmAFBVV95cUxOTDFPLXFYM01RakFXTHlYajNVYkh3a2dabF82V2RBSkZRZ1pWSUtWbXFuclliVWRaREY0SGR5ODE5SVNvNEhiUGxlT3JPazRTeGdmdWg0dVpkaXp2bEhPV2V0UFVVZ3BBQkI0akFFQ1VYVE5aaGt1WnpqRDJ1SHdNb0tVZHRBWG1yZXp3NFJuYnNNcTY0NGNpdQ?oc=5",
-   "title": "Maser, car goes off the road and ends up in a field: driver pulled from the wreckage in serious condition",
-   "content_text": "Maser, car goes off the road and ends up in a field: driver pulled from the wreckage in serious condition Il Gazzettino",
-   "image": null,
-   "date_published": "2026-12-26T08:04:53+00:00",
-   "tags": [
-    "Italy",
-    "estratt"
-   ],
-   "_source": "Il Gazzettino"
-  },
-  {
-   "id": "6414040a65c5098e",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUEhLdjJSUFpkOThQMDFuc093YnFtbzhSN3dhWE9wLXJtZFFSdVFuSmdjYmphY2lxZVhlamw4VW1vQXIySnpsZU92a3Z4TXlUOS1lc0dzLUlaeWpXbnhsOWI2VVhsU0JkdFVCakhtbzFIMXEtanlra3dSU1pySW03d1M1Z0xBcC14MmJBejRUd1RPb0p4VllsclJJSjc1Rk1HLTZBaWRRRU52YTEzbW9DSXFILVBZSUltQVZSTg?oc=5",
-   "title": "Gossolengo, car against waste truck: a young man trapped and injured",
-   "content_text": "Gossolengo, car against waste truck: a young Libertà man trapped and injured",
-   "image": null,
-   "date_published": "2026-12-26T07:52:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "Libertà"
-  },
-  {
-   "id": "7512828298e7f4b1",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaV9rRE9DeDhQWHlVNVFyeTZDTVVneEpXZHQ4Q0t2Y29VeWJHcDhzR2otaHFjRDk1bFFJbGMwY0Ewd0dBSGZvbHBKOGYzT1ZSb2ZiZDRCZnczRl9IZzViZ2xkbThQMTVDc0xmajJnQm1vdGVwV3ZwTDE0NV9ZUGZFU2pDR1RfMHdHUmlXMTZiWU9pcGF4NGh1cGdyelRhS3pjMXhMZjRQMnRFQmdhRUtF?oc=5",
-   "title": "He goes off the road with the car and gets stuck between the sheets of metal",
-   "content_text": "He goes off the road with the car and gets stuck between the TrevisoToday sheets of metal",
-   "image": null,
-   "date_published": "2026-12-26T07:11:59+00:00",
-   "tags": [
-    "Italy",
-    "incastrat"
-   ],
-   "_source": "TrevisoToday"
-  },
-  {
-   "id": "b0065e8bd117a2f7",
-   "url": "https://www.bbc.co.uk/news/articles/cmy00n1pl754o",
-   "title": "Two freed after cars collide in Christmas Day crash",
-   "content_text": "Two people had to be freed from their car by emergency crews after a collision on Christmas Day. Fire crews were called at about 22:30 GMT to Longslow near Market Dayton, after the two-car crash, ...",
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/196a/live/0d527640-0131-11f2-b23c-992667df8a33.jpg",
-   "date_published": "2026-12-26T06:07:00+00:00",
-   "tags": [
-    "UK",
-    "fire crews",
-    "freed from"
-   ],
-   "_source": "BBC News"
-  },
-  {
-   "id": "5dff11a8ef3168e2",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcm9URGJWMjFocHozd2JoTkVzaVdvRkJFQmpYLVJLajFWSjRRRXUybzI2RmFreDQ4N3dxYzhOMGZ2Yk91UFBTcVdFZ21aNmg2VG5DUVdJc09id21YZTlQM2ZKNzNXeG5SeFFPcjJ3MGJKc05aT1pDaUszQXJaSHZVeXVLT3FpVWYzZFJ6bzRCSVpGY3dCQTRsNVJmUDRCZVJfTnc0MWFiWEI0NUZ0R1FNOHpQc0dwVWxlbW0xUF9lMG1XMFQ5LVE?oc=5",
-   "title": "Vehicle crash with people trapped at N 72nd and Congress, Milwaukee WI",
-   "content_text": "Vehicle crash with people trapped at N 72nd and Congress, Milwaukee WI NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-26T04:30:35+00:00",
-   "tags": [
-    "Canada",
-    "trapped"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "d4a120fdb44aee0c",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSktDQ2s2dmkwTXB6UXFYdklvR2JoTDBlWGlwcUpjV05vOVZyZVRpNlVYSEIwUmphZHBiaHR3cXJMU0NLcmk4ZVJpblo1Q0xDX3J1UlgtYzRYQVZXUkdWeWtwc3RNVlBsdzhqeXFkdWhJNnU1Um9Ta0VxSU1IbjJtajNKVDdyQmU4T3lEaUhMTUEtYXo3c2I0SWRGb3BtYVR1T0xiYldubkR1eVRYQU00UUJKQnNLazBQZ2FtSzRn?oc=5",
-   "title": "Two-vehicle crash with one person trapped in Waldorf, Waldorf MD",
-   "content_text": "Two-vehicle crash with one person trapped in Waldorf, Waldorf MD NewsBreak: Local News & Alerts",
-   "image": null,
-   "date_published": "2026-12-26T02:43:28+00:00",
-   "tags": [
-    "Canada",
-    "trapped"
-   ],
-   "_source": "NewsBreak: Local News & Alerts"
-  },
-  {
-   "id": "b1b775eb9f1da188",
-   "url": "https://www.piacenza24.eu/incastrato-nellauto-dopo-lo-schianto-frontale-con-un-camion/",
-   "title": "Stuck in the car after the head-on crash with a truck, freed by the firefighters: a young man injured",
-   "content_text": "Stuck in the car after the head-on crash with a truck, freed by the firefighters: a young man injured - PHOTO ...",
-   "image": "https://www.piacenza24.eu/wp-content/uploads/2026/12/Incastrato-nellauto-dopo-lo-schianto-frontale-con-un-camion-liberato-dai-vigili-del-fuoco-ferito-un-giovane-FOTO-1.jpg",
-   "date_published": "2026-12-26T02:08:00+00:00",
-   "tags": [
-    "Italy",
-    "incastrat",
-    "vigili del fuoco"
-   ],
-   "_source": "Piacenza24"
   }
  ]
 }
